@@ -1,0 +1,584 @@
+{
+  "subject": "math",
+  "grade": 4,
+  "items": [
+    {
+      "id": "m4-c1-ta-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.2"], "dok": 1, "type": "numeric",
+      "stem": "A redwood seedling in the school garden is 8 inches tall. A young oak tree is 6 times as tall as the seedling. How many inches tall is the oak tree?",
+      "answer": ["48"],
+      "explanation": "6 times as tall means $6 \\times 8 = 48$ inches. Adding 6 would be an additive comparison."
+    },
+    {
+      "id": "m4-c1-ta-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which statement matches the equation $45 = 9 \\times 5$?",
+      "choices": [
+        {"id": "a", "text": "45 is 9 times as many as 5."},
+        {"id": "b", "text": "45 is 9 more than 5."},
+        {"id": "c", "text": "9 is 5 times as many as 45."},
+        {"id": "d", "text": "45 is 5 more than 9."}
+      ],
+      "answer": "a",
+      "explanation": "$45 = 9 \\times 5$ says 45 is 9 times as many as 5 (and 5 times as many as 9)."
+    },
+    {
+      "id": "m4-c1-ta-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "154 students and 12 adults are going to the aquarium by bus. Each bus holds 40 people. What is the fewest number of buses needed so that everyone has a seat?",
+      "answer": ["5"],
+      "explanation": "$154 + 12 = 166$ people. $166 \\div 40 = 4$ R 6, so 4 buses leave 6 people without a seat. They need 5 buses."
+    },
+    {
+      "id": "m4-c1-tb-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TB",
+      "standards": ["4.OA.B.4"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which number is prime?",
+      "choices": [
+        {"id": "a", "text": "21"},
+        {"id": "b", "text": "27"},
+        {"id": "c", "text": "29"},
+        {"id": "d", "text": "39"}
+      ],
+      "answer": "c",
+      "explanation": "29 has only the factors 1 and 29. $21 = 3 \\times 7$, $27 = 3 \\times 9$ and $39 = 3 \\times 13$."
+    },
+    {
+      "id": "m4-c1-tb-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TB",
+      "standards": ["4.OA.B.4"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the numbers that are factors of 36.",
+      "choices": [
+        {"id": "a", "text": "4"},
+        {"id": "b", "text": "6"},
+        {"id": "c", "text": "8"},
+        {"id": "d", "text": "9"},
+        {"id": "e", "text": "12"},
+        {"id": "f", "text": "16"}
+      ],
+      "answer": ["a", "b", "d", "e"],
+      "explanation": "The factor pairs of 36 are 1 and 36, 2 and 18, 3 and 12, 4 and 9, 6 and 6. 8 and 16 do not divide 36 evenly."
+    },
+    {
+      "id": "m4-c1-tb-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TB",
+      "standards": ["4.OA.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "Is 72 a multiple of each number?",
+      "rows": [
+        {"id": "r1", "text": "3"},
+        {"id": "r2", "text": "5"},
+        {"id": "r3", "text": "6"},
+        {"id": "r4", "text": "7"},
+        {"id": "r5", "text": "8"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "No", "r3": "Yes", "r4": "No", "r5": "Yes"},
+      "explanation": "$72 = 3 \\times 24 = 6 \\times 12 = 8 \\times 9$. 72 does not end in 0 or 5, and $7 \\times 10 = 70$ leaves 2."
+    },
+    {
+      "id": "m4-c1-tc-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TC",
+      "standards": ["4.OA.C.5"], "dok": 1, "type": "numeric",
+      "stem": "A number pattern starts at 5. The rule is \"add 6.\" What is the 6th number in the pattern?",
+      "answer": ["35"],
+      "explanation": "The pattern is 5, 11, 17, 23, 29, 35."
+    },
+    {
+      "id": "m4-c1-tc-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TC",
+      "standards": ["4.OA.C.5"], "dok": 2, "type": "matching-table",
+      "stem": "A pattern starts at 2. The rule is \"multiply by 3.\" Decide whether each statement about the pattern is true or false.",
+      "rows": [
+        {"id": "r1", "text": "Every number in the pattern is even."},
+        {"id": "r2", "text": "Every number after the first is a multiple of 3."},
+        {"id": "r3", "text": "The numbers go up by the same amount each time."},
+        {"id": "r4", "text": "The 5th number in the pattern is 162."},
+        {"id": "r5", "text": "Every number in the pattern is odd."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "True", "r5": "False"},
+      "explanation": "The pattern is 2, 6, 18, 54, 162. An even number times 3 is even. The jumps are 4, 12, 36, 108, so they are not the same."
+    },
+    {
+      "id": "m4-c1-tc-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TC",
+      "standards": ["4.OA.C.5"], "dok": 3, "type": "multiple-choice",
+      "stem": "A pattern starts at 1. The rule is \"add 4.\" Lucia notices that every number in the pattern is odd. Which statement explains why the numbers will always be odd?",
+      "choices": [
+        {"id": "a", "text": "Adding an even number to an odd number always gives an odd number."},
+        {"id": "b", "text": "4 is an odd number, so the numbers stay odd."},
+        {"id": "c", "text": "Every pattern that starts at 1 has only odd numbers."},
+        {"id": "d", "text": "Adding 4 doubles the number each time."}
+      ],
+      "answer": "a",
+      "explanation": "The pattern starts odd and each step adds 4, which is even. Odd plus even is odd, so every number stays odd."
+    },
+    {
+      "id": "m4-c1-td-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Look at the number 5,550. The value of the 5 in the hundreds place is how many times the value of the 5 in the tens place?",
+      "answer": ["10"],
+      "explanation": "The 5 in the hundreds place is 500 and the 5 in the tens place is 50. $500 \\div 50 = 10$."
+    },
+    {
+      "id": "m4-c1-td-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Choose the symbol that makes each comparison true.",
+      "rows": [
+        {"id": "r1", "text": "40,089 ___ 40,809"},
+        {"id": "r2", "text": "six thousand, two hundred five ___ 6,250"},
+        {"id": "r3", "text": "70,000 + 300 + 4 ___ 70,304"},
+        {"id": "r4", "text": "92,110 ___ 91,999"}
+      ],
+      "columns": ["<", "=", ">"],
+      "answer": {"r1": "<", "r2": "<", "r3": "=", "r4": ">"},
+      "explanation": "Compare place by place from the left. 40,089 has 0 hundreds and 40,809 has 8 hundreds. Six thousand two hundred five is 6,205. $70{,}000 + 300 + 4 = 70{,}304$. 92 thousands is more than 91 thousands."
+    },
+    {
+      "id": "m4-c1-td-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.3"], "dok": 1, "type": "numeric",
+      "stem": "There were 38,476 fans at a baseball game. Round 38,476 to the nearest thousand.",
+      "answer": ["38000", "38,000"],
+      "explanation": "The hundreds digit is 4, so 38,476 rounds down to 38,000."
+    },
+    {
+      "id": "m4-c1-te-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.4"], "dok": 1, "type": "numeric",
+      "stem": "$40{,}036 - 17{,}258 = \\square$",
+      "answer": ["22778", "22,778"],
+      "explanation": "Regroup across the zeros: $40{,}036 - 17{,}258 = 22{,}778$. Check: $22{,}778 + 17{,}258 = 40{,}036$."
+    },
+    {
+      "id": "m4-c1-te-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.5"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which expression can be used to find $4 \\times 2{,}315$?",
+      "choices": [
+        {"id": "a", "text": "$(4 \\times 2{,}000) + (4 \\times 300) + (4 \\times 10) + (4 \\times 5)$"},
+        {"id": "b", "text": "$(4 \\times 2) + (4 \\times 3) + (4 \\times 1) + (4 \\times 5)$"},
+        {"id": "c", "text": "$(4 \\times 2{,}000) + 300 + 10 + 5$"},
+        {"id": "d", "text": "$(4 + 2{,}000) + (4 + 300) + (4 + 10) + (4 + 5)$"}
+      ],
+      "answer": "a",
+      "explanation": "Break 2,315 into 2,000 + 300 + 10 + 5 and multiply each part by 4. Choice b loses the place values, and choice c multiplies only one part."
+    },
+    {
+      "id": "m4-c1-te-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A farm packs 1,350 strawberries into baskets. Each basket holds 8 strawberries. How many baskets can be completely filled?",
+      "answer": ["168"],
+      "explanation": "$1{,}350 \\div 8 = 168$ R 6. 168 baskets are full and 6 strawberries are left over."
+    },
+    {
+      "id": "m4-c1-tf-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.1"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$\\frac{3}{5} = \\frac{\\square}{20}$",
+      "answer": ["12"],
+      "explanation": "$5 \\times 4 = 20$, so multiply the numerator by 4 too: $3 \\times 4 = 12$."
+    },
+    {
+      "id": "m4-c1-tf-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Choose the symbol that makes each comparison true.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{2}{3}$ ___ $\\frac{3}{5}$"},
+        {"id": "r2", "text": "$\\frac{5}{12}$ ___ $\\frac{1}{2}$"},
+        {"id": "r3", "text": "$\\frac{4}{10}$ ___ $\\frac{2}{5}$"},
+        {"id": "r4", "text": "$\\frac{3}{8}$ ___ $\\frac{5}{6}$"}
+      ],
+      "columns": ["<", "=", ">"],
+      "answer": {"r1": ">", "r2": "<", "r3": "=", "r4": "<"},
+      "explanation": "$\\frac{2}{3} = \\frac{10}{15}$ and $\\frac{3}{5} = \\frac{9}{15}$. $\\frac{5}{12}$ is less than $\\frac{6}{12}$. $\\frac{2}{5} = \\frac{4}{10}$. $\\frac{3}{8}$ is less than one half and $\\frac{5}{6}$ is more than one half."
+    },
+    {
+      "id": "m4-c1-tf-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the fractions that are equivalent to $\\frac{3}{4}$.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{6}{8}$"},
+        {"id": "b", "text": "$\\frac{9}{12}$"},
+        {"id": "c", "text": "$\\frac{15}{20}$"},
+        {"id": "d", "text": "$\\frac{4}{5}$"},
+        {"id": "e", "text": "$\\frac{6}{12}$"},
+        {"id": "f", "text": "$\\frac{7}{8}$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "Multiplying the numerator and denominator of $\\frac{3}{4}$ by 2, 3 or 5 gives $\\frac{6}{8}$, $\\frac{9}{12}$ and $\\frac{15}{20}$. Adding the same number to both parts does not make an equivalent fraction."
+    },
+    {
+      "id": "m4-c1-tg-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3c"], "dok": 2, "type": "numeric",
+      "stem": "$3\\frac{2}{6} - 1\\frac{5}{6} = \\square$",
+      "answer": ["1 3/6", "9/6", "1 1/2", "3/2", "1.5"],
+      "explanation": "$3\\frac{2}{6} = \\frac{20}{6}$ and $1\\frac{5}{6} = \\frac{11}{6}$. $\\frac{20}{6} - \\frac{11}{6} = \\frac{9}{6} = 1\\frac{3}{6}$."
+    },
+    {
+      "id": "m4-c1-tg-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3b"], "dok": 1, "type": "matching-table",
+      "stem": "Is each expression equal to $\\frac{5}{8}$?",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{1}{8} + \\frac{4}{8}$"},
+        {"id": "r2", "text": "$\\frac{2}{8} + \\frac{2}{8} + \\frac{1}{8}$"},
+        {"id": "r3", "text": "$\\frac{2}{4} + \\frac{3}{4}$"},
+        {"id": "r4", "text": "$\\frac{2}{3} + \\frac{3}{5}$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No"},
+      "explanation": "Eighths added to eighths that total 5 eighths equal $\\frac{5}{8}$. $\\frac{2}{4} + \\frac{3}{4} = \\frac{5}{4}$, and adding numerators and denominators separately does not work."
+    },
+    {
+      "id": "m4-c1-tg-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.4c"], "dok": 2, "type": "numeric",
+      "stem": "Each of 6 campers drinks $\\frac{3}{4}$ cup of orange juice at breakfast. How many cups of orange juice do the campers drink in all?",
+      "answer": ["18/4", "4 2/4", "4 1/2", "9/2", "4.5"],
+      "explanation": "$6 \\times \\frac{3}{4} = \\frac{18}{4} = 4\\frac{2}{4}$ cups."
+    },
+    {
+      "id": "m4-c1-th-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.5"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$\\frac{3}{10} + \\frac{45}{100} = \\frac{\\square}{100}$",
+      "answer": ["75"],
+      "explanation": "$\\frac{3}{10} = \\frac{30}{100}$, and $30 + 45 = 75$."
+    },
+    {
+      "id": "m4-c1-th-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.6"], "dok": 1, "type": "numeric",
+      "stem": "Write $\\frac{7}{100}$ as a decimal.",
+      "answer": ["0.07", ".07"],
+      "explanation": "7 hundredths is 0.07. The 7 goes in the hundredths place."
+    },
+    {
+      "id": "m4-c1-th-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.7"], "dok": 2, "type": "matching-table",
+      "stem": "Choose the symbol that makes each comparison true.",
+      "rows": [
+        {"id": "r1", "text": "0.5 ___ 0.45"},
+        {"id": "r2", "text": "0.3 ___ 0.30"},
+        {"id": "r3", "text": "0.09 ___ 0.1"},
+        {"id": "r4", "text": "0.62 ___ 0.6"}
+      ],
+      "columns": ["<", "=", ">"],
+      "answer": {"r1": ">", "r2": "=", "r3": "<", "r4": ">"},
+      "explanation": "Write both in hundredths: 50 > 45, 30 = 30, 9 < 10, 62 > 60."
+    },
+    {
+      "id": "m4-c1-ti-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A large water bottle holds 2 liters. How many milliliters does it hold?",
+      "answer": ["2000", "2,000"],
+      "explanation": "1 liter is 1,000 milliliters, so 2 liters is 2,000 milliliters."
+    },
+    {
+      "id": "m4-c1-ti-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular classroom rug has an area of 48 square feet. The rug is 8 feet long. What is the perimeter of the rug in feet?",
+      "answer": ["28"],
+      "explanation": "The width is $48 \\div 8 = 6$ feet. The perimeter is $8 + 6 + 8 + 6 = 28$ feet."
+    },
+    {
+      "id": "m4-c1-ti-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A bag of rice has a mass of 2 kilograms. Kenta uses 350 grams of rice to make dinner on each of 3 nights. How many grams of rice are left in the bag?",
+      "answer": ["950"],
+      "explanation": "2 kilograms is 2,000 grams. He uses $3 \\times 350 = 1{,}050$ grams. $2{,}000 - 1{,}050 = 950$ grams."
+    },
+    {
+      "id": "m4-c1-tj-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TJ",
+      "standards": ["4.MD.B.4"], "dok": 2, "type": "numeric",
+      "stem": "A class measured beetles in a bug collection and made a line plot. The table shows how many X marks are above each length.\n\n| Length (inches) | Number of beetles |\n|---|---|\n| $\\frac{1}{8}$ | 2 |\n| $\\frac{3}{8}$ | 3 |\n| $\\frac{4}{8}$ | 1 |\n| $\\frac{6}{8}$ | 2 |\n\nHow many inches longer is the longest beetle than the shortest beetle?",
+      "answer": ["5/8"],
+      "explanation": "$\\frac{6}{8} - \\frac{1}{8} = \\frac{5}{8}$ inch."
+    },
+    {
+      "id": "m4-c1-tj-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TJ",
+      "standards": ["4.MD.B.4"], "dok": 2, "type": "numeric",
+      "stem": "Students recorded the rain at school each day for 10 days and made a line plot. The table shows how many X marks are above each amount.\n\n| Rain (inches) | Number of days |\n|---|---|\n| $\\frac{1}{8}$ | 4 |\n| $\\frac{2}{8}$ | 3 |\n| $\\frac{3}{8}$ | 2 |\n| $\\frac{5}{8}$ | 1 |\n\nHow many inches of rain fell in all over the 10 days?",
+      "answer": ["21/8", "2 5/8"],
+      "explanation": "$\\frac{4}{8} + \\frac{6}{8} + \\frac{6}{8} + \\frac{5}{8} = \\frac{21}{8} = 2\\frac{5}{8}$ inches."
+    },
+    {
+      "id": "m4-c1-tj-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TJ",
+      "standards": ["4.MD.B.4"], "dok": 2, "type": "multiple-choice",
+      "stem": "A line plot shows the heights of bean plants. The table shows how many X marks are above each height.\n\n| Height (inches) | Number of plants |\n|---|---|\n| $2\\frac{1}{4}$ | 1 |\n| $2\\frac{2}{4}$ | 4 |\n| $2\\frac{3}{4}$ | 2 |\n| $3$ | 3 |\n\nWhich statement is true?",
+      "choices": [
+        {"id": "a", "text": "The tallest plant is $\\frac{3}{4}$ inch taller than the shortest plant."},
+        {"id": "b", "text": "More plants are 3 inches tall than any other height."},
+        {"id": "c", "text": "There are 4 plants in all."},
+        {"id": "d", "text": "The tallest plant is $\\frac{1}{4}$ inch taller than the shortest plant."}
+      ],
+      "answer": "a",
+      "explanation": "$3 - 2\\frac{1}{4} = \\frac{3}{4}$. The most common height is $2\\frac{2}{4}$ inches, and there are 10 plants."
+    },
+    {
+      "id": "m4-c1-tk-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5a"], "dok": 1, "type": "numeric",
+      "stem": "An angle turns through $\\frac{1}{4}$ of a full circle. How many degrees is the angle?",
+      "answer": ["90"],
+      "explanation": "A full circle is 360 degrees. $360 \\div 4 = 90$."
+    },
+    {
+      "id": "m4-c1-tk-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A right angle is split into two smaller angles that do not overlap. One of the smaller angles measures 35 degrees. How many degrees does the other angle measure?",
+      "answer": ["55"],
+      "explanation": "A right angle is 90 degrees. $90 - 35 = 55$."
+    },
+    {
+      "id": "m4-c1-tk-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5b"], "dok": 1, "type": "numeric",
+      "stem": "A garden sprinkler turns through 15 one-degree angles each second. How many degrees does it turn in 6 seconds?",
+      "answer": ["90"],
+      "explanation": "$15 \\times 6 = 90$ one-degree angles, which is 90 degrees."
+    },
+    {
+      "id": "m4-c1-tl-01",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Does each shape **always** have at least one pair of parallel sides?",
+      "rows": [
+        {"id": "r1", "text": "rectangle"},
+        {"id": "r2", "text": "trapezoid"},
+        {"id": "r3", "text": "rhombus"},
+        {"id": "r4", "text": "right triangle"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "Yes", "r4": "No"},
+      "explanation": "Rectangles and rhombuses have two pairs of parallel sides, and a trapezoid has at least one pair. A triangle has no parallel sides."
+    },
+    {
+      "id": "m4-c1-tl-02",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Classify each angle by its measure.",
+      "rows": [
+        {"id": "r1", "text": "90 degrees"},
+        {"id": "r2", "text": "125 degrees"},
+        {"id": "r3", "text": "40 degrees"},
+        {"id": "r4", "text": "89 degrees"}
+      ],
+      "columns": ["Acute", "Right", "Obtuse"],
+      "answer": {"r1": "Right", "r2": "Obtuse", "r3": "Acute", "r4": "Acute"},
+      "explanation": "Acute angles are less than 90 degrees, a right angle is exactly 90 degrees, and obtuse angles are between 90 and 180 degrees."
+    },
+    {
+      "id": "m4-c1-tl-03",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "Does each figure have at least one line of symmetry?",
+      "rows": [
+        {"id": "r1", "text": "a triangle with two sides that are the same length"},
+        {"id": "r2", "text": "a square"},
+        {"id": "r3", "text": "a triangle with sides 3 cm, 4 cm and 5 cm long"},
+        {"id": "r4", "text": "a parallelogram with sides 3 cm and 5 cm long and no right angles"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No"},
+      "explanation": "A triangle with two equal sides folds onto itself down the middle, and a square has 4 lines of symmetry. A triangle with three different side lengths and a slanted parallelogram with unequal sides cannot be folded into matching halves."
+    },
+    {
+      "id": "m4-c2-ta-01",
+      "subject": "math", "grade": 4, "claim": "m-c2", "target": "M.G3-5.C2.TA",
+      "standards": ["4.OA.A.3", "4.NBT.B.5"], "dok": 2, "type": "numeric",
+      "stem": "The school library is buying 24 new chairs. Each chair costs 38 dollars. The parent club has already raised 650 dollars. How many more dollars does the library need to buy all the chairs?",
+      "answer": ["262"],
+      "explanation": "$24 \\times 38 = 912$ dollars. $912 - 650 = 262$ dollars."
+    },
+    {
+      "id": "m4-c2-tb-01",
+      "subject": "math", "grade": 4, "claim": "m-c2", "target": "M.G3-5.C2.TB",
+      "standards": ["4.MD.A.1", "4.MD.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A baker has 5 pounds of flour. Each loaf of bread uses 12 ounces of flour. There are 16 ounces in 1 pound. How many whole loaves of bread can the baker make?",
+      "answer": ["6"],
+      "explanation": "5 pounds is $5 \\times 16 = 80$ ounces. $80 \\div 12 = 6$ R 8, so 6 whole loaves."
+    },
+    {
+      "id": "m4-c2-tc-01",
+      "subject": "math", "grade": 4, "claim": "m-c2", "target": "M.G3-5.C2.TC",
+      "standards": ["4.OA.A.3", "4.NBT.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "Ms. Lee has 75 stickers. She shares them equally among 8 students and finds $75 \\div 8 = 9$ R 3. What does the 3 mean?",
+      "choices": [
+        {"id": "a", "text": "3 stickers are left over after each student gets 9."},
+        {"id": "b", "text": "Each student gets 3 stickers."},
+        {"id": "c", "text": "3 students do not get any stickers."},
+        {"id": "d", "text": "Ms. Lee needs 3 more stickers."}
+      ],
+      "answer": "a",
+      "explanation": "$8 \\times 9 = 72$, and $75 - 72 = 3$ stickers remain after each student gets 9."
+    },
+    {
+      "id": "m4-c2-td-01",
+      "subject": "math", "grade": 4, "claim": "m-c2", "target": "M.G3-5.C2.TD",
+      "standards": ["4.OA.A.3"], "dok": 3, "type": "numeric",
+      "stem": "130 people are coming to Family Math Night. The school has 8 long tables that seat 10 people each. The rest of the people will sit at round tables that seat 6 people each. How many round tables are needed so that everyone has a seat?",
+      "answer": ["9"],
+      "explanation": "Long tables seat $8 \\times 10 = 80$. $130 - 80 = 50$ people still need seats. $50 \\div 6 = 8$ R 2, so 9 round tables are needed."
+    },
+    {
+      "id": "m4-c3-ta-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TA",
+      "standards": ["4.NF.B.4b"], "dok": 2, "type": "matching-table",
+      "stem": "Ava says, \"When you multiply a fraction by a whole number greater than 1, the product is always greater than 1.\"\n\nFor each example, decide whether it fits Ava's claim or shows that her claim is false.",
+      "rows": [
+        {"id": "r1", "text": "$3 \\times \\frac{1}{2} = \\frac{3}{2}$"},
+        {"id": "r2", "text": "$2 \\times \\frac{1}{4} = \\frac{2}{4}$"},
+        {"id": "r3", "text": "$5 \\times \\frac{2}{3} = \\frac{10}{3}$"},
+        {"id": "r4", "text": "$3 \\times \\frac{1}{5} = \\frac{3}{5}$"}
+      ],
+      "columns": ["Fits the claim", "Shows the claim is false"],
+      "answer": {"r1": "Fits the claim", "r2": "Shows the claim is false", "r3": "Fits the claim", "r4": "Shows the claim is false"},
+      "explanation": "$\\frac{2}{4}$ and $\\frac{3}{5}$ are less than 1, so the claim is false."
+    },
+    {
+      "id": "m4-c3-tb-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TB",
+      "standards": ["4.NF.C.7", "4.NF.C.5"], "dok": 3, "type": "short-text",
+      "stem": "Diego says, \"0.35 is greater than 0.4 because 35 is greater than 4.\"\n\nExplain whether Diego is correct.",
+      "answer": null,
+      "rubric": "2 points: States that Diego is not correct and explains with place value, for example 0.4 is 4 tenths, which equals 40 hundredths, and 40 hundredths is greater than 35 hundredths, so 0.4 > 0.35 (a hundredths grid or number line explanation also earns credit). 1 point: States Diego is not correct with a partial explanation, such as only saying 0.4 = 0.40 without comparing. 0 points: Agrees with Diego or gives no reasoning."
+    },
+    {
+      "id": "m4-c3-tc-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TC",
+      "standards": ["4.NF.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "Luis ran 0.8 of the track at his school. Maya ran 0.6 of the track at her school. Luis says, \"I ran farther than Maya because 0.8 is greater than 0.6.\"\n\nWhat must be true for Luis's reasoning to be correct?",
+      "choices": [
+        {"id": "a", "text": "The two tracks are the same length."},
+        {"id": "b", "text": "Luis ran faster than Maya."},
+        {"id": "c", "text": "Maya's track is longer than Luis's track."},
+        {"id": "d", "text": "Both of them ran for the same number of minutes."}
+      ],
+      "answer": "a",
+      "explanation": "Comparing 0.8 and 0.6 tells who ran farther only when both decimals refer to the same whole."
+    },
+    {
+      "id": "m4-c3-td-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TD",
+      "standards": ["4.OA.B.4"], "dok": 3, "type": "multi-select",
+      "stem": "Rafael says the odd numbers from 21 to 29 are all prime. Check each one. Select **all** the numbers that are prime.",
+      "choices": [
+        {"id": "a", "text": "21"},
+        {"id": "b", "text": "23"},
+        {"id": "c", "text": "25"},
+        {"id": "d", "text": "27"},
+        {"id": "e", "text": "29"}
+      ],
+      "answer": ["b", "e"],
+      "explanation": "$21 = 3 \\times 7$, $25 = 5 \\times 5$ and $27 = 3 \\times 9$ are composite. 23 and 29 have only themselves and 1 as factors."
+    },
+    {
+      "id": "m4-c3-te-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TE",
+      "standards": ["4.NF.B.3a"], "dok": 2, "type": "multiple-choice",
+      "stem": "Jordan added $\\frac{2}{5} + \\frac{1}{5}$ and got $\\frac{3}{10}$. Which statement explains Jordan's mistake?",
+      "choices": [
+        {"id": "a", "text": "He added the denominators. Fifths added to fifths are still fifths, so the sum is $\\frac{3}{5}$."},
+        {"id": "b", "text": "He should have multiplied the numerators, so the sum is $\\frac{2}{5}$."},
+        {"id": "c", "text": "He should have subtracted, so the answer is $\\frac{1}{5}$."},
+        {"id": "d", "text": "He made no mistake. The sum is $\\frac{3}{10}$."}
+      ],
+      "answer": "a",
+      "explanation": "2 fifths plus 1 fifth is 3 fifths. The size of the parts does not change when you join them."
+    },
+    {
+      "id": "m4-c3-tf-01",
+      "subject": "math", "grade": 4, "claim": "m-c3", "target": "M.G3-5.C3.TF",
+      "standards": ["4.NBT.B.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "Gia uses an area model to find $23 \\times 14$. She splits 23 into 20 and 3, and 14 into 10 and 4, which makes four smaller rectangles. Which shows the areas of the four rectangles and the total?",
+      "choices": [
+        {"id": "a", "text": "$200 + 80 + 30 + 12 = 322$"},
+        {"id": "b", "text": "$200 + 12 = 212$"},
+        {"id": "c", "text": "$200 + 8 + 30 + 12 = 250$"},
+        {"id": "d", "text": "$230 + 12 = 242$"}
+      ],
+      "answer": "a",
+      "explanation": "The four rectangles are $20 \\times 10$, $20 \\times 4$, $3 \\times 10$ and $3 \\times 4$. Their areas add to 322."
+    },
+    {
+      "id": "m4-c4-ta-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TA",
+      "standards": ["4.MD.A.3", "4.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular school garden is 12 meters long and 9 meters wide. The class wants to put a fence all the way around it. Fencing is sold in rolls that are each 5 meters long. How many rolls of fencing does the class need to buy?",
+      "answer": ["9"],
+      "explanation": "The perimeter is $12 + 9 + 12 + 9 = 42$ meters. 8 rolls make only 40 meters, so they need 9 rolls."
+    },
+    {
+      "id": "m4-c4-tb-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TB",
+      "standards": ["4.OA.A.3"], "dok": 3, "type": "numeric",
+      "stem": "30 people are going on a field trip. The school can choose one of two plans.\n\n| Plan | Cost |\n|---|---|\n| One bus for everyone | 320 dollars |\n| Vans that hold 7 people each | 45 dollars per van |\n\nThe school picks the plan that costs less. How many dollars does it save compared to the other plan?",
+      "answer": ["95"],
+      "explanation": "$30 \\div 7 = 4$ R 2, so 5 vans are needed. 5 vans cost $5 \\times 45 = 225$ dollars. $320 - 225 = 95$ dollars saved."
+    },
+    {
+      "id": "m4-c4-tc-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TC",
+      "standards": ["4.OA.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "Jamal wants a bike that costs 120 dollars. He says, \"If I save 15 dollars a week, I can buy the bike in 8 weeks.\"\n\nSelect the **two** assumptions Jamal is making.",
+      "choices": [
+        {"id": "a", "text": "He will save the same amount every week."},
+        {"id": "b", "text": "The price of the bike will not change."},
+        {"id": "c", "text": "The bike costs less than 100 dollars."},
+        {"id": "d", "text": "He will spend some of his savings each week."},
+        {"id": "e", "text": "He already has 15 dollars saved."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "$15 \\times 8 = 120$ works only if he saves 15 dollars every week and the price stays 120 dollars."
+    },
+    {
+      "id": "m4-c4-td-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TD",
+      "standards": ["4.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A PE teacher puts 50 students into relay teams of exactly 4 students each. Students who are not on a full team will be timers. How many students will be timers?",
+      "answer": ["2"],
+      "explanation": "$50 \\div 4 = 12$ R 2. 12 full teams use 48 students, so 2 students are timers."
+    },
+    {
+      "id": "m4-c4-te-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TE",
+      "standards": ["4.OA.A.3"], "dok": 3, "type": "multiple-choice",
+      "stem": "A class of 28 students estimated how many paper towels they use in a 5-day school week. Each student uses 2 paper towels a day, so they wrote $28 \\times 2 \\times 5 = 280$.\n\nThen they noticed that 4 students are always away on Fridays for band. Which expression gives a better estimate?",
+      "choices": [
+        {"id": "a", "text": "$(28 \\times 2 \\times 5) - (4 \\times 2)$"},
+        {"id": "b", "text": "$(28 \\times 2 \\times 5) - 4$"},
+        {"id": "c", "text": "$24 \\times 2 \\times 5$"},
+        {"id": "d", "text": "$(28 - 4) \\times 2 \\times 4$"}
+      ],
+      "answer": "a",
+      "explanation": "The 4 students miss only one day, so subtract the $4 \\times 2 = 8$ towels they would have used that day. $280 - 8 = 272$."
+    },
+    {
+      "id": "m4-c4-tf-01",
+      "subject": "math", "grade": 4, "claim": "m-c4", "target": "M.G3-5.C4.TF",
+      "standards": ["4.NF.B.4c", "4.NF.B.3d"], "dok": 2, "type": "numeric",
+      "stem": "Nico's trail mix recipe uses $\\frac{3}{4}$ cup of raisins for each batch. He wants to make 5 batches. He has 3 cups of raisins. How many more cups of raisins does he need?",
+      "answer": ["3/4"],
+      "explanation": "$5 \\times \\frac{3}{4} = \\frac{15}{4} = 3\\frac{3}{4}$ cups. $3\\frac{3}{4} - 3 = \\frac{3}{4}$ cup."
+    }
+  ]
+}

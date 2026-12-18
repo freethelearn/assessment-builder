@@ -1,0 +1,45 @@
+{
+  "grade": 4,
+  "passages": [
+    {
+      "id": "e4-lit1",
+      "grade": 4,
+      "kind": "literary",
+      "title": "The Cardboard Regatta",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "Every spring, the Riverside Community Pool held a cardboard boat race. The rules were simple. Each boat had to be made of only cardboard and tape, and one person had to paddle it from one end of the pool to the other without sinking. This year, Lucía was finally old enough to enter, and she had already decided that she would build her boat all by herself.",
+        "For two weeks, she worked in the garage after school. She cut long sheets from old moving boxes and folded them into a narrow shape that looked like a racing canoe. She painted the sides blue and wrote The Swift across the front in silver letters.",
+        "Her little brother, Mateo, kept wandering into the garage. \"Can I help?\" he asked almost every day. \"I could hold the tape.\"",
+        "\"No, thanks,\" Lucía said each time, without looking up. \"I've got it.\"",
+        "The Saturday before the race, their neighbor Mrs. Abbott let Lucía test The Swift in her backyard pool. Lucía set the boat on the water and climbed in carefully. For a moment, it floated. Then the boat began to tip to one side. Lucía leaned the other way, and it tipped even farther. With a splash, she tumbled into the pool, and water rushed through the folds of the boat.",
+        "Lucía sat on the edge of the pool, dripping, and stared at the soggy cardboard. Her chest felt tight. The race was in one week, and her boat had lasted less than a minute.",
+        "Mateo crouched next to her. \"I watched the whole time,\" he said quietly. \"Your boat is really skinny. When you leaned, there was nothing to stop it from rolling over. What if it was wider on the bottom, like a box?\" He paused. \"And the water came in where the cardboard bends. Maybe you could put tape on the inside and the outside.\"",
+        "Lucía opened her mouth to say \"I've got it,\" but the words didn't come out. Mateo had seen two problems that she had not noticed at all.",
+        "\"Okay,\" she said slowly. \"Do you want to help me fix it?\"",
+        "That week, the two of them rebuilt the boat together. They made the bottom twice as wide and flat, and they covered every fold with two layers of tape. Mateo held the cardboard steady while Lucía cut. When they were done, the new boat was not as sleek as The Swift had been. It looked a little like a floating bathtub. Mateo painted a new name on the side: The Steady.",
+        "On race day, Lucía did not finish first. A team of sixth graders in a long, pointed boat crossed the finish line ahead of her. But The Steady never tipped, and Lucía paddled all the way across the pool while three other boats sank around her. When she climbed out, Mateo was jumping up and down at the edge of the pool.",
+        "\"Next year,\" Lucía told him, handing him the paddle, \"we're building it together from the start.\""
+      ]
+    },
+    {
+      "id": "e4-inf1",
+      "grade": 4,
+      "kind": "informational",
+      "title": "Gold in the River: How the Gold Rush Changed California",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "On a cold morning in January 1848, a carpenter named James Marshall was checking the water channel at a sawmill he was building on the American River. Something shiny caught his eye. He picked up a small flake and tested it. It was gold. Marshall's discovery at Sutter's Mill, in a small valley called Coloma, would change California forever.",
+        "At first, Marshall and the mill's owner, John Sutter, tried to keep the news quiet. It did not stay a secret for long. By the summer of 1848, people from all over California had rushed to the hills to look for gold. By the end of the year, the news had reached the eastern United States and other countries around the world.",
+        "In 1849, tens of thousands of people set out for California. Because so many of them arrived that year, they became known as forty-niners. Some traveled for months in covered wagons across plains, deserts, and mountains. Others sailed all the way around the tip of South America. People came from places such as Mexico, Chile, China, and Europe, all hoping to get rich.",
+        "How did miners find gold? The simplest way was panning. A miner scooped sand and gravel from a stream into a shallow metal pan, added water, and swirled the pan in circles. Gold is much heavier than sand and small rocks, so it sank to the bottom of the pan while the lighter material washed over the edge. Later, miners built long wooden troughs called sluices. Water ran through the sluice, carrying away the dirt and leaving the heavy gold caught behind small wooden bars.",
+        "Mining was hard, muddy work, and most forty-niners did not get rich. Prices in the mining camps were very high because supplies had to be carried in from far away. A miner might spend much of what he found just on food and tools. Often, the people who made the most money were not miners at all. They were the merchants who sold shovels, pans, clothing, and food to the miners.",
+        "The Gold Rush changed California quickly. San Francisco grew from a small town into a busy city in only a few years. New roads, shops, and newspapers appeared. So many people had arrived that California became the thirty-first state in 1850, just two years after Marshall's discovery.",
+        "Not everyone was helped by these changes. California's Native peoples had lived on the land for thousands of years, and for them the Gold Rush brought terrible harm. Miners took over their lands and muddied the rivers where they fished. Many Native people were forced from their homes, and many lost their lives.",
+        "Today, visitors can walk through Marshall Gold Discovery State Historic Park in Coloma and see a copy of Sutter's sawmill. Some even try panning for gold in the river. The flakes they find are tiny, but the story of what happened there in 1848 is a big part of California's history."
+      ]
+    }
+  ]
+}

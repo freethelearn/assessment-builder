@@ -1,0 +1,498 @@
+{
+  "subject": "ela",
+  "grade": 3,
+  "items": [
+    {
+      "id": "e3-lit1-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T1",
+      "standards": ["RL.3.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "What was Sofia's goal at the start of the field trip?",
+      "choices": [
+        {"id": "a", "text": "to be the first person to find an octopus"},
+        {"id": "b", "text": "to count one hundred animals in the tide pools"},
+        {"id": "c", "text": "to help Tomás find a hermit crab"},
+        {"id": "d", "text": "to sit beside every tide pool on the beach"}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 1 says her one goal was to be the first person to find an octopus."
+    },
+    {
+      "id": "e3-lit1-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.a", "RL.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"She hopped from rock to rock and **peered** into one pool, then the next.\"\n\nWhat does the word **peered** mean?",
+      "choices": [
+        {"id": "a", "text": "jumped quickly"},
+        {"id": "b", "text": "looked closely"},
+        {"id": "c", "text": "reached slowly"},
+        {"id": "d", "text": "called loudly"}
+      ],
+      "answer": "b",
+      "explanation": "The next sentences tell what Sofia saw in each pool, so peered means looked closely."
+    },
+    {
+      "id": "e3-lit1-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Which sentence best states the lesson of the story?",
+      "choices": [
+        {"id": "a", "text": "It is important to be the first one to finish a job."},
+        {"id": "b", "text": "Friends should always share what they find."},
+        {"id": "c", "text": "Being patient helps you notice things you might miss."},
+        {"id": "d", "text": "A trip is more fun when you make a plan ahead of time."}
+      ],
+      "answer": "c",
+      "explanation": "Sofia finds nothing while she rushes, but finds many animals once she slows down and waits."
+    },
+    {
+      "id": "e3-lit1-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T1",
+      "standards": ["RL.3.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-lit1",
+      "stem": "Which **two** details show that Sofia was in a hurry at the beginning of the story? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "She hopped from rock to rock and looked into one pool, then the next."},
+        {"id": "b", "text": "She said there was nothing there and rushed on to the next pool."},
+        {"id": "c", "text": "She knelt down beside the pool Tomás was watching."},
+        {"id": "d", "text": "She counted to one hundred before she moved on."},
+        {"id": "e", "text": "She smiled when it was her turn to share."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Hopping from pool to pool and rushing on both show hurrying. Kneeling and counting happen after she slows down."
+    },
+    {
+      "id": "e3-lit1-05",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T7",
+      "standards": ["L.3.5.a", "RL.3.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "In paragraph 7, the sea star is \"as still as a sticker.\" What does this phrase tell the reader about the sea star?",
+      "choices": [
+        {"id": "a", "text": "It was flat like a piece of paper."},
+        {"id": "b", "text": "It was bright and colorful."},
+        {"id": "c", "text": "It was not moving at all."},
+        {"id": "d", "text": "It was smaller than the other animals."}
+      ],
+      "answer": "c",
+      "explanation": "The word still means not moving, and a sticker stays in one place."
+    },
+    {
+      "id": "e3-lit1-06",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e3-lit1",
+      "stem": "Sofia changes the way she explores the tide pools. Select **two** sentences from the story that show this change.",
+      "selectable": [
+        {"id": "s1", "text": "She had one goal."},
+        {"id": "s2", "text": "Sofia hurried ahead."},
+        {"id": "s3", "text": "Sofia sighed and walked back."},
+        {"id": "s4", "text": "For the rest of the morning, Sofia did not run."},
+        {"id": "s5", "text": "She sat beside each pool and counted to one hundred before she moved on."},
+        {"id": "s6", "text": "She never did find an octopus."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "After Tomás shows her the animals, Sofia stops running and waits at each pool."
+    },
+    {
+      "id": "e3-lit1-07",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.1", "RL.3.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does Tomás tell Sofia to \"keep watching\" in paragraph 6?",
+          "choices": [
+            {"id": "a", "text": "He wants Sofia to find the octopus for him."},
+            {"id": "b", "text": "He knows the animals will come out if she stays still."},
+            {"id": "c", "text": "He thinks Sofia is standing too close to the water."},
+            {"id": "d", "text": "He wants to show her that his pool is the biggest."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"He had not moved for a long time.\""},
+            {"id": "b", "text": "\"They come back out when you stay still.\""},
+            {"id": "c", "text": "\"At first the pool looked empty.\""},
+            {"id": "d", "text": "\"She never did find an octopus.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Tomás explains that tide pool animals hide and come back out when you stay still."
+    },
+    {
+      "id": "e3-lit1-08",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.1", "RL.3.2"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-lit1",
+      "stem": "The title of the story is \"Slow Eyes.\" Explain what \"slow eyes\" means and how it connects to the lesson Sofia learns. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that \"slow eyes\" means staying still and looking patiently, AND connects it to Sofia's lesson with at least one detail from the story (for example, the animals hide when something loud comes near and come back when you stay still; Sofia counts to one hundred at each pool and finds hermit crabs, a fish and a crab). 1 point: Gives a reasonable meaning or lesson but with no detail from the story, OR gives details without explaining the connection. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e3-inf1-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T8",
+      "standards": ["RI.3.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "According to the article, how do sea otters stay warm in the cold ocean?",
+      "choices": [
+        {"id": "a", "text": "They have a thick layer of blubber under their skin."},
+        {"id": "b", "text": "They have very thick fur that traps air."},
+        {"id": "c", "text": "They float on their backs in the sun."},
+        {"id": "d", "text": "They hide inside the kelp forest."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 3 says otters do not have blubber; their thick fur traps air and keeps the water away from their skin."
+    },
+    {
+      "id": "e3-inf1-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.a", "RI.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "In paragraph 5, what is an **urchin barren**?",
+      "choices": [
+        {"id": "a", "text": "a large group of sea urchins swimming together"},
+        {"id": "b", "text": "a rock that an otter uses to crack shells"},
+        {"id": "c", "text": "a bare sea floor where the kelp is gone"},
+        {"id": "d", "text": "the bottom part of a kelp stalk"}
+      ],
+      "answer": "c",
+      "explanation": "The paragraph says a healthy forest can turn into a bare, rocky sea floor called an urchin barren."
+    },
+    {
+      "id": "e3-inf1-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T9",
+      "standards": ["RI.3.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "What is the main idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Sea otters have thicker fur than any other animal."},
+        {"id": "b", "text": "Kelp is a kind of giant seaweed that grows very fast."},
+        {"id": "c", "text": "People once hunted sea otters for their soft fur."},
+        {"id": "d", "text": "Sea otters help keep kelp forests healthy by eating sea urchins."}
+      ],
+      "answer": "d",
+      "explanation": "Most of the article builds toward how otters protect the kelp forest. The other choices are details."
+    },
+    {
+      "id": "e3-inf1-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T13",
+      "standards": ["RI.3.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "The author wants to add a heading above paragraph 4. Which heading fits paragraph 4 best?",
+      "choices": [
+        {"id": "a", "text": "A Very Hungry Animal"},
+        {"id": "b", "text": "A Forest Under the Sea"},
+        {"id": "c", "text": "Hunted for Fur"},
+        {"id": "d", "text": "Spiny Kelp Eaters"}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 4 is about how much otters eat and how they catch and eat their food."
+    },
+    {
+      "id": "e3-inf1-05",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T8",
+      "standards": ["RI.3.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-inf1",
+      "stem": "According to the article, what happens when there are too many sea urchins? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The urchins chew through the bottoms of the kelp stalks."},
+        {"id": "b", "text": "Sea otters grow thicker fur."},
+        {"id": "c", "text": "The kelp floats away."},
+        {"id": "d", "text": "Fish find more places to hide."},
+        {"id": "e", "text": "The kelp grows two feet in a day."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraph 5 says the urchins chew through the stalks and the kelp floats away."
+    },
+    {
+      "id": "e3-inf1-06",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T9",
+      "standards": ["RI.3.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e3-inf1",
+      "stem": "Select **two** sentences from the article that best explain how sea otters help the kelp forest.",
+      "selectable": [
+        {"id": "s1", "text": "Giant kelp can grow as much as two feet in a single day."},
+        {"id": "s2", "text": "Otters spend a lot of time each day cleaning and fluffing their fur so it traps air and keeps the cold water away from their skin."},
+        {"id": "s3", "text": "Sometimes an otter uses a rock as a tool to crack open a hard shell."},
+        {"id": "s4", "text": "Because otters eat sea urchins, they keep the number of urchins low."},
+        {"id": "s5", "text": "With fewer urchins, the kelp can keep growing."},
+        {"id": "s6", "text": "Laws now protect sea otters, and their numbers have grown, though they are still not as common as they once were."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "These two sentences explain the chain: otters eat urchins, so fewer urchins eat the kelp."
+    },
+    {
+      "id": "e3-inf1-07",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.1", "RI.3.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does the author compare the sea otter to the keystone of an arch?",
+          "choices": [
+            {"id": "a", "text": "to show that sea otters like to rest on rocks"},
+            {"id": "b", "text": "to show that without sea otters, the kelp forest would fall apart"},
+            {"id": "c", "text": "to show that sea otters are the largest animals in the kelp forest"},
+            {"id": "d", "text": "to show that kelp forests are shaped like arches"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Sea otters spend almost their whole lives in the water.\""},
+            {"id": "b", "text": "\"Sea urchins are small, round animals covered in spines.\""},
+            {"id": "c", "text": "\"When there are too many urchins, they chew through the bottoms of the kelp stalks, and the kelp floats away.\""},
+            {"id": "d", "text": "\"Long ago, people hunted sea otters for their soft fur.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "Without otters to eat them, urchins multiply and destroy the kelp, just as an arch falls without its keystone."
+    },
+    {
+      "id": "e3-inf1-08",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.1", "RI.3.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-inf1",
+      "stem": "Long ago, so many sea otters were hunted that people thought they were gone from California. Explain what would most likely happen to a kelp forest if all the sea otters disappeared. Use details from the article to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that sea urchins would increase and eat the kelp, so the forest could become an urchin barren and the animals that live there would lose their home, AND uses at least one detail from the article (for example, otters eat urchins and keep their number low; urchins chew through the bottoms of the stalks and the kelp floats away). 1 point: Gives a reasonable effect with no supporting detail, OR lists details without explaining the cause and effect. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e3-w-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T6b",
+      "standards": ["W.3.1.a"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an opinion paragraph for the class newsletter. The paragraph needs an opening sentence.\n\n_______________ First, a garden would teach us how plants grow from seeds. Second, we could use the vegetables to make a salad for the whole class. Last, working in a garden is a fun way to get outside and move. For these reasons, every class should have a garden.\n\nWhich sentence is the best opening for the paragraph?",
+      "choices": [
+        {"id": "a", "text": "Tomatoes turn red when they are ready to pick."},
+        {"id": "b", "text": "I think every class at our school should have its own garden."},
+        {"id": "c", "text": "Last summer my cousin grew sunflowers in her yard."},
+        {"id": "d", "text": "Plants need sun, soil, and water to grow."}
+      ],
+      "answer": "b",
+      "explanation": "An opinion paragraph should open by stating the opinion that the reasons support."
+    },
+    {
+      "id": "e3-w-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T3b",
+      "standards": ["W.3.2.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about bats. Read the paragraph.\n\nBats are helpful animals. Many bats eat insects, such as mosquitoes and moths. _______ some bats help plants by carrying pollen from flower to flower.\n\nWhich word or phrase best fills the blank?",
+      "choices": [
+        {"id": "a", "text": "Instead,"},
+        {"id": "b", "text": "For example,"},
+        {"id": "c", "text": "Also,"},
+        {"id": "d", "text": "But"}
+      ],
+      "answer": "c",
+      "explanation": "The sentence adds a second way bats help, so Also links the two ideas."
+    },
+    {
+      "id": "e3-w-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.3.a"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence from a student's story.\n\nThe puppy **went** across the yard to catch the ball.\n\nThe student wants to show that the puppy moved very fast. Which word should replace **went**?",
+      "choices": [
+        {"id": "a", "text": "walked"},
+        {"id": "b", "text": "wandered"},
+        {"id": "c", "text": "crept"},
+        {"id": "d", "text": "dashed"}
+      ],
+      "answer": "d",
+      "explanation": "Dashed means ran quickly. The other words describe slow movement."
+    },
+    {
+      "id": "e3-w-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about a family trip. One sentence has a capitalization mistake. Select the sentence that has the mistake.",
+      "selectable": [
+        {"id": "s1", "text": "My family visited Yosemite National Park in July."},
+        {"id": "s2", "text": "We hiked to a waterfall with my aunt and uncle."},
+        {"id": "s3", "text": "on the second day, we saw a black bear near the river."},
+        {"id": "s4", "text": "The ranger told us to stay far away from it."},
+        {"id": "s5", "text": "It was the best trip I have ever taken."}
+      ],
+      "answer": ["s3"],
+      "explanation": "A sentence must begin with a capital letter, so \"on\" should be \"On.\""
+    },
+    {
+      "id": "e3-w-05",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T2",
+      "standards": ["W.3.3.a", "W.3.3.b", "W.3.3.c", "W.3.3.d", "W.3.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "Imagine that one morning you find a tiny door at the bottom of a tree in your schoolyard. Write a story about what happens when you open the door.\n\nIn your story, be sure to:\n\n- introduce the characters and the setting\n- tell the events in an order that makes sense, using words like *first*, *then*, and *after that*\n- use dialogue and describe what the characters do, think, and feel\n- give your story an ending",
+      "answer": null,
+      "rubric": "4 points: Organization: introduces the characters and setting, tells events in a clear order with time words, and ends in a way that finishes the story. Elaboration: dialogue and descriptions of actions, thoughts, and feelings bring the events to life. Conventions: capital letters, end punctuation, and spelling are almost always correct. 3 points: Organization: events are mostly in order with a simple ending. Elaboration: some dialogue or description. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: some events are out of order or the story stops without an ending. Elaboration: events are listed with little detail. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little sense of a beginning, middle, and end. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e3-r-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T4",
+      "standards": ["RI.3.9", "W.3.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about why honeybees are important. Read the notes from three sources.\n\n**Source 1:** Honeybees live in hives with thousands of other bees. One queen bee lays all the eggs. Worker bees do the other jobs in the hive.\n\n**Source 2:** When a honeybee visits a flower, pollen sticks to its fuzzy body. The bee carries the pollen to the next flower. This helps plants such as apples, almonds, and cherries make fruit.\n\n**Source 3:** Honeybees make honey from the nectar of flowers. They store the honey in wax cells. The bees eat the honey in winter when there are few flowers.\n\nWhich source best supports the idea that honeybees help farmers?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it tells how many bees live in a hive"},
+        {"id": "b", "text": "Source 2, because it tells how bees help plants make fruit"},
+        {"id": "c", "text": "Source 3, because it tells how bees make honey"},
+        {"id": "d", "text": "Source 3, because it tells what bees eat in winter"}
+      ],
+      "answer": "b",
+      "explanation": "Farmers grow apples, almonds, and cherries, and Source 2 explains that bees help these plants make fruit."
+    },
+    {
+      "id": "e3-r-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T2",
+      "standards": ["RI.3.9", "W.3.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching how desert animals deal with the heat. Read the three sources.\n\n**Source A:** The desert tortoise digs burrows under the ground. It spends the hottest part of the day inside its burrow, where the soil is cooler.\n\n**Source B:** Jackrabbits have very long ears. Blood flowing through the ears gives off heat, which helps the rabbit cool down.\n\n**Source C:** Kangaroo rats stay in their burrows during the day. They come out at night to look for seeds when the air is cooler.\n\nThe student wants to write about animals that **stay out of the heat** of the day. Which **two** details should the student use? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The desert tortoise stays in its burrow during the hottest part of the day."},
+        {"id": "b", "text": "Jackrabbits have long ears that give off heat."},
+        {"id": "c", "text": "Kangaroo rats come out at night when the air is cooler."},
+        {"id": "d", "text": "Kangaroo rats look for seeds to eat."},
+        {"id": "e", "text": "The soil in a burrow is warmer than the air."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "The tortoise and the kangaroo rat both avoid the hot part of the day. The jackrabbit cools down but does not avoid the heat."
+    },
+    {
+      "id": "e3-r-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T3",
+      "standards": ["RI.3.9", "W.3.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student wants to answer this question: **How do earthworms help gardens?** Read the three sources.\n\n**Source 1:** Earthworms dig tunnels through the soil. The tunnels let air and water reach plant roots.\n\n**Source 2:** Earthworms eat dead leaves. Their waste, called castings, adds nutrients to the soil that help plants grow.\n\n**Source 3:** Robins and other birds eat earthworms. After a rain, you can often see birds pulling worms out of the wet grass.\n\nWhich source does **not** help answer the student's question?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it is about tunnels instead of food"},
+        {"id": "b", "text": "Source 2, because it is about what earthworms eat"},
+        {"id": "c", "text": "Source 3, because it is about animals that eat earthworms"},
+        {"id": "d", "text": "Source 1 and Source 2, because they do not mention birds"}
+      ],
+      "answer": "c",
+      "explanation": "Sources 1 and 2 explain ways worms help soil and plants. Source 3 is about birds, not gardens."
+    }
+  ]
+}

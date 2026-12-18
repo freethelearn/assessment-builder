@@ -1,0 +1,521 @@
+{
+  "subject": "math",
+  "grade": 7,
+  "items": [
+    {
+      "id": "m7-c1-ta-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TA",
+      "standards": ["7.RP.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Paolo paints $\\frac{3}{4}$ of a wall in $\\frac{1}{2}$ hour. At this rate, how many walls can he paint in 1 hour?",
+      "answer": ["3/2", "1 1/2", "1.5"],
+      "explanation": "$\\frac{3}{4} \\div \\frac{1}{2} = \\frac{3}{4} \\times 2 = \\frac{3}{2}$ walls per hour."
+    },
+    {
+      "id": "m7-c1-ta-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TA",
+      "standards": ["7.RP.A.2a", "7.RP.A.2b"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the tables that show a proportional relationship between $x$ and $y$.",
+      "choices": [
+        {"id": "a", "text": "$x$: 2, 4, 6 and $y$: 5, 10, 15"},
+        {"id": "b", "text": "$x$: 1, 2, 3 and $y$: 4, 6, 8"},
+        {"id": "c", "text": "$x$: 3, 6, 9 and $y$: 1, 2, 3"},
+        {"id": "d", "text": "$x$: 1, 2, 4 and $y$: 3, 6, 10"},
+        {"id": "e", "text": "$x$: 5, 10, 20 and $y$: 8, 16, 32"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "In a proportional relationship $\\frac{y}{x}$ is the same for every pair: 2.5 in a, $\\frac{1}{3}$ in c, 1.6 in e. In b the ratios are 4, 3, $\\frac{8}{3}$, and in d the last ratio is 2.5 instead of 3."
+    },
+    {
+      "id": "m7-c1-ta-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TA",
+      "standards": ["7.RP.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A rain jacket costs 80 dollars. It is on sale for 15% off. Sales tax of 8% is added to the sale price. What is the total cost of the jacket, in dollars?",
+      "answer": ["73.44"],
+      "explanation": "Sale price: $80 \\times 0.85 = 68$ dollars. With tax: $68 \\times 1.08 = 73.44$ dollars."
+    },
+    {
+      "id": "m7-c1-ta-04",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TA",
+      "standards": ["7.RP.A.2c", "7.RP.A.2d"], "dok": 2, "type": "matching-table",
+      "stem": "At a farmers market, the cost $c$ of apples is proportional to the weight $p$ in pounds. The graph of the relationship is a straight line through $(0, 0)$ and $(1, 2.5)$. Decide whether each statement is true or false.",
+      "rows": [
+        {"id": "r1", "text": "The constant of proportionality is 2.5 dollars per pound."},
+        {"id": "r2", "text": "The equation $c = 2.5p$ represents the relationship."},
+        {"id": "r3", "text": "The point $(0, 0)$ means 0 pounds of apples cost 0 dollars."},
+        {"id": "r4", "text": "The point $(2.5, 1)$ is on the graph and means 2.5 pounds cost 1 dollar."},
+        {"id": "r5", "text": "The point $(4, 6.5)$ is on the graph."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "True", "r4": "False", "r5": "False"},
+      "explanation": "The point $(1, 2.5)$ shows the unit rate, so $c = 2.5p$. For $p = 4$, $c = 10$, not 6.5, and for $p = 2.5$, $c = 6.25$."
+    },
+    {
+      "id": "m7-c1-tb-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TB",
+      "standards": ["7.NS.A.1c"], "dok": 1, "type": "numeric",
+      "stem": "$-7 + 12 - (-5) = \\square$",
+      "answer": ["10"],
+      "explanation": "$-7 + 12 = 5$, and subtracting $-5$ is adding 5, so the value is 10."
+    },
+    {
+      "id": "m7-c1-tb-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TB",
+      "standards": ["7.NS.A.2a"], "dok": 1, "type": "numeric",
+      "stem": "$\\left(-\\frac{3}{4}\\right) \\times \\frac{8}{9} = \\square$",
+      "answer": ["-2/3", "-24/36", "-6/9"],
+      "explanation": "$\\frac{3 \\times 8}{4 \\times 9} = \\frac{24}{36} = \\frac{2}{3}$. A negative times a positive is negative, so the product is $-\\frac{2}{3}$."
+    },
+    {
+      "id": "m7-c1-tb-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TB",
+      "standards": ["7.NS.A.2d"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the fractions whose decimal form repeats (does not terminate).",
+      "choices": [
+        {"id": "a", "text": "$\\frac{1}{3}$"},
+        {"id": "b", "text": "$\\frac{3}{8}$"},
+        {"id": "c", "text": "$\\frac{5}{6}$"},
+        {"id": "d", "text": "$\\frac{7}{20}$"},
+        {"id": "e", "text": "$\\frac{2}{11}$"},
+        {"id": "f", "text": "$\\frac{9}{16}$"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Long division gives $0.333\\ldots$, $0.8333\\ldots$ and $0.1818\\ldots$ for a, c and e. The others terminate: 0.375, 0.35, 0.5625."
+    },
+    {
+      "id": "m7-c1-tc-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TC",
+      "standards": ["7.EE.A.1"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the expressions that are equivalent to $6x - 4(x - 3)$.",
+      "choices": [
+        {"id": "a", "text": "$2x + 12$"},
+        {"id": "b", "text": "$2x - 12$"},
+        {"id": "c", "text": "$2x - 7$"},
+        {"id": "d", "text": "$6x - 4x + 12$"},
+        {"id": "e", "text": "$2(x + 6)$"},
+        {"id": "f", "text": "$10x - 12$"}
+      ],
+      "answer": ["a", "d", "e"],
+      "explanation": "$-4(x - 3) = -4x + 12$, so the expression is $6x - 4x + 12 = 2x + 12 = 2(x + 6)$. Choice b forgets that $-4 \\times -3$ is positive."
+    },
+    {
+      "id": "m7-c1-tc-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TC",
+      "standards": ["7.EE.A.2"], "dok": 1, "type": "multiple-choice",
+      "stem": "The price of a bike, $p$ dollars, goes up by 6%. Which expression shows the new price?",
+      "choices": [
+        {"id": "a", "text": "$1.06p$"},
+        {"id": "b", "text": "$p + 0.06$"},
+        {"id": "c", "text": "$0.06p$"},
+        {"id": "d", "text": "$p + 6$"}
+      ],
+      "answer": "a",
+      "explanation": "$p + 0.06p = 1.06p$. Choice c is only the amount of the increase."
+    },
+    {
+      "id": "m7-c1-tc-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TC",
+      "standards": ["7.EE.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Write $\\frac{1}{2}(8x - 6) + \\frac{3}{4}x$ in the form $ax + b$. What is the value of $a$, the coefficient of $x$?",
+      "answer": ["4.75", "19/4", "4 3/4"],
+      "explanation": "$\\frac{1}{2}(8x - 6) = 4x - 3$. Then $4x + \\frac{3}{4}x - 3 = 4\\frac{3}{4}x - 3$."
+    },
+    {
+      "id": "m7-c1-td-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TD",
+      "standards": ["7.EE.B.4a"], "dok": 1, "type": "numeric",
+      "stem": "Solve for $x$.\n\n$3(x + 2.5) = 21$",
+      "answer": ["4.5", "9/2", "4 1/2"],
+      "explanation": "Divide both sides by 3: $x + 2.5 = 7$. Subtract 2.5: $x = 4.5$."
+    },
+    {
+      "id": "m7-c1-td-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TD",
+      "standards": ["7.EE.B.4a"], "dok": 2, "type": "numeric",
+      "stem": "The student council is planning a school dance. The DJ costs 180 dollars, and snacks cost 4.50 dollars for each student who attends. The council has a budget of 450 dollars. If the council spends the whole budget, how many students can attend?",
+      "answer": ["60"],
+      "explanation": "$180 + 4.5x = 450$, so $4.5x = 270$ and $x = 60$ students."
+    },
+    {
+      "id": "m7-c1-td-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TD",
+      "standards": ["7.EE.B.4b"], "dok": 2, "type": "multiple-choice",
+      "stem": "Elena has 25 dollars on her transit card. Each bus ride costs 1.75 dollars. She wants to keep more than 4 dollars on the card. Which inequality and solution describe $r$, the number of rides she can take?",
+      "choices": [
+        {"id": "a", "text": "$25 - 1.75r > 4$, so $r < 12$"},
+        {"id": "b", "text": "$25 - 1.75r > 4$, so $r > 12$"},
+        {"id": "c", "text": "$25 + 1.75r > 4$, so $r > -12$"},
+        {"id": "d", "text": "$1.75r - 25 > 4$, so $r > 16\\frac{4}{7}$"}
+      ],
+      "answer": "a",
+      "explanation": "Each ride subtracts 1.75 from 25. $-1.75r > -21$, and dividing by a negative number reverses the sign: $r < 12$. She can take at most 11 rides."
+    },
+    {
+      "id": "m7-c1-td-04",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TD",
+      "standards": ["7.EE.B.3"], "dok": 2, "type": "numeric",
+      "stem": "A shelf is $64\\frac{1}{2}$ inches wide. Bao wants to hang 3 framed photos side by side, each $15\\frac{3}{4}$ inches wide. He wants equal spaces between the photos and at both ends of the shelf, which makes 4 equal spaces. How many inches wide should each space be?",
+      "answer": ["4 5/16", "69/16", "4.3125"],
+      "explanation": "The photos use $3 \\times 15\\frac{3}{4} = 47\\frac{1}{4}$ inches. $64\\frac{1}{2} - 47\\frac{1}{4} = 17\\frac{1}{4}$ inches, and $17\\frac{1}{4} \\div 4 = 4\\frac{5}{16}$ inches. An estimate of $(64 - 48) \\div 4 = 4$ shows this is reasonable."
+    },
+    {
+      "id": "m7-c1-te-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TE",
+      "standards": ["7.G.A.1"], "dok": 1, "type": "numeric",
+      "stem": "On a hiking map, 1 centimeter represents 2.5 kilometers. Two campsites are 7.4 centimeters apart on the map. What is the actual distance between the campsites, in kilometers?",
+      "answer": ["18.5"],
+      "explanation": "$7.4 \\times 2.5 = 18.5$ kilometers."
+    },
+    {
+      "id": "m7-c1-te-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TE",
+      "standards": ["7.G.A.3"], "dok": 1, "type": "multiple-choice",
+      "stem": "A right rectangular pyramid has a square base. It is sliced by a plane that is parallel to the base. What shape is the cross section?",
+      "choices": [
+        {"id": "a", "text": "a square"},
+        {"id": "b", "text": "a triangle"},
+        {"id": "c", "text": "a rectangle that is not a square"},
+        {"id": "d", "text": "a trapezoid"}
+      ],
+      "answer": "a",
+      "explanation": "A slice parallel to the base makes a smaller copy of the base, so it is a smaller square. A slice through the top vertex, perpendicular to the base, makes a triangle."
+    },
+    {
+      "id": "m7-c1-te-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TE",
+      "standards": ["7.G.A.2"], "dok": 2, "type": "multi-select",
+      "stem": "Which sets of side lengths can form a triangle? Select **all** that apply.",
+      "choices": [
+        {"id": "a", "text": "3 cm, 4 cm, 5 cm"},
+        {"id": "b", "text": "2 cm, 3 cm, 6 cm"},
+        {"id": "c", "text": "5 cm, 5 cm, 9 cm"},
+        {"id": "d", "text": "4 cm, 4 cm, 8 cm"},
+        {"id": "e", "text": "6 cm, 8 cm, 13 cm"},
+        {"id": "f", "text": "1 cm, 2 cm, 4 cm"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "The two shorter sides must add to more than the longest side. In d, $4 + 4 = 8$ only reaches the third side, so the sides lie flat and do not make a triangle."
+    },
+    {
+      "id": "m7-c1-tf-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TF",
+      "standards": ["7.G.B.4"], "dok": 1, "type": "numeric",
+      "stem": "A circular garden has a diameter of 10 meters. Using 3.14 for $\\pi$, what is the area of the garden in square meters?",
+      "answer": ["78.5", "78.50"],
+      "explanation": "The radius is 5 meters. $A = \\pi r^2 \\approx 3.14 \\times 25 = 78.5$ square meters."
+    },
+    {
+      "id": "m7-c1-tf-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TF",
+      "standards": ["7.G.B.5"], "dok": 2, "type": "numeric",
+      "stem": "Two angles are supplementary. One angle measures $(3x + 15)$ degrees and the other measures 75 degrees. What is the value of $x$?",
+      "answer": ["30"],
+      "explanation": "Supplementary angles add to 180 degrees: $3x + 15 + 75 = 180$, so $3x = 90$ and $x = 30$."
+    },
+    {
+      "id": "m7-c1-tf-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TF",
+      "standards": ["7.G.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A planter box is a right prism. Its base is a trapezoid with parallel sides of 8 inches and 12 inches and a height of 5 inches. The planter is 20 inches long. What is the volume of the planter in cubic inches?",
+      "answer": ["1000", "1,000"],
+      "explanation": "Base area: $\\frac{1}{2}(8 + 12) \\times 5 = 50$ square inches. Volume: $50 \\times 20 = 1{,}000$ cubic inches."
+    },
+    {
+      "id": "m7-c1-tg-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TG",
+      "standards": ["7.SP.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "The student council wants to know which new lunch options students at the school would like. Which sample is most likely to represent all the students at the school?",
+      "choices": [
+        {"id": "a", "text": "60 students chosen at random from the school roster"},
+        {"id": "b", "text": "The first 60 students in the lunch line on Monday"},
+        {"id": "c", "text": "60 students on the school soccer teams"},
+        {"id": "d", "text": "60 students in the eighth grade"}
+      ],
+      "answer": "a",
+      "explanation": "A random sample from the whole school gives every student the same chance to be chosen."
+    },
+    {
+      "id": "m7-c1-tg-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TG",
+      "standards": ["7.SP.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A middle school has 800 students. In a random sample of 50 students, 18 said pizza is their favorite lunch. Based on the sample, about how many students at the school would say pizza is their favorite lunch?",
+      "answer": ["288"],
+      "explanation": "$\\frac{18}{50} = 36\\%$, and $0.36 \\times 800 = 288$ students."
+    },
+    {
+      "id": "m7-c1-tg-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TG",
+      "standards": ["7.SP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Four students each took a random sample of 20 students at their school and found the percent who walk to school.\n\n| Sample | Percent who walk |\n|---|---|\n| 1 | 25% |\n| 2 | 30% |\n| 3 | 20% |\n| 4 | 35% |\n\nWhich conclusion is best supported by the samples?",
+      "choices": [
+        {"id": "a", "text": "About 20% to 35% of students walk to school, probably close to 28%."},
+        {"id": "b", "text": "Exactly 25% of the students walk to school."},
+        {"id": "c", "text": "Sample 4 must be wrong because it is different from the others."},
+        {"id": "d", "text": "No conclusion can be made because the samples do not agree."}
+      ],
+      "answer": "a",
+      "explanation": "Random samples vary. The estimates cluster between 20% and 35%, and their mean is 27.5%."
+    },
+    {
+      "id": "m7-c1-th-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TH",
+      "standards": ["7.SP.B.3", "7.SP.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "Students took random samples of tomato plants from two community gardens. In Garden A, the mean height was 24 cm with a mean absolute deviation (MAD) of 3 cm. In Garden B, the mean height was 30 cm with a MAD of 3 cm. Decide whether each statement is true or false.",
+      "rows": [
+        {"id": "r1", "text": "The difference between the means is 6 cm."},
+        {"id": "r2", "text": "The difference between the means is 2 times the MAD."},
+        {"id": "r3", "text": "Plants in Garden B tend to be taller than plants in Garden A."},
+        {"id": "r4", "text": "Every plant in Garden B is taller than every plant in Garden A."},
+        {"id": "r5", "text": "The heights in Garden A are more spread out than the heights in Garden B."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "True", "r4": "False", "r5": "False"},
+      "explanation": "$30 - 24 = 6$, which is $6 \\div 3 = 2$ MADs. The distributions likely overlap some, so not every B plant is taller. Equal MADs mean similar spread."
+    },
+    {
+      "id": "m7-c1-th-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TH",
+      "standards": ["7.SP.B.3"], "dok": 1, "type": "numeric",
+      "stem": "The mean height of the players on a volleyball team is 164 cm. The mean height of the players on a soccer team is 152 cm. Both teams have a mean absolute deviation of 4 cm. The difference between the means is how many times the mean absolute deviation?",
+      "answer": ["3"],
+      "explanation": "$164 - 152 = 12$ cm, and $12 \\div 4 = 3$."
+    },
+    {
+      "id": "m7-c1-th-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TH",
+      "standards": ["7.SP.B.4"], "dok": 2, "type": "multiple-choice",
+      "stem": "Random samples of students recorded how long their trip to school takes. For students who ride the bus, the median is 25 minutes and the interquartile range (IQR) is 10 minutes. For students who come by car, the median is 15 minutes and the IQR is 10 minutes. Which inference is best supported by the data?",
+      "choices": [
+        {"id": "a", "text": "Bus riders generally have longer trips to school than car riders."},
+        {"id": "b", "text": "Every bus rider has a longer trip than every car rider."},
+        {"id": "c", "text": "Car riders' trip times vary more than bus riders' trip times."},
+        {"id": "d", "text": "The two groups have the same typical trip time."}
+      ],
+      "answer": "a",
+      "explanation": "The bus median is 10 minutes greater, which equals one IQR, while the spreads are the same. That supports a general difference, not a claim about every student."
+    },
+    {
+      "id": "m7-c1-ti-01",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TI",
+      "standards": ["7.SP.C.5"], "dok": 1, "type": "multiple-choice",
+      "stem": "A weather app says the probability of rain tomorrow is 0.85. Which statement best describes the chance of rain?",
+      "choices": [
+        {"id": "a", "text": "Rain is likely."},
+        {"id": "b", "text": "Rain is unlikely."},
+        {"id": "c", "text": "Rain is certain."},
+        {"id": "d", "text": "Rain is as likely as not."}
+      ],
+      "answer": "a",
+      "explanation": "0.85 is close to 1 but less than 1, so rain is likely but not certain."
+    },
+    {
+      "id": "m7-c1-ti-02",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TI",
+      "standards": ["7.SP.C.8a", "7.SP.C.8b"], "dok": 2, "type": "numeric",
+      "stem": "Two fair number cubes, each numbered 1 to 6, are rolled. What is the probability that the sum of the two numbers is 8? Write your answer as a fraction.",
+      "answer": ["5/36"],
+      "explanation": "There are 36 equally likely outcomes. Sums of 8 come from (2, 6), (3, 5), (4, 4), (5, 3) and (6, 2), so the probability is $\\frac{5}{36}$."
+    },
+    {
+      "id": "m7-c1-ti-03",
+      "subject": "math", "grade": 7, "claim": "m-c1", "target": "M.G7.C1.TI",
+      "standards": ["7.SP.C.6"], "dok": 1, "type": "numeric",
+      "stem": "The probability that a spinner lands on blue is 0.3. If the spinner is spun 250 times, about how many times would you expect it to land on blue?",
+      "answer": ["75"],
+      "explanation": "$0.3 \\times 250 = 75$ times. The actual count will probably be close to 75, but not exactly."
+    },
+    {
+      "id": "m7-c2-ta-01",
+      "subject": "math", "grade": 7, "claim": "m-c2", "target": "M.G6-8.C2.TA",
+      "standards": ["7.NS.A.3"], "dok": 2, "type": "numeric",
+      "stem": "At 6:00 a.m. in a mountain town the temperature was $-8.5$ degrees Fahrenheit. It rose 2.25 degrees each hour for 6 hours. Then a storm arrived and the temperature dropped 4 degrees. What was the temperature after the storm arrived, in degrees Fahrenheit?",
+      "answer": ["1"],
+      "explanation": "$2.25 \\times 6 = 13.5$. $-8.5 + 13.5 = 5$, and $5 - 4 = 1$ degree."
+    },
+    {
+      "id": "m7-c2-tb-01",
+      "subject": "math", "grade": 7, "claim": "m-c2", "target": "M.G6-8.C2.TB",
+      "standards": ["7.RP.A.3"], "dok": 2, "type": "numeric",
+      "stem": "Kai guessed that a jar held 45 marbles. The jar actually held 60 marbles. What was the percent error of Kai's guess? Enter the percent as a number.",
+      "answer": ["25", "25%"],
+      "explanation": "Percent error is $\\frac{|45 - 60|}{60} = \\frac{15}{60} = 0.25$, or 25%."
+    },
+    {
+      "id": "m7-c2-tc-01",
+      "subject": "math", "grade": 7, "claim": "m-c2", "target": "M.G6-8.C2.TC",
+      "standards": ["7.EE.B.4a", "7.NS.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "An underwater robot starts 40 meters below the surface of a lake and rises at a steady 5 meters per minute. Its depth is modeled by $d = -40 + 5t$, where $t$ is the time in minutes. When $t = 5$, $d = -15$. What does this mean?",
+      "choices": [
+        {"id": "a", "text": "After 5 minutes, the robot is 15 meters below the surface."},
+        {"id": "b", "text": "After 5 minutes, the robot is 15 meters above the surface."},
+        {"id": "c", "text": "After 5 minutes, the robot has risen a total of 15 meters."},
+        {"id": "d", "text": "It takes the robot 15 minutes to reach the surface."}
+      ],
+      "answer": "a",
+      "explanation": "Negative depth values are below the surface. The robot has risen 25 meters from $-40$ to $-15$."
+    },
+    {
+      "id": "m7-c2-td-01",
+      "subject": "math", "grade": 7, "claim": "m-c2", "target": "M.G6-8.C2.TD",
+      "standards": ["7.RP.A.3"], "dok": 3, "type": "numeric",
+      "stem": "A sporting goods store buys a skateboard for 50 dollars. It marks the price up by 40%. Later, the store puts the skateboard on sale for 25% off the marked-up price. How many dollars of profit does the store make if it sells the skateboard at the sale price?",
+      "answer": ["2.50", "2.5"],
+      "explanation": "Marked-up price: $50 \\times 1.40 = 70$ dollars. Sale price: $70 \\times 0.75 = 52.50$ dollars. Profit: $52.50 - 50 = 2.50$ dollars."
+    },
+    {
+      "id": "m7-c3-ta-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TA",
+      "standards": ["7.NS.A.2a", "7.NS.A.2"], "dok": 2, "type": "multi-select",
+      "stem": "Maya says, \"When you multiply two numbers, the product is always greater than each of the numbers.\"\n\nSelect **all** the examples that show Maya's claim is false.",
+      "choices": [
+        {"id": "a", "text": "$(-2)(3) = -6$"},
+        {"id": "b", "text": "$(0.5)(0.4) = 0.2$"},
+        {"id": "c", "text": "$(3)(4) = 12$"},
+        {"id": "d", "text": "$(-2)(-5) = 10$"},
+        {"id": "e", "text": "$\\left(\\frac{1}{2}\\right)(8) = 4$"}
+      ],
+      "answer": ["a", "b", "e"],
+      "explanation": "$-6$ is less than both factors, 0.2 is less than both 0.5 and 0.4, and 4 is less than 8. In c and d the product is greater than each factor."
+    },
+    {
+      "id": "m7-c3-tb-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TB",
+      "standards": ["7.RP.A.3", "7.EE.A.2"], "dok": 3, "type": "short-text",
+      "stem": "A store raises the price of a backpack by 20%. A month later, it lowers the new price by 20%. Luis says, \"The final price is the same as the original price.\"\n\nIs Luis correct? Explain your reasoning.",
+      "answer": null,
+      "rubric": "2 points: States that Luis is not correct and supports it with a numeric example (for example 100 dollars becomes 120, then 120 minus 24 is 96) or an expression ($p \\times 1.2 \\times 0.8 = 0.96p$), and explains that the 20% decrease is taken from a larger amount, so the final price is 4% less than the original. 1 point: States Luis is not correct with a correct example or expression but no explanation, or explains the idea with a computation error. 0 points: Agrees with Luis or gives no valid reasoning."
+    },
+    {
+      "id": "m7-c3-tc-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TC",
+      "standards": ["7.SP.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Nadia surveyed 30 students who were in the school library at lunch. 24 of them said they read for fun every day. She concludes that about 80% of all students at the school read for fun every day. What assumption is Nadia making?",
+      "choices": [
+        {"id": "a", "text": "The students in the library at lunch represent all the students at the school."},
+        {"id": "b", "text": "Every student at the school visits the library."},
+        {"id": "c", "text": "30 students is more than half of the school."},
+        {"id": "d", "text": "Students who read for fun do not like to visit the library."}
+      ],
+      "answer": "a",
+      "explanation": "Her conclusion uses the library sample for the whole school, which is only valid if the sample is representative. Students in the library may read more than other students."
+    },
+    {
+      "id": "m7-c3-td-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TD",
+      "standards": ["7.NS.A.1b", "7.NS.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Tomas says, \"$-n$ is always a negative number.\" Check his claim by sorting the cases. For each value of $n$, tell whether $-n$ is negative, zero or positive.",
+      "rows": [
+        {"id": "r1", "text": "$n = 4$"},
+        {"id": "r2", "text": "$n = 0$"},
+        {"id": "r3", "text": "$n = -2.5$"},
+        {"id": "r4", "text": "$n = -(-3)$"}
+      ],
+      "columns": ["$-n$ is negative", "$-n$ is zero", "$-n$ is positive"],
+      "answer": {"r1": "$-n$ is negative", "r2": "$-n$ is zero", "r3": "$-n$ is positive", "r4": "$-n$ is negative"},
+      "explanation": "$-n$ is the opposite of $n$. It is negative when $n$ is positive, zero when $n$ is 0, and positive when $n$ is negative. $-(-3) = 3$, so $-n = -3$. Tomas's claim is false."
+    },
+    {
+      "id": "m7-c3-te-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TE",
+      "standards": ["7.EE.B.4a", "7.EE.A.1"], "dok": 3, "type": "multiple-choice",
+      "stem": "Kai solved $5 - 2(x + 3) = 11$ like this:\n\nStep 1: $3(x + 3) = 11$\n\nStep 2: $3x + 9 = 11$\n\nStep 3: $x = \\frac{2}{3}$\n\nWhich statement describes Kai's error?",
+      "choices": [
+        {"id": "a", "text": "In Step 1 he subtracted 2 from 5 before multiplying. The correct solution is $x = -6$."},
+        {"id": "b", "text": "He should have multiplied only the $x$ by $-2$. The correct solution is $x = -1.5$."},
+        {"id": "c", "text": "He made no error. The solution is $x = \\frac{2}{3}$."},
+        {"id": "d", "text": "In Step 1 he should have added 2 to 5. The correct solution is $x = -\\frac{10}{7}$."}
+      ],
+      "answer": "a",
+      "explanation": "The 2 multiplies $(x + 3)$, so distribute first: $5 - 2x - 6 = 11$, then $-2x - 1 = 11$, $-2x = 12$, $x = -6$."
+    },
+    {
+      "id": "m7-c3-tf-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TF",
+      "standards": ["7.NS.A.1b", "7.NS.A.1c"], "dok": 2, "type": "multi-select",
+      "stem": "On a number line, Eli starts at $-3$. He moves 7 units to the left, then 4 units to the right. Select **all** the statements that correctly model Eli's moves or where he ends.",
+      "choices": [
+        {"id": "a", "text": "$-3 - 7 + 4$"},
+        {"id": "b", "text": "$-3 + (-7) + 4$"},
+        {"id": "c", "text": "$-3 + 7 - 4$"},
+        {"id": "d", "text": "Eli ends at $-6$."},
+        {"id": "e", "text": "Eli ends at 0."}
+      ],
+      "answer": ["a", "b", "d"],
+      "explanation": "Moving left 7 is adding $-7$, or subtracting 7. $-3 - 7 = -10$, and $-10 + 4 = -6$."
+    },
+    {
+      "id": "m7-c3-tg-01",
+      "subject": "math", "grade": 7, "claim": "m-c3", "target": "M.G6-8.C3.TG",
+      "standards": ["7.EE.B.4b"], "dok": 3, "type": "multiple-choice",
+      "stem": "Lena says, \"If you multiply both sides of a true inequality by the same number, the inequality stays true.\" When does Lena's statement apply?",
+      "choices": [
+        {"id": "a", "text": "Only when the number is positive. Multiplying by a negative number reverses the inequality: $2 < 5$, but $-2 > -5$."},
+        {"id": "b", "text": "Always, because both sides change in the same way."},
+        {"id": "c", "text": "Only when the number is negative, because negatives make both sides smaller."},
+        {"id": "d", "text": "Never, because multiplying always changes which side is greater."}
+      ],
+      "answer": "a",
+      "explanation": "Multiplying by a positive number keeps the order. Multiplying by a negative number flips both values across 0, which reverses the order. Multiplying by 0 makes the sides equal."
+    },
+    {
+      "id": "m7-c4-ta-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TA",
+      "standards": ["7.G.A.1"], "dok": 2, "type": "numeric",
+      "stem": "On a park map, 1 centimeter represents 50 meters. A rectangular soccer field on the map is 3 centimeters long and 2.4 centimeters wide. What is the actual area of the field in square meters?",
+      "answer": ["18000", "18,000"],
+      "explanation": "Actual length: $3 \\times 50 = 150$ m. Actual width: $2.4 \\times 50 = 120$ m. Area: $150 \\times 120 = 18{,}000$ square meters."
+    },
+    {
+      "id": "m7-c4-tb-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TB",
+      "standards": ["7.RP.A.3", "7.EE.B.3"], "dok": 3, "type": "numeric",
+      "stem": "Four friends share a restaurant bill. The food costs 64 dollars. Sales tax is 9% of the food cost. They leave a tip of 18% of the food cost before tax. They split the total equally. How many dollars does each friend pay?",
+      "answer": ["20.32"],
+      "explanation": "Tax: $0.09 \\times 64 = 5.76$. Tip: $0.18 \\times 64 = 11.52$. Total: $64 + 5.76 + 11.52 = 81.28$. Each pays $81.28 \\div 4 = 20.32$ dollars."
+    },
+    {
+      "id": "m7-c4-tc-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TC",
+      "standards": ["7.G.B.6"], "dok": 2, "type": "multi-select",
+      "stem": "The art club will paint a mural on a wall that is 12 feet wide and 8 feet tall. One can of paint covers 40 square feet. The club writes $96 \\div 40 = 2.4$, so they buy 3 cans.\n\nSelect the **two** assumptions the club is making.",
+      "choices": [
+        {"id": "a", "text": "The wall needs only one coat of paint."},
+        {"id": "b", "text": "The whole rectangle of the wall gets painted, with no doors or windows."},
+        {"id": "c", "text": "Each can of paint costs the same amount."},
+        {"id": "d", "text": "The wall has an area of 40 square feet."},
+        {"id": "e", "text": "Each can of paint covers 96 square feet."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Dividing the full area of 96 square feet by 40 works only if every square foot is painted once."
+    },
+    {
+      "id": "m7-c4-td-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TD",
+      "standards": ["7.SP.C.8c", "7.SP.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A basketball player makes 70% of her free throws. A class used random numbers to simulate 50 trips to the free-throw line, with 2 shots each trip. The player made both shots in 24 of the 50 simulated trips. Which conclusion is best supported?",
+      "choices": [
+        {"id": "a", "text": "The probability of making both shots is about 0.48, which is close to $0.7 \\times 0.7 = 0.49$."},
+        {"id": "b", "text": "The player makes only 48% of her free throws."},
+        {"id": "c", "text": "She will make both shots in exactly 24 of her next 50 trips."},
+        {"id": "d", "text": "The probability of making both shots is $0.7 + 0.7 = 1.4$."}
+      ],
+      "answer": "a",
+      "explanation": "$\\frac{24}{50} = 0.48$ estimates the probability of making both shots. The 48% is for two shots in a row, not for single shots, and a probability cannot be greater than 1."
+    },
+    {
+      "id": "m7-c4-te-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TE",
+      "standards": ["7.RP.A.2b", "7.RP.A.3"], "dok": 3, "type": "numeric",
+      "stem": "The PTA orders pizza for school events using the model \"3 slices per student.\" They always have leftovers. Here is what happened at the last three events.\n\n| Event | Students | Slices eaten |\n|---|---|---|\n| Movie night | 40 | 100 |\n| Math night | 60 | 150 |\n| Art show | 50 | 125 |\n\nBased on these data, how many slices per student should the improved model use?",
+      "answer": ["2.5", "5/2", "2 1/2"],
+      "explanation": "In every event, slices eaten divided by students is 2.5: $100 \\div 40 = 150 \\div 60 = 125 \\div 50 = 2.5$."
+    },
+    {
+      "id": "m7-c4-tf-01",
+      "subject": "math", "grade": 7, "claim": "m-c4", "target": "M.G6-8.C4.TF",
+      "standards": ["7.EE.B.4a"], "dok": 2, "type": "numeric",
+      "stem": "A water tank on a farm holds 500 gallons. It has 320 gallons in it now. A hose fills the tank at 12 gallons per hour, but a leak drains 2 gallons per hour at the same time. How many hours will it take to fill the tank?",
+      "answer": ["18"],
+      "explanation": "The tank gains $12 - 2 = 10$ gallons per hour and needs $500 - 320 = 180$ gallons. $180 \\div 10 = 18$ hours."
+    }
+  ]
+}

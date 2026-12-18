@@ -1,0 +1,44 @@
+{
+  "grade": 3,
+  "passages": [
+    {
+      "id": "e3-lit1",
+      "grade": 3,
+      "kind": "literary",
+      "title": "Slow Eyes",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "Sofia had been waiting all week for the field trip to the tide pools. Her class rode a yellow bus to the beach, and the whole way there she pressed her nose to the window. She had one goal. She wanted to be the first person to find an octopus.",
+        "\"Remember,\" said Ms. Okafor when the class climbed off the bus, \"walk carefully on the rocks, and look with your eyes before you touch with your hands.\"",
+        "Sofia hurried ahead. She hopped from rock to rock and peered into one pool, then the next. She saw water. She saw seaweed. She saw gray rocks. \"There's nothing here,\" she groaned, and she rushed on to the next pool.",
+        "Behind her, her friend Tomás was crouching beside a small pool. He had not moved for a long time. \"Sofia, come look,\" he called.",
+        "Sofia sighed and walked back. \"It's just a puddle,\" she said.",
+        "\"Wait,\" said Tomás. \"Keep watching.\"",
+        "Sofia knelt down. At first the pool looked empty. Then a tiny shell began to walk across the sand. A hermit crab poked out two thin legs and pulled its home along behind it. Next to it, a green anemone that Sofia had thought was a rock slowly opened its soft arms like a flower. A purple sea star clung to the side of the pool, as still as a sticker.",
+        "\"How did I miss all of this?\" Sofia whispered.",
+        "\"Tide pool animals hide when something big and loud comes near,\" Tomás said. \"They come back out when you stay still. My grandpa calls it using slow eyes.\"",
+        "For the rest of the morning, Sofia did not run. She sat beside each pool and counted to one hundred before she moved on. She found three more hermit crabs, a tiny fish that darted under a ledge, and a crab the size of a bottle cap. She never did find an octopus.",
+        "On the bus ride home, Ms. Okafor asked everyone to share a favorite discovery. When it was Sofia's turn, she smiled. \"I found out that the pools aren't empty,\" she said. \"You just have to give them time.\""
+      ]
+    },
+    {
+      "id": "e3-inf1",
+      "grade": 3,
+      "kind": "informational",
+      "title": "The Otter and the Forest Under the Sea",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "Off the coast of California, there are forests that grow under the ocean. These forests are made of kelp, a kind of giant seaweed. Kelp grows very fast. Giant kelp can grow as much as two feet in a single day.",
+        "Many animals live in kelp forests. Fish hide among the long, flat blades. Snails and crabs crawl up and down the stalks. One of the most important animals in the kelp forest is the sea otter.",
+        "Sea otters spend almost their whole lives in the water. Unlike whales and seals, they do not have a thick layer of fat, called blubber, to keep them warm. Instead, they have very thick fur. A sea otter's fur is thicker than the fur of any other animal. Otters spend a lot of time each day cleaning and fluffing their fur so it traps air and keeps the cold water away from their skin.",
+        "Staying warm takes a lot of energy, so sea otters must eat a lot of food. An otter eats about one fourth of its body weight every day. It dives to the sea floor to catch crabs, clams, and sea urchins. Then it floats on its back and uses its belly as a table. Sometimes an otter uses a rock as a tool to crack open a hard shell.",
+        "Sea urchins are small, round animals covered in spines. They eat kelp. When there are too many urchins, they chew through the bottoms of the kelp stalks, and the kelp floats away. A healthy forest can turn into a bare, rocky sea floor called an urchin barren.",
+        "This is where sea otters help. Because otters eat sea urchins, they keep the number of urchins low. With fewer urchins, the kelp can keep growing. The forest stays healthy, and the fish, crabs, and other animals that live there keep their home.",
+        "Long ago, people hunted sea otters for their soft fur. So many were hunted that many people thought California's sea otters were gone forever. Then, in 1938, a small group was spotted near Big Sur. Laws now protect sea otters, and their numbers have grown, though they are still not as common as they once were.",
+        "Scientists call an animal like the sea otter a keystone species. A keystone is the stone at the top of an arch that holds the other stones in place. Take it away, and the arch falls. In the same way, the sea otter helps hold the kelp forest together."
+      ]
+    }
+  ]
+}

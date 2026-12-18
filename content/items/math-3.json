@@ -1,0 +1,543 @@
+{
+  "subject": "math",
+  "grade": 3,
+  "items": [
+    {
+      "id": "m3-c1-ta-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.3"], "dok": 1, "type": "numeric",
+      "stem": "The school garden has 6 rows of tomato plants. Each row has 8 plants. How many tomato plants are in the garden?",
+      "answer": ["48"],
+      "explanation": "6 equal rows of 8 is $6 \\times 8 = 48$."
+    },
+    {
+      "id": "m3-c1-ta-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which situation can be shown by $42 \\div 7$?",
+      "choices": [
+        {"id": "a", "text": "Lena has 42 stickers. She puts them into 7 equal piles. How many stickers are in each pile?"},
+        {"id": "b", "text": "Lena has 42 stickers. Her friend gives her 7 more. How many stickers does she have now?"},
+        {"id": "c", "text": "Lena has 7 bags with 42 stickers in each bag. How many stickers does she have?"},
+        {"id": "d", "text": "Lena has 42 stickers. She gives 7 stickers away. How many stickers are left?"}
+      ],
+      "answer": "a",
+      "explanation": "Sharing 42 into 7 equal groups is $42 \\div 7$. The other choices are addition, multiplication and subtraction."
+    },
+    {
+      "id": "m3-c1-ta-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.4"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$\\square \\div 4 = 9$",
+      "answer": ["36"],
+      "explanation": "$36 \\div 4 = 9$ because $4 \\times 9 = 36$."
+    },
+    {
+      "id": "m3-c1-tb-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.5"], "dok": 2, "type": "matching-table",
+      "stem": "Does each expression have the same value as $7 \\times 6$? Choose Yes or No for each expression.",
+      "rows": [
+        {"id": "r1", "text": "$6 \\times 7$"},
+        {"id": "r2", "text": "$(7 \\times 5) + (7 \\times 1)$"},
+        {"id": "r3", "text": "$7 + 6$"},
+        {"id": "r4", "text": "$(7 \\times 4) + 6$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No"},
+      "explanation": "$6 \\times 7$ uses the commutative property. $35 + 7 = 42$ splits 6 into 5 and 1. $7 + 6 = 13$ and $28 + 6 = 34$ do not equal 42."
+    },
+    {
+      "id": "m3-c1-tb-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.6"], "dok": 1, "type": "numeric",
+      "stem": "Marisol wants to find $63 \\div 9$. She asks herself, \"9 times what number equals 63?\" What is $63 \\div 9$?",
+      "answer": ["7"],
+      "explanation": "$9 \\times 7 = 63$, so $63 \\div 9 = 7$."
+    },
+    {
+      "id": "m3-c1-tb-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.5"], "dok": 1, "type": "multiple-choice",
+      "stem": "Kenji needs to find $2 \\times 9 \\times 5$. Which way of grouping gives the same product?",
+      "choices": [
+        {"id": "a", "text": "$10 \\times 9$"},
+        {"id": "b", "text": "$2 \\times 14$"},
+        {"id": "c", "text": "$11 \\times 5$"},
+        {"id": "d", "text": "$18 + 5$"}
+      ],
+      "answer": "a",
+      "explanation": "Multiply $2 \\times 5 = 10$ first, then $10 \\times 9 = 90$. The other choices add two of the factors."
+    },
+    {
+      "id": "m3-c1-tc-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TC",
+      "standards": ["3.OA.C.7"], "dok": 1, "type": "numeric",
+      "stem": "$8 \\times 7 = \\square$",
+      "answer": ["56"],
+      "explanation": "$8 \\times 7 = 56$."
+    },
+    {
+      "id": "m3-c1-tc-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TC",
+      "standards": ["3.OA.C.7"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the expressions that have a value of 24.",
+      "choices": [
+        {"id": "a", "text": "$3 \\times 8$"},
+        {"id": "b", "text": "$48 \\div 2$"},
+        {"id": "c", "text": "$4 \\times 6$"},
+        {"id": "d", "text": "$5 \\times 5$"},
+        {"id": "e", "text": "$36 \\div 6$"},
+        {"id": "f", "text": "$6 \\times 3$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "$3 \\times 8$, $48 \\div 2$ and $4 \\times 6$ are each 24. The others are 25, 6 and 18."
+    },
+    {
+      "id": "m3-c1-tc-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TC",
+      "standards": ["3.OA.C.7"], "dok": 1, "type": "matching-table",
+      "stem": "Is each equation true or false?",
+      "rows": [
+        {"id": "r1", "text": "$56 \\div 8 = 7$"},
+        {"id": "r2", "text": "$9 \\times 6 = 56$"},
+        {"id": "r3", "text": "$45 \\div 5 = 9$"},
+        {"id": "r4", "text": "$7 \\times 7 = 47$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "False"},
+      "explanation": "$9 \\times 6 = 54$ and $7 \\times 7 = 49$, so those two are false."
+    },
+    {
+      "id": "m3-c1-td-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.8"], "dok": 2, "type": "numeric",
+      "stem": "The library got 4 boxes of new books. Each box had 9 books. The librarian put 14 of the new books on the display shelf and put the rest in the back room. How many new books went to the back room?",
+      "answer": ["22"],
+      "explanation": "$4 \\times 9 = 36$ new books, and $36 - 14 = 22$."
+    },
+    {
+      "id": "m3-c1-td-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "Ana buys 3 packs of pencils. Each pack has 6 pencils. She already had 5 pencils. Which equation can be used to find $p$, the number of pencils Ana has now?",
+      "choices": [
+        {"id": "a", "text": "$p = (3 \\times 6) + 5$"},
+        {"id": "b", "text": "$p = 3 + 6 + 5$"},
+        {"id": "c", "text": "$p = 3 \\times (6 + 5)$"},
+        {"id": "d", "text": "$p = (3 \\times 6) - 5$"}
+      ],
+      "answer": "a",
+      "explanation": "3 packs of 6 is $3 \\times 6$, then add the 5 she already had."
+    },
+    {
+      "id": "m3-c1-td-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.9"], "dok": 2, "type": "matching-table",
+      "stem": "Here are some products of 4: 4, 8, 12, 16, 20, 24, 28.\n\nDecide whether each statement is always true for 4 times any whole number.",
+      "rows": [
+        {"id": "r1", "text": "The product is an even number."},
+        {"id": "r2", "text": "The product ends in 4 or 8."},
+        {"id": "r3", "text": "The product is the same as doubling the number and then doubling again."},
+        {"id": "r4", "text": "The product is odd when the other factor is odd."}
+      ],
+      "columns": ["Always true", "Not always true"],
+      "answer": {"r1": "Always true", "r2": "Not always true", "r3": "Always true", "r4": "Not always true"},
+      "explanation": "4 times a number is the number doubled twice, so it can be split into two equal addends and is always even. 12 and 20 do not end in 4 or 8, and $4 \\times 3 = 12$ is even."
+    },
+    {
+      "id": "m3-c1-te-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.3"], "dok": 1, "type": "numeric",
+      "stem": "$6 \\times 70 = \\square$",
+      "answer": ["420"],
+      "explanation": "$6 \\times 7$ tens is 42 tens, which is 420."
+    },
+    {
+      "id": "m3-c1-te-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A farmers market sold 603 peaches on Saturday and 278 peaches on Sunday. How many more peaches were sold on Saturday than on Sunday?",
+      "answer": ["325"],
+      "explanation": "$603 - 278 = 325$. Regroup across the zero in the tens place."
+    },
+    {
+      "id": "m3-c1-te-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Round each number to the nearest hundred.",
+      "rows": [
+        {"id": "r1", "text": "349"},
+        {"id": "r2", "text": "351"},
+        {"id": "r3", "text": "450"},
+        {"id": "r4", "text": "405"}
+      ],
+      "columns": ["300", "400", "500"],
+      "answer": {"r1": "300", "r2": "400", "r3": "500", "r4": "400"},
+      "explanation": "Look at the tens digit. 349 has 4 tens, so it rounds down. 351 has 5 tens and 450 has 5 tens, so they round up. 405 has 0 tens, so it rounds down to 400."
+    },
+    {
+      "id": "m3-c1-tf-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2b"], "dok": 1, "type": "numeric",
+      "stem": "A number line goes from 0 to 1. The space between 0 and 1 is split into 6 equal parts. Pablo starts at 0 and jumps forward 4 of those parts. What fraction names the point where he lands?",
+      "answer": ["4/6", "2/3"],
+      "explanation": "Each part is $\\frac{1}{6}$. Four parts from 0 is $\\frac{4}{6}$."
+    },
+    {
+      "id": "m3-c1-tf-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3d"], "dok": 2, "type": "multiple-choice",
+      "stem": "Jada and Omar each have a granola bar of the same size. Jada ate $\\frac{3}{8}$ of her bar. Omar ate $\\frac{3}{4}$ of his bar. Which statement is true?",
+      "choices": [
+        {"id": "a", "text": "Omar ate more, because fourths are bigger pieces than eighths."},
+        {"id": "b", "text": "Jada ate more, because 8 is greater than 4."},
+        {"id": "c", "text": "They ate the same amount, because each of them ate 3 pieces."},
+        {"id": "d", "text": "Jada ate more, because eighths are bigger pieces than fourths."}
+      ],
+      "answer": "a",
+      "explanation": "Both ate 3 pieces of the same size bar. A fourth is larger than an eighth, so $\\frac{3}{4} > \\frac{3}{8}$."
+    },
+    {
+      "id": "m3-c1-tf-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3b"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the fractions that are equivalent to $\\frac{1}{2}$.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{2}{4}$"},
+        {"id": "b", "text": "$\\frac{3}{6}$"},
+        {"id": "c", "text": "$\\frac{4}{8}$"},
+        {"id": "d", "text": "$\\frac{1}{3}$"},
+        {"id": "e", "text": "$\\frac{2}{3}$"},
+        {"id": "f", "text": "$\\frac{3}{4}$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "In $\\frac{2}{4}$, $\\frac{3}{6}$ and $\\frac{4}{8}$ the numerator is half the denominator, so each names the same point as $\\frac{1}{2}$."
+    },
+    {
+      "id": "m3-c1-tg-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Soccer practice started at 3:45 p.m. and ended at 5:10 p.m. How many minutes long was practice?",
+      "answer": ["85"],
+      "explanation": "3:45 to 4:00 is 15 minutes, 4:00 to 5:00 is 60 minutes, 5:00 to 5:10 is 10 minutes. $15 + 60 + 10 = 85$."
+    },
+    {
+      "id": "m3-c1-tg-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Each water cooler holds 18 liters. Coach Reyes fills 3 coolers for field day. How many liters of water is that in all?",
+      "answer": ["54"],
+      "explanation": "$3 \\times 18 = 54$ liters."
+    },
+    {
+      "id": "m3-c1-tg-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.2"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which is the best estimate for the mass of one banana?",
+      "choices": [
+        {"id": "a", "text": "about 150 grams"},
+        {"id": "b", "text": "about 150 kilograms"},
+        {"id": "c", "text": "about 2 grams"},
+        {"id": "d", "text": "about 15 kilograms"}
+      ],
+      "answer": "a",
+      "explanation": "A paper clip is about 1 gram and a large book is about 1 kilogram. A banana is between them, about 150 grams."
+    },
+    {
+      "id": "m3-c1-th-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.3"], "dok": 2, "type": "numeric",
+      "stem": "A class voted on where to go for a field trip. They made a bar graph where each square stands for 2 votes. The table shows how many squares are in each bar.\n\n| Place | Squares in the bar |\n|---|---|\n| Zoo | 7 |\n| Science museum | 4 |\n| Aquarium | 9 |\n\nHow many more votes did the aquarium get than the science museum?",
+      "answer": ["10"],
+      "explanation": "The aquarium has 5 more squares than the science museum. Each square is 2 votes, so $5 \\times 2 = 10$ votes."
+    },
+    {
+      "id": "m3-c1-th-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.3"], "dok": 2, "type": "numeric",
+      "stem": "A picture graph shows how many books a class read during reading week. Each book symbol stands for 5 books.\n\n| Day | Book symbols |\n|---|---|\n| Monday | 3 |\n| Tuesday | 6 |\n| Wednesday | 4 |\n\nHow many fewer books did the class read on Monday than on Tuesday and Wednesday combined?",
+      "answer": ["35"],
+      "explanation": "Tuesday and Wednesday have $6 + 4 = 10$ symbols, which is 7 more than Monday's 3. $7 \\times 5 = 35$ books."
+    },
+    {
+      "id": "m3-c1-th-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.4"], "dok": 2, "type": "numeric",
+      "stem": "Students measured leaves from the school garden to the nearest quarter inch. They made a line plot. The table shows how many X marks are above each length.\n\n| Length (inches) | Number of leaves |\n|---|---|\n| $2\\frac{1}{4}$ | 3 |\n| $2\\frac{1}{2}$ | 5 |\n| $2\\frac{3}{4}$ | 2 |\n| $3$ | 4 |\n\nHow many leaves were **longer** than $2\\frac{1}{2}$ inches?",
+      "answer": ["6"],
+      "explanation": "Leaves longer than $2\\frac{1}{2}$ inches are the $2\\frac{3}{4}$ inch and 3 inch leaves: $2 + 4 = 6$."
+    },
+    {
+      "id": "m3-c1-ti-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7b"], "dok": 1, "type": "numeric",
+      "stem": "A rectangular rug is 6 feet long and 4 feet wide. What is the area of the rug in square feet?",
+      "answer": ["24"],
+      "explanation": "$6 \\times 4 = 24$ square feet."
+    },
+    {
+      "id": "m3-c1-ti-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7d"], "dok": 2, "type": "numeric",
+      "stem": "A garden is made of two rectangles that touch but do not overlap. One rectangle is 5 meters long and 3 meters wide. The other rectangle is 4 meters long and 2 meters wide. What is the total area of the garden in square meters?",
+      "answer": ["23"],
+      "explanation": "$5 \\times 3 = 15$ and $4 \\times 2 = 8$. $15 + 8 = 23$ square meters."
+    },
+    {
+      "id": "m3-c1-ti-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7c"], "dok": 2, "type": "multiple-choice",
+      "stem": "A rectangle is 7 units wide and 8 units long. Mia splits it into two smaller rectangles to find the area. Which expression could she use?",
+      "choices": [
+        {"id": "a", "text": "$(7 \\times 5) + (7 \\times 3)$"},
+        {"id": "b", "text": "$(7 \\times 5) + 3$"},
+        {"id": "c", "text": "$(7 + 5) + (7 + 3)$"},
+        {"id": "d", "text": "$(7 \\times 4) + (7 \\times 3)$"}
+      ],
+      "answer": "a",
+      "explanation": "Splitting the side of 8 into 5 and 3 makes a 7 by 5 rectangle and a 7 by 3 rectangle. Choice d splits 8 into 4 and 3, which only makes 7."
+    },
+    {
+      "id": "m3-c1-tj-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TJ",
+      "standards": ["3.MD.D.8"], "dok": 1, "type": "numeric",
+      "stem": "A sign shaped like a triangle has sides that are 14 inches, 9 inches and 12 inches long. What is the perimeter of the sign in inches?",
+      "answer": ["35"],
+      "explanation": "$14 + 9 + 12 = 35$ inches."
+    },
+    {
+      "id": "m3-c1-tj-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TJ",
+      "standards": ["3.MD.D.8"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular dog pen has a perimeter of 30 feet. Each of the longer sides is 9 feet. How many feet long is each of the shorter sides?",
+      "answer": ["6"],
+      "explanation": "The two long sides use $9 + 9 = 18$ feet. That leaves $30 - 18 = 12$ feet for two short sides, so each is 6 feet."
+    },
+    {
+      "id": "m3-c1-tj-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TJ",
+      "standards": ["3.MD.D.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which two rectangles have the **same perimeter** but **different areas**?",
+      "choices": [
+        {"id": "a", "text": "a 2 cm by 6 cm rectangle and a 3 cm by 5 cm rectangle"},
+        {"id": "b", "text": "a 2 cm by 6 cm rectangle and a 3 cm by 4 cm rectangle"},
+        {"id": "c", "text": "a 4 cm by 4 cm rectangle and a 2 cm by 8 cm rectangle"},
+        {"id": "d", "text": "a 1 cm by 5 cm rectangle and a 5 cm by 1 cm rectangle"}
+      ],
+      "answer": "a",
+      "explanation": "Both rectangles in choice a have a perimeter of 16 cm, but their areas are 12 and 15 square cm. Choices b and c have the same area and different perimeters. Choice d is the same rectangle turned."
+    },
+    {
+      "id": "m3-c1-tk-01",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Is each shape a quadrilateral?",
+      "rows": [
+        {"id": "r1", "text": "a square"},
+        {"id": "r2", "text": "a rhombus"},
+        {"id": "r3", "text": "a triangle"},
+        {"id": "r4", "text": "a shape with 4 straight sides, no equal sides and no right angles"},
+        {"id": "r5", "text": "a pentagon"}
+      ],
+      "columns": ["Quadrilateral", "Not a quadrilateral"],
+      "answer": {"r1": "Quadrilateral", "r2": "Quadrilateral", "r3": "Not a quadrilateral", "r4": "Quadrilateral", "r5": "Not a quadrilateral"},
+      "explanation": "Any closed shape with 4 straight sides is a quadrilateral, even one that is not a square, rectangle or rhombus."
+    },
+    {
+      "id": "m3-c1-tk-02",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Tomas says, \"Every square is also a rhombus.\" Which statement is correct?",
+      "choices": [
+        {"id": "a", "text": "Tomas is right, because a square has 4 sides that are all the same length."},
+        {"id": "b", "text": "Tomas is wrong, because a rhombus cannot have right angles."},
+        {"id": "c", "text": "Tomas is wrong, because a square is a rectangle, so it cannot also be a rhombus."},
+        {"id": "d", "text": "Tomas is right, because every quadrilateral is a rhombus."}
+      ],
+      "answer": "a",
+      "explanation": "A rhombus is a quadrilateral with 4 equal sides. A square has 4 equal sides, so it is a rhombus and also a rectangle."
+    },
+    {
+      "id": "m3-c1-tk-03",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Mr. Chen cuts a rectangular pan of cornbread into 8 pieces that each have the same area. What fraction of the whole pan is one piece?",
+      "answer": ["1/8"],
+      "explanation": "The whole is split into 8 equal parts, so each part is $\\frac{1}{8}$ of the area."
+    },
+    {
+      "id": "m3-c2-ta-01",
+      "subject": "math", "grade": 3, "claim": "m-c2", "target": "M.G3-5.C2.TA",
+      "standards": ["3.OA.D.8", "3.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "The school garden has 4 rows of carrot plants with 9 plants in each row. It also has 3 rows of lettuce plants with 7 plants in each row. A rabbit ate 8 of the plants. How many plants are left in the garden?",
+      "answer": ["49"],
+      "explanation": "$4 \\times 9 = 36$ carrots and $3 \\times 7 = 21$ lettuce plants. $36 + 21 = 57$, and $57 - 8 = 49$."
+    },
+    {
+      "id": "m3-c2-tb-01",
+      "subject": "math", "grade": 3, "claim": "m-c2", "target": "M.G3-5.C2.TB",
+      "standards": ["3.MD.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Deshawn's swim lesson starts at 4:15 p.m. It takes him 25 minutes to walk to the pool. He needs 10 minutes to change before the lesson starts. What is the latest time he can leave home? Type the time, like 2:30.",
+      "answer": ["3:40", "3:40 p.m.", "3:40 pm", "3:40pm"],
+      "explanation": "He needs $25 + 10 = 35$ minutes. 35 minutes before 4:15 is 3:40 p.m."
+    },
+    {
+      "id": "m3-c2-tc-01",
+      "subject": "math", "grade": 3, "claim": "m-c2", "target": "M.G3-5.C2.TC",
+      "standards": ["3.OA.A.2", "3.OA.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Twenty-eight students are going on a hayride at the pumpkin patch. Each wagon holds 4 students. Ms. Park writes $28 \\div 4 = 7$. What does the 7 mean in this situation?",
+      "choices": [
+        {"id": "a", "text": "7 wagons are needed so every student gets a ride."},
+        {"id": "b", "text": "7 students ride in each wagon."},
+        {"id": "c", "text": "7 students will not fit in a wagon."},
+        {"id": "d", "text": "There are 7 more students than wagons."}
+      ],
+      "answer": "a",
+      "explanation": "28 students in groups of 4 makes 7 groups, and each group fills one wagon."
+    },
+    {
+      "id": "m3-c2-td-01",
+      "subject": "math", "grade": 3, "claim": "m-c2", "target": "M.G3-5.C2.TD",
+      "standards": ["3.OA.D.8"], "dok": 3, "type": "numeric",
+      "stem": "At the school bake sale, muffins cost 3 dollars each and cookies cost 2 dollars each. Carla sold 8 muffins and some cookies. She collected 40 dollars in all. How many cookies did Carla sell?",
+      "answer": ["8"],
+      "explanation": "Muffins brought in $8 \\times 3 = 24$ dollars. Cookies brought in $40 - 24 = 16$ dollars, and $16 \\div 2 = 8$ cookies."
+    },
+    {
+      "id": "m3-c3-ta-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TA",
+      "standards": ["3.OA.D.9"], "dok": 2, "type": "matching-table",
+      "stem": "Mateo says, \"When you multiply any whole number by 5, the product always ends in 5.\"\n\nFor each example, decide whether it fits Mateo's claim or shows that his claim is false.",
+      "rows": [
+        {"id": "r1", "text": "$5 \\times 3 = 15$"},
+        {"id": "r2", "text": "$5 \\times 4 = 20$"},
+        {"id": "r3", "text": "$5 \\times 7 = 35$"},
+        {"id": "r4", "text": "$5 \\times 6 = 30$"}
+      ],
+      "columns": ["Fits the claim", "Shows the claim is false"],
+      "answer": {"r1": "Fits the claim", "r2": "Shows the claim is false", "r3": "Fits the claim", "r4": "Shows the claim is false"},
+      "explanation": "Products like 20 and 30 end in 0, so the claim is false. Only odd numbers times 5 end in 5."
+    },
+    {
+      "id": "m3-c3-tb-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TB",
+      "standards": ["3.OA.B.5", "3.OA.C.7"], "dok": 3, "type": "short-text",
+      "stem": "Priya knows that $3 \\times 8 = 24$. She says she can find $6 \\times 8$ by doubling 24.\n\nFind $6 \\times 8$. Then explain why Priya's strategy works.",
+      "answer": null,
+      "rubric": "2 points: Gives 48 and explains that 6 groups of 8 is the same as 3 groups of 8 plus another 3 groups of 8 (or that 6 is double 3, so the product is double), so $6 \\times 8 = 24 + 24$. 1 point: Gives 48 with a missing or unclear explanation, or gives a sound explanation with a computing error. 0 points: Incorrect product and no valid reasoning."
+    },
+    {
+      "id": "m3-c3-tc-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TC",
+      "standards": ["3.NF.A.3d"], "dok": 2, "type": "multiple-choice",
+      "stem": "Ben ate $\\frac{1}{2}$ of his pizza. Chloe ate $\\frac{1}{4}$ of her pizza. Ben says, \"I ate more pizza than Chloe because $\\frac{1}{2}$ is greater than $\\frac{1}{4}$.\"\n\nWhat must Ben assume for his reasoning to make sense?",
+      "choices": [
+        {"id": "a", "text": "The two pizzas are the same size."},
+        {"id": "b", "text": "His pizza was cut into more slices than Chloe's pizza."},
+        {"id": "c", "text": "Chloe's pizza had more toppings."},
+        {"id": "d", "text": "Both pizzas were cut into 4 slices."}
+      ],
+      "answer": "a",
+      "explanation": "Comparing fractions only tells which amount is more when the fractions refer to the same size whole."
+    },
+    {
+      "id": "m3-c3-td-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TD",
+      "standards": ["3.MD.C.7b", "3.OA.C.7"], "dok": 3, "type": "multi-select",
+      "stem": "Liam has 12 square tiles. He wants to make a rectangle that uses all 12 tiles with no gaps or overlaps. Select **all** the rectangles Liam could make.",
+      "choices": [
+        {"id": "a", "text": "1 tile by 12 tiles"},
+        {"id": "b", "text": "2 tiles by 6 tiles"},
+        {"id": "c", "text": "3 tiles by 4 tiles"},
+        {"id": "d", "text": "2 tiles by 10 tiles"},
+        {"id": "e", "text": "4 tiles by 4 tiles"},
+        {"id": "f", "text": "5 tiles by 7 tiles"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "The rectangle must have an area of 12, so the side lengths must multiply to 12. $2 + 10$ and $5 + 7$ add to 12 but their products are 20 and 35."
+    },
+    {
+      "id": "m3-c3-te-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TE",
+      "standards": ["3.NBT.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Sofia found $52 - 27$ like this:\n\n\"$7 - 2 = 5$ in the ones place. $5 - 2 = 3$ in the tens place. So $52 - 27 = 35$.\"\n\nWhich statement describes Sofia's mistake?",
+      "choices": [
+        {"id": "a", "text": "She took the smaller ones digit away from the larger one instead of regrouping a ten. The answer is 25."},
+        {"id": "b", "text": "She forgot to subtract the tens. The answer is 45."},
+        {"id": "c", "text": "She should have added the ones. The answer is 39."},
+        {"id": "d", "text": "She made no mistake. The answer is 35."}
+      ],
+      "answer": "a",
+      "explanation": "2 ones is less than 7 ones, so a ten must be regrouped: 12 ones minus 7 ones is 5, and 4 tens minus 2 tens is 2 tens. $52 - 27 = 25$."
+    },
+    {
+      "id": "m3-c3-tf-01",
+      "subject": "math", "grade": 3, "claim": "m-c3", "target": "M.G3-5.C3.TF",
+      "standards": ["3.NF.A.2b", "3.NF.A.3c"], "dok": 3, "type": "short-text",
+      "stem": "Gabe says, \"$\\frac{4}{3}$ must be less than 1, because a fraction is always a part of one whole.\"\n\nThink about a number line from 0 to 2 where each whole is split into thirds. Explain whether Gabe is correct.",
+      "answer": null,
+      "rubric": "2 points: States that Gabe is not correct and uses the number line: counting 4 jumps of $\\frac{1}{3}$ from 0 goes past $\\frac{3}{3}$, which is at 1, so $\\frac{4}{3}$ is greater than 1 (it is $\\frac{1}{3}$ past 1). 1 point: States Gabe is not correct with a partial or unclear explanation, such as only saying $\\frac{3}{3} = 1$ without placing $\\frac{4}{3}$. 0 points: Agrees with Gabe or gives no reasoning."
+    },
+    {
+      "id": "m3-c4-ta-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TA",
+      "standards": ["3.MD.C.7b", "3.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "The class is filling a garden bed with soil. The bed is a rectangle 8 feet long and 5 feet wide. One bag of soil covers 4 square feet. How many bags of soil does the class need to cover the whole bed?",
+      "answer": ["10"],
+      "explanation": "The area is $8 \\times 5 = 40$ square feet. $40 \\div 4 = 10$ bags."
+    },
+    {
+      "id": "m3-c4-tb-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TB",
+      "standards": ["3.OA.D.8", "3.OA.C.7"], "dok": 3, "type": "numeric",
+      "stem": "Juice boxes are sold two ways:\n\n| Pack | Juice boxes in a pack | Cost |\n|---|---|---|\n| Small | 6 | 4 dollars |\n| Large | 9 | 5 dollars |\n\nMr. Okafor needs exactly 36 juice boxes, with none left over. He can buy any mix of small and large packs. What is the least number of dollars he can spend?",
+      "answer": ["20"],
+      "explanation": "The ways to make exactly 36 are 6 small packs (24 dollars), 3 small and 2 large (12 + 10 = 22 dollars), or 4 large packs (20 dollars). The least is 20 dollars."
+    },
+    {
+      "id": "m3-c4-tc-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TC",
+      "standards": ["3.OA.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Nia's library book has 72 pages. She says, \"If I read 9 pages each night, I will finish the book in 8 nights.\" What is Nia assuming?",
+      "choices": [
+        {"id": "a", "text": "She will read the same number of pages every night."},
+        {"id": "b", "text": "The book has pictures on some pages."},
+        {"id": "c", "text": "She will read more pages each night than the night before."},
+        {"id": "d", "text": "She will start reading on page 9."}
+      ],
+      "answer": "a",
+      "explanation": "$72 \\div 9 = 8$ only works if she reads exactly 9 pages every night."
+    },
+    {
+      "id": "m3-c4-td-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TD",
+      "standards": ["3.OA.D.8"], "dok": 2, "type": "numeric",
+      "stem": "The science club has 64 dollars for museum tickets. Each student ticket costs 8 dollars. There are 9 students in the club. How many more dollars does the club need so that every student can go?",
+      "answer": ["8"],
+      "explanation": "Tickets for 9 students cost $9 \\times 8 = 72$ dollars. $72 - 64 = 8$ dollars more."
+    },
+    {
+      "id": "m3-c4-te-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TE",
+      "standards": ["3.OA.D.8"], "dok": 3, "type": "multiple-choice",
+      "stem": "Rosa does 25 minutes of homework each school day. She wrote $5 \\times 25$ to find how many minutes of homework she does in one school week of 5 days. Then she remembered that every Monday she also practices spelling for 15 more minutes. Which expression should Rosa use now?",
+      "choices": [
+        {"id": "a", "text": "$(5 \\times 25) + 15$"},
+        {"id": "b", "text": "$5 \\times (25 + 15)$"},
+        {"id": "c", "text": "$(5 \\times 25) - 15$"},
+        {"id": "d", "text": "$(4 \\times 25) + 15$"}
+      ],
+      "answer": "a",
+      "explanation": "The extra 15 minutes happens once a week, on Monday only, so it is added once to $5 \\times 25$."
+    },
+    {
+      "id": "m3-c4-tf-01",
+      "subject": "math", "grade": 3, "claim": "m-c4", "target": "M.G3-5.C4.TF",
+      "standards": ["3.OA.D.8"], "dok": 2, "type": "numeric",
+      "stem": "Kai rides his bike around a 9-mile loop 3 times each week. His sister rides around a 6-mile loop 4 times each week. How many more miles does Kai ride each week than his sister?",
+      "answer": ["3"],
+      "explanation": "Kai rides $3 \\times 9 = 27$ miles. His sister rides $4 \\times 6 = 24$ miles. $27 - 24 = 3$."
+    }
+  ]
+}

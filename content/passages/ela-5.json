@@ -1,0 +1,46 @@
+{
+  "grade": 5,
+  "passages": [
+    {
+      "id": "e5-lit1",
+      "grade": 5,
+      "kind": "literary",
+      "title": "Uncle Ernesto's Notebooks",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "When Ms. Patel announced our oral history project, everyone in Room 14 started talking at once. We each had to interview an adult who was at least sixty years old and write a report about that person's life. Priya was going to interview her grandmother, who had been a doctor in India. Devon's grandfather had played baseball in college. My stomach sank. The only person I could think of was my great-uncle Ernesto.",
+        "Uncle Ernesto lived with us in a small room at the back of the house. He was seventy-four, and as far as I could tell, his whole life was the same three things: watering the tomato plants, listening to Giants games on an old radio, and sitting on the porch. He hardly ever talked at dinner. What would I even ask him?",
+        "I put off the interview until the Sunday before the report was due. Then I grabbed a notebook and a pencil and knocked on his door. \"I have to ask you some questions for school,\" I said. \"It won't take long.\"",
+        "He turned off the radio and pointed to the chair across from him. \"Ask,\" he said. I read the first question off my sheet. \"Where did you grow up?\"",
+        "\"Near Delano, in the Central Valley,\" he said. \"My family followed the crops. Grapes in the summer, cotton in the fall. I started working in the fields when I was eleven.\"",
+        "I stopped writing. Eleven was only a year older than I was. \"Did you go to school?\"",
+        "\"Sometimes. We moved too often.\" He reached under his bed and pulled out a cardboard box. Inside was a stack of small notebooks, their covers soft and faded. He handed me the one on top. Every page was filled with English words in careful pencil, each one followed by its meaning in Spanish. \"When I couldn't go to school, I taught myself. I copied words from newspapers, from signs, even from the backs of cereal boxes. Every night, ten new words.\"",
+        "I turned the pages slowly. Some words were simple, like window and Tuesday. Others were harder, like responsibility and especially. There must have been thousands of them.",
+        "\"Later,\" Uncle Ernesto said, \"I used those words to pass the test to become a mechanic. I fixed tractors for thirty years.\" He smiled a little. \"The notebook was my school.\"",
+        "We talked until the sun went down. He told me about hot afternoons in the vineyards, about the first car he ever bought, and about meeting my great-aunt at a dance in Bakersfield. My sheet had only ten questions, but I filled six pages with notes. My hand ached by the end.",
+        "When I presented my report the next week, I held up one of the notebooks so the class could see it. Afterward, Devon asked if he could look through it. I watched him turn the pages the same slow way I had.",
+        "That night at dinner, I sat next to Uncle Ernesto instead of across the table. \"Tell me about the tractors,\" I said. He put down his fork, and for the first time I could remember, he talked through the whole meal."
+      ]
+    },
+    {
+      "id": "e5-inf1",
+      "grade": 5,
+      "kind": "informational",
+      "title": "Hanging On: How the Golden Gate Bridge Stays Up",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "For years, many people said a bridge could never be built across the Golden Gate, the narrow strait where San Francisco Bay meets the Pacific Ocean. The water there is deep, the currents are strong, and thick fog and powerful winds sweep through often. Yet in 1937, after more than four years of construction, the Golden Gate Bridge opened to the public. At the time, its main span of 4,200 feet was the longest of any suspension bridge in the world.",
+        "What makes a suspension bridge different from other bridges? In many bridges, the road rests on top of supports, the way a tabletop rests on its legs. In a suspension bridge, the road actually hangs. It is held up from above by cables, a little like a swing hangs from the bar of a playground set.",
+        "The Golden Gate Bridge has four main parts that work together. First are the two towers, which rise 746 feet above the water. Second are the two main cables, which drape over the tops of the towers and stretch from one end of the bridge to the other. Third are the hundreds of thinner cables, called suspenders, that hang straight down from the main cables. Finally, there is the deck, the road that cars drive across, which is attached to the bottoms of the suspenders.",
+        "Here is how the parts share the load. The weight of the deck, along with every car and truck on it, pulls down on the suspenders. The suspenders pull down on the main cables. The main cables are stretched tight, a pulling force engineers call tension. Because the cables pass over the towers, they press the towers straight down into their foundations. This pushing force is called compression. Towers are very good at handling compression, just as a stack of blocks stays strong when you press on it from the top.",
+        "The main cables also pull inward toward the middle of the bridge. To keep them from sliding, each end of each cable is buried in an anchorage, a gigantic block of concrete on land. The anchorages hold the cables in place the way your hands hold the ends of a jump rope.",
+        "The cables themselves are impressive. Each main cable is not one solid piece of steel. Instead, it is made of more than 27,000 thin steel wires bundled together. Bundling many small wires makes the cable both strong and flexible. If one wire has a weak spot, thousands of others are still carrying the load.",
+        "Flexibility matters on a windy strait. A suspension bridge is designed to move. On a stormy day, the deck can sway sideways and rise and fall a little as the wind pushes it and the temperature changes. A bridge that could not bend at all might crack instead.",
+        "The bridge's famous color has a purpose too. It is called International Orange. The architect who chose it thought it fit well with the hills and the sky, and the bright color also helps ships and planes see the bridge through the fog.",
+        "Today, tens of thousands of vehicles cross the Golden Gate Bridge every day. Most drivers probably never think about the towers pressing down, the cables pulling tight, or the thousands of wires sharing the work. But every trip across depends on all of those parts doing their jobs at once."
+      ]
+    }
+  ]
+}

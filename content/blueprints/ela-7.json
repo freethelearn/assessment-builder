@@ -1,0 +1,1800 @@
+{
+ "subject": "ela",
+ "grade": 7,
+ "formats": {
+  "taskModels": {
+   "multiple-choice": 23.0,
+   "multi-select": 23.0,
+   "hot-text": 23.0,
+   "ebsr": 7.0,
+   "short-text": 7.0,
+   "full-write": 3.0,
+   "matching-table": 3.0
+  },
+  "taskModelShare": {
+   "multiple-choice": 0.2584,
+   "multi-select": 0.2584,
+   "hot-text": 0.2584,
+   "ebsr": 0.0787,
+   "short-text": 0.0787,
+   "full-write": 0.0337,
+   "matching-table": 0.0337
+  },
+  "blueprintShare": {
+   "adjusted": {
+    "multiple-choice": 0.243,
+    "multi-select": 0.243,
+    "hot-text": 0.2215,
+    "ebsr": 0.1148,
+    "short-text": 0.0815,
+    "full-write": 0.0333,
+    "matching-table": 0.063
+   },
+   "full": {
+    "multiple-choice": 0.277,
+    "multi-select": 0.277,
+    "hot-text": 0.2128,
+    "ebsr": 0.1089,
+    "short-text": 0.0511,
+    "matching-table": 0.0732
+   }
+  },
+  "blueprintItems": {
+   "adjusted": 22.5,
+   "full": 38.5
+  }
+ },
+ "claims": [
+  {
+   "claim": "e-c1",
+   "name": "Reading",
+   "description": "Students can read closely and analytically to comprehend a range of increasingly complex literary and informational texts.",
+   "targets": [
+    {
+     "slug": "e-g7-c1-t1",
+     "code": "E.G7.C1.T1",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.7,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t2",
+     "code": "E.G7.C1.T2",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.2",
+       "text": "Determine a theme or central idea of a text and analyze its development over the course of the text; provide an objective summary of the text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t3",
+     "code": "E.G7.C1.T3",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.7,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on grade 7 reading and content , choosing flexibly from a range of strategies.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.a",
+       "text": "Use context (e.g., the overall meaning of a sentence or paragraph; a word\u2019s position or function in a sentence) as a clue to the meaning of a word or phrase.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.b",
+       "text": "Use common, grade-appropriate Greek or Latin affixes and roots as clues to the meaning of a word (e.g., belligerent, bellicose, rebel ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.c",
+       "text": "Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.d",
+       "text": "Verify the preliminary determination of the meaning of a word or phrase (e.g., by checking the inferred meaning in context or in a dictionary).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.b",
+       "text": "Use the relationship between particular words (e.g., synonym/antonym, analogy) to better understand each of the words.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.c",
+       "text": "Distinguish among the connotations (associations) of words with similar denotations (definitions) (e.g., refined, respectful, polite, diplomatic, condescending ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.6",
+       "text": "Acquire and use accurately grade-appropriate general academic and domain-specific words and phrases; gather vocabulary knowledge when considering a word or phrase important to comprehension or expression.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including figurative and connotative meanings; analyze the impact of rhymes and other repetitions of sounds (e.g., alliteration) on a specific verse or stanza of a poem or section of a story or drama.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t4",
+     "code": "E.G7.C1.T4",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.3",
+       "text": "Analyze how particular elements of a story or drama interact (e.g., how setting shapes the characters or plot).",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.6",
+       "text": "Analyze how an author develops and contrasts the points of view of different characters or narrators in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.9",
+       "text": "Compare and contrast a fictional portrayal of a time, place, or character and a historical account of the same period as a means of understanding how authors of fiction use or alter history.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t5",
+     "code": "E.G7.C1.T5",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.7,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.3",
+       "text": "Analyze how particular elements of a story or drama interact (e.g., how setting shapes the characters or plot).",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.6",
+       "text": "Analyze how an author develops and contrasts the points of view of different characters or narrators in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t6",
+     "code": "E.G7.C1.T6",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.7,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.5",
+       "text": "Analyze how a drama\u2019s or poem\u2019s form or structure (e.g., soliloquy, sonnet) contributes to its meaning.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t7",
+     "code": "E.G7.C1.T7",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.7,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.5",
+       "text": "Demonstrate understanding of figurative language, word relationships, and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.a",
+       "text": "Interpret figures of speech (e.g., literary, biblical, and mythological allusions) in context.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.7.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including figurative and connotative meanings; analyze the impact of rhymes and other repetitions of sounds (e.g., alliteration) on a specific verse or stanza of a poem or section of a story or drama.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t8",
+     "code": "E.G7.C1.T8",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.6,
+      "full": 1.7,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "7-10",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of primary and secondary sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.3",
+       "text": "Identify key steps in a text\u2019s description of a process related to history/social studies (e.g., how a bill becomes law, how interest rates are raised or lowered).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of science and technical texts.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t9",
+     "code": "E.G7.C1.T9",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 1.75,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.2",
+       "text": "Determine the central ideas or information of a primary or secondary source; provide an accurate summary of the source distinct from prior knowledge or opinions.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.2",
+       "text": "Determine two or more central ideas in a text and analyze their development over the course of the text; provide an objective summary of the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.2",
+       "text": "Determine the central ideas or conclusions of a text; provide an accurate summary of the text distinct from prior knowledge or opinions.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t10",
+     "code": "E.G7.C1.T10",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.6,
+      "full": 1.7,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "7-10",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on grade 7 reading and content , choosing flexibly from a range of strategies.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.a",
+       "text": "Use context (e.g., the overall meaning of a sentence or paragraph; a word\u2019s position or function in a sentence) as a clue to the meaning of a word or phrase.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.b",
+       "text": "Use common, grade-appropriate Greek or Latin affixes and roots as clues to the meaning of a word (e.g., belligerent, bellicose, rebel ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.c",
+       "text": "Consult general and specialized reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation of a word or determine or clarify its precise meaning or its part of speech.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.4.d",
+       "text": "Verify the preliminary determination of the meaning of a word or phrase (e.g., by checking the inferred meaning in context or in a dictionary).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.b",
+       "text": "Use the relationship between particular words (e.g., synonym/antonym, analogy) to better understand each of the words.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.c",
+       "text": "Distinguish among the connotations (associations) of words with similar denotations (definitions) (e.g., refined, respectful, polite, diplomatic, condescending ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.6",
+       "text": "Acquire and use accurately grade-appropriate general academic and domain-specific words and phrases; gather vocabulary knowledge when considering a word or phrase important to comprehension or expression.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including vocabulary specific to domains related to history/social studies.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including figurative, connotative, and technical meanings; analyze the impact of a specific word choice on meaning and tone.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.4",
+       "text": "Determine the meaning of symbols, key terms, and other domain-specific words and phrases as they are used in a specific scientific or technical context relevant to grades 6-8 texts and topics.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t11",
+     "code": "E.G7.C1.T11",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 1.75,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "2-5",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.6",
+       "text": "Identify aspects of a text that reveal an author\u2019s point of view or purpose (e.g., loaded language, inclusion or avoidance of particular facts).",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.8",
+       "text": "Distinguish among fact, opinion, and reasoned judgment in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.3",
+       "text": "Analyze the interactions between individuals, events, and ideas in a text (e.g., how ideas influence individuals or events, or how individuals influence ideas or events).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.6",
+       "text": "Determine an author\u2019s point of view or purpose in a text and analyze how the author distinguishes his or her position from that of others.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.7",
+       "text": "Compare and contrast a text to an audio, video, or multimedia version of the text, analyzing each medium\u2019s portrayal of the subject (e.g., how the delivery of a speech affects the impact of the words).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.8",
+       "text": "Trace and evaluate the argument and specific claims in a text, assessing whether the reasoning is sound and the evidence is relevant and sufficient to support the claims.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.9",
+       "text": "Analyze how two or more authors writing about the same topic shape their presentations of key information by emphasizing different evidence or advancing different interpretations of facts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.6",
+       "text": "Analyze the author\u2019s purpose in providing an explanation, describing a procedure, or discussing an experiment in a text, identifying important issues that remain unresolved.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.8",
+       "text": "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t12",
+     "code": "E.G7.C1.T12",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.6,
+      "full": 1.7,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "7-10",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.3",
+       "text": "Analyze the interactions between individuals, events, and ideas in a text (e.g., how ideas influence individuals or events, or how individuals influence ideas or events).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.6",
+       "text": "Determine an author\u2019s point of view or purpose in a text and analyze how the author distinguishes his or her position from that of others.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t13",
+     "code": "E.G7.C1.T13",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.6,
+      "full": 1.7,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "7-10",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.5",
+       "text": "Describe how a text presents information (e.g., sequentially, comparatively, causally).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.5",
+       "text": "Analyze the structure an author uses to organize a text, including how the major sections contribute to the whole and to the development of the ideas.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.7",
+       "text": "Compare and contrast a text to an audio, video, or multimedia version of the text, analyzing each medium\u2019s portrayal of the subject (e.g., how the delivery of a speech affects the impact of the words).",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.5",
+       "text": "Analyze how the text structures information or ideas into categories or hierarchies, demonstrating understanding of the information or ideas.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c1-t14",
+     "code": "E.G7.C1.T14",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.6,
+      "full": 1.7,
+      "adjustedGroup": {
+       "items": "2-4",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "7-10",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.5",
+       "text": "Demonstrate understanding of figurative language, word relationships, and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.5.a",
+       "text": "Interpret figures of speech (e.g., literary, biblical, and mythological allusions) in context.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c2",
+   "name": "Writing",
+   "description": "Students can produce effective writing for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-g7-c2-t1a",
+     "code": "E.G7.C2.T1a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.3.a",
+       "text": "Engage and orient the reader by establishing a context and point of view and introducing a narrator and/or characters; organize an event sequence that unfolds naturally and logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.b",
+       "text": "Use narrative techniques, such as dialogue, pacing, and description to develop experiences, events, and/or characters.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.c",
+       "text": "Use a variety of transition words, phrases, and clauses to convey sequence and signal shifts from one time frame or setting to another.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.d",
+       "text": "Use precise words and phrases, relevant descriptive details, and sensory language to capture the action and convey experiences and events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.e",
+       "text": "Provide a conclusion that follows from and reflects on the narrated experiences or events.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t1b",
+     "code": "E.G7.C2.T1b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.3.a",
+       "text": "Engage and orient the reader by establishing a context and point of view and introducing a narrator and/or characters; organize an event sequence that unfolds naturally and logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.b",
+       "text": "Use narrative techniques, such as dialogue, pacing, and description to develop experiences, events, and/or characters.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.c",
+       "text": "Use a variety of transition words, phrases, and clauses to convey sequence and signal shifts from one time frame or setting to another.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.d",
+       "text": "Use precise words and phrases, relevant descriptive details, and sensory language to capture the action and convey experiences and events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.e",
+       "text": "Provide a conclusion that follows from and reflects on the narrated experiences or events.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t2",
+     "code": "E.G7.C2.T2",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.3.a",
+       "text": "Engage and orient the reader by establishing a context and point of view and introducing a narrator and/or characters; organize an event sequence that unfolds naturally and logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.b",
+       "text": "Use narrative techniques, such as dialogue, pacing, and description to develop experiences, events, and/or characters.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.c",
+       "text": "Use a variety of transition words, phrases, and clauses to convey sequence and signal shifts from one time frame or setting to another.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.d",
+       "text": "Use precise words and phrases, relevant descriptive details, and sensory language to capture the action and convey experiences and events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.e",
+       "text": "Provide a conclusion that follows from and reflects on the narrated experiences or events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.4",
+       "text": "Produce clear and coherent writing in which the development, organization, and style are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.5",
+       "text": "With some guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t3a",
+     "code": "E.G7.C2.T3a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.2.a",
+       "text": "Introduce a topic clearly, previewing what is to follow; organize ideas, concepts, and information; use strategies such as definition, classification, comparison/contrast, and cause and effect; include formatting (e.g., headings), graphics (e.g., charts, tables), and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.b",
+       "text": "Develop the topic with relevant, well-chosen facts, definitions, concrete details, quotations, or other information and examples.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.c",
+       "text": "Use appropriate and varied transitions to create cohesion and clarify the relationships among ideas and concepts.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.e",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.f",
+       "text": "Provide a concluding statement or section that follows from and supports the information or explanation presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t3b",
+     "code": "E.G7.C2.T3b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.2.a",
+       "text": "Introduce a topic clearly, previewing what is to follow; organize ideas, concepts, and information; use strategies such as definition, classification, comparison/contrast, and cause and effect; include formatting (e.g., headings), graphics (e.g., charts, tables), and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.b",
+       "text": "Develop the topic with relevant, well-chosen facts, definitions, concrete details, quotations, or other information and examples.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.c",
+       "text": "Use appropriate and varied transitions to create cohesion and clarify the relationships among ideas and concepts.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.e",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.f",
+       "text": "Provide a concluding statement or section that follows from and supports the information or explanation presented.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t4",
+     "code": "E.G7.C2.T4",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.2.a",
+       "text": "Introduce a topic clearly, previewing what is to follow; organize ideas, concepts, and information; use strategies such as definition, classification, comparison/contrast, and cause and effect; include formatting (e.g., headings), graphics (e.g., charts, tables), and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.b",
+       "text": "Develop the topic with relevant, well-chosen facts, definitions, concrete details, quotations, or other information and examples.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.c",
+       "text": "Use appropriate and varied transitions to create cohesion and clarify the relationships among ideas and concepts.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.e",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.f",
+       "text": "Provide a concluding statement or section that follows from and supports the information or explanation presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.4",
+       "text": "Produce clear and coherent writing in which the development, organization, and style are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.5",
+       "text": "With some guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t6a",
+     "code": "E.G7.C2.T6a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.1.a",
+       "text": "Introduce claim(s), acknowledge alternate or opposing claims, and organize the reasons and evidence logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.b",
+       "text": "Support claim(s) with logical reasoning and relevant evidence, using accurate, credible sources and demonstrating an understanding of the topic or text.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.c",
+       "text": "Use words, phrases, and clauses to create cohesion and clarify the relationships among claim(s), reasons, and evidence.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.d",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.e",
+       "text": "Provide a concluding statement or section that follows from and supports the argument presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t6b",
+     "code": "E.G7.C2.T6b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.17,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 12,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.1.a",
+       "text": "Introduce claim(s), acknowledge alternate or opposing claims, and organize the reasons and evidence logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.b",
+       "text": "Support claim(s) with logical reasoning and relevant evidence, using accurate, credible sources and demonstrating an understanding of the topic or text.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.c",
+       "text": "Use words, phrases, and clauses to create cohesion and clarify the relationships among claim(s), reasons, and evidence.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.d",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.e",
+       "text": "Provide a concluding statement or section that follows from and supports the argument presented.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t7",
+     "code": "E.G7.C2.T7",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.1.a",
+       "text": "Introduce claim(s), acknowledge alternate or opposing claims, and organize the reasons and evidence logically.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.b",
+       "text": "Support claim(s) with logical reasoning and relevant evidence, using accurate, credible sources and demonstrating an understanding of the topic or text.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.c",
+       "text": "Use words, phrases, and clauses to create cohesion and clarify the relationships among claim(s), reasons, and evidence.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.d",
+       "text": "Establish and maintain a formal style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.e",
+       "text": "Provide a concluding statement or section that follows from and supports the argument presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.4",
+       "text": "Produce clear and coherent writing in which the development, organization, and style are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.5",
+       "text": "With some guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t8",
+     "code": "E.G7.C2.T8",
+     "name": "Language and Vocabulary Use",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.12,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Evidence/Elaboration"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Evidence/Elaboration"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.3.a",
+       "text": "Choose language that expresses ideas precisely and concisely, recognizing and eliminating wordiness and redundancy.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.6",
+       "text": "Acquire and use accurately grade-appropriate general academic and domain-specific words and phrases; gather vocabulary knowledge when considering a word or phrase important to comprehension or expression.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.3.d",
+       "text": "Use precise words and phrases, relevant descriptive details, and sensory language to capture the action and convey experiences and events.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c2-t9",
+     "code": "E.G7.C2.T9",
+     "name": "Edit",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.12,
+      "full": 3.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Conventions"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 1,
+       "category": "Conventions"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.7.1",
+       "text": "Demonstrate command of the conventions of standard English grammar and usage when writing or speaking.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.7.2",
+       "text": "Demonstrate command of the conventions of standard English capitalization, punctuation, and spelling when writing.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c3",
+   "name": "Speaking & Listening",
+   "description": "Students can employ effective speaking and listening skills for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-g7-c3-t4",
+     "code": "E.G7.C3.T4",
+     "name": "Listen/Interpret",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 4.0,
+      "full": 8.5,
+      "adjustedGroup": {
+       "items": "4",
+       "pt": "",
+       "size": 1,
+       "category": "Listening"
+      },
+      "fullGroup": {
+       "items": "8-9",
+       "pt": "",
+       "size": 1,
+       "category": "Listening"
+      }
+     },
+     "standards": [
+      {
+       "code": "SL.7.2",
+       "text": "Analyze the main ideas and supporting details presented in diverse media and formats and explain how the ideas clarify a topic, text, or issue under study.",
+       "emphasis": ""
+      },
+      {
+       "code": "SL.7.3",
+       "text": "Delineate a speaker\u2019s argument and specific claims, evaluating the soundness of the reasoning and the relevance and sufficiency of the evidence.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c4",
+   "name": "Research / Inquiry",
+   "description": "Students can engage in research/inquiry to investigate topics, and to analyze, integrate, and present information.",
+   "targets": [
+    {
+     "slug": "e-g7-c4-t2",
+     "code": "E.G7.C4.T2",
+     "name": "Analyze / Integrate Information",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 3
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of primary and secondary sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.2",
+       "text": "Determine the central ideas or information of a primary or secondary source; provide an accurate summary of the source distinct from prior knowledge or opinions.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.7",
+       "text": "Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps) with other information in print and digital texts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.8",
+       "text": "Distinguish among fact, opinion, and reasoned judgment in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.9",
+       "text": "Analyze the relationship between a primary and secondary source on the same topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.1",
+       "text": "Cite several pieces of textual evidence to support analysis of what the text says explicitly as well as inferences drawn from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.6",
+       "text": "Determine an author\u2019s point of view or purpose in a text and analyze how the author distinguishes his or her position from that of others.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.8",
+       "text": "Trace and evaluate the argument and specific claims in a text, assessing whether the reasoning is sound and the evidence is relevant and sufficient to support the claims.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.7.9",
+       "text": "Analyze how two or more authors writing about the same topic shape their presentations of key information by emphasizing different evidence or advancing different interpretations of facts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of science and technical texts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.2",
+       "text": "Determine the central ideas or conclusions of a text; provide an accurate summary of the text distinct from prior knowledge or opinions.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.7",
+       "text": "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.8",
+       "text": "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.9",
+       "text": "Compare and contrast the information gained from experiments, simulations, video, or multimedia sources with that gained from reading a text on the same topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      },
+      {
+       "code": "WHST.6-8.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "WHST.6-8.9",
+       "text": "Draw evidence from informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c4-t3",
+     "code": "E.G7.C4.T3",
+     "name": "Evaluate Information / Sources",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "multi-select": 2,
+      "hot-text": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "WHST.6-8.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g7-c4-t4",
+     "code": "E.G7.C4.T4",
+     "name": "Use Evidence",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "multi-select": 2,
+      "hot-text": 4,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "RH.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of primary and secondary sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.7",
+       "text": "Integrate visual information (e.g., in charts, graphs, photographs, videos, or maps) with other information in print and digital texts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.8",
+       "text": "Distinguish among fact, opinion, and reasoned judgment in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RH.6-8.9",
+       "text": "Analyze the relationship between a primary and secondary source on the same topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.1",
+       "text": "Cite specific textual evidence to support analysis of science and technical texts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.7",
+       "text": "Integrate quantitative or technical information expressed in words in a text with a version of that information expressed visually (e.g., in a flowchart, diagram, model, graph, or table).",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.8",
+       "text": "Distinguish among facts, reasoned judgment based on research findings, and speculation in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RST.6-8.9",
+       "text": "Compare and contrast the information gained from experiments, simulations, video, or multimedia sources with that gained from reading a text on the same topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.1.b",
+       "text": "Support claim(s) with logical reasoning and relevant evidence, using accurate, credible sources and demonstrating an understanding of the topic or text.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.7.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      },
+      {
+       "code": "WHST.6-8.8",
+       "text": "Gather relevant information from multiple print and digital sources, using search terms effectively; assess the credibility and accuracy of each source; and quote or paraphrase the data and conclusions of others while avoiding plagiarism and following a standard format for citation.",
+       "emphasis": ""
+      },
+      {
+       "code": "WHST.6-8.9",
+       "text": "Draw evidence from informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

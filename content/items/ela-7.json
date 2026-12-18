@@ -1,0 +1,499 @@
+{
+  "subject": "ela",
+  "grade": 7,
+  "items": [
+    {
+      "id": "e7-lit1-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.4.a", "RL.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Read the sentence from paragraph 4.\n\n\"That afternoon, she sat on the bench outside the cafeteria and **glared** at the blank wall.\"\n\nWhat does the word **glared** mean?",
+      "choices": [
+        {"id": "a", "text": "glanced quickly"},
+        {"id": "b", "text": "stared angrily"},
+        {"id": "c", "text": "looked hopefully"},
+        {"id": "d", "text": "squinted in bright light"}
+      ],
+      "answer": "b",
+      "explanation": "Amira is upset after the meeting, so she stares at the wall in anger."
+    },
+    {
+      "id": "e7-lit1-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T1",
+      "standards": ["RL.7.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Why is Amira upset after the first student council meeting?",
+      "choices": [
+        {"id": "a", "text": "The council chose a different student's design for the wall."},
+        {"id": "b", "text": "Jaylen told her that someone else would paint the mural."},
+        {"id": "c", "text": "The council wants her to change her design to include things she did not choose."},
+        {"id": "d", "text": "The wall is too scuffed and damaged to paint on."}
+      ],
+      "answer": "c",
+      "explanation": "Jaylen asks for the mascot, a science fair image, brighter colors, and kids, none of which were in Amira's design."
+    },
+    {
+      "id": "e7-lit1-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T2",
+      "standards": ["RL.7.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Which statement best expresses a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "Art made for a community can include other people's ideas and still express the artist's vision."},
+        {"id": "b", "text": "Artists should always do exactly what other people ask of them."},
+        {"id": "c", "text": "The best artwork is created by one person working alone."},
+        {"id": "d", "text": "Older people usually understand art better than young people do."}
+      ],
+      "answer": "a",
+      "explanation": "Amira adds the orchard and the council's requests, and Jaylen says the mural is still hers."
+    },
+    {
+      "id": "e7-lit1-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T1",
+      "standards": ["RL.7.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e7-lit1",
+      "stem": "Which **two** parts of Amira's new design come from her conversation with Mr. Ortega? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "the branches of an apricot orchard"},
+        {"id": "b", "text": "a glass beaker for the science fair"},
+        {"id": "c", "text": "the falcon perched on a limb"},
+        {"id": "d", "text": "an old man on a ladder, picking fruit"},
+        {"id": "e", "text": "the curling ocean wave"}
+      ],
+      "answer": ["a", "d"],
+      "explanation": "Mr. Ortega tells her about the apricot orchards and his father picking fruit. The beaker and falcon came from the council, and the wave was her original idea."
+    },
+    {
+      "id": "e7-lit1-05",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T7",
+      "standards": ["L.7.5.a", "RL.7.4"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "In paragraph 4, the blank wall is described as \"the color of old oatmeal, scuffed with sneaker marks along the bottom.\" What effect does this description have on the story?",
+      "choices": [
+        {"id": "a", "text": "It suggests that the wall is unsafe and may need to be torn down."},
+        {"id": "b", "text": "It shows that Mr. Ortega does not keep the school clean."},
+        {"id": "c", "text": "It hints that Amira is hungry and distracted during the conversation."},
+        {"id": "d", "text": "It shows how dull the wall is now, which emphasizes how much the mural could change it."}
+      ],
+      "answer": "d",
+      "explanation": "Comparing the wall to old oatmeal makes it seem plain and dreary, so the reader sees what the mural will replace."
+    },
+    {
+      "id": "e7-lit1-06",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T2",
+      "standards": ["RL.7.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e7-lit1",
+      "stem": "Select **two** sentences that best show Amira beginning to think about who the mural is for.",
+      "selectable": [
+        {"id": "s1", "text": "Amira felt her face go stiff."},
+        {"id": "s2", "text": "It was the color of old oatmeal, scuffed with sneaker marks along the bottom."},
+        {"id": "s3", "text": "She thought about the students who would walk past it every day for years after she had graduated, carrying their trays and their backpacks and their own worries."},
+        {"id": "s4", "text": "She had never once thought about them."},
+        {"id": "s5", "text": "Jaylen studied it for a long time."},
+        {"id": "s6", "text": "It took Amira and a crew of twelve volunteers most of May to paint it."}
+      ],
+      "answer": ["s3", "s4"],
+      "explanation": "In paragraph 8, Amira realizes that the mural will be seen by students for years and that she had not considered them."
+    },
+    {
+      "id": "e7-lit1-07",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.1", "RL.7.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does Mr. Ortega's story about the orchards affect the plot?",
+          "choices": [
+            {"id": "a", "text": "It convinces Amira to give up on the mural project."},
+            {"id": "b", "text": "It gives Amira a way to include the school's history while keeping her own idea, which leads to her new design."},
+            {"id": "c", "text": "It causes Jaylen to reject Amira's design at the next meeting."},
+            {"id": "d", "text": "It makes Amira decide to replace the wave with the school mascot."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"He had worked at Valley View Middle School for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.\""},
+            {"id": "b", "text": "\"The wave was still there, curling across the left side of the wall, but now it broke into a shower of blossoms that drifted to the right and became the branches of an apricot orchard.\""},
+            {"id": "c", "text": "\"Amira felt her face go stiff.\""},
+            {"id": "d", "text": "\"It took Amira and a crew of twelve volunteers most of May to paint it.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The new sketch keeps Amira's wave and turns it into the orchard Mr. Ortega described."
+    },
+    {
+      "id": "e7-lit1-08",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.1", "RL.7.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-lit1",
+      "stem": "At the end of the story, Amira paints the word \"Ours\" instead of signing her name. Explain what this choice shows about how Amira has changed. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that Amira now sees the mural as belonging to the school community rather than only to herself, AND supports this with at least one detail from the story (for example, she designed the wave for herself; she reacted stiffly to the council's requests; she realized she never thought about future students; she included the orchard, the falcon, and the beaker; Mr. Ortega's reaction to the man on the ladder). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the word shows. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e7-inf1-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.b", "RI.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Paragraph 1 explains that **dendrochronology** comes from the Greek words for \"tree,\" \"time,\" and \"study.\" Based on this, what does the root **chron** most likely mean in the word **chronic**, as in a chronic cough?",
+      "choices": [
+        {"id": "a", "text": "tree"},
+        {"id": "b", "text": "study"},
+        {"id": "c", "text": "time"},
+        {"id": "d", "text": "growth"}
+      ],
+      "answer": "c",
+      "explanation": "Dendro means tree, logy means study, so chron means time. A chronic cough lasts a long time."
+    },
+    {
+      "id": "e7-inf1-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T8",
+      "standards": ["RI.7.1", "RST.6-8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "According to the article, why does a tree add a thin ring in some years?",
+      "choices": [
+        {"id": "a", "text": "A fire burned one side of the tree that year."},
+        {"id": "b", "text": "Drought or unusual cold slowed the tree's growth that year."},
+        {"id": "c", "text": "A researcher removed a core of wood with an increment borer."},
+        {"id": "d", "text": "The tree had grown too old to add wide rings."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 3 says a tree adds a thin ring in a year of drought or unusual cold. Fire leaves a scar, not a thin ring."
+    },
+    {
+      "id": "e7-inf1-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T9",
+      "standards": ["RI.7.2", "RST.6-8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Which statement best expresses the central idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Bristlecone pines in California are among the oldest trees on Earth."},
+        {"id": "b", "text": "An increment borer lets scientists study rings without cutting down a tree."},
+        {"id": "c", "text": "Tree rings record a tree's age and past conditions, which scientists use to learn about history and climate."},
+        {"id": "d", "text": "An astronomer began studying tree rings to learn about sunspots."}
+      ],
+      "answer": "c",
+      "explanation": "Every section of the article explains what rings record and how scientists use that record. The other choices are supporting details."
+    },
+    {
+      "id": "e7-inf1-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T13",
+      "standards": ["RI.7.5", "RST.6-8.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Paragraph 4 begins, \"Imagine a researcher has a sample from a living tree.\" Why does the author present the information in paragraph 4 this way?",
+      "choices": [
+        {"id": "a", "text": "to walk the reader through an example that makes a complicated method easier to follow"},
+        {"id": "b", "text": "to tell the true story of the first scientist who used cross-dating"},
+        {"id": "c", "text": "to suggest that cross-dating is based on guesses rather than evidence"},
+        {"id": "d", "text": "to introduce an argument against the use of tree-ring dating"}
+      ],
+      "answer": "a",
+      "explanation": "The imagined researcher lets the author show the steps of cross-dating one at a time."
+    },
+    {
+      "id": "e7-inf1-05",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T8",
+      "standards": ["RI.7.1", "RST.6-8.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e7-inf1",
+      "stem": "According to the article, which **three** kinds of information can scientists learn from tree rings? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "how old a tree is"},
+        {"id": "b", "text": "the exact temperature on a particular day"},
+        {"id": "c", "text": "the year a tree used for a building beam was cut"},
+        {"id": "d", "text": "how tall a tree was in a particular year"},
+        {"id": "e", "text": "when past fires burned through a forest"},
+        {"id": "f", "text": "which animals lived in a tree"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "The article describes rings revealing age, the cutting year of beams, and fire history. Rings show wet or dry years, not exact daily temperatures."
+    },
+    {
+      "id": "e7-inf1-06",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T9",
+      "standards": ["RI.7.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e7-inf1",
+      "stem": "A central idea of paragraph 7 is that trees preserve evidence of past fires. Select **two** sentences that explain **how** a tree records a fire.",
+      "selectable": [
+        {"id": "s1", "text": "When a low fire burns through a forest, it may scorch one side of a tree without killing it."},
+        {"id": "s2", "text": "The tree heals over the wound, leaving a scar buried in its rings."},
+        {"id": "s3", "text": "By studying fire scars in giant sequoias in the Sierra Nevada, scientists have reconstructed a history of fires going back roughly two thousand years."},
+        {"id": "s4", "text": "Their findings show that for centuries, small fires burned through many of these groves every few years, clearing away brush and fallen branches."},
+        {"id": "s5", "text": "Some of these twisted, slow-growing trees are more than 4,000 years old."}
+      ],
+      "answer": ["s1", "s2"],
+      "explanation": "These two sentences describe how a fire scar forms. The others describe what scientists learned from the scars or are about other trees."
+    },
+    {
+      "id": "e7-inf1-07",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.1", "RI.7.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** According to the article, how does a living tree make it possible to date a beam from an old building?",
+          "choices": [
+            {"id": "a", "text": "The living tree and the beam always contain the same number of rings."},
+            {"id": "b", "text": "The beam's age can be found by measuring how thick it is compared with the living tree."},
+            {"id": "c", "text": "The living tree shows which tools were used to cut the beam."},
+            {"id": "d", "text": "The living tree's rings can be dated by counting back from the present, and a matching ring pattern lets the beam's rings be dated too."}
+          ],
+          "answer": "d"
+        },
+        {
+          "stem": "**Part B:** Which **two** sentences from the article best support the answer to Part A? Select **two** answers.",
+          "choices": [
+            {"id": "a", "text": "\"Imagine a researcher has a sample from a living tree whose outermost ring formed this year.\""},
+            {"id": "b", "text": "\"The beam's rings have no dates, but if she finds a stretch of rings whose pattern of wide and narrow years matches part of the living tree's pattern, she can line the two up and assign dates to the beam's rings.\""},
+            {"id": "c", "text": "\"Researchers do not need to cut down a tree to read its rings.\""},
+            {"id": "d", "text": "\"Some of these twisted, slow-growing trees are more than 4,000 years old.\""},
+            {"id": "e", "text": "\"The small hole usually does not seriously harm the tree.\""}
+          ],
+          "answer": ["a", "b"]
+        }
+      ],
+      "explanation": "The living tree's outer ring has a known year, so its rings can be dated; a matching pattern transfers those dates to the beam."
+    },
+    {
+      "id": "e7-inf1-08",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.1", "RI.7.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-inf1",
+      "stem": "Explain how scientists were able to build a tree-ring record that reaches back more than 8,000 years, even though no living tree is that old. Use details from paragraphs 4 and 8 in your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that scientists overlap (cross-date) matching ring patterns from living trees, dead trees, and old wood to extend the record backward, AND connects this to bristlecone pines, whose decay-resistant wood lets scientists sample trees that died long ago. 1 point: Explains cross-dating OR the role of bristlecones, but does not connect them, OR gives a general answer with no details from the article. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e7-w-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T6b",
+      "standards": ["W.7.1.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument for the school newspaper. Read the paragraph.\n\nOur city should build more protected bike lanes. Protected lanes use curbs or posts to separate cyclists from cars. _______ They also encourage more people to ride instead of drive, which reduces traffic.\n\nWhich sentence best fills the blank with relevant evidence for the claim?",
+      "choices": [
+        {"id": "a", "text": "My uncle keeps three bikes in his garage."},
+        {"id": "b", "text": "Bikes come in many colors, sizes, and styles."},
+        {"id": "c", "text": "In cities that have added protected lanes, serious bike crashes have often decreased."},
+        {"id": "d", "text": "Some people think riding a bike is boring."}
+      ],
+      "answer": "c",
+      "explanation": "Choice C gives evidence that protected lanes make cycling safer, which supports the claim."
+    },
+    {
+      "id": "e7-w-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T8",
+      "standards": ["L.7.3.a"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence from a student's report.\n\nAt this point in time, the team made the decision to postpone the game until a later date due to the fact that it was raining.\n\nWhich revision expresses the idea most concisely?",
+      "choices": [
+        {"id": "a", "text": "At this point in time, the team decided to postpone the game because it was raining."},
+        {"id": "b", "text": "Because it was raining, the team postponed the game."},
+        {"id": "c", "text": "The team made a decision to postpone the game until later because of the rain that was falling."},
+        {"id": "d", "text": "Due to the fact that it was raining, the team made the decision to postpone the game."}
+      ],
+      "answer": "b",
+      "explanation": "Choice B keeps the meaning and removes wordy phrases such as \"at this point in time\" and \"due to the fact that.\""
+    },
+    {
+      "id": "e7-w-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence is written correctly, with no misplaced or dangling modifier?",
+      "choices": [
+        {"id": "a", "text": "Hanging on the wall, Mia admired the painting."},
+        {"id": "b", "text": "Mia, hanging on the wall, admired the painting."},
+        {"id": "c", "text": "Mia admired the painting hanging on the wall."},
+        {"id": "d", "text": "Hanging on the wall, the admiring was done by Mia."}
+      ],
+      "answer": "c",
+      "explanation": "In choice C, \"hanging on the wall\" is next to \"painting,\" the word it describes. The other choices make it sound as if Mia or the admiring is hanging on the wall."
+    },
+    {
+      "id": "e7-w-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about a hike. One sentence is missing a comma between two coordinate adjectives. Select the sentence that has the error.",
+      "selectable": [
+        {"id": "s1", "text": "The hikers followed a narrow, rocky trail up the mountain."},
+        {"id": "s2", "text": "By noon, the sun was beating down on their backs."},
+        {"id": "s3", "text": "They stopped to rest beside a cold clear stream."},
+        {"id": "s4", "text": "Two small birds hopped along the muddy bank."},
+        {"id": "s5", "text": "After lunch, they continued toward the summit."}
+      ],
+      "answer": ["s3"],
+      "explanation": "Cold and clear each describe the stream equally (you could say \"clear and cold\"), so they need a comma: \"a cold, clear stream.\""
+    },
+    {
+      "id": "e7-w-05",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T4",
+      "standards": ["W.7.2.a", "W.7.2.b", "W.7.2.c", "W.7.2.d", "W.7.2.e", "W.7.2.f", "W.7.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "Choose a process or system that you understand well, such as how your team prepares for a game, how a dish your family makes is cooked, how a club at your school is organized, or how a video game level is designed. Write an explanatory essay that explains the process or system to a reader who knows nothing about it.\n\nIn your essay, be sure to:\n\n- introduce the topic and preview what is to follow\n- organize ideas into clear categories or steps\n- develop the topic with relevant facts, definitions, details, and examples\n- use transitions to show how ideas connect\n- use precise language and keep a formal style\n- end with a conclusion that follows from the explanation",
+      "answer": null,
+      "rubric": "4 points: Organization: clear introduction that previews the topic, ideas grouped logically, varied transitions, and a conclusion that follows from the explanation. Elaboration: relevant facts, definitions, details, and examples fully develop the topic; precise language and formal style. Conventions: grammar, usage, punctuation, and spelling are almost always correct. 3 points: Organization: adequate introduction, mostly logical grouping, some transitions, and a conclusion. Elaboration: adequate details and examples. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: uneven grouping or a weak introduction or conclusion. Elaboration: details are general or only partly explained. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e7-r-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T4",
+      "standards": ["W.7.1.b", "W.7.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument that school gardens should use native plants because they help local wildlife. Read the three sources.\n\n**Source 1:** Native plants grew up alongside local insects and birds over thousands of years. Many native caterpillars can feed on only a few kinds of native plants, and those caterpillars are an important food for nesting birds.\n\n**Source 2:** Non-native flowering plants are popular in gardens because many of them bloom for long periods and come in a wide range of colors.\n\n**Source 3:** Most school gardens are cared for by volunteers, and a garden's success often depends on a reliable watering schedule.\n\nWhich source best supports the student's argument?",
+      "choices": [
+        {"id": "a", "text": "Source 2, because it explains why gardeners choose certain plants"},
+        {"id": "b", "text": "Source 1, because it explains how native plants feed insects that birds depend on"},
+        {"id": "c", "text": "Source 3, because it explains how school gardens are cared for"},
+        {"id": "d", "text": "Source 2, because it describes plants with colorful flowers"}
+      ],
+      "answer": "b",
+      "explanation": "Only Source 1 connects native plants to local wildlife."
+    },
+    {
+      "id": "e7-r-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T2",
+      "standards": ["RH.6-8.9", "W.7.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching the 1906 San Francisco earthquake. Read the two sources.\n\n**Source A:** The earthquake struck San Francisco just after 5:00 in the morning on April 18, 1906. The shaking lasted less than a minute, but it toppled buildings and broke water pipes throughout the city.\n\n**Source B:** Fires broke out soon after the earthquake and burned for several days. Because so many water mains had been broken, firefighters struggled to find enough water to fight the flames.\n\nWhich **two** statements are supported by the sources? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Damage from the earthquake made the fires harder to put out."},
+        {"id": "b", "text": "The earthquake shaking lasted for several hours."},
+        {"id": "c", "text": "Firefighters had plenty of water to fight the fires."},
+        {"id": "d", "text": "The fires continued for several days after the earthquake."},
+        {"id": "e", "text": "The earthquake struck late in the evening."}
+      ],
+      "answer": ["a", "d"],
+      "explanation": "Source A says the shaking broke water pipes, and Source B says broken mains left firefighters short of water and the fires burned for days."
+    },
+    {
+      "id": "e7-r-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T3",
+      "standards": ["W.7.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is taking notes for a report on western monarch butterflies. Read the two sources.\n\n**Source 1:** Western monarchs spend the winter in groves of trees along the California coast, from Mendocino County south into Baja California.\n\n**Source 2:** The number of monarch butterflies that spend the winter on the California coast has dropped sharply since the 1980s. Scientists point to habitat loss, pesticide use, and changing weather patterns as likely causes.\n\nWhich note best paraphrases Source 2 without plagiarizing it?",
+      "choices": [
+        {"id": "a", "text": "The number of monarch butterflies that spend the winter on the California coast has dropped sharply since the 1980s."},
+        {"id": "b", "text": "Far fewer monarchs winter in California than in the 1980s, probably because of lost habitat, pesticides, and shifting weather (Source 2)."},
+        {"id": "c", "text": "Monarchs are disappearing only because of changes in the weather (Source 2)."},
+        {"id": "d", "text": "Monarchs spend the winter in trees from Mendocino County to Baja California (Source 2)."}
+      ],
+      "answer": "b",
+      "explanation": "Choice B restates the ideas in new words and names the source. Choice A copies the source word for word, C leaves out causes, and D comes from Source 1."
+    }
+  ]
+}

@@ -1,0 +1,496 @@
+{
+  "subject": "ela",
+  "grade": 4,
+  "items": [
+    {
+      "id": "e4-lit1-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T1",
+      "standards": ["RL.4.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "What happened when Lucía first tested The Swift?",
+      "choices": [
+        {"id": "a", "text": "It floated across the pool without any problems."},
+        {"id": "b", "text": "It tipped over, and water came in through the folds."},
+        {"id": "c", "text": "It sank because the paint washed off the sides."},
+        {"id": "d", "text": "It was too heavy for Lucía to carry to the pool."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 5 says the boat tipped, Lucía fell in, and water rushed through the folds."
+    },
+    {
+      "id": "e4-lit1-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T3",
+      "standards": ["L.4.4.a", "RL.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentences from paragraph 10.\n\n\"When they were done, the new boat was not as **sleek** as The Swift had been. It looked a little like a floating bathtub.\"\n\nWhat does the word **sleek** mean?",
+      "choices": [
+        {"id": "a", "text": "heavy and strong"},
+        {"id": "b", "text": "brightly painted"},
+        {"id": "c", "text": "smooth and narrow"},
+        {"id": "d", "text": "wide and flat"}
+      ],
+      "answer": "c",
+      "explanation": "The Swift was narrow like a racing canoe, and the new boat looks like a bathtub, so sleek means smooth and narrow."
+    },
+    {
+      "id": "e4-lit1-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T2",
+      "standards": ["RL.4.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Which statement best describes a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "The fastest boat is not always the one that wins."},
+        {"id": "b", "text": "Listening to other people's ideas can help you solve a problem."},
+        {"id": "c", "text": "Younger brothers and sisters often get in the way."},
+        {"id": "d", "text": "It is better to finish a project quickly than to do it carefully."}
+      ],
+      "answer": "b",
+      "explanation": "Lucía's boat only works after she listens to Mateo, and she decides to build with him next year."
+    },
+    {
+      "id": "e4-lit1-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T1",
+      "standards": ["RL.4.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e4-lit1",
+      "stem": "Which **two** problems with The Swift does Mateo point out? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The boat was so narrow that it rolled when Lucía leaned."},
+        {"id": "b", "text": "The paint was peeling off the sides."},
+        {"id": "c", "text": "Water came in where the cardboard was folded."},
+        {"id": "d", "text": "The boat was too heavy to paddle quickly."},
+        {"id": "e", "text": "The paddle was too short to reach the water."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "In paragraph 7, Mateo says the boat is too skinny to stop it from rolling and that water came in where the cardboard bends."
+    },
+    {
+      "id": "e4-lit1-05",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T7",
+      "standards": ["L.4.5", "RL.4.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"Her chest felt tight.\"\n\nWhat does this sentence show about Lucía?",
+      "choices": [
+        {"id": "a", "text": "She was cold from the pool water."},
+        {"id": "b", "text": "She had hurt herself when she fell."},
+        {"id": "c", "text": "She was proud that the boat floated for a moment."},
+        {"id": "d", "text": "She was upset and worried about the race."}
+      ],
+      "answer": "d",
+      "explanation": "The next sentence says the race was a week away and her boat failed, so the tight feeling shows worry."
+    },
+    {
+      "id": "e4-lit1-06",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T2",
+      "standards": ["RL.4.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e4-lit1",
+      "stem": "Lucía's feelings about getting help change during the story. Select **two** sentences that show Lucía after her feelings have changed.",
+      "selectable": [
+        {"id": "s1", "text": "This year, Lucía was finally old enough to enter, and she had already decided that she would build her boat all by herself."},
+        {"id": "s2", "text": "\"No, thanks,\" Lucía said each time, without looking up."},
+        {"id": "s3", "text": "She painted the sides blue and wrote The Swift across the front in silver letters."},
+        {"id": "s4", "text": "Lucía opened her mouth to say \"I've got it,\" but the words didn't come out."},
+        {"id": "s5", "text": "On race day, Lucía did not finish first."},
+        {"id": "s6", "text": "\"Next year,\" Lucía told him, handing him the paddle, \"we're building it together from the start.\""}
+      ],
+      "answer": ["s4", "s6"],
+      "explanation": "Lucía stops herself from refusing help, and at the end she plans to build with Mateo from the start."
+    },
+    {
+      "id": "e4-lit1-07",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T4",
+      "standards": ["RL.4.1", "RL.4.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does Lucía finally accept Mateo's help?",
+          "choices": [
+            {"id": "a", "text": "Her father tells her that she has to share the project."},
+            {"id": "b", "text": "She has only one week left and is too tired to work alone."},
+            {"id": "c", "text": "She realizes that Mateo noticed things she had missed."},
+            {"id": "d", "text": "She wants Mateo to stop asking her every day."}
+          ],
+          "answer": "c"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Her little brother, Mateo, kept wandering into the garage.\""},
+            {"id": "b", "text": "\"The race was in one week, and her boat had lasted less than a minute.\""},
+            {"id": "c", "text": "\"Mateo had seen two problems that she had not noticed at all.\""},
+            {"id": "d", "text": "\"Mateo held the cardboard steady while Lucía cut.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "Lucía changes her answer right after she realizes Mateo spotted two problems she had not seen."
+    },
+    {
+      "id": "e4-lit1-08",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T4",
+      "standards": ["RL.4.1", "RL.4.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-lit1",
+      "stem": "Lucía's first boat is named The Swift, and her second boat is named The Steady. Explain how the change in the boat's name connects to how Lucía changes in the story. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that Lucía first cared about being fast and doing it alone, and later valued a boat that was steady and built with help, AND supports this with at least one detail from the story (for example, the narrow racing shape of The Swift; refusing Mateo's help; rebuilding the bottom wider with Mateo; The Steady never tipped; her plan to build together next year). 1 point: Explains a change in the boat or in Lucía but does not connect them, OR gives a connection with no details from the story. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e4-inf1-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T8",
+      "standards": ["RI.4.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "According to the article, where did James Marshall find gold?",
+      "choices": [
+        {"id": "a", "text": "at a sawmill on the American River"},
+        {"id": "b", "text": "in the streets of San Francisco"},
+        {"id": "c", "text": "on a ship sailing around South America"},
+        {"id": "d", "text": "at a store that sold pans and shovels"}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 1 says Marshall was checking the water channel at a sawmill on the American River."
+    },
+    {
+      "id": "e4-inf1-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.a", "RI.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "In paragraph 4, what is a **sluice**?",
+      "choices": [
+        {"id": "a", "text": "a shallow metal pan for washing gravel"},
+        {"id": "b", "text": "a long wooden trough that water runs through"},
+        {"id": "c", "text": "a heavy rock that holds gold inside it"},
+        {"id": "d", "text": "a camp where miners lived and worked"}
+      ],
+      "answer": "b",
+      "explanation": "The paragraph defines sluices as long wooden troughs that water runs through."
+    },
+    {
+      "id": "e4-inf1-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T9",
+      "standards": ["RI.4.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Which sentence best states the central idea of paragraph 5?",
+      "choices": [
+        {"id": "a", "text": "Food in the mining camps cost a lot of money."},
+        {"id": "b", "text": "Miners needed shovels and pans to find gold."},
+        {"id": "c", "text": "Most miners did not get rich, and merchants often made more money than they did."},
+        {"id": "d", "text": "Mining was hard work that left miners muddy."}
+      ],
+      "answer": "c",
+      "explanation": "The paragraph's details about high prices and merchants all support the idea that most miners did not get rich."
+    },
+    {
+      "id": "e4-inf1-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T13",
+      "standards": ["RI.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "How is the information in paragraph 4 mainly organized?",
+      "choices": [
+        {"id": "a", "text": "It compares mining in California to mining in other countries."},
+        {"id": "b", "text": "It lists events in order by year."},
+        {"id": "c", "text": "It explains a process and how it works."},
+        {"id": "d", "text": "It describes a problem and then a solution."}
+      ],
+      "answer": "c",
+      "explanation": "Paragraph 4 explains the steps of panning and how a sluice works."
+    },
+    {
+      "id": "e4-inf1-05",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T8",
+      "standards": ["RI.4.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e4-inf1",
+      "stem": "According to paragraph 6, which **two** changes happened in California because of the Gold Rush? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "San Francisco grew into a busy city."},
+        {"id": "b", "text": "Gold became easier to find in the rivers."},
+        {"id": "c", "text": "California became a state in 1850."},
+        {"id": "d", "text": "Prices in the mining camps went down."},
+        {"id": "e", "text": "Sutter's sawmill was moved to San Francisco."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraph 6 says San Francisco grew quickly and California became the thirty-first state in 1850."
+    },
+    {
+      "id": "e4-inf1-06",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T9",
+      "standards": ["RI.4.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e4-inf1",
+      "stem": "A central idea of paragraph 7 is that the Gold Rush harmed California's Native peoples. Select **two** sentences from the article that best support this central idea.",
+      "selectable": [
+        {"id": "s1", "text": "Mining was hard, muddy work, and most forty-niners did not get rich."},
+        {"id": "s2", "text": "Prices in the mining camps were very high because supplies had to be carried in from far away."},
+        {"id": "s3", "text": "New roads, shops, and newspapers appeared."},
+        {"id": "s4", "text": "Miners took over their lands and muddied the rivers where they fished."},
+        {"id": "s5", "text": "Many Native people were forced from their homes, and many lost their lives."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "Only these two sentences describe what happened to Native peoples."
+    },
+    {
+      "id": "e4-inf1-07",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.1", "RI.4.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Based on the article, why did merchants often make more money than miners?",
+          "choices": [
+            {"id": "a", "text": "Every miner needed supplies, and supplies cost a lot in the camps."},
+            {"id": "b", "text": "Merchants found gold in the rivers before the miners arrived."},
+            {"id": "c", "text": "Merchants were paid by the new state of California."},
+            {"id": "d", "text": "Miners refused to sell the gold they found."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Mining was hard, muddy work, and most forty-niners did not get rich.\""},
+            {"id": "b", "text": "\"Prices in the mining camps were very high because supplies had to be carried in from far away.\""},
+            {"id": "c", "text": "\"Some traveled for months in covered wagons across plains, deserts, and mountains.\""},
+            {"id": "d", "text": "\"Gold is much heavier than sand and small rocks, so it sank to the bottom of the pan while the lighter material washed over the edge.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Merchants could charge high prices for supplies that every miner had to buy."
+    },
+    {
+      "id": "e4-inf1-08",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.1", "RI.4.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-inf1",
+      "stem": "The article says that Marshall's discovery \"would change California forever.\" Explain **two** ways California changed because of the Gold Rush. Use details from the article to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains two changes caused by the Gold Rush, each supported by a detail from the article (for example, people came from around the world; San Francisco grew into a city; new roads, shops, and newspapers; California became a state in 1850; Native peoples lost their lands, homes, and lives). 1 point: Explains one change with support, OR names two changes with no supporting details. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e4-w-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T1b",
+      "standards": ["W.4.3.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the draft.\n\nKai packed his backpack the night before the class trip to the science museum. He checked twice for his lunch and his notebook. _______ he woke up to the sound of rain pounding on his window.\n\nWhich words best fill the blank to show the order of events?",
+      "choices": [
+        {"id": "a", "text": "For example,"},
+        {"id": "b", "text": "In the same way,"},
+        {"id": "c", "text": "The next morning,"},
+        {"id": "d", "text": "Because of this,"}
+      ],
+      "answer": "c",
+      "explanation": "The story moves from the night before to the next day, so a time phrase is needed."
+    },
+    {
+      "id": "e4-w-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T6b",
+      "standards": ["W.4.1.d"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an opinion paragraph. Read the draft.\n\nOur school library should stay open during lunch. Many students finish eating early and have nothing to do. If the library were open, they could read, finish homework, or use the computers. It would also give quieter students a calm place to spend their time. _______\n\nWhich sentence is the best conclusion for the paragraph?",
+      "choices": [
+        {"id": "a", "text": "Opening the library at lunch would give every student a useful and calm place to go."},
+        {"id": "b", "text": "Our library has more than two thousand books."},
+        {"id": "c", "text": "Some students would rather play soccer at lunch."},
+        {"id": "d", "text": "Our librarian, Mr. Ruiz, has worked at our school for ten years."}
+      ],
+      "answer": "a",
+      "explanation": "A conclusion restates the opinion and sums up the reasons. The other choices add new or opposing details."
+    },
+    {
+      "id": "e4-w-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.3.a", "W.4.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about hummingbirds. Read the sentence.\n\nA hummingbird's wings **move really fast**.\n\nWhich revision uses the most precise language?",
+      "choices": [
+        {"id": "a", "text": "A hummingbird's wings move very, very fast."},
+        {"id": "b", "text": "A hummingbird's wings go super fast."},
+        {"id": "c", "text": "A hummingbird's wings beat dozens of times every second."},
+        {"id": "d", "text": "A hummingbird's wings move pretty quickly."}
+      ],
+      "answer": "c",
+      "explanation": "Choice C tells exactly how fast the wings move instead of using general words like really and super."
+    },
+    {
+      "id": "e4-w-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence is written correctly?",
+      "choices": [
+        {"id": "a", "text": "The students put there backpacks in the cubbies."},
+        {"id": "b", "text": "The students put their backpacks in the cubbies."},
+        {"id": "c", "text": "The students put they're backpacks in the cubbies."},
+        {"id": "d", "text": "The students put thier backpacks in the cubbies."}
+      ],
+      "answer": "b",
+      "explanation": "Their shows that the backpacks belong to the students. There names a place, they're means they are, and thier is misspelled."
+    },
+    {
+      "id": "e4-w-05",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T4",
+      "standards": ["W.4.2.a", "W.4.2.b", "W.4.2.c", "W.4.2.d", "W.4.2.e", "W.4.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "A new student is joining your class. Think about a place in your community that you know well, such as a park, library, market, or beach. Write an informative essay for the new student that explains what the place is, what people do there, and why it is important to your community.\n\nIn your essay, be sure to:\n\n- introduce the place clearly\n- group related information into paragraphs\n- use facts, details, and examples\n- use linking words such as *also*, *another*, and *because*\n- end with a concluding section",
+      "answer": null,
+      "rubric": "4 points: Organization: clear introduction, related information grouped in paragraphs, linking words connect ideas, and a conclusion that wraps up the essay. Elaboration: specific facts, details, and examples about the place; precise words. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: has an introduction and conclusion; most ideas are grouped. Elaboration: some specific details and examples. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: ideas are loosely grouped or the introduction or conclusion is missing. Elaboration: details are general or listed without explanation. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very few details. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e4-r-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c4",
+      "target": "E.G4.C4.T4",
+      "standards": ["RI.4.9", "W.4.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report that claims monarch butterflies need help to survive. Read the notes from three sources.\n\n**Source 1:** Monarch butterflies are orange and black. Their bright colors warn birds that monarchs taste bad.\n\n**Source 2:** Each fall, western monarchs fly to the California coast to spend the winter. They cluster together in groves of trees in towns such as Pacific Grove and Santa Cruz.\n\n**Source 3:** Monarch caterpillars can eat only milkweed plants. As milkweed has disappeared from fields and roadsides, fewer monarchs have been able to grow up.\n\nWhich source best supports the student's claim?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it explains how monarchs protect themselves from birds"},
+        {"id": "b", "text": "Source 2, because it explains where monarchs spend the winter"},
+        {"id": "c", "text": "Source 3, because it explains that monarchs are losing the only food their caterpillars eat"},
+        {"id": "d", "text": "Source 2, because it names towns in California"}
+      ],
+      "answer": "c",
+      "explanation": "Only Source 3 describes a threat to monarchs, which supports the claim that they need help."
+    },
+    {
+      "id": "e4-r-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c4",
+      "target": "E.G4.C4.T2",
+      "standards": ["RI.4.1", "W.4.8"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "A student is researching this question: **What should people do to stay safe during an earthquake?** Read the source below. Select the **two** sentences that best answer the student's question.",
+      "selectable": [
+        {"id": "s1", "text": "California has thousands of earthquakes every year, but most are too small to feel."},
+        {"id": "s2", "text": "If the ground begins to shake, drop down onto your hands and knees."},
+        {"id": "s3", "text": "Then cover your head and neck under a sturdy table or desk and hold on."},
+        {"id": "s4", "text": "The San Andreas Fault runs for hundreds of miles through California."},
+        {"id": "s5", "text": "Scientists use tools called seismometers to measure how strong an earthquake is."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "These two sentences tell what to do during the shaking. The others give facts about earthquakes but no safety steps."
+    },
+    {
+      "id": "e4-r-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c4",
+      "target": "E.G4.C4.T3",
+      "standards": ["W.4.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about how much water families use at home. Read the two sources.\n\n**Source 1 (city water department website):** In our city, the average person uses about 80 gallons of water a day at home. About half of that water is used outdoors on lawns and gardens.\n\n**Source 2 (a personal blog):** I think people use way too much water. My neighbor waters his lawn every single day, which is probably like a million gallons.\n\nWhich source is more useful for the report, and why?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it comes from a water department and gives measured facts"},
+        {"id": "b", "text": "Source 2, because it gives an example from the writer's own street"},
+        {"id": "c", "text": "Source 2, because it uses a bigger number"},
+        {"id": "d", "text": "Source 1, because it is shorter than Source 2"}
+      ],
+      "answer": "a",
+      "explanation": "Source 1 comes from an expert group and gives measured information. Source 2 is one person's guess."
+    }
+  ]
+}

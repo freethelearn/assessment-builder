@@ -1,0 +1,47 @@
+{
+  "grade": 7,
+  "passages": [
+    {
+      "id": "e7-lit1",
+      "grade": 7,
+      "kind": "literary",
+      "title": "The Wall by the Cafeteria",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "Amira Haddad drew the design for the mural eleven times before she was satisfied: a huge, curling ocean wave in deep blues and greens, with a single small surfer balanced at its crest. When Ms. Fontaine announced that the student council would choose one design to paint on the long wall beside the cafeteria, Amira submitted hers within an hour. A week later, it won.",
+        "Her excitement lasted exactly one meeting. Jaylen Brooks, the student council president, spread her drawing across the table and began reading from a list. \"People want the falcon in it, since it's our mascot,\" he said. \"The sixth graders asked for something about the science fair. And a few teachers said the wave is kind of... dark?\" He looked up. \"Can you make it brighter? Maybe add some kids?\"",
+        "Amira felt her face go stiff. She said she would think about it, which was what she always said when she meant no.",
+        "That afternoon, she sat on the bench outside the cafeteria and glared at the blank wall. It was the color of old oatmeal, scuffed with sneaker marks along the bottom. Mr. Ortega, the custodian, was sweeping the walkway nearby. He had worked at Valley View Middle School for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.",
+        "\"Big plans for that wall, I hear,\" he said, leaning on his broom.",
+        "\"Not anymore,\" Amira said. \"They want me to stick a mascot and a bunch of smiling kids on it. It's going to look like an ad for school supplies.\"",
+        "Mr. Ortega laughed, but not unkindly. He pointed his broom handle toward the parking lot. \"You know what used to be there before they built this school? Apricot trees. Rows and rows of them, all through this valley. My father picked fruit in these orchards when he was young. Every spring the whole place turned white and pink with blossoms, and people drove out from the city just to look.\" He paused. \"Nobody here remembers that anymore. Most of the kids don't even know.\"",
+        "Amira looked at the wall again. She thought about the students who would walk past it every day for years after she had graduated, carrying their trays and their backpacks and their own worries. She had designed the wave for herself. She had never once thought about them.",
+        "The next week, she brought a new sketch to the council meeting. The wave was still there, curling across the left side of the wall, but now it broke into a shower of blossoms that drifted to the right and became the branches of an apricot orchard. Hidden among the branches were small details: a glass beaker for the science fair, a soccer ball, the falcon perched on a limb, and the outline of an old man on a ladder, picking fruit.",
+        "Jaylen studied it for a long time. \"This is different,\" he said finally. \"It's still yours, though. I can tell.\"",
+        "It took Amira and a crew of twelve volunteers most of May to paint it. On the last afternoon, Mr. Ortega stopped his cart in front of the wall and stood very still. Amira watched him find the man on the ladder. He didn't say anything. He only nodded, slowly, and pressed one hand flat against his chest.",
+        "Amira did not sign her name in the corner, where artists usually do. Instead, among the roots of the first tree, she painted a single small word: Ours."
+      ]
+    },
+    {
+      "id": "e7-inf1",
+      "grade": 7,
+      "kind": "informational",
+      "title": "Reading the Rings: What Trees Remember",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "If you have ever looked at the top of a freshly cut tree stump, you have probably noticed a pattern of circles, one inside another, like the ripples that spread when a pebble drops into a pond. These circles are called growth rings, and they hold a surprising amount of information. Scientists who study them can learn not only how old a tree is but also what conditions were like hundreds or even thousands of years ago. This science is called dendrochronology, from the Greek words for \"tree,\" \"time,\" and \"study.\"",
+        "To understand tree rings, it helps to know how a tree grows. Just beneath the bark is a thin layer of living cells that divide to produce new wood. In places where growth stops for part of each year, because of a cold winter or a long dry season, this new wood forms in a yearly pattern. Early in the growing season, the tree grows quickly and makes large, light-colored cells. Later in the season, growth slows, and the cells become smaller and darker. Then growth stops until the next year. Each pair of light and dark bands marks one year, so counting the rings from the center of a trunk to the bark reveals the tree's age.",
+        "The rings are not all the same width, and that is where things get interesting. In a year with plenty of water and good growing conditions, a tree adds a wide ring. In a year of drought or unusual cold, the tree adds only a thin one. A series of rings therefore works like a record of the weather, written in wood. A wide, wide, thin, wide pattern in one tree will often appear in other trees of the same kind that grew nearby during the same years, because they experienced the same weather.",
+        "Scientists use this fact in a method called cross-dating. Imagine a researcher has a sample from a living tree whose outermost ring formed this year. She can count backward to give every ring an exact date. Now suppose she also has a beam from an old building. The beam's rings have no dates, but if she finds a stretch of rings whose pattern of wide and narrow years matches part of the living tree's pattern, she can line the two up and assign dates to the beam's rings. By overlapping samples from living trees, dead trees, and old timber, scientists have built continuous tree-ring records that stretch back thousands of years.",
+        "Researchers do not need to cut down a tree to read its rings. Instead, they use a tool called an increment borer, a hollow metal tube that is twisted into the trunk by hand. When it is pulled out, it holds a thin core of wood that shows the rings from the bark toward the center. The small hole usually does not seriously harm the tree.",
+        "Tree rings have helped answer questions in many fields. In the early 1900s, an astronomer named Andrew Ellicott Douglass began studying tree rings in Arizona, hoping to find a link between sunspots and Earth's climate. His work led him to cross-date wooden beams from ancient Pueblo buildings in the American Southwest, revealing when they had been built. Archaeologists still use tree-ring dating today, because a well-preserved beam can show the exact year its tree was cut.",
+        "Trees also preserve evidence of past fires. When a low fire burns through a forest, it may scorch one side of a tree without killing it. The tree heals over the wound, leaving a scar buried in its rings. By studying fire scars in giant sequoias in the Sierra Nevada, scientists have reconstructed a history of fires going back roughly two thousand years. Their findings show that for centuries, small fires burned through many of these groves every few years, clearing away brush and fallen branches.",
+        "Some of the oldest trees on Earth grow in California. High in the White Mountains, near the Nevada border, Great Basin bristlecone pines cling to rocky slopes where little else can survive. Some of these twisted, slow-growing trees are more than 4,000 years old. Because their wood resists decay, even bristlecones that died long ago can still be sampled. Together, living and dead bristlecones have allowed scientists to build a tree-ring record that reaches back more than 8,000 years.",
+        "Today, tree-ring records also help scientists understand drought. California's history, as written in its trees, includes dry periods that lasted far longer than any drought in modern memory. Knowing that such long droughts have happened before helps communities plan how to manage water in the future.",
+        "The next time you pass a stump, take a closer look. Each ring is a year the tree lived through, and together the rings form a record that people are still learning to read."
+      ]
+    }
+  ]
+}

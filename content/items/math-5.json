@@ -1,0 +1,534 @@
+{
+  "subject": "math",
+  "grade": 5,
+  "items": [
+    {
+      "id": "m5-c1-ta-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Evaluate the expression.\n\n$2 \\times [18 - (3 + 5)] \\div 4$",
+      "answer": ["5"],
+      "explanation": "$3 + 5 = 8$, then $18 - 8 = 10$, then $2 \\times 10 = 20$, then $20 \\div 4 = 5$."
+    },
+    {
+      "id": "m5-c1-ta-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.2"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which expression means \"add 9 and 6, then multiply by 4\"?",
+      "choices": [
+        {"id": "a", "text": "$4 \\times (9 + 6)$"},
+        {"id": "b", "text": "$4 \\times 9 + 6$"},
+        {"id": "c", "text": "$9 + 6 \\times 4$"},
+        {"id": "d", "text": "$(4 + 9) \\times 6$"}
+      ],
+      "answer": "a",
+      "explanation": "The parentheses make the addition happen first, then the sum is multiplied by 4."
+    },
+    {
+      "id": "m5-c1-ta-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Without calculating, how does the value of $5 \\times (2{,}417 + 386)$ compare with the value of $2{,}417 + 386$?",
+      "choices": [
+        {"id": "a", "text": "It is 5 times as large."},
+        {"id": "b", "text": "It is 5 more."},
+        {"id": "c", "text": "It is 5 less."},
+        {"id": "d", "text": "It is $\\frac{1}{5}$ as large."}
+      ],
+      "answer": "a",
+      "explanation": "The first expression multiplies the whole sum $2{,}417 + 386$ by 5."
+    },
+    {
+      "id": "m5-c1-tb-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TB",
+      "standards": ["5.OA.B.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Pattern A starts at 0 and follows the rule \"add 4.\" Pattern B starts at 0 and follows the rule \"add 12.\" Which statement is true about the corresponding terms?",
+      "choices": [
+        {"id": "a", "text": "Each term in Pattern B is 3 times the corresponding term in Pattern A."},
+        {"id": "b", "text": "Each term in Pattern B is 8 more than the corresponding term in Pattern A."},
+        {"id": "c", "text": "Each term in Pattern A is 3 times the corresponding term in Pattern B."},
+        {"id": "d", "text": "Each term in Pattern B is 12 times the corresponding term in Pattern A."}
+      ],
+      "answer": "a",
+      "explanation": "Pattern A is 0, 4, 8, 12 and Pattern B is 0, 12, 24, 36. Each B term is 3 times the A term because 12 is 3 times 4."
+    },
+    {
+      "id": "m5-c1-tb-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TB",
+      "standards": ["5.OA.B.3"], "dok": 2, "type": "numeric",
+      "stem": "Pattern X starts at 0 and follows the rule \"add 2.\" Pattern Y starts at 0 and follows the rule \"add 10.\" Ordered pairs are made from corresponding terms, (term in X, term in Y). What is the y-coordinate of the ordered pair whose x-coordinate is 8?",
+      "answer": ["40"],
+      "explanation": "X is 0, 2, 4, 6, 8 and Y is 0, 10, 20, 30, 40. The pair is (8, 40)."
+    },
+    {
+      "id": "m5-c1-tb-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TB",
+      "standards": ["5.OA.B.3"], "dok": 2, "type": "multi-select",
+      "stem": "Pattern A starts at 0 and follows the rule \"add 3.\" Pattern B starts at 0 and follows the rule \"add 6.\" Select **all** the ordered pairs (term in A, term in B) made from corresponding terms.",
+      "choices": [
+        {"id": "a", "text": "(3, 6)"},
+        {"id": "b", "text": "(6, 12)"},
+        {"id": "c", "text": "(9, 18)"},
+        {"id": "d", "text": "(6, 9)"},
+        {"id": "e", "text": "(12, 18)"},
+        {"id": "f", "text": "(4, 8)"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "A is 0, 3, 6, 9, 12 and B is 0, 6, 12, 18, 24. Corresponding terms pair as (3, 6), (6, 12), (9, 18) and (12, 24)."
+    },
+    {
+      "id": "m5-c1-tc-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.2"], "dok": 1, "type": "numeric",
+      "stem": "$3.75 \\times 10^2 = \\square$",
+      "answer": ["375"],
+      "explanation": "$10^2 = 100$. Multiplying by 100 moves each digit two places to the left: 375."
+    },
+    {
+      "id": "m5-c1-tc-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.3b"], "dok": 1, "type": "matching-table",
+      "stem": "Choose the symbol that makes each comparison true.",
+      "rows": [
+        {"id": "r1", "text": "0.407 ___ 0.47"},
+        {"id": "r2", "text": "2.350 ___ 2.35"},
+        {"id": "r3", "text": "0.6 ___ 0.599"},
+        {"id": "r4", "text": "1.08 ___ 1.008"}
+      ],
+      "columns": ["<", "=", ">"],
+      "answer": {"r1": "<", "r2": "=", "r3": ">", "r4": ">"},
+      "explanation": "Compare place by place. 0.407 has 4 tenths and 0 hundredths, 0.47 has 4 tenths and 7 hundredths. 0.6 = 0.600, which is more than 0.599. 1.08 has 8 hundredths and 1.008 has 0 hundredths."
+    },
+    {
+      "id": "m5-c1-tc-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Look at the number 66.66. How does the value of the 6 in the tenths place compare with the value of the 6 in the ones place?",
+      "choices": [
+        {"id": "a", "text": "It is $\\frac{1}{10}$ of the value of the 6 in the ones place."},
+        {"id": "b", "text": "It is 10 times the value of the 6 in the ones place."},
+        {"id": "c", "text": "It is $\\frac{1}{100}$ of the value of the 6 in the ones place."},
+        {"id": "d", "text": "It has the same value as the 6 in the ones place."}
+      ],
+      "answer": "a",
+      "explanation": "The 6 in the tenths place is 0.6 and the 6 in the ones place is 6. 0.6 is $\\frac{1}{10}$ of 6."
+    },
+    {
+      "id": "m5-c1-td-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.5"], "dok": 1, "type": "numeric",
+      "stem": "$346 \\times 27 = \\square$",
+      "answer": ["9342", "9,342"],
+      "explanation": "$346 \\times 7 = 2{,}422$ and $346 \\times 20 = 6{,}920$. $2{,}422 + 6{,}920 = 9{,}342$."
+    },
+    {
+      "id": "m5-c1-td-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.6"], "dok": 1, "type": "numeric",
+      "stem": "A school orders 1,152 pencils. The pencils come in boxes of 24. How many boxes does the school get?",
+      "answer": ["48"],
+      "explanation": "$1{,}152 \\div 24 = 48$. Check: $24 \\times 48 = 1{,}152$."
+    },
+    {
+      "id": "m5-c1-td-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.7"], "dok": 2, "type": "numeric",
+      "stem": "Ella buys 3 notebooks that cost 2.45 dollars each and one pen that costs 1.80 dollars. She pays with a 10-dollar bill. How many dollars in change should she get?",
+      "answer": ["0.85", ".85"],
+      "explanation": "$3 \\times 2.45 = 7.35$, and $7.35 + 1.80 = 9.15$. $10.00 - 9.15 = 0.85$ dollars."
+    },
+    {
+      "id": "m5-c1-te-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.1"], "dok": 1, "type": "numeric",
+      "stem": "$\\frac{2}{3} + \\frac{1}{4} = \\square$",
+      "answer": ["11/12"],
+      "explanation": "$\\frac{8}{12} + \\frac{3}{12} = \\frac{11}{12}$."
+    },
+    {
+      "id": "m5-c1-te-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.2"], "dok": 2, "type": "numeric",
+      "stem": "Mariana hiked $2\\frac{1}{2}$ miles in the morning and $1\\frac{2}{3}$ miles in the afternoon. How many miles did she hike in all?",
+      "answer": ["4 1/6", "25/6"],
+      "explanation": "$2\\frac{3}{6} + 1\\frac{4}{6} = 3\\frac{7}{6} = 4\\frac{1}{6}$ miles."
+    },
+    {
+      "id": "m5-c1-te-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Theo says that $\\frac{1}{2} + \\frac{2}{5} = \\frac{3}{7}$. Which reason shows that Theo's answer cannot be right, without finding the exact sum?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{3}{7}$ is less than $\\frac{1}{2}$, but the sum must be more than $\\frac{1}{2}$."},
+        {"id": "b", "text": "$\\frac{3}{7}$ is greater than 1, but the sum must be less than 1."},
+        {"id": "c", "text": "The sum must be greater than 1, because two fractions are being added."},
+        {"id": "d", "text": "$\\frac{3}{7}$ is not written in simplest form."}
+      ],
+      "answer": "a",
+      "explanation": "Adding $\\frac{2}{5}$ to $\\frac{1}{2}$ must give more than $\\frac{1}{2}$, and $\\frac{3}{7}$ is less than $\\frac{1}{2}$. The correct sum is $\\frac{9}{10}$."
+    },
+    {
+      "id": "m5-c1-tf-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A pancake recipe calls for $2\\frac{1}{4}$ cups of flour. Rosa makes $\\frac{2}{3}$ of the recipe. How many cups of flour does she use?",
+      "answer": ["1 1/2", "3/2", "18/12", "1 6/12", "1.5"],
+      "explanation": "$\\frac{2}{3} \\times \\frac{9}{4} = \\frac{18}{12} = 1\\frac{1}{2}$ cups."
+    },
+    {
+      "id": "m5-c1-tf-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.5a", "5.NF.B.5b"], "dok": 2, "type": "multiple-choice",
+      "stem": "Without multiplying, which statement about $\\frac{7}{8} \\times 152$ is true?",
+      "choices": [
+        {"id": "a", "text": "The product is less than 152, because $\\frac{7}{8}$ is less than 1."},
+        {"id": "b", "text": "The product is greater than 152, because multiplying always makes a number larger."},
+        {"id": "c", "text": "The product is equal to 152, because $\\frac{7}{8}$ is close to 1."},
+        {"id": "d", "text": "The product is less than $\\frac{7}{8}$, because 152 is a whole number."}
+      ],
+      "answer": "a",
+      "explanation": "Multiplying a number by a fraction less than 1 gives a product less than that number."
+    },
+    {
+      "id": "m5-c1-tf-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.7c"], "dok": 1, "type": "numeric",
+      "stem": "A 6-foot piece of ribbon is cut into pieces that are each $\\frac{1}{3}$ foot long. How many pieces are there?",
+      "answer": ["18"],
+      "explanation": "Each foot has 3 thirds, so $6 \\div \\frac{1}{3} = 18$."
+    },
+    {
+      "id": "m5-c1-tg-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TG",
+      "standards": ["5.MD.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A bike trail is 3.5 kilometers long. How many meters long is the trail?",
+      "answer": ["3500", "3,500"],
+      "explanation": "1 kilometer is 1,000 meters. $3.5 \\times 1{,}000 = 3{,}500$ meters."
+    },
+    {
+      "id": "m5-c1-tg-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TG",
+      "standards": ["5.MD.A.1"], "dok": 2, "type": "numeric",
+      "stem": "A cooler holds 3 gallons of lemonade. Each cup holds 1 pint. How many cups can be filled from the cooler?\n\n(1 gallon = 4 quarts, 1 quart = 2 pints)",
+      "answer": ["24"],
+      "explanation": "3 gallons is $3 \\times 4 = 12$ quarts, which is $12 \\times 2 = 24$ pints."
+    },
+    {
+      "id": "m5-c1-tg-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TG",
+      "standards": ["5.MD.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Each of the 4 runners on a relay team runs 400 meters. How many kilometers does the team run in all?",
+      "answer": ["1.6"],
+      "explanation": "$4 \\times 400 = 1{,}600$ meters, and $1{,}600 \\div 1{,}000 = 1.6$ kilometers."
+    },
+    {
+      "id": "m5-c1-th-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TH",
+      "standards": ["5.MD.B.2"], "dok": 2, "type": "numeric",
+      "stem": "Five identical water bottles have different amounts of water. A line plot shows the amounts. The table shows how many X marks are above each amount.\n\n| Water (liters) | Number of bottles |\n|---|---|\n| $\\frac{1}{4}$ | 2 |\n| $\\frac{1}{2}$ | 1 |\n| $\\frac{3}{4}$ | 2 |\n\nIf all the water were poured out and shared equally among the 5 bottles, how many liters would be in each bottle?",
+      "answer": ["1/2", "0.5", "2/4"],
+      "explanation": "The total is $\\frac{2}{4} + \\frac{1}{2} + \\frac{6}{4} = \\frac{5}{2}$ liters. $\\frac{5}{2} \\div 5 = \\frac{1}{2}$ liter each."
+    },
+    {
+      "id": "m5-c1-th-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TH",
+      "standards": ["5.MD.B.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Students timed garden snails for one minute and measured how far each one moved. The table shows the line plot data.\n\n| Distance (inches) | Number of snails |\n|---|---|\n| $\\frac{1}{8}$ | 3 |\n| $\\frac{3}{8}$ | 2 |\n| $\\frac{1}{2}$ | 1 |\n| $\\frac{7}{8}$ | 2 |\n\nWhat is the total distance moved by all the snails that moved **less than** $\\frac{1}{2}$ inch?",
+      "choices": [
+        {"id": "a", "text": "$1\\frac{1}{8}$ inches"},
+        {"id": "b", "text": "$\\frac{4}{8}$ inch"},
+        {"id": "c", "text": "$1\\frac{5}{8}$ inches"},
+        {"id": "d", "text": "$\\frac{5}{8}$ inch"}
+      ],
+      "answer": "a",
+      "explanation": "Three snails moved $\\frac{1}{8}$ inch and two moved $\\frac{3}{8}$ inch: $\\frac{3}{8} + \\frac{6}{8} = \\frac{9}{8} = 1\\frac{1}{8}$ inches."
+    },
+    {
+      "id": "m5-c1-th-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TH",
+      "standards": ["5.MD.B.2"], "dok": 2, "type": "numeric",
+      "stem": "A line plot shows the lengths of pencils in a class supply box. The table shows how many X marks are above each length.\n\n| Length (inches) | Number of pencils |\n|---|---|\n| $4\\frac{1}{2}$ | 2 |\n| $4\\frac{3}{4}$ | 3 |\n| $5$ | 1 |\n| $5\\frac{1}{4}$ | 2 |\n\nWhat is the combined length, in inches, of all the pencils that are 5 inches long or longer?",
+      "answer": ["15 1/2", "31/2", "15.5", "15 2/4"],
+      "explanation": "$5 + 5\\frac{1}{4} + 5\\frac{1}{4} = 15\\frac{2}{4} = 15\\frac{1}{2}$ inches."
+    },
+    {
+      "id": "m5-c1-ti-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5b"], "dok": 1, "type": "numeric",
+      "stem": "A classroom fish tank is a rectangular prism 20 inches long, 10 inches wide and 12 inches high. What is its volume in cubic inches?",
+      "answer": ["2400", "2,400"],
+      "explanation": "$20 \\times 10 \\times 12 = 2{,}400$ cubic inches."
+    },
+    {
+      "id": "m5-c1-ti-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5c"], "dok": 2, "type": "numeric",
+      "stem": "A storage unit is made of two rectangular prisms that do not overlap. One prism is 5 feet long, 2 feet wide and 3 feet high. The other prism is 3 feet long, 2 feet wide and 1 foot high. What is the total volume of the storage unit in cubic feet?",
+      "answer": ["36"],
+      "explanation": "$5 \\times 2 \\times 3 = 30$ and $3 \\times 2 \\times 1 = 6$. $30 + 6 = 36$ cubic feet."
+    },
+    {
+      "id": "m5-c1-ti-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5a", "5.MD.C.5b"], "dok": 2, "type": "matching-table",
+      "stem": "A rectangular prism is 4 cm long, 3 cm wide and 5 cm high. Does each expression give its volume in cubic centimeters?",
+      "rows": [
+        {"id": "r1", "text": "$4 \\times 3 \\times 5$"},
+        {"id": "r2", "text": "$12 \\times 5$"},
+        {"id": "r3", "text": "$4 + 3 + 5$"},
+        {"id": "r4", "text": "$(4 \\times 3) + 5$"},
+        {"id": "r5", "text": "$20 \\times 3$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No", "r5": "Yes"},
+      "explanation": "Volume is length times width times height, or the area of any face used as a base times the matching height: $12 \\times 5$ and $20 \\times 3$ both equal 60."
+    },
+    {
+      "id": "m5-c1-tj-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "Starting at the origin on a coordinate plane, how do you move to plot the point (6, 2)?",
+      "choices": [
+        {"id": "a", "text": "Move 6 units right, then 2 units up."},
+        {"id": "b", "text": "Move 6 units up, then 2 units right."},
+        {"id": "c", "text": "Move 2 units right, then 6 units up."},
+        {"id": "d", "text": "Move 6 units right, then 2 units down."}
+      ],
+      "answer": "a",
+      "explanation": "The first number, the x-coordinate, tells how far to move along the x-axis. The second tells how far to move up."
+    },
+    {
+      "id": "m5-c1-tj-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.2"], "dok": 1, "type": "numeric",
+      "stem": "On a town map drawn on a coordinate grid, the library is at (3, 7) and the park is at (3, 2). Each unit on the grid is 1 block. The two places are on the same straight street. How many blocks apart are they?",
+      "answer": ["5"],
+      "explanation": "The x-coordinates are the same, so subtract the y-coordinates: $7 - 2 = 5$ blocks."
+    },
+    {
+      "id": "m5-c1-tj-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Luca earns the same amount for each hour he helps at a farm stand. The table shows his earnings.\n\n| Hours (x) | Dollars earned (y) |\n|---|---|\n| 1 | 12 |\n| 2 | 24 |\n| 3 | 36 |\n\nThe points are graphed on a coordinate plane. Which point would also be on the graph?",
+      "choices": [
+        {"id": "a", "text": "(5, 60)"},
+        {"id": "b", "text": "(5, 48)"},
+        {"id": "c", "text": "(60, 5)"},
+        {"id": "d", "text": "(4, 40)"}
+      ],
+      "answer": "a",
+      "explanation": "Luca earns 12 dollars per hour, so 5 hours gives 60 dollars. Hours go first as the x-coordinate."
+    },
+    {
+      "id": "m5-c1-tk-01",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.3"], "dok": 2, "type": "matching-table",
+      "stem": "Decide whether each statement is true or false.",
+      "rows": [
+        {"id": "r1", "text": "All rectangles have 4 right angles, so every square has 4 right angles."},
+        {"id": "r2", "text": "Every rhombus has 4 right angles."},
+        {"id": "r3", "text": "Every parallelogram has 2 pairs of parallel sides, so every rectangle has 2 pairs of parallel sides."},
+        {"id": "r4", "text": "Every trapezoid is a parallelogram."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "False"},
+      "explanation": "Squares are rectangles and rectangles are parallelograms, so they keep those properties. A rhombus can have angles that are not right angles, and a trapezoid may have only one pair of parallel sides."
+    },
+    {
+      "id": "m5-c1-tk-02",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "Is each statement always, sometimes or never true?",
+      "rows": [
+        {"id": "r1", "text": "A square is a rectangle."},
+        {"id": "r2", "text": "A rectangle is a square."},
+        {"id": "r3", "text": "A triangle is a quadrilateral."},
+        {"id": "r4", "text": "A rhombus is a parallelogram."}
+      ],
+      "columns": ["Always", "Sometimes", "Never"],
+      "answer": {"r1": "Always", "r2": "Sometimes", "r3": "Never", "r4": "Always"},
+      "explanation": "Every square has 4 right angles, so it is a rectangle, but only rectangles with 4 equal sides are squares. A triangle has 3 sides. A rhombus has 2 pairs of parallel sides."
+    },
+    {
+      "id": "m5-c1-tk-03",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.4"], "dok": 1, "type": "multiple-choice",
+      "stem": "A quadrilateral has 4 sides of equal length and no right angles. Which name best describes it?",
+      "choices": [
+        {"id": "a", "text": "rhombus"},
+        {"id": "b", "text": "rectangle"},
+        {"id": "c", "text": "square"},
+        {"id": "d", "text": "trapezoid"}
+      ],
+      "answer": "a",
+      "explanation": "A rhombus has 4 equal sides. With no right angles it cannot be a square or a rectangle."
+    },
+    {
+      "id": "m5-c2-ta-01",
+      "subject": "math", "grade": 5, "claim": "m-c2", "target": "M.G3-5.C2.TA",
+      "standards": ["5.NF.B.7c", "5.NF.B.7b"], "dok": 3, "type": "numeric",
+      "stem": "The art club has 5 feet of cord. Each bracelet uses $\\frac{1}{3}$ foot of cord. There are 18 students in the club, and each student wants to make one bracelet. How many more feet of cord does the club need?",
+      "answer": ["1"],
+      "explanation": "$5 \\div \\frac{1}{3} = 15$ bracelets. They need 3 more bracelets, and $3 \\times \\frac{1}{3} = 1$ foot."
+    },
+    {
+      "id": "m5-c2-tb-01",
+      "subject": "math", "grade": 5, "claim": "m-c2", "target": "M.G3-5.C2.TB",
+      "standards": ["5.G.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular patio is drawn on a coordinate grid where each unit is 1 foot. Its corners are at (2, 1), (8, 1), (8, 5) and (2, 5). What is the area of the patio in square feet?",
+      "answer": ["24"],
+      "explanation": "The length is $8 - 2 = 6$ feet and the width is $5 - 1 = 4$ feet. $6 \\times 4 = 24$ square feet."
+    },
+    {
+      "id": "m5-c2-tc-01",
+      "subject": "math", "grade": 5, "claim": "m-c2", "target": "M.G3-5.C2.TC",
+      "standards": ["5.NBT.B.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "Tia jogged 2.5 kilometers in 15 minutes at a steady pace. She wrote $15 \\div 2.5 = 6$. What does the 6 mean?",
+      "choices": [
+        {"id": "a", "text": "Tia took 6 minutes to jog each kilometer."},
+        {"id": "b", "text": "Tia jogged 6 kilometers each minute."},
+        {"id": "c", "text": "Tia jogged 6 kilometers in all."},
+        {"id": "d", "text": "Tia jogged for 6 minutes in all."}
+      ],
+      "answer": "a",
+      "explanation": "Minutes divided by kilometers gives minutes for each kilometer."
+    },
+    {
+      "id": "m5-c2-td-01",
+      "subject": "math", "grade": 5, "claim": "m-c2", "target": "M.G3-5.C2.TD",
+      "standards": ["5.MD.C.5b", "5.NBT.B.6"], "dok": 2, "type": "numeric",
+      "stem": "Mr. Alvarez is building 4 raised garden beds. Each bed is a rectangular prism 6 feet long, 3 feet wide and 1 foot deep. Soil comes in bags that hold 2 cubic feet each. How many bags of soil does he need to fill all 4 beds?",
+      "answer": ["36"],
+      "explanation": "Each bed holds $6 \\times 3 \\times 1 = 18$ cubic feet. 4 beds hold 72 cubic feet. $72 \\div 2 = 36$ bags."
+    },
+    {
+      "id": "m5-c3-ta-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TA",
+      "standards": ["5.NF.B.5b"], "dok": 2, "type": "matching-table",
+      "stem": "Kim says, \"Multiplying a whole number by a fraction always gives a product smaller than the whole number.\"\n\nFor each example, decide whether it fits Kim's claim or shows that her claim is false.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{1}{2} \\times 8 = 4$"},
+        {"id": "r2", "text": "$\\frac{3}{2} \\times 8 = 12$"},
+        {"id": "r3", "text": "$\\frac{2}{3} \\times 9 = 6$"},
+        {"id": "r4", "text": "$\\frac{5}{4} \\times 4 = 5$"}
+      ],
+      "columns": ["Fits the claim", "Shows the claim is false"],
+      "answer": {"r1": "Fits the claim", "r2": "Shows the claim is false", "r3": "Fits the claim", "r4": "Shows the claim is false"},
+      "explanation": "Fractions greater than 1, like $\\frac{3}{2}$ and $\\frac{5}{4}$, make the product larger than the whole number."
+    },
+    {
+      "id": "m5-c3-tb-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TB",
+      "standards": ["5.NBT.A.2", "5.NBT.A.1"], "dok": 3, "type": "short-text",
+      "stem": "Hana says, \"To multiply 4.6 by 10, just put a zero at the end. So $4.6 \\times 10 = 4.60$.\"\n\nIs Hana correct? Explain your reasoning using place value.",
+      "answer": null,
+      "rubric": "2 points: States that Hana is not correct, gives $4.6 \\times 10 = 46$, and explains that multiplying by 10 makes each digit worth 10 times as much, so each digit moves one place to the left (4 ones become 4 tens and 6 tenths become 6 ones); also notes that 4.60 equals 4.6, so adding a zero after the decimal does not change the value. 1 point: Gives 46 or says Hana is wrong, with an incomplete place value explanation. 0 points: Agrees with Hana or gives no reasoning."
+    },
+    {
+      "id": "m5-c3-tc-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TC",
+      "standards": ["5.NF.B.4a"], "dok": 2, "type": "multiple-choice",
+      "stem": "At Oak School, $\\frac{1}{2}$ of the fifth graders walk to school. At Pine School, $\\frac{1}{2}$ of the fifth graders also walk to school. Ian says, \"The same number of fifth graders walk to school at both schools.\"\n\nWhat must be true for Ian's statement to be correct?",
+      "choices": [
+        {"id": "a", "text": "Both schools have the same number of fifth graders."},
+        {"id": "b", "text": "Both schools are the same distance from the students' homes."},
+        {"id": "c", "text": "Pine School has more fifth graders than Oak School."},
+        {"id": "d", "text": "Every fifth grader at both schools walks to school."}
+      ],
+      "answer": "a",
+      "explanation": "Half of two different totals gives two different amounts. The amounts match only if the totals match."
+    },
+    {
+      "id": "m5-c3-td-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TD",
+      "standards": ["5.NF.B.4a"], "dok": 3, "type": "multi-select",
+      "stem": "For which whole numbers $n$ is $\\frac{3}{4} \\times n$ a whole number? Test each value. Select **all** that apply.",
+      "choices": [
+        {"id": "a", "text": "$n = 4$"},
+        {"id": "b", "text": "$n = 6$"},
+        {"id": "c", "text": "$n = 8$"},
+        {"id": "d", "text": "$n = 10$"},
+        {"id": "e", "text": "$n = 12$"},
+        {"id": "f", "text": "$n = 15$"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "$\\frac{3}{4} \\times n = 3 \\times n \\div 4$. This is a whole number when $n$ is a multiple of 4: $4 \\to 3$, $8 \\to 6$, $12 \\to 9$. The others give $4\\frac{1}{2}$, $7\\frac{1}{2}$ and $11\\frac{1}{4}$."
+    },
+    {
+      "id": "m5-c3-te-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TE",
+      "standards": ["5.NBT.B.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "Sam says that $0.4 \\times 0.2 = 0.8$. Which statement describes Sam's mistake?",
+      "choices": [
+        {"id": "a", "text": "Tenths times tenths gives hundredths, so the product is 0.08."},
+        {"id": "b", "text": "He should have added, so the answer is 0.6."},
+        {"id": "c", "text": "The product should be larger than both factors, so the answer is 8."},
+        {"id": "d", "text": "He made no mistake. The product is 0.8."}
+      ],
+      "answer": "a",
+      "explanation": "$\\frac{4}{10} \\times \\frac{2}{10} = \\frac{8}{100} = 0.08$. A product of two numbers less than 1 is less than each factor."
+    },
+    {
+      "id": "m5-c3-tf-01",
+      "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TF",
+      "standards": ["5.NF.B.4b", "5.NF.B.4a"], "dok": 3, "type": "short-text",
+      "stem": "Use a square that is 1 foot on each side. Explain how shading part of the square shows that $\\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$.",
+      "answer": null,
+      "rubric": "2 points: Describes splitting the square into 3 equal parts one way and 2 equal parts the other way, making 6 equal parts, and shading the part that is $\\frac{1}{2}$ of one third (or a rectangle $\\frac{1}{2}$ foot by $\\frac{1}{3}$ foot), which is 1 of the 6 equal parts, so its area is $\\frac{1}{6}$ square foot. 1 point: Describes a model that shows 6 equal parts or shades the correct region but does not connect it clearly to $\\frac{1}{6}$. 0 points: No model, or a model that does not show the product."
+    },
+    {
+      "id": "m5-c4-ta-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TA",
+      "standards": ["5.NBT.B.7"], "dok": 2, "type": "numeric",
+      "stem": "A bakery uses 2.75 kilograms of flour for each batch of bread. It makes 6 batches each day. How many kilograms of flour does the bakery use in 5 days?",
+      "answer": ["82.5", "82.50"],
+      "explanation": "$2.75 \\times 6 = 16.5$ kilograms each day. $16.5 \\times 5 = 82.5$ kilograms."
+    },
+    {
+      "id": "m5-c4-tb-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TB",
+      "standards": ["5.NBT.B.7"], "dok": 3, "type": "numeric",
+      "stem": "A store sells apple juice in two sizes.\n\n| Size | Amount | Price |\n|---|---|---|\n| Small | 1.5 liters | 3.00 dollars |\n| Large | 2 liters | 3.60 dollars |\n\nFind the price for 1 liter of each size. How many dollars less per liter does the cheaper size cost?",
+      "answer": ["0.20", "0.2", ".20", ".2"],
+      "explanation": "Small: $3.00 \\div 1.5 = 2.00$ dollars per liter. Large: $3.60 \\div 2 = 1.80$ dollars per liter. $2.00 - 1.80 = 0.20$ dollars."
+    },
+    {
+      "id": "m5-c4-tc-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TC",
+      "standards": ["5.NBT.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "Lena is planning water for field day. There are 28 students. Water bottles come in cases of 24. She says, \"28 times 2 is 56, so we need 3 cases.\"\n\nWhat is Lena assuming?",
+      "choices": [
+        {"id": "a", "text": "Each student will need 2 bottles of water."},
+        {"id": "b", "text": "Each case holds 28 bottles."},
+        {"id": "c", "text": "Each student will drink exactly 1 bottle."},
+        {"id": "d", "text": "Some students will bring their own cases."}
+      ],
+      "answer": "a",
+      "explanation": "She multiplied 28 students by 2 bottles each. 56 bottles need 3 cases because 2 cases hold only 48."
+    },
+    {
+      "id": "m5-c4-td-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TD",
+      "standards": ["5.NBT.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A class of 27 students and 3 adults is having a pizza party. Each pizza is cut into 8 slices. Each person will eat 3 slices. What is the fewest number of pizzas they must order?",
+      "answer": ["12"],
+      "explanation": "$30 \\times 3 = 90$ slices. 11 pizzas give only 88 slices, so they need 12 pizzas."
+    },
+    {
+      "id": "m5-c4-te-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TE",
+      "standards": ["5.NBT.B.7"], "dok": 3, "type": "numeric",
+      "stem": "A bean plant was 4 centimeters tall when students started measuring it. At first they predicted it would grow 1.5 centimeters every week. After measuring, they found it grew 1.5 centimeters each week for the first 4 weeks, but only 0.5 centimeter each week after that.\n\nUsing what they found, how many centimeters tall will the plant be at the end of week 6?",
+      "answer": ["11"],
+      "explanation": "After 4 weeks: $4 + 4 \\times 1.5 = 10$ cm. Weeks 5 and 6 add $2 \\times 0.5 = 1$ cm. The plant is 11 cm tall."
+    },
+    {
+      "id": "m5-c4-tf-01",
+      "subject": "math", "grade": 5, "claim": "m-c4", "target": "M.G3-5.C4.TF",
+      "standards": ["5.MD.C.5b", "5.MD.C.5c"], "dok": 2, "type": "numeric",
+      "stem": "A moving company charges 3 dollars for each cubic foot of space. A family ships one box that is 4 feet by 3 feet by 2 feet and another box that is 2 feet by 2 feet by 2 feet. How many dollars does the company charge in all?",
+      "answer": ["96"],
+      "explanation": "The boxes have volumes $4 \\times 3 \\times 2 = 24$ and $2 \\times 2 \\times 2 = 8$ cubic feet. $24 + 8 = 32$, and $32 \\times 3 = 96$ dollars."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+{
+  "subject": "ela",
+  "grade": 8,
+  "items": [
+    {
+      "id": "e8-lit1-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.4.a", "RL.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Based on paragraphs 1 and 2, what is an **understudy**?",
+      "choices": [
+        {"id": "a", "text": "a student who helps the director plan the show"},
+        {"id": "b", "text": "the actor who has the most lines in a play"},
+        {"id": "c", "text": "a performer who learns another actor's role in case that actor cannot perform"},
+        {"id": "d", "text": "a person who sits in the audience and takes notes for the cast"}
+      ],
+      "answer": "c",
+      "explanation": "Priya learns Maren's role and attends every rehearsal but performs only if Lena cannot."
+    },
+    {
+      "id": "e8-lit1-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T1",
+      "standards": ["RL.8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Why is Priya surprised by Lena's note about the storm speech?",
+      "choices": [
+        {"id": "a", "text": "Lena had never heard Priya say any of Maren's lines."},
+        {"id": "b", "text": "Lena had heard Priya do the speech only once, months earlier, and still remembered how she said it."},
+        {"id": "c", "text": "Ms. Whitfield had already told Priya to slow down on that speech."},
+        {"id": "d", "text": "The storm speech had been cut from the play during rehearsals."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 9 says Lena heard her do the speech exactly once on a Friday call, and she had remembered."
+    },
+    {
+      "id": "e8-lit1-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T2",
+      "standards": ["RL.8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Which statement best expresses a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "Wishing hard enough for something can make it happen."},
+        {"id": "b", "text": "The most talented performer always ends up with the lead role."},
+        {"id": "c", "text": "Friendship can outlast envy when people choose to be generous with each other."},
+        {"id": "d", "text": "Success matters more than loyalty to a friend."}
+      ],
+      "answer": "c",
+      "explanation": "Both girls had felt envy or fear, but Lena coaches Priya and Priya shares the applause with Lena."
+    },
+    {
+      "id": "e8-lit1-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T1",
+      "standards": ["RL.8.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e8-lit1",
+      "stem": "Which **two** actions show that Lena supports Priya on opening night? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "She fastens the clasp on Priya's costume."},
+        {"id": "b", "text": "She texts Priya that her voice is gone."},
+        {"id": "c", "text": "She writes encouraging messages in the notebook during the show."},
+        {"id": "d", "text": "She walks out to bow before the rest of the cast."},
+        {"id": "e", "text": "She asks Ms. Whitfield to cancel the show."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Lena helps with the costume and coaches Priya from the wings. Priya, not Lena, starts the shared bow."
+    },
+    {
+      "id": "e8-lit1-05",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T7",
+      "standards": ["L.8.5.a", "RL.8.4"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "In paragraph 6, Priya feels \"as if someone had poured cold water down her back.\" What does this comparison suggest about her?",
+      "choices": [
+        {"id": "a", "text": "She is shivering because the music room is cold."},
+        {"id": "b", "text": "She feels a sudden shock of guilt and dread instead of the triumph she expected."},
+        {"id": "c", "text": "She is full of energy and excited to finally perform."},
+        {"id": "d", "text": "She is angry that Ms. Whitfield did not choose her first."}
+      ],
+      "answer": "b",
+      "explanation": "The sentence before says she always imagined feeling triumphant. The cold water shows an unpleasant shock, and she then thinks about her wish."
+    },
+    {
+      "id": "e8-lit1-06",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T2",
+      "standards": ["RL.8.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e8-lit1",
+      "stem": "Select **two** sentences that show Priya sharing her success with Lena.",
+      "selectable": [
+        {"id": "s1", "text": "Priya had imagined this moment a hundred times."},
+        {"id": "s2", "text": "\"I'm ready,\" she said, because there was nothing else to say."},
+        {"id": "s3", "text": "Priya forgot one line and covered it so smoothly that only Ms. Whitfield noticed."},
+        {"id": "s4", "text": "Priya bowed once."},
+        {"id": "s5", "text": "Then she turned, walked to the edge of the stage, and held out her hand toward the dark wings."},
+        {"id": "s6", "text": "Then Lena stepped out in her hoodie, red-nosed and startled, and Priya pulled her into the light beside her."}
+      ],
+      "answer": ["s5", "s6"],
+      "explanation": "At curtain call, Priya reaches for Lena and brings her onstage to share the applause."
+    },
+    {
+      "id": "e8-lit1-07",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T5",
+      "standards": ["RL.8.1", "RL.8.6"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 3, the reader learns about a wish that Priya has never told anyone. How does knowing this wish affect the reader's understanding of the events that follow?",
+          "choices": [
+            {"id": "a", "text": "It shows that Priya's wish caused Lena to lose her voice."},
+            {"id": "b", "text": "It makes the reader expect that Lena will refuse to help Priya."},
+            {"id": "c", "text": "It proves that Lena knew about the wish all along."},
+            {"id": "d", "text": "It helps the reader understand why Priya feels guilty when Lena gets sick, even though Lena does not know about the wish."}
+          ],
+          "answer": "d"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"On the afternoon of opening night, Priya's phone buzzed during sixth period.\""},
+            {"id": "b", "text": "\"She looked at Lena, who was wrapped in a hoodie and blinking hard, and she thought about her wish.\""},
+            {"id": "c", "text": "\"The first act went by in a blur of lights.\""},
+            {"id": "d", "text": "\"Priya bowed once.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Only the reader and Priya know about the wish, so when Priya looks at sick Lena and thinks of it, the reader understands her guilt."
+    },
+    {
+      "id": "e8-lit1-08",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T4",
+      "standards": ["RL.8.1", "RL.8.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-lit1",
+      "stem": "Lena's last message says, \"I was scared you'd be better than me. You were. I'm glad it was you.\" Explain what this message reveals about Lena and how Priya's reply shows that Priya has changed since the beginning of the story. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that Lena had her own fear or envy but chose to support Priya, AND that Priya, who once secretly wished for Lena's failure, now gives Lena credit; supports both points with details from the story (for example, the secret wish; crying into her pillow; Lena's notes; pulling Lena onstage; calling Lena the best coach). 1 point: Explains only Lena's message or only Priya's change, OR gives a reasonable explanation with no details from the story. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e8-inf1-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.a", "RI.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "According to paragraph 6, what is **contour plowing**?",
+      "choices": [
+        {"id": "a", "text": "plowing in straight rows across a flat field"},
+        {"id": "b", "text": "plowing along the natural curves of a slope"},
+        {"id": "c", "text": "planting rows of trees to block the wind"},
+        {"id": "d", "text": "leaving a damaged field unplowed so grass can return"}
+      ],
+      "answer": "b",
+      "explanation": "The paragraph defines contour plowing as plowing along the natural curves of a slope instead of in straight lines."
+    },
+    {
+      "id": "e8-inf1-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T8",
+      "standards": ["RI.8.1", "RH.6-8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "According to the article, why had earlier droughts on the Great Plains not caused dust storms like those of the 1930s?",
+      "choices": [
+        {"id": "a", "text": "Earlier droughts had been much shorter than the drought of the 1930s."},
+        {"id": "b", "text": "Farmers had already been using contour plowing and shelterbelts."},
+        {"id": "c", "text": "The deep roots of native grasses had held the soil in place."},
+        {"id": "d", "text": "The plains had no strong winds before the 1930s."}
+      ],
+      "answer": "c",
+      "explanation": "Paragraph 3 explains that grass roots held the soil together even in dry years. The length of earlier droughts is not discussed."
+    },
+    {
+      "id": "e8-inf1-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T9",
+      "standards": ["RI.8.2", "RH.6-8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "Which statement best expresses the central idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Black Sunday was the worst dust storm of the 1930s."},
+        {"id": "b", "text": "The Dust Bowl was caused by drought striking land stripped of its natural protection, and recovery required new ways of farming."},
+        {"id": "c", "text": "Many families from the Great Plains moved to California during the 1930s."},
+        {"id": "d", "text": "The government planted more than 200 million trees across the Great Plains."}
+      ],
+      "answer": "b",
+      "explanation": "The article argues that human changes to the land turned a drought into a disaster and describes how conservation helped. The other choices are details."
+    },
+    {
+      "id": "e8-inf1-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T13",
+      "standards": ["RI.8.5", "RH.6-8.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "How does paragraph 2 contribute to the structure of the article?",
+      "choices": [
+        {"id": "a", "text": "It describes the events of Black Sunday in more detail."},
+        {"id": "b", "text": "It explains how the government responded to the dust storms."},
+        {"id": "c", "text": "It describes what daily life was like for families during the storms."},
+        {"id": "d", "text": "It challenges a common view of the Dust Bowl and introduces the idea that human actions played a major role."}
+      ],
+      "answer": "d",
+      "explanation": "Paragraph 2 says calling the Dust Bowl a natural disaster is incomplete and points to what people had done to the land, which the next paragraphs explain."
+    },
+    {
+      "id": "e8-inf1-05",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T8",
+      "standards": ["RI.8.1", "RH.6-8.3"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e8-inf1",
+      "stem": "Which **three** practices described in the article were meant to protect soil from wind or water? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "contour plowing"},
+        {"id": "b", "text": "plowing more grassland to grow wheat"},
+        {"id": "c", "text": "planting shelterbelts of trees"},
+        {"id": "d", "text": "hanging wet sheets over windows"},
+        {"id": "e", "text": "planting cover crops between harvests"},
+        {"id": "f", "text": "using tractors to break up land quickly"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Contour plowing, shelterbelts, and cover crops protect soil. Plowing grassland and using tractors caused the problem, and wet sheets protected people, not soil."
+    },
+    {
+      "id": "e8-inf1-06",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T9",
+      "standards": ["RI.8.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e8-inf1",
+      "stem": "The author claims that the Dust Bowl was not only a natural disaster. Select **two** sentences that best support this claim.",
+      "selectable": [
+        {"id": "s1", "text": "Beginning in the early 1930s, the region received far less rain than usual, year after year."},
+        {"id": "s2", "text": "By the end of the 1920s, millions of acres of native grass had been turned under."},
+        {"id": "s3", "text": "But when the drought arrived, the crops withered, and the bare, loosened soil had nothing to anchor it."},
+        {"id": "s4", "text": "Many developed a serious lung illness known as dust pneumonia."},
+        {"id": "s5", "text": "Hundreds of thousands of people left the region, and many of them headed west to California, hoping to find work in the fields of the Central Valley."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "These sentences show that plowing removed the grass and left the soil loose, a human cause. The first sentence describes the natural cause, and the others describe effects."
+    },
+    {
+      "id": "e8-inf1-07",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.1", "RI.8.8"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does the author include the detail that farms using conservation practices \"lost far less soil than those that did not\"?",
+          "choices": [
+            {"id": "a", "text": "to show that recovery depended on changes in farming, not only on the return of rain"},
+            {"id": "b", "text": "to show that the drought ended sooner on some farms than on others"},
+            {"id": "c", "text": "to argue that farmers on the plains should stop growing wheat"},
+            {"id": "d", "text": "to suggest that the Soil Conservation Service was not needed"}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"By the end of the 1930s, the rains returned, and the worst of the storms ended.\""},
+            {"id": "b", "text": "\"Yet the recovery was not only a matter of weather.\""},
+            {"id": "c", "text": "\"When wheat prices climbed during World War I, farmers plowed even more, and new tractors made it possible to break up huge areas quickly.\""},
+            {"id": "d", "text": "\"People hung wet sheets over their windows and still woke with grit in their teeth.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The author uses the comparison between farms as evidence for the claim that recovery was not only about weather."
+    },
+    {
+      "id": "e8-inf1-08",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.1", "RI.8.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-inf1",
+      "stem": "Explain the chain of events that led from the plowing of the grasslands to families leaving the Great Plains. Use details from the article to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains a connected sequence: plowing removed the grasses whose roots held the soil; when drought came, crops died and the loose, bare soil blew away in dust storms; crops failed year after year and families lost their land, so many left, often for California. Uses details from the article. 1 point: Describes some events but leaves out a key link or does not explain how one event caused the next, OR gives no details from the article. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e8-w-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T6b",
+      "standards": ["W.8.1.a"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument for the school board. Read the paragraph.\n\nOur school should replace printed textbooks with digital versions. Digital books can be updated quickly when information changes, and they are much lighter to carry. _______ However, the school could lend devices to students who need them, so every student would have access.\n\nWhich sentence best fills the blank by acknowledging an opposing claim?",
+      "choices": [
+        {"id": "a", "text": "Digital books are also available in many languages."},
+        {"id": "b", "text": "Some people worry that not every student has a device at home for reading digital books."},
+        {"id": "c", "text": "Printed books have been used in schools for hundreds of years."},
+        {"id": "d", "text": "My older brother reads all of his books on a tablet."}
+      ],
+      "answer": "b",
+      "explanation": "Choice B states an opposing concern, and the next sentence answers it by offering to lend devices."
+    },
+    {
+      "id": "e8-w-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T3b",
+      "standards": ["W.8.2.f"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an informative paragraph. Read the draft.\n\nBioluminescence is light produced by living things. On summer evenings, fireflies flash their lights to attract mates. In the deep ocean, where sunlight cannot reach, many animals glow. Some use light to lure prey, while others release glowing clouds to confuse predators. _______\n\nWhich sentence is the best conclusion for the paragraph?",
+      "choices": [
+        {"id": "a", "text": "Fireflies are actually a kind of beetle."},
+        {"id": "b", "text": "The deep ocean is extremely cold and dark."},
+        {"id": "c", "text": "Whether on land or deep in the sea, light made by living things helps many creatures survive."},
+        {"id": "d", "text": "I saw fireflies once while visiting my cousins."}
+      ],
+      "answer": "c",
+      "explanation": "Choice C sums up the examples from land and sea and connects them to the paragraph's topic."
+    },
+    {
+      "id": "e8-w-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T8",
+      "standards": ["L.8.3.a"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence from a student's sports article.\n\nThe winning goal was scored by Ana in the final minute.\n\nThe writer wants to emphasize who performed the action. Which revision uses the active voice?",
+      "choices": [
+        {"id": "a", "text": "In the final minute, the winning goal was scored."},
+        {"id": "b", "text": "The winning goal had been scored by Ana in the final minute."},
+        {"id": "c", "text": "Ana scored the winning goal in the final minute."},
+        {"id": "d", "text": "Scored in the final minute was the winning goal by Ana."}
+      ],
+      "answer": "c",
+      "explanation": "In the active voice, the person doing the action (Ana) is the subject of the sentence."
+    },
+    {
+      "id": "e8-w-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.1"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote these directions for a science lab. One sentence has an inappropriate shift in verb mood. Select the sentence that has the error.",
+      "selectable": [
+        {"id": "s1", "text": "Before you begin the experiment, put on your safety goggles."},
+        {"id": "s2", "text": "Measure 50 milliliters of water into the beaker."},
+        {"id": "s3", "text": "Next, you should add two drops of food coloring."},
+        {"id": "s4", "text": "Stir the mixture gently with a glass rod."},
+        {"id": "s5", "text": "Record the color change in your notebook."}
+      ],
+      "answer": ["s3"],
+      "explanation": "The other directions are commands (imperative mood). Sentence 3 shifts to a statement; it should read \"Next, add two drops of food coloring.\""
+    },
+    {
+      "id": "e8-w-05",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T7",
+      "standards": ["W.8.1.a", "W.8.1.b", "W.8.1.c", "W.8.1.d", "W.8.1.e", "W.8.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "Some schools require every eighth grader to complete ten hours of community service before moving on to high school. Supporters say service teaches responsibility and connects students to their community. Others say it adds stress and should be a choice, not a requirement. Write an argumentative essay for your school board stating whether your school should require community service for eighth graders.\n\nIn your essay, be sure to:\n\n- introduce a clear claim\n- acknowledge and respond to an opposing claim\n- support your claim with logical reasoning and relevant evidence or examples\n- use words, phrases, and clauses that show how your ideas connect\n- keep a formal style\n- end with a conclusion that follows from your argument",
+      "answer": null,
+      "rubric": "4 points: Organization: clear claim, logical progression of reasons, an opposing claim acknowledged and answered, varied transitions, and a conclusion that follows from the argument. Elaboration: reasons are well supported with relevant evidence and examples; formal style and precise language. Conventions: grammar, usage, punctuation, and spelling are almost always correct. 3 points: Organization: clear claim with a mostly logical order; an opposing claim is mentioned; adequate conclusion. Elaboration: adequate support for most reasons. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: claim is unclear or reasons are loosely organized; opposing claim may be missing. Elaboration: support is general or uneven. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little support. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e8-r-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c4",
+      "target": "E.G8.C4.T4",
+      "standards": ["W.8.1.b", "W.8.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument that reducing food waste in school cafeterias would help the environment. Read the three sources.\n\n**Source 1:** When food waste is buried in landfills, it breaks down and releases methane, a gas that traps heat in the atmosphere. Keeping food out of landfills reduces these emissions.\n\n**Source 2:** Surveys show that many students prefer pizza and tacos to vegetable side dishes.\n\n**Source 3:** Cafeteria workers in large districts often begin preparing meals before sunrise.\n\nWhich source best supports the student's argument?",
+      "choices": [
+        {"id": "a", "text": "Source 2, because it explains why students throw away some foods"},
+        {"id": "b", "text": "Source 3, because it describes the work that goes into cafeteria meals"},
+        {"id": "c", "text": "Source 1, because it explains how wasted food harms the environment"},
+        {"id": "d", "text": "Source 2, because it is based on surveys of students"}
+      ],
+      "answer": "c",
+      "explanation": "Only Source 1 connects food waste to an environmental effect."
+    },
+    {
+      "id": "e8-r-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c4",
+      "target": "E.G8.C4.T2",
+      "standards": ["RH.6-8.9", "W.8.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching the Panama Canal. Read the two sources.\n\n**Source A:** The Panama Canal opened in 1914. Before it was built, a ship traveling from New York to San Francisco had to sail around the southern tip of South America, a voyage of about 13,000 miles.\n\n**Source B:** The Panama Canal shortened the sea route between New York and San Francisco to roughly 5,000 miles. Ships pass through a series of locks that raise them about 85 feet to a lake in the middle of Panama, then lower them back to sea level on the other side.\n\nWhich **two** conclusions are supported by the information in the sources? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The canal shortened the trip from New York to San Francisco by about 8,000 miles."},
+        {"id": "b", "text": "Ships crossing Panama stay at sea level the whole way."},
+        {"id": "c", "text": "The canal was built in less than one year."},
+        {"id": "d", "text": "After 1914, ships could travel between New York and San Francisco without sailing around South America."},
+        {"id": "e", "text": "The canal opened in 1925."}
+      ],
+      "answer": ["a", "d"],
+      "explanation": "Comparing 13,000 miles with about 5,000 miles gives a savings of about 8,000 miles, and the canal opened in 1914 as a shortcut. Source B says ships are raised by locks."
+    },
+    {
+      "id": "e8-r-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c4",
+      "target": "E.G8.C4.T3",
+      "standards": ["W.8.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching how many California condors live in the wild today. Read the three sources.\n\n**Source 1 (an encyclopedia published in 1985):** Only a few dozen California condors remain in the wild, and scientists fear the species may soon disappear.\n\n**Source 2 (a wildlife agency report published in 2023):** After decades of breeding condors in captivity and releasing them, more than 300 California condors now fly free in California, Arizona, Utah, and Baja California.\n\n**Source 3 (a novel):** The great condor circled above the canyon, the last of its kind.\n\nWhich source is the most useful for the student's research question?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because encyclopedias are written by experts"},
+        {"id": "b", "text": "Source 2, because it is recent and comes from an agency that tracks wildlife"},
+        {"id": "c", "text": "Source 3, because it describes a condor in its natural habitat"},
+        {"id": "d", "text": "Source 1, because it gives the most worrying number"}
+      ],
+      "answer": "b",
+      "explanation": "The question asks about today. Source 1 is accurate for its time but out of date, and Source 3 is fiction."
+    }
+  ]
+}

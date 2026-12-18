@@ -1,0 +1,499 @@
+{
+  "subject": "ela",
+  "grade": 5,
+  "items": [
+    {
+      "id": "e5-lit1-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T1",
+      "standards": ["RL.5.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "According to paragraph 5, how old was Uncle Ernesto when he started working in the fields?",
+      "choices": [
+        {"id": "a", "text": "ten"},
+        {"id": "b", "text": "eleven"},
+        {"id": "c", "text": "thirty"},
+        {"id": "d", "text": "seventy-four"}
+      ],
+      "answer": "b",
+      "explanation": "Uncle Ernesto says, \"I started working in the fields when I was eleven.\""
+    },
+    {
+      "id": "e5-lit1-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.4.a", "RL.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"I **put off** the interview until the Sunday before the report was due.\"\n\nWhat does the phrase **put off** mean?",
+      "choices": [
+        {"id": "a", "text": "finished early"},
+        {"id": "b", "text": "planned carefully"},
+        {"id": "c", "text": "delayed doing"},
+        {"id": "d", "text": "forgot about"}
+      ],
+      "answer": "c",
+      "explanation": "The narrator waits until the last Sunday before it is due, so put off means delayed doing it."
+    },
+    {
+      "id": "e5-lit1-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Which statement best expresses a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "Hard work in the fields always leads to success."},
+        {"id": "b", "text": "People around us may have important stories that we never thought to ask about."},
+        {"id": "c", "text": "School is the only place where a person can learn."},
+        {"id": "d", "text": "Families should eat dinner together every night."}
+      ],
+      "answer": "b",
+      "explanation": "The narrator thinks his uncle's life is dull until the interview reveals a remarkable story."
+    },
+    {
+      "id": "e5-lit1-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T1",
+      "standards": ["RL.5.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-lit1",
+      "stem": "Which **two** details show that Uncle Ernesto worked hard to learn English? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "He copied words from newspapers, signs, and cereal boxes."},
+        {"id": "b", "text": "He listened to Giants games on an old radio."},
+        {"id": "c", "text": "He went to school every time his family moved."},
+        {"id": "d", "text": "He learned ten new words every night."},
+        {"id": "e", "text": "He met the narrator's great-aunt at a dance in Bakersfield."}
+      ],
+      "answer": ["a", "d"],
+      "explanation": "Paragraph 7 describes him copying words from many places, ten new words every night. He went to school only sometimes."
+    },
+    {
+      "id": "e5-lit1-05",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T6",
+      "standards": ["RL.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "How do paragraphs 1 and 2 contribute to the structure of the story?",
+      "choices": [
+        {"id": "a", "text": "They explain how Uncle Ernesto learned to speak English."},
+        {"id": "b", "text": "They show the narrator's opinion of his uncle before the interview, which sets up the change later in the story."},
+        {"id": "c", "text": "They describe the narrator's report and how the class reacted to it."},
+        {"id": "d", "text": "They introduce a problem between Priya and Devon that is solved at the end."}
+      ],
+      "answer": "b",
+      "explanation": "The opening shows the narrator thinks his uncle's life is only tomatoes, baseball, and the porch, which the rest of the story overturns."
+    },
+    {
+      "id": "e5-lit1-06",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e5-lit1",
+      "stem": "Select **two** sentences that best show why the notebooks are important to Uncle Ernesto.",
+      "selectable": [
+        {"id": "s1", "text": "He hardly ever talked at dinner."},
+        {"id": "s2", "text": "He turned off the radio and pointed to the chair across from him."},
+        {"id": "s3", "text": "When I couldn't go to school, I taught myself."},
+        {"id": "s4", "text": "Some words were simple, like window and Tuesday."},
+        {"id": "s5", "text": "\"The notebook was my school.\""},
+        {"id": "s6", "text": "My hand ached by the end."}
+      ],
+      "answer": ["s3", "s5"],
+      "explanation": "Uncle Ernesto explains that the notebooks were how he taught himself when he could not attend school."
+    },
+    {
+      "id": "e5-lit1-07",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.1", "RL.5.3", "RL.5.6"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the narrator's view of Uncle Ernesto change during the story?",
+          "choices": [
+            {"id": "a", "text": "At first he thinks his uncle's life is dull, but later he wants to hear more of his uncle's stories."},
+            {"id": "b", "text": "At first he is afraid of his uncle, but later he feels sorry for him."},
+            {"id": "c", "text": "At first he admires his uncle, but later he is disappointed in him."},
+            {"id": "d", "text": "At first he thinks his uncle is lonely, but later he learns his uncle likes to be alone."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which **two** sentences from the story best support the answer to Part A? Select **two** answers.",
+          "choices": [
+            {"id": "a", "text": "\"He was seventy-four, and as far as I could tell, his whole life was the same three things: watering the tomato plants, listening to Giants games on an old radio, and sitting on the porch.\""},
+            {"id": "b", "text": "\"Eleven was only a year older than I was.\""},
+            {"id": "c", "text": "\"My hand ached by the end.\""},
+            {"id": "d", "text": "\"Tell me about the tractors,\" I said."},
+            {"id": "e", "text": "\"Afterward, Devon asked if he could look through it.\""}
+          ],
+          "answer": ["a", "d"]
+        }
+      ],
+      "explanation": "The narrator first sums up his uncle's life as three dull habits; at the end he asks to hear more about the tractors."
+    },
+    {
+      "id": "e5-lit1-08",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.1", "RL.5.2"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-lit1",
+      "stem": "The story ends with the narrator sitting next to Uncle Ernesto at dinner and asking him about tractors. Explain what this ending shows about how the narrator has changed. Use details from earlier in the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the narrator now values his uncle and wants to hear his stories, AND contrasts this with at least one detail from earlier in the story (for example, he thought his uncle's life was only three things; his uncle hardly talked at dinner; he put off the interview; he filled six pages of notes). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the ending shows. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e5-inf1-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T8",
+      "standards": ["RI.5.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "According to the article, what is each main cable of the Golden Gate Bridge made of?",
+      "choices": [
+        {"id": "a", "text": "one solid piece of steel"},
+        {"id": "b", "text": "concrete poured around steel bars"},
+        {"id": "c", "text": "hundreds of suspenders twisted together"},
+        {"id": "d", "text": "more than 27,000 thin steel wires bundled together"}
+      ],
+      "answer": "d",
+      "explanation": "Paragraph 6 says each main cable is made of more than 27,000 thin steel wires."
+    },
+    {
+      "id": "e5-inf1-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.4.a", "RI.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "In paragraph 4, what does the word **compression** mean?",
+      "choices": [
+        {"id": "a", "text": "a pushing force that presses something together"},
+        {"id": "b", "text": "a pulling force that stretches something"},
+        {"id": "c", "text": "the total weight of the cars on the bridge"},
+        {"id": "d", "text": "the way a bridge sways in the wind"}
+      ],
+      "answer": "a",
+      "explanation": "The paragraph calls compression a pushing force. Tension is the pulling force."
+    },
+    {
+      "id": "e5-inf1-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T9",
+      "standards": ["RI.5.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Which statement best expresses the main idea of the article?",
+      "choices": [
+        {"id": "a", "text": "The Golden Gate Bridge had the longest suspension span in the world when it opened."},
+        {"id": "b", "text": "The Golden Gate Bridge stays up because its towers, cables, anchorages, and deck share the load."},
+        {"id": "c", "text": "The Golden Gate Bridge is painted orange so ships can see it in the fog."},
+        {"id": "d", "text": "Building a bridge across the Golden Gate was difficult because of wind and fog."}
+      ],
+      "answer": "b",
+      "explanation": "Most of the article explains how the parts of the bridge work together to hold it up. The other choices are details."
+    },
+    {
+      "id": "e5-inf1-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T13",
+      "standards": ["RI.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "How is the information in paragraph 4 mainly organized?",
+      "choices": [
+        {"id": "a", "text": "as a chain of causes and effects that shows how force moves through the bridge"},
+        {"id": "b", "text": "as a comparison between the Golden Gate Bridge and other bridges"},
+        {"id": "c", "text": "as a problem followed by several possible solutions"},
+        {"id": "d", "text": "in time order from the start of construction to the opening"}
+      ],
+      "answer": "a",
+      "explanation": "Each sentence shows one part pulling or pressing on the next: deck, suspenders, cables, towers, foundations."
+    },
+    {
+      "id": "e5-inf1-05",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T14",
+      "standards": ["L.5.5", "RI.5.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-inf1",
+      "stem": "The author compares parts of a suspension bridge to everyday things. Which **two** comparisons does the author use to explain how a suspension bridge works? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The road hangs the way a swing hangs from the bar of a playground set."},
+        {"id": "b", "text": "The cables are as thin as threads."},
+        {"id": "c", "text": "The anchorages hold the cables the way hands hold the ends of a jump rope."},
+        {"id": "d", "text": "The road rests on the towers the way a tabletop rests on its legs."},
+        {"id": "e", "text": "The towers are as tall as mountains."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraphs 2 and 5 make these comparisons. The tabletop comparison describes other bridges, not suspension bridges."
+    },
+    {
+      "id": "e5-inf1-06",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T8",
+      "standards": ["RI.5.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e5-inf1",
+      "stem": "Select **two** sentences that explain why each main cable is made of many wires instead of one solid piece of steel.",
+      "selectable": [
+        {"id": "s1", "text": "Each main cable is not one solid piece of steel."},
+        {"id": "s2", "text": "The main cables are stretched tight, a pulling force engineers call tension."},
+        {"id": "s3", "text": "Towers are very good at handling compression, just as a stack of blocks stays strong when you press on it from the top."},
+        {"id": "s4", "text": "Bundling many small wires makes the cable both strong and flexible."},
+        {"id": "s5", "text": "If one wire has a weak spot, thousands of others are still carrying the load."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "These sentences give the reasons for using many wires: strength, flexibility, and backup if one wire is weak."
+    },
+    {
+      "id": "e5-inf1-07",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.1", "RI.5.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Based on the article, what would most likely happen if one of the anchorages failed?",
+          "choices": [
+            {"id": "a", "text": "The towers would be pushed deeper into the ground."},
+            {"id": "b", "text": "The main cables would pull toward the middle, and the bridge could no longer hold its load."},
+            {"id": "c", "text": "The deck would stop swaying in the wind."},
+            {"id": "d", "text": "The suspenders would become tighter and stronger."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which **two** sentences from the article best support the answer to Part A? Select **two** answers.",
+          "choices": [
+            {"id": "a", "text": "\"The main cables also pull inward toward the middle of the bridge.\""},
+            {"id": "b", "text": "\"To keep them from sliding, each end of each cable is buried in an anchorage, a gigantic block of concrete on land.\""},
+            {"id": "c", "text": "\"Towers are very good at handling compression, just as a stack of blocks stays strong when you press on it from the top.\""},
+            {"id": "d", "text": "\"It is called International Orange.\""},
+            {"id": "e", "text": "\"Today, tens of thousands of vehicles cross the Golden Gate Bridge every day.\""}
+          ],
+          "answer": ["a", "b"]
+        }
+      ],
+      "explanation": "The cables pull inward, and only the anchorages keep them from sliding, so a failed anchorage would let the cables slip."
+    },
+    {
+      "id": "e5-inf1-08",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.1", "RI.5.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-inf1",
+      "stem": "Explain how the main cables and the towers work together to hold up the deck of the bridge. Use details from the article, including the words **tension** and **compression**, in your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the deck's weight pulls on the suspenders and main cables, putting the cables in tension, and that the cables pass over the towers and press them down, putting the towers in compression; uses both terms correctly with details from the article. 1 point: Explains part of the relationship (for example, only the cables or only the towers), OR uses one term incorrectly or not at all. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e5-w-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T3b",
+      "standards": ["W.5.2.a"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an informative paragraph about redwood trees. Read the draft.\n\n_______ Coast redwoods can grow taller than 350 feet, which makes them the tallest trees on Earth. Some are more than 2,000 years old. Their thick, spongy bark helps protect them from fire and insects. Many redwoods grow along California's foggy northern coast, where they take in moisture from the fog.\n\nWhich sentence is the best introduction for the paragraph?",
+      "choices": [
+        {"id": "a", "text": "My family went camping last summer and saw many trees."},
+        {"id": "b", "text": "California's coast redwoods are some of the most remarkable trees in the world."},
+        {"id": "c", "text": "Fog is made of tiny drops of water floating in the air."},
+        {"id": "d", "text": "There are also redwoods in some city parks."}
+      ],
+      "answer": "b",
+      "explanation": "The introduction should name the topic and prepare the reader for facts about what makes redwoods special."
+    },
+    {
+      "id": "e5-w-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T1b",
+      "standards": ["W.5.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the draft.\n\nRosa stepped up to the free-throw line. The score was tied, and only two seconds were left on the clock. She bounced the ball twice.\n\nThe student wants to add a sentence that shows how Rosa is feeling. Which sentence does this best?",
+      "choices": [
+        {"id": "a", "text": "The gym had blue and white walls."},
+        {"id": "b", "text": "Basketball was invented more than one hundred years ago."},
+        {"id": "c", "text": "Her hands were shaking, and she could hear her heartbeat in her ears."},
+        {"id": "d", "text": "The game had started at four o'clock."}
+      ],
+      "answer": "c",
+      "explanation": "Shaking hands and a pounding heartbeat describe Rosa's nervous feelings."
+    },
+    {
+      "id": "e5-w-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T8",
+      "standards": ["L.5.6", "W.5.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a science report. Read the sentence.\n\nPlants use sunlight, water, and carbon dioxide to make their own food through a process called _______.\n\nWhich word best completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "evaporation"},
+        {"id": "b", "text": "pollination"},
+        {"id": "c", "text": "germination"},
+        {"id": "d", "text": "photosynthesis"}
+      ],
+      "answer": "d",
+      "explanation": "Photosynthesis is the process plants use to make food from sunlight, water, and carbon dioxide."
+    },
+    {
+      "id": "e5-w-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.1"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about a field trip. One sentence shifts to the wrong verb tense. Select the sentence that has the error.",
+      "selectable": [
+        {"id": "s1", "text": "Last weekend, my class visited the California Academy of Sciences."},
+        {"id": "s2", "text": "We walked through a rainforest exhibit with butterflies all around us."},
+        {"id": "s3", "text": "Then we watch a show about the planets in the planetarium."},
+        {"id": "s4", "text": "After lunch, our teacher led us to the aquarium."},
+        {"id": "s5", "text": "It was the best field trip of the year."}
+      ],
+      "answer": ["s3"],
+      "explanation": "The paragraph is in the past tense, so \"watch\" should be \"watched.\""
+    },
+    {
+      "id": "e5-w-05",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T7",
+      "standards": ["W.5.1.a", "W.5.1.b", "W.5.1.c", "W.5.1.d", "W.5.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "Your school is thinking about letting every student choose one extra class each year, such as coding, art, music, gardening, or a world language. Some people think this is a good idea. Others think students should spend that time on reading and math. Write an opinion essay for your principal explaining whether your school should let students choose an extra class.\n\nIn your essay, be sure to:\n\n- state your opinion clearly\n- give reasons supported by facts and details\n- organize your reasons in a logical order\n- use linking words and phrases such as *for instance*, *in addition*, and *consequently*\n- end with a conclusion related to your opinion",
+      "answer": null,
+      "rubric": "4 points: Organization: clearly states an opinion, reasons are in a logical order, linking words connect opinion and reasons, and the conclusion follows from the opinion. Elaboration: each reason is supported with specific facts, details, or examples; precise words. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: opinion is clear with a mostly logical order and a conclusion. Elaboration: reasons have some support. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: opinion is unclear or reasons are loosely ordered; conclusion may be missing. Elaboration: reasons are listed with little support. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little support. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e5-r-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T4",
+      "standards": ["RI.5.9", "W.5.1.b", "W.5.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a letter to the city council claiming that street trees help keep neighborhoods cooler. Read the three sources.\n\n**Source 1:** The leaves of trees shade sidewalks and buildings from direct sunlight. In one city study, pavement in the shade of trees was many degrees cooler than pavement in full sun.\n\n**Source 2:** Trees give birds and squirrels places to nest. A single large oak can be home to many kinds of insects.\n\n**Source 3:** Some people dislike street trees because roots can crack sidewalks and leaves must be swept up in the fall.\n\nWhich source best supports the student's claim?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it gives evidence that trees cool the ground around them"},
+        {"id": "b", "text": "Source 2, because it explains how trees help animals"},
+        {"id": "c", "text": "Source 3, because it describes problems that trees cause"},
+        {"id": "d", "text": "Source 2, because it names a specific kind of tree"}
+      ],
+      "answer": "a",
+      "explanation": "Only Source 1 gives evidence about temperature. Source 3 argues against street trees."
+    },
+    {
+      "id": "e5-r-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T2",
+      "standards": ["RI.5.9", "W.5.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching the first transcontinental railroad. Read the two sources.\n\n**Source A:** The first railroad to cross the United States was finished in 1869. Workers for the Central Pacific Railroad built east from Sacramento, California, while workers for the Union Pacific built west. The two lines met at Promontory Summit in Utah.\n\n**Source B:** Thousands of Chinese workers built much of the Central Pacific Railroad. They blasted tunnels through the hard granite of the Sierra Nevada, often in freezing snow. The railroad was completed in 1869.\n\nWhich **two** facts appear in **both** sources? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The railroad was completed in 1869."},
+        {"id": "b", "text": "The two lines met at Promontory Summit."},
+        {"id": "c", "text": "The Central Pacific Railroad built part of the line."},
+        {"id": "d", "text": "Workers blasted tunnels through the Sierra Nevada."},
+        {"id": "e", "text": "The Union Pacific built toward the west."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Both sources give 1869 and name the Central Pacific. The other facts appear in only one source."
+    },
+    {
+      "id": "e5-r-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T3",
+      "standards": ["W.5.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching how much sleep children need. Read the three sources.\n\n**Source 1 (a children's hospital website):** Sleep experts recommend that children ages 6 to 12 get 9 to 12 hours of sleep each night. Enough sleep helps with memory, mood, and growth.\n\n**Source 2 (an online advertisement):** Kids sleep better on CloudRest mattresses! Order yours today and get free pillows.\n\n**Source 3 (a post on a student forum):** I only sleep about 7 hours and I feel fine, so I think kids don't need that much.\n\nWhich source is the most reliable for the student's research?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it comes from a health organization and reports what experts recommend"},
+        {"id": "b", "text": "Source 2, because it is about helping kids sleep better"},
+        {"id": "c", "text": "Source 3, because it was written by a student the same age"},
+        {"id": "d", "text": "Source 2, because it offers something for free"}
+      ],
+      "answer": "a",
+      "explanation": "Source 1 is from a health organization and cites experts. Source 2 is trying to sell something, and Source 3 is one person's experience."
+    }
+  ]
+}

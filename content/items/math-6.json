@@ -1,0 +1,542 @@
+{
+  "subject": "math",
+  "grade": 6,
+  "items": [
+    {
+      "id": "m6-c1-ta-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3b"], "dok": 1, "type": "numeric",
+      "stem": "A box of 12 granola bars costs 9 dollars. What is the price, in dollars, for one granola bar?",
+      "answer": ["0.75", ".75", "3/4"],
+      "explanation": "$9 \\div 12 = 0.75$ dollars per bar."
+    },
+    {
+      "id": "m6-c1-ta-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.1", "6.RP.A.3a"], "dok": 2, "type": "multi-select",
+      "stem": "A smoothie recipe uses 3 cups of strawberries for every 2 cups of yogurt. Select **all** the mixtures that have the same ratio of strawberries to yogurt.",
+      "choices": [
+        {"id": "a", "text": "6 cups of strawberries and 4 cups of yogurt"},
+        {"id": "b", "text": "4 cups of strawberries and 3 cups of yogurt"},
+        {"id": "c", "text": "9 cups of strawberries and 6 cups of yogurt"},
+        {"id": "d", "text": "5 cups of strawberries and 4 cups of yogurt"},
+        {"id": "e", "text": "15 cups of strawberries and 10 cups of yogurt"},
+        {"id": "f", "text": "2 cups of strawberries and 3 cups of yogurt"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Equivalent ratios multiply both quantities by the same number: $3:2 = 6:4 = 9:6 = 15:10$. Adding the same amount to both, or reversing the order, does not keep the ratio."
+    },
+    {
+      "id": "m6-c1-ta-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3c"], "dok": 2, "type": "numeric",
+      "stem": "Kenji has read 45 pages of his book. That is 30% of the book. How many pages are in the whole book?",
+      "answer": ["150"],
+      "explanation": "30% means 30 per 100. If 30% is 45 pages, then 10% is 15 pages and 100% is 150 pages."
+    },
+    {
+      "id": "m6-c1-tb-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TB",
+      "standards": ["6.NS.A.1"], "dok": 1, "type": "numeric",
+      "stem": "$\\frac{3}{4} \\div \\frac{1}{8} = \\square$",
+      "answer": ["6"],
+      "explanation": "There are 6 eighths in $\\frac{3}{4}$. Also $\\frac{3}{4} \\times \\frac{8}{1} = \\frac{24}{4} = 6$."
+    },
+    {
+      "id": "m6-c1-tb-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TB",
+      "standards": ["6.NS.A.1"], "dok": 2, "type": "numeric",
+      "stem": "A piece of ribbon is $3\\frac{1}{2}$ yards long. It is cut into pieces that are each $\\frac{7}{8}$ yard long. How many pieces are there?",
+      "answer": ["4"],
+      "explanation": "$3\\frac{1}{2} = \\frac{28}{8}$, and $\\frac{28}{8} \\div \\frac{7}{8} = 4$."
+    },
+    {
+      "id": "m6-c1-tb-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TB",
+      "standards": ["6.NS.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the expressions that are equal to $\\frac{2}{3} \\div \\frac{4}{5}$.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{2}{3} \\times \\frac{5}{4}$"},
+        {"id": "b", "text": "$\\frac{10}{12}$"},
+        {"id": "c", "text": "$\\frac{5}{6}$"},
+        {"id": "d", "text": "$\\frac{8}{15}$"},
+        {"id": "e", "text": "$\\frac{3}{2} \\times \\frac{4}{5}$"},
+        {"id": "f", "text": "$\\frac{6}{5}$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "Dividing by $\\frac{4}{5}$ is the same as multiplying by $\\frac{5}{4}$: $\\frac{2}{3} \\times \\frac{5}{4} = \\frac{10}{12} = \\frac{5}{6}$. $\\frac{8}{15}$ is the product, not the quotient."
+    },
+    {
+      "id": "m6-c1-tc-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.2"], "dok": 1, "type": "numeric",
+      "stem": "$8{,}424 \\div 36 = \\square$",
+      "answer": ["234"],
+      "explanation": "$36 \\times 234 = 8{,}424$."
+    },
+    {
+      "id": "m6-c1-tc-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.3"], "dok": 1, "type": "numeric",
+      "stem": "$14.6 \\times 3.25 = \\square$",
+      "answer": ["47.45", "47.450"],
+      "explanation": "$146 \\times 325 = 47{,}450$. The factors have 3 decimal places in all, so the product is 47.450, or 47.45."
+    },
+    {
+      "id": "m6-c1-tc-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.4"], "dok": 2, "type": "numeric",
+      "stem": "Use the greatest common factor of 36 and 54 to rewrite the sum.\n\n$36 + 54 = \\square \\, (2 + 3)$\n\nWhat number goes in the box?",
+      "answer": ["18"],
+      "explanation": "The GCF of 36 and 54 is 18. $36 = 18 \\times 2$ and $54 = 18 \\times 3$, so $36 + 54 = 18(2 + 3)$."
+    },
+    {
+      "id": "m6-c1-td-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.5"], "dok": 1, "type": "multiple-choice",
+      "stem": "A hiking trail in the desert starts at a spot 86 meters below sea level. Sea level is 0. Which number represents the elevation of the start of the trail?",
+      "choices": [
+        {"id": "a", "text": "$-86$ meters"},
+        {"id": "b", "text": "$86$ meters"},
+        {"id": "c", "text": "$0$ meters"},
+        {"id": "d", "text": "$-(-86)$ meters"}
+      ],
+      "answer": "a",
+      "explanation": "Below sea level is negative, so the elevation is $-86$ meters. $-(-86)$ is the opposite of $-86$, which is 86."
+    },
+    {
+      "id": "m6-c1-td-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7a", "6.NS.C.7c", "6.NS.C.7d"], "dok": 2, "type": "matching-table",
+      "stem": "Decide whether each statement is true or false.",
+      "rows": [
+        {"id": "r1", "text": "$-8 < -3$"},
+        {"id": "r2", "text": "$|-12| > |5|$"},
+        {"id": "r3", "text": "$-4.5 > -4$"},
+        {"id": "r4", "text": "An account balance of $-40$ dollars is a larger debt than a balance of $-25$ dollars."},
+        {"id": "r5", "text": "$|-7| = -7$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "True", "r5": "False"},
+      "explanation": "$-8$ is left of $-3$ on the number line. $|-12| = 12$. $-4.5$ is left of $-4$, so it is less. A balance of $-40$ is a debt of 40 dollars. Absolute value is a distance, so $|-7| = 7$."
+    },
+    {
+      "id": "m6-c1-td-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.8"], "dok": 2, "type": "numeric",
+      "stem": "Point A is at $(-3, 5)$ and point B is at $(-3, -4)$ on a coordinate plane. What is the distance between point A and point B, in units?",
+      "answer": ["9"],
+      "explanation": "The points share an x-coordinate. A is 5 units above the x-axis and B is 4 units below, so the distance is $|5| + |-4| = 9$."
+    },
+    {
+      "id": "m6-c1-te-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2c"], "dok": 1, "type": "numeric",
+      "stem": "Evaluate $3x^2 - 4$ when $x = 5$.",
+      "answer": ["71"],
+      "explanation": "$5^2 = 25$, $3 \\times 25 = 75$, and $75 - 4 = 71$. Squaring comes before multiplying."
+    },
+    {
+      "id": "m6-c1-te-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.3", "6.EE.A.4"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the expressions that are equivalent to $4(2x + 3)$.",
+      "choices": [
+        {"id": "a", "text": "$8x + 12$"},
+        {"id": "b", "text": "$8x + 3$"},
+        {"id": "c", "text": "$2(4x + 6)$"},
+        {"id": "d", "text": "$4 \\cdot 2x + 4 \\cdot 3$"},
+        {"id": "e", "text": "$6x + 7$"},
+        {"id": "f", "text": "$12x + 8$"}
+      ],
+      "answer": ["a", "c", "d"],
+      "explanation": "The distributive property gives $4 \\cdot 2x + 4 \\cdot 3 = 8x + 12$, and $2(4x + 6)$ is also $8x + 12$. Choice b multiplies only the first term."
+    },
+    {
+      "id": "m6-c1-te-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2b"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which statement describes the expression $5(n + 2)$?",
+      "choices": [
+        {"id": "a", "text": "It is a product of two factors, 5 and $(n + 2)$."},
+        {"id": "b", "text": "It is a sum of two terms, 5 and $n + 2$."},
+        {"id": "c", "text": "It is a quotient of 5 and $(n + 2)$."},
+        {"id": "d", "text": "It has a coefficient of 2."}
+      ],
+      "answer": "a",
+      "explanation": "The 5 multiplies the whole quantity $(n + 2)$, so the expression is a product. The quantity $(n + 2)$ is itself a sum of two terms."
+    },
+    {
+      "id": "m6-c1-tf-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.7"], "dok": 1, "type": "numeric",
+      "stem": "Solve for $x$.\n\n$\\frac{3}{4}x = 18$",
+      "answer": ["24"],
+      "explanation": "$x = 18 \\div \\frac{3}{4} = 18 \\times \\frac{4}{3} = 24$."
+    },
+    {
+      "id": "m6-c1-tf-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.5"], "dok": 2, "type": "multi-select",
+      "stem": "Which values of $x$ make the inequality $3x - 5 > 13$ true? Select **all** that apply.",
+      "choices": [
+        {"id": "a", "text": "$x = 2$"},
+        {"id": "b", "text": "$x = 4$"},
+        {"id": "c", "text": "$x = 6$"},
+        {"id": "d", "text": "$x = 8$"},
+        {"id": "e", "text": "$x = 10$"}
+      ],
+      "answer": ["d", "e"],
+      "explanation": "Substitute: $x = 6$ gives $13 > 13$, which is false. $x = 8$ gives $19 > 13$ and $x = 10$ gives $25 > 13$."
+    },
+    {
+      "id": "m6-c1-tf-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.8"], "dok": 1, "type": "multiple-choice",
+      "stem": "A ride at the county fair is only for children shorter than 54 inches. Let $h$ be a child's height in inches. Which inequality shows the heights of children who can go on the ride?",
+      "choices": [
+        {"id": "a", "text": "$h < 54$"},
+        {"id": "b", "text": "$h > 54$"},
+        {"id": "c", "text": "$h = 54$"},
+        {"id": "d", "text": "$54 < h$"}
+      ],
+      "answer": "a",
+      "explanation": "Shorter than 54 inches means the height is less than 54."
+    },
+    {
+      "id": "m6-c1-tg-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TG",
+      "standards": ["6.EE.C.9"], "dok": 2, "type": "multiple-choice",
+      "stem": "A dog walker earns 12 dollars for each walk. Which equation shows the relationship between $w$, the number of walks, and $e$, the total dollars earned?",
+      "choices": [
+        {"id": "a", "text": "$e = 12w$"},
+        {"id": "b", "text": "$w = 12e$"},
+        {"id": "c", "text": "$e = w + 12$"},
+        {"id": "d", "text": "$e = w \\div 12$"}
+      ],
+      "answer": "a",
+      "explanation": "Earnings depend on the number of walks: each walk adds 12 dollars, so $e = 12w$."
+    },
+    {
+      "id": "m6-c1-tg-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TG",
+      "standards": ["6.EE.C.9"], "dok": 2, "type": "numeric",
+      "stem": "A cyclist rides at a constant speed. The table shows the time and distance.\n\n| Time, $t$ (hours) | Distance, $d$ (miles) |\n|---|---|\n| 1 | 14 |\n| 2 | 28 |\n| 3 | 42 |\n\nAt this speed, how many miles does the cyclist ride in 5.5 hours?",
+      "answer": ["77"],
+      "explanation": "The equation is $d = 14t$. $14 \\times 5.5 = 77$ miles."
+    },
+    {
+      "id": "m6-c1-tg-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TG",
+      "standards": ["6.EE.C.9"], "dok": 1, "type": "matching-table",
+      "stem": "Two situations are described below. For each quantity, decide whether it is the independent variable or the dependent variable.\n\nSituation 1: The total cost of ordering club T-shirts depends on how many shirts are ordered.\n\nSituation 2: A bean plant's height is recorded each day after it is planted.",
+      "rows": [
+        {"id": "r1", "text": "Situation 1: the number of shirts ordered"},
+        {"id": "r2", "text": "Situation 1: the total cost"},
+        {"id": "r3", "text": "Situation 2: the number of days since planting"},
+        {"id": "r4", "text": "Situation 2: the height of the plant"}
+      ],
+      "columns": ["Independent variable", "Dependent variable"],
+      "answer": {"r1": "Independent variable", "r2": "Dependent variable", "r3": "Independent variable", "r4": "Dependent variable"},
+      "explanation": "The dependent variable changes in response to the independent variable: cost depends on the number of shirts, and height depends on the number of days."
+    },
+    {
+      "id": "m6-c1-th-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A triangular flag has a base of 14 centimeters and a height of 9 centimeters. What is the area of the flag in square centimeters?",
+      "answer": ["63"],
+      "explanation": "$\\frac{1}{2} \\times 14 \\times 9 = 63$ square centimeters."
+    },
+    {
+      "id": "m6-c1-th-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A storage box is a rectangular prism $2\\frac{1}{2}$ feet long, $1\\frac{1}{2}$ feet wide and 2 feet high. What is the volume of the box in cubic feet?",
+      "answer": ["7 1/2", "15/2", "7.5"],
+      "explanation": "$\\frac{5}{2} \\times \\frac{3}{2} \\times 2 = \\frac{30}{4} = 7\\frac{1}{2}$ cubic feet."
+    },
+    {
+      "id": "m6-c1-th-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.4"], "dok": 2, "type": "numeric",
+      "stem": "A gift box is a rectangular prism 6 inches long, 4 inches wide and 3 inches high. Its net is made of 6 rectangles. How many square inches of wrapping paper are needed to cover the box with no overlap?",
+      "answer": ["108"],
+      "explanation": "The net has two 6 by 4 faces (48), two 6 by 3 faces (36) and two 4 by 3 faces (24). $48 + 36 + 24 = 108$ square inches."
+    },
+    {
+      "id": "m6-c1-ti-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Is each question a statistical question?",
+      "rows": [
+        {"id": "r1", "text": "How many minutes do students in my class spend on homework each night?"},
+        {"id": "r2", "text": "How tall is the school flagpole?"},
+        {"id": "r3", "text": "What are the ages of the dogs at the animal shelter?"},
+        {"id": "r4", "text": "How many students are in Room 14 today?"}
+      ],
+      "columns": ["Statistical", "Not statistical"],
+      "answer": {"r1": "Statistical", "r2": "Not statistical", "r3": "Statistical", "r4": "Not statistical"},
+      "explanation": "A statistical question expects answers that vary. Homework minutes and dog ages vary; the flagpole height and today's head count are single answers."
+    },
+    {
+      "id": "m6-c1-ti-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Two classes took the same quiz. Both classes had a mean score of 82 points. Class A had a mean absolute deviation (MAD) of 2 points. Class B had a MAD of 9 points. Which statement is true?",
+      "choices": [
+        {"id": "a", "text": "Scores in Class B were more spread out than scores in Class A."},
+        {"id": "b", "text": "Class B scored higher on average than Class A."},
+        {"id": "c", "text": "Class A had more students than Class B."},
+        {"id": "d", "text": "The scores in the two classes were spread out about the same amount."}
+      ],
+      "answer": "a",
+      "explanation": "The means are equal, so the centers match. A larger MAD means the scores are farther from the mean on average."
+    },
+    {
+      "id": "m6-c1-ti-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Students recorded how many books they read over winter break and made a dot plot. The table shows the dot plot data.\n\n| Books read | Number of students |\n|---|---|\n| 0 | 2 |\n| 1 | 5 |\n| 2 | 7 |\n| 3 | 4 |\n| 4 | 1 |\n| 9 | 1 |\n\nWhich statement best describes the distribution?",
+      "choices": [
+        {"id": "a", "text": "Most students read 1 to 3 books, and the one student who read 9 books is far from the rest."},
+        {"id": "b", "text": "The data are spread evenly from 0 to 9 books."},
+        {"id": "c", "text": "The center of the data is about 9 books."},
+        {"id": "d", "text": "Most students read 4 or more books."}
+      ],
+      "answer": "a",
+      "explanation": "16 of the 20 students read 1, 2 or 3 books, the data cluster around 2, and 9 is an unusual value."
+    },
+    {
+      "id": "m6-c1-tj-01",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.4", "6.SP.B.5c"], "dok": 2, "type": "multiple-choice",
+      "stem": "A box plot shows the points a basketball team scored in each game this season. The minimum is 4, the first quartile is 10, the median is 15, the third quartile is 22 and the maximum is 30. Which statement is true?",
+      "choices": [
+        {"id": "a", "text": "In about half of the games, the team scored between 10 and 22 points."},
+        {"id": "b", "text": "The median is 22 points."},
+        {"id": "c", "text": "The range is 12 points."},
+        {"id": "d", "text": "In about one quarter of the games, the team scored more than 15 points."}
+      ],
+      "answer": "a",
+      "explanation": "The middle half of the data lies between the quartiles, 10 and 22. The range is $30 - 4 = 26$, and about half the games had more than 15 points."
+    },
+    {
+      "id": "m6-c1-tj-02",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.5c"], "dok": 2, "type": "numeric",
+      "stem": "The mean of Priya's 5 quiz scores is 84. Four of her scores are 80, 90, 76 and 88. What is her fifth score?",
+      "answer": ["86"],
+      "explanation": "The 5 scores add to $5 \\times 84 = 420$. The four known scores add to 334. $420 - 334 = 86$."
+    },
+    {
+      "id": "m6-c1-tj-03",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.5c"], "dok": 2, "type": "numeric",
+      "stem": "Here are the number of minutes 8 students waited for the bus one morning:\n\n3, 5, 6, 8, 9, 11, 14, 16\n\nWhat is the interquartile range (IQR) of the data?",
+      "answer": ["7"],
+      "explanation": "The lower half is 3, 5, 6, 8, so Q1 = 5.5. The upper half is 9, 11, 14, 16, so Q3 = 12.5. $12.5 - 5.5 = 7$."
+    },
+    {
+      "id": "m6-c2-ta-01",
+      "subject": "math", "grade": 6, "claim": "m-c2", "target": "M.G6-8.C2.TA",
+      "standards": ["6.RP.A.3c"], "dok": 2, "type": "numeric",
+      "stem": "The middle school sold 240 tickets to the spring play. 35% of the tickets were adult tickets that cost 8 dollars each. The rest were student tickets that cost 5 dollars each. How many dollars did the school collect from ticket sales?",
+      "answer": ["1452", "1,452"],
+      "explanation": "Adult tickets: $0.35 \\times 240 = 84$, which brings in $84 \\times 8 = 672$ dollars. Student tickets: $240 - 84 = 156$, which brings in $156 \\times 5 = 780$ dollars. $672 + 780 = 1{,}452$."
+    },
+    {
+      "id": "m6-c2-tb-01",
+      "subject": "math", "grade": 6, "claim": "m-c2", "target": "M.G6-8.C2.TB",
+      "standards": ["6.RP.A.3d", "6.RP.A.3b"], "dok": 2, "type": "numeric",
+      "stem": "Marisol runs at a steady pace of 8 minutes per mile. She enters a 5-kilometer race. Use 1 mile = 1.6 kilometers. How many minutes will it take her to finish the race?",
+      "answer": ["25"],
+      "explanation": "5 kilometers is $5 \\div 1.6 = 3.125$ miles. $3.125 \\times 8 = 25$ minutes."
+    },
+    {
+      "id": "m6-c2-tc-01",
+      "subject": "math", "grade": 6, "claim": "m-c2", "target": "M.G6-8.C2.TC",
+      "standards": ["6.NS.C.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "A town map is drawn on a coordinate plane where each unit is 1 block. The school is at $(-2, 3)$ and the park is at $(5, 3)$. Ana writes $|-2| + |5| = 7$. What does the 7 represent?",
+      "choices": [
+        {"id": "a", "text": "The number of blocks between the school and the park"},
+        {"id": "b", "text": "The x-coordinate of the park"},
+        {"id": "c", "text": "The number of blocks from the origin to the park"},
+        {"id": "d", "text": "The number of blocks from the school to the x-axis"}
+      ],
+      "answer": "a",
+      "explanation": "The two points have the same y-coordinate and are on opposite sides of the y-axis, so the distance between them is $2 + 5 = 7$ blocks."
+    },
+    {
+      "id": "m6-c2-td-01",
+      "subject": "math", "grade": 6, "claim": "m-c2", "target": "M.G6-8.C2.TD",
+      "standards": ["6.NS.A.1", "6.RP.A.3"], "dok": 3, "type": "numeric",
+      "stem": "A granola recipe makes 4 servings and uses $\\frac{3}{4}$ cup of oats. Lena has $2\\frac{1}{4}$ cups of oats. If she uses all of the oats and keeps the recipe in the same ratio, how many servings can she make?",
+      "answer": ["12"],
+      "explanation": "$2\\frac{1}{4} \\div \\frac{3}{4} = \\frac{9}{4} \\div \\frac{3}{4} = 3$ batches. $3 \\times 4 = 12$ servings."
+    },
+    {
+      "id": "m6-c3-ta-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TA",
+      "standards": ["6.NS.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "Jay says, \"Dividing a number by a fraction always gives an answer bigger than the number you started with.\"\n\nSelect **all** the examples that show Jay's claim is false.",
+      "choices": [
+        {"id": "a", "text": "$6 \\div \\frac{3}{2} = 4$"},
+        {"id": "b", "text": "$\\frac{1}{2} \\div \\frac{1}{4} = 2$"},
+        {"id": "c", "text": "$10 \\div \\frac{5}{4} = 8$"},
+        {"id": "d", "text": "$3 \\div \\frac{1}{3} = 9$"},
+        {"id": "e", "text": "$\\frac{2}{3} \\div \\frac{4}{3} = \\frac{1}{2}$"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Dividing by a fraction greater than 1, such as $\\frac{3}{2}$, $\\frac{5}{4}$ or $\\frac{4}{3}$, gives a smaller quotient. Choices b and d fit Jay's claim."
+    },
+    {
+      "id": "m6-c3-tb-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TB",
+      "standards": ["6.EE.A.3", "6.EE.A.4"], "dok": 3, "type": "short-text",
+      "stem": "Omar says the expressions $2(x + 4)$ and $2x + 4$ are equivalent. Is Omar correct? Explain your reasoning.",
+      "answer": null,
+      "rubric": "2 points: States that Omar is not correct and gives a complete reason, such as the distributive property gives $2(x + 4) = 2x + 8$, which is not the same as $2x + 4$, or a substitution such as $x = 1$ gives 10 for the first expression and 6 for the second. 1 point: States Omar is not correct with an incomplete reason, such as only rewriting $2(x + 4)$ as $2x + 8$ without comparing, or only one test value with an error. 0 points: Agrees with Omar or gives no reasoning."
+    },
+    {
+      "id": "m6-c3-tc-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TC",
+      "standards": ["6.RP.A.3b"], "dok": 2, "type": "multiple-choice",
+      "stem": "A family drove 150 miles in 3 hours on the way to Yosemite. Carmen says, \"So we will drive 250 miles in 5 hours.\" What assumption is Carmen making?",
+      "choices": [
+        {"id": "a", "text": "The car will keep traveling at the same average speed."},
+        {"id": "b", "text": "The trip is 250 miles long."},
+        {"id": "c", "text": "The car will speed up during the last 2 hours."},
+        {"id": "d", "text": "The family will stop for 2 hours."}
+      ],
+      "answer": "a",
+      "explanation": "150 miles in 3 hours is 50 miles per hour. Using $50 \\times 5 = 250$ assumes that rate stays the same."
+    },
+    {
+      "id": "m6-c3-td-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TD",
+      "standards": ["6.EE.A.2c", "6.EE.B.5"], "dok": 3, "type": "matching-table",
+      "stem": "Lia claims, \"$x^2$ is always greater than $x$.\" Test the claim for each value of $x$.",
+      "rows": [
+        {"id": "r1", "text": "$x = 3$"},
+        {"id": "r2", "text": "$x = 1$"},
+        {"id": "r3", "text": "$x = \\frac{1}{2}$"},
+        {"id": "r4", "text": "$x = 0$"},
+        {"id": "r5", "text": "$x = 10$"}
+      ],
+      "columns": ["$x^2 > x$ is true", "$x^2 > x$ is false"],
+      "answer": {"r1": "$x^2 > x$ is true", "r2": "$x^2 > x$ is false", "r3": "$x^2 > x$ is false", "r4": "$x^2 > x$ is false", "r5": "$x^2 > x$ is true"},
+      "explanation": "$9 > 3$ and $100 > 10$ are true. For $x = 1$ and $x = 0$, $x^2 = x$. For $x = \\frac{1}{2}$, $x^2 = \\frac{1}{4}$, which is less than $\\frac{1}{2}$. The claim holds only for numbers greater than 1."
+    },
+    {
+      "id": "m6-c3-te-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TE",
+      "standards": ["6.EE.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Mia evaluated $20 - 2 \\times 3^2$ like this:\n\n$20 - 2 = 18$, then $18 \\times 9 = 162$.\n\nWhich statement describes Mia's error?",
+      "choices": [
+        {"id": "a", "text": "She subtracted before multiplying. The correct value is $20 - 18 = 2$."},
+        {"id": "b", "text": "She should have found $2 \\times 3$ first and then squared it, so the value is $20 - 36 = -16$."},
+        {"id": "c", "text": "She should have written $3^2$ as 6, so the value is $18 \\times 6 = 108$."},
+        {"id": "d", "text": "She made no error. The value is 162."}
+      ],
+      "answer": "a",
+      "explanation": "Exponents come first ($3^2 = 9$), then multiplication ($2 \\times 9 = 18$), then subtraction ($20 - 18 = 2$)."
+    },
+    {
+      "id": "m6-c3-tf-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TF",
+      "standards": ["6.RP.A.1", "6.RP.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "A tape diagram shows the ratio of boys to girls in the chess club. The boys' tape has 3 equal parts and the girls' tape has 5 equal parts of the same size. There are 40 students in the club. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "Each part of the tape diagram represents 5 students."},
+        {"id": "b", "text": "There are 15 boys in the club."},
+        {"id": "c", "text": "There are 25 boys in the club."},
+        {"id": "d", "text": "Boys make up $\\frac{3}{5}$ of the club."},
+        {"id": "e", "text": "There are 10 more girls than boys."}
+      ],
+      "answer": ["a", "b", "e"],
+      "explanation": "There are 8 equal parts in all, so each part is $40 \\div 8 = 5$ students. Boys: $3 \\times 5 = 15$. Girls: $5 \\times 5 = 25$. Boys are $\\frac{3}{8}$ of the club."
+    },
+    {
+      "id": "m6-c3-tg-01",
+      "subject": "math", "grade": 6, "claim": "m-c3", "target": "M.G6-8.C3.TG",
+      "standards": ["6.NS.C.7d", "6.NS.C.7c"], "dok": 3, "type": "multiple-choice",
+      "stem": "Leo says, \"If one number is greater than another number, then it also has the greater absolute value.\" When does Leo's reasoning work?",
+      "choices": [
+        {"id": "a", "text": "It works when both numbers are 0 or positive, but it can fail when a number is negative. For example, $2 > -5$ but $|2| < |-5|$."},
+        {"id": "b", "text": "It always works, because absolute value never changes the order of two numbers."},
+        {"id": "c", "text": "It works only when both numbers are negative, such as $-3 > -8$."},
+        {"id": "d", "text": "It never works, because absolute value always reverses the order of two numbers."}
+      ],
+      "answer": "a",
+      "explanation": "For numbers that are 0 or positive, absolute value does not change them. For negatives the order can flip: $-3 > -8$ but $|-3| < |-8|$."
+    },
+    {
+      "id": "m6-c4-ta-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TA",
+      "standards": ["6.RP.A.3c"], "dok": 2, "type": "numeric",
+      "stem": "A soccer ball costs 64 dollars. The sporting goods store takes 25% off the price. Then Marco uses a coupon for 10 dollars off the sale price. How many dollars does Marco pay?",
+      "answer": ["38"],
+      "explanation": "25% of 64 is 16, so the sale price is 48 dollars. $48 - 10 = 38$ dollars."
+    },
+    {
+      "id": "m6-c4-tb-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TB",
+      "standards": ["6.EE.C.9", "6.EE.A.2c"], "dok": 3, "type": "numeric",
+      "stem": "Two community pools offer summer passes.\n\n| Pool | Cost |\n|---|---|\n| Pool A | 60 dollars to join, plus 2 dollars per visit |\n| Pool B | No fee to join, 5 dollars per visit |\n\nDaniela plans to go 25 times this summer. She will choose the pool that costs less for 25 visits. How many dollars will she save compared with the other pool?",
+      "answer": ["15"],
+      "explanation": "Pool A: $60 + 2 \\times 25 = 110$ dollars. Pool B: $5 \\times 25 = 125$ dollars. Pool A saves $125 - 110 = 15$ dollars."
+    },
+    {
+      "id": "m6-c4-tc-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TC",
+      "standards": ["6.RP.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "A class is planning water for a 3-day outdoor science camp. They write: 32 students $\\times$ 4 bottles per day $\\times$ 3 days $= 384$ bottles.\n\nSelect the **two** assumptions the class is making.",
+      "choices": [
+        {"id": "a", "text": "Every student drinks 4 bottles each day."},
+        {"id": "b", "text": "All 32 students are at camp for all 3 days."},
+        {"id": "c", "text": "Water bottles come in cases of 24."},
+        {"id": "d", "text": "Students drink more water on the first day."},
+        {"id": "e", "text": "Some students will bring their own water."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The product uses the same 32 students and the same 4 bottles for every day."
+    },
+    {
+      "id": "m6-c4-td-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TD",
+      "standards": ["6.RP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Sam's car went 168 miles on 6 gallons of gas. He calculated $168 \\div 6 = 28$ and $6 \\div 168 \\approx 0.036$. What does 0.036 mean in this situation?",
+      "choices": [
+        {"id": "a", "text": "The car uses about 0.036 gallon of gas for each mile."},
+        {"id": "b", "text": "The car goes about 0.036 mile on each gallon of gas."},
+        {"id": "c", "text": "The car needs about 0.036 more gallons to finish the trip."},
+        {"id": "d", "text": "The car goes about 0.036 mile per hour."}
+      ],
+      "answer": "a",
+      "explanation": "Gallons divided by miles gives gallons per mile. The other unit rate, 28, is miles per gallon."
+    },
+    {
+      "id": "m6-c4-te-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TE",
+      "standards": ["6.EE.C.9"], "dok": 3, "type": "multiple-choice",
+      "stem": "A class modeled the height of a sunflower with the equation $h = 2d$, where $h$ is the height in centimeters and $d$ is the number of days since they started measuring. Their model said the plant was 0 cm tall on day 0. Then they found that the plant was already 5 cm tall on day 0 and still grew 2 cm each day. Which equation is a better model?",
+      "choices": [
+        {"id": "a", "text": "$h = 2d + 5$"},
+        {"id": "b", "text": "$h = 5d + 2$"},
+        {"id": "c", "text": "$h = 7d$"},
+        {"id": "d", "text": "$h = 2(d + 5)$"}
+      ],
+      "answer": "a",
+      "explanation": "The plant starts at 5 cm and adds 2 cm each day, so $h = 2d + 5$. Choice d starts the plant at 10 cm."
+    },
+    {
+      "id": "m6-c4-tf-01",
+      "subject": "math", "grade": 6, "claim": "m-c4", "target": "M.G6-8.C4.TF",
+      "standards": ["6.RP.A.3a"], "dok": 2, "type": "numeric",
+      "stem": "A bakery mixes flour and sugar in the ratio 5 to 2. One morning the baker uses 12 cups of sugar. How many cups of flour and sugar together does the baker use?",
+      "answer": ["42"],
+      "explanation": "12 cups of sugar is $2 \\times 6$, so flour is $5 \\times 6 = 30$ cups. $30 + 12 = 42$ cups."
+    }
+  ]
+}

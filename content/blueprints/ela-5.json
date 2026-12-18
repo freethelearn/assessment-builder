@@ -1,0 +1,1582 @@
+{
+ "subject": "ela",
+ "grade": 5,
+ "formats": {
+  "taskModels": {
+   "multiple-choice": 24.0,
+   "multi-select": 24.0,
+   "hot-text": 21.0,
+   "ebsr": 7.0,
+   "short-text": 7.0,
+   "full-write": 3.0,
+   "matching-table": 1.0
+  },
+  "taskModelShare": {
+   "multiple-choice": 0.2759,
+   "multi-select": 0.2759,
+   "hot-text": 0.2414,
+   "ebsr": 0.0805,
+   "short-text": 0.0805,
+   "full-write": 0.0345,
+   "matching-table": 0.0115
+  },
+  "blueprintShare": {
+   "adjusted": {
+    "multiple-choice": 0.2743,
+    "multi-select": 0.2743,
+    "hot-text": 0.2034,
+    "ebsr": 0.1106,
+    "short-text": 0.052,
+    "full-write": 0.0366,
+    "matching-table": 0.0488
+   },
+   "full": {
+    "multiple-choice": 0.2922,
+    "multi-select": 0.2922,
+    "hot-text": 0.1961,
+    "ebsr": 0.116,
+    "short-text": 0.0444,
+    "matching-table": 0.059
+   }
+  },
+  "blueprintItems": {
+   "adjusted": 20.5,
+   "full": 36.0
+  }
+ },
+ "claims": [
+  {
+   "claim": "e-c1",
+   "name": "Reading",
+   "description": "Students can read closely and analytically to comprehend a range of increasingly complex literary and informational texts.",
+   "targets": [
+    {
+     "slug": "e-g5-c1-t1",
+     "code": "E.G5.C1.T1",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t2",
+     "code": "E.G5.C1.T2",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.2",
+       "text": "Determine a theme of a story, drama, or poem from details in the text, including how characters in a story or drama respond to challenges or how the speaker in a poem reflects upon a topic; summarize the text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t3",
+     "code": "E.G5.C1.T3",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on grade 5 reading and content , choosing flexibly from a range of strategies.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.a",
+       "text": "Use context (e.g., cause/effect relationships and comparisons in text) as a clue to the meaning of a word or phrase.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.b",
+       "text": "Use common, grade-appropriate Greek and Latin affixes and roots as clues to the meaning of a word (e.g., photograph, photosynthesis ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.c",
+       "text": "Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.c",
+       "text": "Use the relationship between particular words (e.g., synonyms, antonyms, homographs) to better understand each of the words.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including figurative language such as metaphors and similes.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t4",
+     "code": "E.G5.C1.T4",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.3",
+       "text": "Compare and contrast two or more characters, settings, or events in a story or drama, drawing on specific details in the text (e.g., how characters interact).",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.6",
+       "text": "Describe how a narrator\u2019s or speaker\u2019s point of view influences how events are described.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.9",
+       "text": "Compare and contrast stories in the same genre (e.g., mysteries and adventure stories) on their approaches to similar themes and topics.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t5",
+     "code": "E.G5.C1.T5",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.3",
+       "text": "Compare and contrast two or more characters, settings, or events in a story or drama, drawing on specific details in the text (e.g., how characters interact).",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.6",
+       "text": "Describe how a narrator\u2019s or speaker\u2019s point of view influences how events are described.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t6",
+     "code": "E.G5.C1.T6",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.5",
+       "text": "Explain how a series of chapters, scenes, or stanzas fits together to provide the overall structure of a particular story, drama, or poem.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t7",
+     "code": "E.G5.C1.T7",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.5",
+       "text": "Demonstrate understanding of figurative language, word relationships, and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.a",
+       "text": "Interpret figurative language, including similes and metaphors, in context.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.b",
+       "text": "Recognize and explain the meaning of common idioms, adages, and proverbs.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.5.4",
+       "text": "Determine the meaning of words and phrases as they are used in a text, including figurative language such as metaphors and similes.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t8",
+     "code": "E.G5.C1.T8",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t9",
+     "code": "E.G5.C1.T9",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.2",
+       "text": "Determine two or more main ideas of a text and explain how they are supported by key details; summarize the text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t10",
+     "code": "E.G5.C1.T10",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on grade 5 reading and content , choosing flexibly from a range of strategies.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.a",
+       "text": "Use context (e.g., cause/effect relationships and comparisons in text) as a clue to the meaning of a word or phrase.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.b",
+       "text": "Use common, grade-appropriate Greek and Latin affixes and roots as clues to the meaning of a word (e.g., photograph, photosynthesis ).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.4.c",
+       "text": "Consult reference materials (e.g., dictionaries, glossaries, thesauruses), both print and digital, to find the pronunciation and determine or clarify the precise meaning of key words and phrases.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.c",
+       "text": "Use the relationship between particular words (e.g., synonyms, antonyms, homographs) to better understand each of the words.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.4",
+       "text": "Determine the meaning of general academic and domain-specific words and phrases in a text relevant to a grade 5 topic or subject area .",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t11",
+     "code": "E.G5.C1.T11",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "ebsr": 1,
+      "hot-text": 1,
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.3",
+       "text": "Explain the relationships or interactions between two or more individuals, events, ideas, or concepts in a historical, scientific, or technical text based on specific information in the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.6",
+       "text": "Analyze multiple accounts of the same event or topic, noting important similarities and differences in the point of view they represent.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.8",
+       "text": "Explain how an author uses reasons and evidence to support particular points in a text, identifying which reasons and evidence support which point(s).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.9",
+       "text": "Integrate information from several texts on the same topic in order to write or speak about the subject knowledgeably.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t12",
+     "code": "E.G5.C1.T12",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.3",
+       "text": "Explain the relationships or interactions between two or more individuals, events, ideas, or concepts in a historical, scientific, or technical text based on specific information in the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.6",
+       "text": "Analyze multiple accounts of the same event or topic, noting important similarities and differences in the point of view they represent.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t13",
+     "code": "E.G5.C1.T13",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.5",
+       "text": "Compare and contrast the overall structure (e.g., chronology, comparison, cause/effect, problem/solution) of events, ideas, concepts, or information in two or more texts.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c1-t14",
+     "code": "E.G5.C1.T14",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.4,
+      "full": 0.9,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": {
+       "items": "3-6",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.5",
+       "text": "Demonstrate understanding of figurative language, word relationships, and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.a",
+       "text": "Interpret figurative language, including similes and metaphors, in context.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.5.b",
+       "text": "Recognize and explain the meaning of common idioms, adages, and proverbs.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c2",
+   "name": "Writing",
+   "description": "Students can produce effective writing for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-g5-c2-t1a",
+     "code": "E.G5.C2.T1a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.5.3.a",
+       "text": "Orient the reader by establishing a situation and introducing a narrator and/or characters; organize an event sequence that unfolds naturally.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.b",
+       "text": "Use narrative techniques, such as dialogue, description, and pacing to develop experiences and events or show the responses of characters to situations.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.c",
+       "text": "Use a variety of transitional words and phrases to manage the sequence of events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.d",
+       "text": "Use concrete words and phrases and sensory details to convey experiences and events precisely.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.e",
+       "text": "Provide a conclusion that follows from the narrated experiences or events.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t1b",
+     "code": "E.G5.C2.T1b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.3.a",
+       "text": "Expand, combine, and reduce sentences for meaning, reader/listener interest, and style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.a",
+       "text": "Orient the reader by establishing a situation and introducing a narrator and/or characters; organize an event sequence that unfolds naturally.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.b",
+       "text": "Use narrative techniques, such as dialogue, description, and pacing to develop experiences and events or show the responses of characters to situations.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.c",
+       "text": "Use a variety of transitional words and phrases to manage the sequence of events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.d",
+       "text": "Use concrete words and phrases and sensory details to convey experiences and events precisely.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.e",
+       "text": "Provide a conclusion that follows from the narrated experiences or events.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t2",
+     "code": "E.G5.C2.T2",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.5.3.a",
+       "text": "Orient the reader by establishing a situation and introducing a narrator and/or characters; organize an event sequence that unfolds naturally.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.b",
+       "text": "Use narrative techniques, such as dialogue, description, and pacing to develop experiences and events or show the responses of characters to situations.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.c",
+       "text": "Use a variety of transitional words and phrases to manage the sequence of events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.d",
+       "text": "Use concrete words and phrases and sensory details to convey experiences and events precisely.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.e",
+       "text": "Provide a conclusion that follows from the narrated experiences or events.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.4",
+       "text": "Produce clear and coherent writing in which the development and organization are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.5",
+       "text": "With guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t3a",
+     "code": "E.G5.C2.T3a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.5.2.a",
+       "text": "Introduce a topic clearly, provide a general observation and group related information logically; include formatting (e.g., headings), illustrations, and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.b",
+       "text": "Develop the topic with facts, definitions, concrete details, quotations, or other information and examples related to the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.c",
+       "text": "Link ideas within and across categories of information using words, phrases, and clauses (e.g., in contrast, especially ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.e",
+       "text": "Provide a concluding statement or section related to the information or explanation presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t3b",
+     "code": "E.G5.C2.T3b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.3.a",
+       "text": "Expand, combine, and reduce sentences for meaning, reader/listener interest, and style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.a",
+       "text": "Introduce a topic clearly, provide a general observation and group related information logically; include formatting (e.g., headings), illustrations, and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.b",
+       "text": "Develop the topic with facts, definitions, concrete details, quotations, or other information and examples related to the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.c",
+       "text": "Link ideas within and across categories of information using words, phrases, and clauses (e.g., in contrast, especially ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.e",
+       "text": "Provide a concluding statement or section related to the information or explanation presented.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t4",
+     "code": "E.G5.C2.T4",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.5.2.a",
+       "text": "Introduce a topic clearly, provide a general observation and group related information logically; include formatting (e.g., headings), illustrations, and multimedia when useful to aiding comprehension.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.b",
+       "text": "Develop the topic with facts, definitions, concrete details, quotations, or other information and examples related to the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.c",
+       "text": "Link ideas within and across categories of information using words, phrases, and clauses (e.g., in contrast, especially ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.e",
+       "text": "Provide a concluding statement or section related to the information or explanation presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.4",
+       "text": "Produce clear and coherent writing in which the development and organization are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.5",
+       "text": "With guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t6a",
+     "code": "E.G5.C2.T6a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {
+      "short-text": 1
+     },
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.5.1.a",
+       "text": "Introduce a topic or text clearly, state an opinion, and create an organizational structure in which ideas are logically grouped to support the writer\u2019s purpose.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.b",
+       "text": "Provide logically ordered reasons that are supported by facts and details.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.c",
+       "text": "Link opinion and reasons using words, phrases, and clauses (e.g., consequently, specifically ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.d",
+       "text": "Provide a concluding statement or section related to the opinion presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t6b",
+     "code": "E.G5.C2.T6b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.3.a",
+       "text": "Expand, combine, and reduce sentences for meaning, reader/listener interest, and style.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.a",
+       "text": "Introduce a topic or text clearly, state an opinion, and create an organizational structure in which ideas are logically grouped to support the writer\u2019s purpose.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.b",
+       "text": "Provide logically ordered reasons that are supported by facts and details.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.c",
+       "text": "Link opinion and reasons using words, phrases, and clauses (e.g., consequently, specifically ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.d",
+       "text": "Provide a concluding statement or section related to the opinion presented.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t7",
+     "code": "E.G5.C2.T7",
+     "name": "Compose Full Texts",
+     "emphasis": "",
+     "doks": "Level 4: Extended Thinking",
+     "formats": {
+      "full-write": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "",
+       "pt": "1",
+       "size": 8,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": {
+       "items": "",
+       "pt": "",
+       "size": 8,
+       "category": "Organization/Purpose"
+      }
+     },
+     "standards": [
+      {
+       "code": "W.5.1.a",
+       "text": "Introduce a topic or text clearly, state an opinion, and create an organizational structure in which ideas are logically grouped to support the writer\u2019s purpose.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.b",
+       "text": "Provide logically ordered reasons that are supported by facts and details.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.c",
+       "text": "Link opinion and reasons using words, phrases, and clauses (e.g., consequently, specifically ).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.d",
+       "text": "Provide a concluding statement or section related to the opinion presented.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.4",
+       "text": "Produce clear and coherent writing in which the development and organization are appropriate to task, purpose, and audience.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.5",
+       "text": "With guidance and support from peers and adults, develop and strengthen writing as needed by planning, revising, editing, rewriting, or trying a new approach.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t8",
+     "code": "E.G5.C2.T8",
+     "name": "Language and Vocabulary Use",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.12,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Evidence/Elaboration"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Evidence/Elaboration"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.6",
+       "text": "Acquire and use accurately grade-appropriate general academic and domain-specific words and phrases, including those that signal contrast, addition, and other logical relationships (e.g., however, although, nevertheless, similarly, moreover, in addition).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.2.d",
+       "text": "Use precise language and domain-specific vocabulary to inform about or explain the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.3.d",
+       "text": "Use concrete words and phrases and sensory details to convey experiences and events precisely.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c2-t9",
+     "code": "E.G5.C2.T9",
+     "name": "Edit",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "hot-text": 1
+     },
+     "blueprint": {
+      "adjusted": 1.12,
+      "full": 3.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Conventions"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 1,
+       "category": "Conventions"
+      }
+     },
+     "standards": [
+      {
+       "code": "L.5.1",
+       "text": "Demonstrate command of the conventions of standard English grammar and usage when writing or speaking.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.5.2",
+       "text": "Demonstrate command of the conventions of standard English capitalization, punctuation, and spelling when writing.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c3",
+   "name": "Speaking & Listening",
+   "description": "Students can employ effective speaking and listening skills for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-g5-c3-t4",
+     "code": "E.G5.C3.T4",
+     "name": "Listen/Interpret",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 1,
+      "multi-select": 1,
+      "ebsr": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 4.0,
+      "full": 8.5,
+      "adjustedGroup": {
+       "items": "4",
+       "pt": "",
+       "size": 1,
+       "category": "Listening"
+      },
+      "fullGroup": {
+       "items": "8-9",
+       "pt": "",
+       "size": 1,
+       "category": "Listening"
+      }
+     },
+     "standards": [
+      {
+       "code": "SL.5.2",
+       "text": "Summarize a written text read aloud or information presented in diverse media and formats, including visually, quantitatively, and orally.",
+       "emphasis": ""
+      },
+      {
+       "code": "SL.5.3",
+       "text": "Summarize the points a speaker makes and explain how each claim is supported by reasons and evidence.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c4",
+   "name": "Research / Inquiry",
+   "description": "Students can engage in research/inquiry to investigate topics, and to analyze, integrate, and present information.",
+   "targets": [
+    {
+     "slug": "e-g5-c4-t2",
+     "code": "E.G5.C4.T2",
+     "name": "Interpret & Integrate Information",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "multi-select": 2,
+      "hot-text": 3
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.6",
+       "text": "Analyze multiple accounts of the same event or topic, noting important similarities and differences in the point of view they represent.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.9",
+       "text": "Integrate information from several texts on the same topic in order to write or speak about the subject knowledgeably.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c4-t3",
+     "code": "E.G5.C4.T3",
+     "name": "Analyze Information / Sources",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "multi-select": 2
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-g5-c4-t4",
+     "code": "E.G5.C4.T4",
+     "name": "Use Evidence",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "multi-select": 2,
+      "hot-text": 3
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      }
+     },
+     "standards": [
+      {
+       "code": "RI.5.1",
+       "text": "Quote accurately from a text when explaining what the text says explicitly and when drawing inferences from the text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.6",
+       "text": "Analyze multiple accounts of the same event or topic, noting important similarities and differences in the point of view they represent.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.7",
+       "text": "Draw on information from multiple print or digital sources, demonstrating the ability to locate an answer to a question quickly or to solve a problem efficiently.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.5.9",
+       "text": "Integrate information from several texts on the same topic in order to write or speak about the subject knowledgeably.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.1.b",
+       "text": "Provide logically ordered reasons that are supported by facts and details.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.8",
+       "text": "Recall relevant information from experiences or gather relevant information from print and digital sources; summarize or paraphrase information in notes and finished work, and provide a list of sources.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.5.9",
+       "text": "Draw evidence from literary or informational texts to support analysis, reflection, and research.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

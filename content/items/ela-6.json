@@ -1,0 +1,498 @@
+{
+  "subject": "ela",
+  "grade": 6,
+  "items": [
+    {
+      "id": "e6-lit1-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.4.a", "RL.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "In paragraph 7, Naomi says that Benny \"forked my queen and rook.\" Based on the events in paragraph 4, what does **forked** mean in chess?",
+      "choices": [
+        {"id": "a", "text": "traded one piece for another piece of equal value"},
+        {"id": "b", "text": "trapped the king so that it could not move"},
+        {"id": "c", "text": "attacked two pieces at the same time with one piece"},
+        {"id": "d", "text": "moved a piece backward to protect it"}
+      ],
+      "answer": "c",
+      "explanation": "Paragraph 4 says Benny's knight attacked her queen and her rook at the same time."
+    },
+    {
+      "id": "e6-lit1-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T1",
+      "standards": ["RL.6.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Why does Naomi \"almost feel sorry\" for Benny before their game begins?",
+      "choices": [
+        {"id": "a", "text": "She expects to beat him easily because he is young and small."},
+        {"id": "b", "text": "She knows he lost his first two games of the day."},
+        {"id": "c", "text": "She can tell from his humming that he is very nervous."},
+        {"id": "d", "text": "She has heard that he only recently learned to play."}
+      ],
+      "answer": "a",
+      "explanation": "Naomi has not lost in eleven months, and Benny is a third grader who has to kneel on his chair, so she assumes she will win."
+    },
+    {
+      "id": "e6-lit1-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T2",
+      "standards": ["RL.6.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Which statement best expresses a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "Younger players are often more skilled than older ones."},
+        {"id": "b", "text": "It is important to keep a record of your successes."},
+        {"id": "c", "text": "A good coach protects players from losing."},
+        {"id": "d", "text": "A loss can teach lessons that a win cannot."}
+      ],
+      "answer": "d",
+      "explanation": "Mr. Delgado says a loss tells you something you didn't know yet, and Naomi starts a list of what she learns."
+    },
+    {
+      "id": "e6-lit1-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T1",
+      "standards": ["RL.6.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e6-lit1",
+      "stem": "Which **two** details show that Naomi underestimated Benny? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "She almost felt sorry for him when she saw him set up his pieces."},
+        {"id": "b", "text": "She ate her lunch calmly after winning her first two games."},
+        {"id": "c", "text": "His first moves looked careless to her."},
+        {"id": "d", "text": "She sat on the curb with her hood pulled over her head."},
+        {"id": "e", "text": "She took notes on the back of her score sheet."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Feeling sorry for him and seeing his moves as careless both show she did not take him seriously. Her calm lunch came before she knew who Benny was."
+    },
+    {
+      "id": "e6-lit1-05",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T6",
+      "standards": ["RL.6.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "How does paragraph 9 fit into the overall structure of the story?",
+      "choices": [
+        {"id": "a", "text": "It introduces the conflict between Naomi and Benny."},
+        {"id": "b", "text": "It is the turning point where Naomi realizes why she lost, which leads to her decision to talk to Benny."},
+        {"id": "c", "text": "It describes the most exciting moment of the chess game."},
+        {"id": "d", "text": "It shows how the story ends for Naomi and Mr. Delgado."}
+      ],
+      "answer": "b",
+      "explanation": "In paragraph 9 Naomi first understands that she never asked what Benny's moves were for. That realization leads her to ask Benny about his opening."
+    },
+    {
+      "id": "e6-lit1-06",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T2",
+      "standards": ["RL.6.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e6-lit1",
+      "stem": "Select **two** sentences from the story that best convey the lesson Naomi learns.",
+      "selectable": [
+        {"id": "s1", "text": "Naomi liked to think it was more like five."},
+        {"id": "s2", "text": "Naomi almost felt sorry for him."},
+        {"id": "s3", "text": "Whichever piece she saved, she would lose the other."},
+        {"id": "s4", "text": "A loss tells you something you didn't know yet."},
+        {"id": "s5", "text": "She stopped feeling sorry by the ninth move."},
+        {"id": "s6", "text": "Instead, she started a new sheet and gave it a title: Things I Didn't Know Yet."}
+      ],
+      "answer": ["s4", "s6"],
+      "explanation": "Mr. Delgado states the lesson, and Naomi's new list shows she has taken it to heart."
+    },
+    {
+      "id": "e6-lit1-07",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.1", "RL.6.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does Mr. Delgado ask Naomi how Benny got his knight to that square?",
+          "choices": [
+            {"id": "a", "text": "He is checking whether she remembers the rules for moving a knight."},
+            {"id": "b", "text": "He suspects that Benny broke a rule during the game."},
+            {"id": "c", "text": "He wants her to think about what she could learn from the game."},
+            {"id": "d", "text": "He wants to show that he understands chess better than she does."}
+          ],
+          "answer": "c"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"For a while he did not say anything.\""},
+            {"id": "b", "text": "\"A loss tells you something you didn't know yet.\""},
+            {"id": "c", "text": "\"Her neck went hot.\""},
+            {"id": "d", "text": "\"Naomi walked straight past Mr. Delgado and out to the parking lot, where she sat on the curb with her hood pulled over her head.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Mr. Delgado's question leads to his point that losses teach something new."
+    },
+    {
+      "id": "e6-lit1-08",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.1", "RL.6.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-lit1",
+      "stem": "At the beginning of the story, Naomi keeps a list of her wins. At the end, she starts a new list called \"Things I Didn't Know Yet.\" Explain how the two lists show the way Naomi changes over the course of the story. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the first list shows Naomi's pride in winning and that the second shows she now values learning from others and from losses, AND supports the explanation with at least one detail from the story (for example, the list spilling onto a second sheet; underestimating Benny; wanting to quit; Mr. Delgado's comment; asking Benny to show his opening). 1 point: Describes a change with no supporting detail, OR describes the lists without explaining what they show about Naomi. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e6-inf1-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.a", "RI.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "According to paragraph 4, what is a **chorobates**?",
+      "choices": [
+        {"id": "a", "text": "a tunnel dug through a hill"},
+        {"id": "b", "text": "a tool used to check whether the ground is level"},
+        {"id": "c", "text": "a bridge that carries water across a valley"},
+        {"id": "d", "text": "an official who repaired the aqueducts"}
+      ],
+      "answer": "b",
+      "explanation": "The paragraph describes the chorobates as a long wooden table with a groove of water used to check whether the ground was level."
+    },
+    {
+      "id": "e6-inf1-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T8",
+      "standards": ["RI.6.1", "RH.6-8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "According to the article, why did most aqueduct channels run underground or along the surface instead of on bridges?",
+      "choices": [
+        {"id": "a", "text": "Stone arches cost too much to build in most places."},
+        {"id": "b", "text": "Gravity could move water only through underground channels."},
+        {"id": "c", "text": "Channels on or under the ground kept the water protected from dirt, animals, and heat."},
+        {"id": "d", "text": "Water traveled faster through underground channels."}
+      ],
+      "answer": "c",
+      "explanation": "Paragraph 5 says surface and underground channels protected the water from dirt, animals, and the sun. Cost is not mentioned."
+    },
+    {
+      "id": "e6-inf1-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T9",
+      "standards": ["RI.6.2", "RH.6-8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "Which statement best expresses the central idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Roman engineers used gravity, careful measurement, and strong materials to carry water over long distances."},
+        {"id": "b", "text": "The Pont du Gard is the most famous aqueduct the Romans ever built."},
+        {"id": "c", "text": "Roman concrete was strong enough to harden underwater."},
+        {"id": "d", "text": "Rome had eleven aqueducts by the end of its empire."}
+      ],
+      "answer": "a",
+      "explanation": "The article as a whole explains how the aqueducts worked and were built. The other choices are supporting details."
+    },
+    {
+      "id": "e6-inf1-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T13",
+      "standards": ["RI.6.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "How does paragraph 3 contribute to the development of ideas in the article?",
+      "choices": [
+        {"id": "a", "text": "It tells the history of the first aqueduct built in Rome."},
+        {"id": "b", "text": "It compares Roman aqueducts with modern water pipes."},
+        {"id": "c", "text": "It argues that the aqueducts were the greatest Roman invention."},
+        {"id": "d", "text": "It explains the scientific idea that made the aqueducts work, which the next paragraphs build on."}
+      ],
+      "answer": "d",
+      "explanation": "Paragraph 3 explains gravity and slope. Paragraph 4 then describes how builders kept that slope across hills and valleys."
+    },
+    {
+      "id": "e6-inf1-05",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T8",
+      "standards": ["RI.6.1", "RH.6-8.3"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e6-inf1",
+      "stem": "Which **two** challenges did builders have to solve in order to keep an aqueduct's slope steady? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Hills stood in the way, so workers dug tunnels."},
+        {"id": "b", "text": "The water of the Tiber River was muddy."},
+        {"id": "c", "text": "Valleys dropped away, so workers built bridges."},
+        {"id": "d", "text": "Minerals built up inside the channels."},
+        {"id": "e", "text": "Enemies could find and damage the channels."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraph 4 explains that tunnels and bridges kept the slope steady across uneven land. The other choices are problems the Romans faced, but not problems of slope."
+    },
+    {
+      "id": "e6-inf1-06",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T9",
+      "standards": ["RI.6.2"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e6-inf1",
+      "stem": "The author states that \"the aqueducts needed constant care.\" Select **two** sentences from the article that best support this idea.",
+      "selectable": [
+        {"id": "s1", "text": "When a hill stood in the way, workers dug a tunnel through it."},
+        {"id": "s2", "text": "Engineers often lined the water channels with a waterproof plaster so that little water leaked out along the way."},
+        {"id": "s3", "text": "Minerals in the water built up inside the channels, slowly narrowing them, so workers had to scrape the walls clean."},
+        {"id": "s4", "text": "A team of workers led by an official called the curator aquarum was responsible for inspecting and repairing the system."},
+        {"id": "s5", "text": "Its three levels of arches rise about 160 feet above the river below."}
+      ],
+      "answer": ["s3", "s4"],
+      "explanation": "Scraping out mineral buildup and an official team for inspection and repair both describe ongoing care after construction."
+    },
+    {
+      "id": "e6-inf1-07",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.1", "RI.6.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Based on the article, why were aqueduct bridges built only in certain places along the route?",
+          "choices": [
+            {"id": "a", "text": "Bridges were cheaper and faster to build than underground channels."},
+            {"id": "b", "text": "Bridges were needed only where the ground dropped too low to keep the channel's gentle slope."},
+            {"id": "c", "text": "The Romans wanted people in every town to be able to see the arches."},
+            {"id": "d", "text": "Water flowed more quickly across a bridge than through a tunnel."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which **two** sentences from the article best support the answer to Part A? Select **two** answers.",
+          "choices": [
+            {"id": "a", "text": "\"Engineers started at a water source that was higher than the city and then built a channel that sloped gently downhill the whole way.\""},
+            {"id": "b", "text": "\"When the channel reached a valley, they built a bridge to carry the water across.\""},
+            {"id": "c", "text": "\"But they made up only a small part of the system.\""},
+            {"id": "d", "text": "\"The Romans had a powerful material for these projects: concrete.\""},
+            {"id": "e", "text": "\"Wealthy families could pay to have water piped directly into their homes.\""}
+          ],
+          "answer": ["a", "b"]
+        }
+      ],
+      "explanation": "The channel had to slope gently the whole way, so a bridge was needed only where a valley would have broken that slope."
+    },
+    {
+      "id": "e6-inf1-08",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.1", "RI.6.8"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-inf1",
+      "stem": "In the last paragraph, the author claims that the aqueducts \"show what careful planning and simple science can accomplish.\" Explain how the author supports this claim. Use **two** details from the article in your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains how the article supports the claim with two relevant details, one about planning or measurement and one about science or results (for example, using gravity instead of pumps; keeping a slope of a foot or two per mile; the chorobates; tunnels and bridges; concrete that sets underwater; the Pont du Gard still standing; the Aqua Virgo still supplying the Trevi Fountain). 1 point: Gives one relevant detail with explanation, OR lists two details without explaining how they support the claim. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e6-w-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T3b",
+      "standards": ["W.6.2.e", "L.6.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an informative report about honeybees. Read the paragraph.\n\nBees communicate in surprising ways. When a honeybee finds a good patch of flowers, it returns to the hive and performs a waggle dance. The direction of the dance tells other bees which way to fly, and the length of the waggle shows how far away the flowers are. **This is a seriously awesome way for bees to talk.**\n\nWhich sentence should replace the bold sentence to keep a formal style?",
+      "choices": [
+        {"id": "a", "text": "Bees are totally amazing little bugs."},
+        {"id": "b", "text": "This dance allows bees to share precise information without making a sound."},
+        {"id": "c", "text": "I think that is so cool, don't you?"},
+        {"id": "d", "text": "Bees dance a lot."}
+      ],
+      "answer": "b",
+      "explanation": "Choice B uses formal language and adds information. The others are casual or too vague."
+    },
+    {
+      "id": "e6-w-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T8",
+      "standards": ["W.6.3.d", "L.6.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the sentence.\n\nThe kitchen smelled good.\n\nWhich revision uses the most precise sensory language?",
+      "choices": [
+        {"id": "a", "text": "The kitchen smelled really, really good."},
+        {"id": "b", "text": "The kitchen had a nice smell in it."},
+        {"id": "c", "text": "The kitchen smelled like warm cinnamon and browned butter."},
+        {"id": "d", "text": "The kitchen smelled good to everyone."}
+      ],
+      "answer": "c",
+      "explanation": "Choice C names specific smells, so the reader can imagine them."
+    },
+    {
+      "id": "e6-w-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence.\n\nIf students want to join the robotics club, you have to sign up by Friday.\n\nThe sentence has an incorrect shift in pronoun. Which revision corrects the error?",
+      "choices": [
+        {"id": "a", "text": "If students want to join the robotics club, they have to sign up by Friday."},
+        {"id": "b", "text": "If students want to join the robotics club, we have to sign up by Friday."},
+        {"id": "c", "text": "If students want to join the robotics club, he have to sign up by Friday."},
+        {"id": "d", "text": "If students want to join the robotics club, you has to sign up by Friday."}
+      ],
+      "answer": "a",
+      "explanation": "The sentence is about students, so the pronoun should be they, which agrees in person and number."
+    },
+    {
+      "id": "e6-w-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about the garden club. One sentence is missing the commas needed to set off extra information. Select the sentence that has the error.",
+      "selectable": [
+        {"id": "s1", "text": "Our school's garden club meets every Tuesday after school."},
+        {"id": "s2", "text": "Ms. Alvarez, who teaches seventh-grade science, started the club three years ago."},
+        {"id": "s3", "text": "Last spring, the club planted tomatoes, peppers, and squash."},
+        {"id": "s4", "text": "Mr. Chen who runs the local food bank picks up the extra vegetables every Friday."},
+        {"id": "s5", "text": "Everyone in the club agrees that fresh food tastes better."}
+      ],
+      "answer": ["s4"],
+      "explanation": "The phrase \"who runs the local food bank\" adds extra information about Mr. Chen, so it should be set off with commas."
+    },
+    {
+      "id": "e6-w-05",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T2",
+      "standards": ["W.6.3.a", "W.6.3.b", "W.6.3.c", "W.6.3.d", "W.6.3.e", "W.6.4"],
+      "dok": 3,
+      "type": "full-write",
+      "stem": "Write a story about a character who has to learn a new skill quickly in order to help someone else.\n\nIn your story, be sure to:\n\n- introduce the narrator or characters and the situation\n- organize events so they unfold naturally and logically\n- use dialogue, pacing, and description to develop the events and characters\n- use transition words to show shifts in time or setting\n- use precise words and sensory language\n- end with a conclusion that follows from the events",
+      "answer": null,
+      "rubric": "4 points: Organization: establishes the situation and characters, events unfold in a logical sequence with clear transitions, and the conclusion follows from the events. Elaboration: dialogue, pacing, and description develop characters and events; precise words and sensory details. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: mostly logical sequence with some transitions and an adequate ending. Elaboration: some dialogue or description. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: sequence is uneven or the ending is abrupt. Elaboration: events are mostly summarized with little description. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little sense of sequence. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+    },
+    {
+      "id": "e6-r-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c4",
+      "target": "E.G6.C4.T4",
+      "standards": ["W.6.1.b", "W.6.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument that middle schools should start later in the morning so that students are more alert in class. Read the three sources.\n\n**Source 1:** During the teen years, the body's internal clock shifts, so many adolescents do not feel sleepy until later at night. Waking early for school can leave them without enough sleep, which makes it harder to pay attention.\n\n**Source 2:** Some parents worry that a later start time would make it harder for them to get to work on time after dropping off their children.\n\n**Source 3:** School buses in many districts run on tight schedules shared by elementary, middle, and high schools.\n\nWhich source best supports the student's argument?",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it explains why early start times can leave students tired and less able to focus"},
+        {"id": "b", "text": "Source 2, because it describes how start times affect families"},
+        {"id": "c", "text": "Source 3, because it explains how buses are scheduled"},
+        {"id": "d", "text": "Source 2, because parents care about their children's schedules"}
+      ],
+      "answer": "a",
+      "explanation": "Source 1 connects early start times to lack of sleep and attention. Sources 2 and 3 describe challenges to a later start."
+    },
+    {
+      "id": "e6-r-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c4",
+      "target": "E.G6.C4.T2",
+      "standards": ["RST.6-8.7", "RST.6-8.9", "W.6.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching the climate of a city on the California coast. Read the two sources.\n\n**Source 1:** Average monthly rainfall in the city\n\n| Month | Average rainfall (inches) |\n|---|---|\n| January | 4.4 |\n| April | 1.4 |\n| July | 0.0 |\n| October | 1.1 |\n\n**Source 2:** Much of coastal California has a Mediterranean climate, with mild, wet winters and dry summers. Most of the year's rain falls between November and March.\n\nWhich **two** conclusions are supported by **both** sources? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The city gets more rain in winter than in summer."},
+        {"id": "b", "text": "October is the rainiest month of the year in the city."},
+        {"id": "c", "text": "The city gets very little rain in the summer."},
+        {"id": "d", "text": "The city gets snow in January."},
+        {"id": "e", "text": "The city gets about the same amount of rain every month."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "The table shows much more rain in January than July and almost none in July, which matches the description of wet winters and dry summers."
+    },
+    {
+      "id": "e6-r-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c4",
+      "target": "E.G6.C4.T3",
+      "standards": ["W.6.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching the health of coral reefs. Read the three sources.\n\n**Source A (a government ocean science agency website):** Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all known marine species. When ocean water stays too warm for too long, corals can lose their color, a process called bleaching.\n\n**Source B (a snorkel tour company website):** Our reefs are the healthiest in the world! Book a trip today and swim with thousands of colorful fish.\n\n**Source C (a personal travel blog):** I went snorkeling last year and the reef looked fine to me, so I don't think reefs are in any trouble.\n\nWhich source is the most credible for the student's research?",
+      "choices": [
+        {"id": "a", "text": "Source B, because the company visits reefs every day"},
+        {"id": "b", "text": "Source C, because the writer saw a reef in person"},
+        {"id": "c", "text": "Source A, because it comes from scientists who study the ocean and gives specific facts"},
+        {"id": "d", "text": "Source B, because it describes many kinds of fish"}
+      ],
+      "answer": "c",
+      "explanation": "Source A comes from an expert organization and gives specific information. Source B is selling tours, and Source C is one person's impression."
+    }
+  ]
+}

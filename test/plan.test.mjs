@@ -1,0 +1,66 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { allocate, buildAssessment, typeShares, swapCandidates } from '../src/lib/plan.js';
+import { scoreItem, numericMatches } from '../src/lib/score.js';
+
+const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
+
+test('allocate gives exactly n and never more than the bank has', () => {
+  const c = allocate(10, { numeric: 0.4, 'multiple-choice': 0.15, 'matching-table': 0.2 }, { numeric: 3, 'multiple-choice': 10, 'matching-table': 10 });
+  assert.equal(Object.values(c).reduce((a, b) => a + b, 0), 10);
+  assert.ok(c.numeric <= 3);
+});
+
+test('allocate follows the shares when the bank allows', () => {
+  const c = allocate(20, { numeric: 0.5, 'multiple-choice': 0.25, 'matching-table': 0.25 }, { numeric: 50, 'multiple-choice': 50, 'matching-table': 50 });
+  assert.deepEqual(c, { numeric: 10, 'multiple-choice': 5, 'matching-table': 5 });
+});
+
+test('allocate stops at the bank size', () => {
+  const c = allocate(40, { numeric: 1 }, { numeric: 4, 'multiple-choice': 2 });
+  assert.equal(Object.values(c).reduce((a, b) => a + b, 0), 6);
+});
+
+for (const g of [3, 4, 5, 6, 7, 8]) {
+  test(`math grade ${g}: a 15-question build has 15 distinct questions`, () => {
+    const items = load(`content/items/math-${g}.json`).items;
+    const bp = load(`content/blueprints/math-${g}.json`);
+    const { items: chosen } = buildAssessment({ pool: items, n: 15, shares: typeShares(bp), seed: 1, subject: 'math' });
+    assert.equal(chosen.length, 15);
+    assert.equal(new Set(chosen.map((i) => i.id)).size, 15);
+    const s = swapCandidates(chosen[0], items, new Set(chosen.map((i) => i.id)));
+    assert.ok(s.every((x) => x.type === chosen[0].type));
+  });
+  test(`ela grade ${g}: full write comes last and passages stay grouped`, () => {
+    const items = load(`content/items/ela-${g}.json`).items;
+    const ps = load(`content/passages/ela-${g}.json`).passages;
+    const bp = load(`content/blueprints/ela-${g}.json`);
+    const { items: chosen } = buildAssessment({ pool: items, n: 20, shares: typeShares(bp), seed: 3, subject: 'ela', passageOrder: ps.map((p) => p.id), fullWrite: true });
+    assert.equal(chosen.at(-1).type, 'full-write');
+    const seq = chosen.map((i) => i.passage || '-');
+    const seen = new Set();
+    let prev = null;
+    for (const p of seq) { if (p !== prev) { assert.ok(!seen.has(p), `passage ${p} split`); seen.add(p); prev = p; } }
+  });
+}
+
+test('every auto-scored question scores full marks on its own key', () => {
+  for (const subj of ['math', 'ela']) for (const g of [3, 4, 5, 6, 7, 8]) {
+    for (const it of load(`content/items/${subj}-${g}.json`).items) {
+      let r;
+      if (it.type === 'numeric') r = it.answer[0];
+      else if (it.type === 'ebsr') r = it.parts.map((p) => p.answer);
+      else r = it.answer;
+      const s = scoreItem(it, r);
+      if (s.auto) assert.equal(s.points, s.max, `${it.id} does not score on its own key`);
+    }
+  }
+});
+
+test('numeric answers accept equal values', () => {
+  assert.ok(numericMatches('0.75', ['3/4']));
+  assert.ok(numericMatches(' 1,200 ', ['1200']));
+  assert.ok(numericMatches('2 1/2', ['5/2']));
+  assert.ok(!numericMatches('4/3', ['3/4']));
+});

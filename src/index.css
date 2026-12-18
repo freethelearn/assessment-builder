@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #ffd23f;
+  --brand-rgb: 255 210 63;
+}
+
+.katex {
+  font-size: 1.12em;
+}
+
+body {
+  background: #f7f5ef;
+  color: #0f1419;
+  font-family: 'Inter Variable', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid #0f1419;
+  outline-offset: 2px;
+}
+
+@layer components {
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition disabled:cursor-not-allowed disabled:opacity-40;
+}
+.btn-primary {
+  @apply btn bg-ink text-paper hover:bg-asphalt;
+}
+.btn-brand {
+  @apply btn bg-brand text-ink hover:brightness-95;
+}
+.btn-quiet {
+  @apply btn border-2 border-ink/15 bg-white text-ink hover:border-ink/40;
+}
+.btn-small {
+  @apply rounded-lg px-3 py-1.5 text-sm font-semibold;
+}
+.chip {
+  @apply inline-flex items-center rounded-full bg-ink/5 px-2.5 py-0.5 text-xs font-semibold text-ink/70;
+}
+}
+
+/* Printing: only the print document shows. */
+.print-doc {
+  display: none;
+}
+@media print {
+  @page {
+    margin: 0.6in;
+  }
+  body {
+    background: white;
+  }
+  .no-print,
+  .screen-only {
+    display: none !important;
+  }
+  .print-doc {
+    display: block !important;
+    font-size: 12pt;
+  }
+  .print-doc .question {
+    break-inside: avoid;
+    margin-bottom: 1.4em;
+  }
+  .print-doc .passage {
+    break-after: page;
+  }
+}

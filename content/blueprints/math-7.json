@@ -1,0 +1,1084 @@
+{
+ "subject": "math",
+ "grade": 7,
+ "formats": {
+  "taskModels": {
+   "equation-numeric": 42.583,
+   "fill-in-table": 0.917,
+   "hot-spot": 1.833,
+   "drag-drop": 1.667,
+   "graphing": 4.5,
+   "matching-table": 7.667,
+   "multiple-choice": 15.417,
+   "multi-select": 12.833,
+   "drop-down": 1.667,
+   "short-text": 0.917
+  },
+  "taskModelShare": {
+   "equation-numeric": 0.4731,
+   "fill-in-table": 0.0102,
+   "hot-spot": 0.0204,
+   "drag-drop": 0.0185,
+   "graphing": 0.05,
+   "matching-table": 0.0852,
+   "multiple-choice": 0.1713,
+   "multi-select": 0.1426,
+   "drop-down": 0.0185,
+   "short-text": 0.0102
+  },
+  "blueprintShare": {
+   "adjusted": {
+    "equation-numeric": 0.4224,
+    "fill-in-table": 0.0127,
+    "hot-spot": 0.0576,
+    "drag-drop": 0.0278,
+    "graphing": 0.0469,
+    "matching-table": 0.0769,
+    "multiple-choice": 0.1689,
+    "multi-select": 0.1536,
+    "drop-down": 0.025,
+    "short-text": 0.0082
+   },
+   "full": {
+    "equation-numeric": 0.4273,
+    "fill-in-table": 0.0135,
+    "hot-spot": 0.044,
+    "drag-drop": 0.032,
+    "graphing": 0.0399,
+    "matching-table": 0.0768,
+    "multiple-choice": 0.1696,
+    "multi-select": 0.1631,
+    "drop-down": 0.0242,
+    "short-text": 0.0095
+   }
+  },
+  "blueprintItems": {
+   "adjusted": 20.3,
+   "full": 35.0
+  }
+ },
+ "claims": [
+  {
+   "claim": "m-c1",
+   "name": "Concepts and Procedures",
+   "description": "Students can explain and apply mathematical concepts and carry out mathematical procedures with precision and fluency.",
+   "targets": [
+    {
+     "slug": "m-g7-c1-ta",
+     "code": "M.G7.C1.TA",
+     "name": "Analyze proportional relationships and use them to solve real-world and mathematical problems.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 5,
+      "multi-select": 2,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 2.0,
+      "full": 4.25,
+      "adjustedGroup": {
+       "items": "4",
+       "pt": "0",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "8-9",
+       "pt": "0",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.RP.A.1",
+       "text": "Compute unit rates associated with ratios of fractions, including ratios of lengths, areas and other quantities measured in like or different units. For example, if a person walks 1/2 mile in each 1/4 hour, compute the unit rate as the complex fraction 1/2/1/4 miles per hour, equivalently 2 miles per hour.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.2",
+       "text": "Recognize and represent proportional relationships between quantities.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.2a",
+       "text": "Decide whether two quantities are in a proportional relationship, e.g., by testing for equivalent ratios in a table or graphing on a coordinate plane and observing whether the graph is a straight line through the origin.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.2b",
+       "text": "Identify the constant of proportionality (unit rate) in tables, graphs, equations, diagrams, and verbal descriptions of proportional relationships.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.2c",
+       "text": "Represent proportional relationships by equations. For example, if total cost t is proportional to the number n of items purchased at a constant price p, the relationship between the total cost and the number of items can be expressed as t = pn.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.2d",
+       "text": "Explain what a point ( x , y ) on the graph of a proportional relationship means in terms of the situation, with special attention to the points (0, 0) and (1, r ) where r is the unit rate.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.RP.A.3",
+       "text": "Use proportional relationships to solve multistep ratio and percent problems. Examples: simple interest, tax, markups and markdowns, gratuities and commissions, fees, percent increase and decrease, percent error.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-tb",
+     "code": "M.G7.C1.TB",
+     "name": "Apply and extend previous understandings of operations with fractions to add, subtract, multiply, and divide rational numbers.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "graphing": 1,
+      "multi-select": 3,
+      "equation-numeric": 6,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.75,
+      "adjustedGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "5-6",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.NS.A.1",
+       "text": "Apply and extend previous understandings of addition and subtraction to add and subtract rational numbers; represent addition and subtraction on a horizontal or vertical number line diagram.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.1a",
+       "text": "Describe situations in which opposite quantities combine to make 0. For example, a hydrogen atom has 0 charge because its two constituents are oppositely charged.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.1b",
+       "text": "Understand p + q as the number located a distance | q | from p , in the positive or negative direction depending on whether q is positive or negative. Show that a number and its opposite have a sum of 0 (are additive inverses). Interpret sums of rational numbers by describing real-world contexts.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.1c",
+       "text": "Understand subtraction of rational numbers as adding the additive inverse, p \u2013 q = p + (- q ). Show that the distance between two rational numbers on the number line is the absolute value of their difference, and apply this principle in real-world contexts.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.1d",
+       "text": "Apply properties of operations as strategies to add and subtract rational numbers.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.2",
+       "text": "Apply and extend previous understandings of multiplication and division and of fractions to multiply and divide rational numbers.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.2a",
+       "text": "Understand that multiplication is extended from fractions to rational numbers by requiring that operations continue to satisfy the properties of operations, particularly the distributive property, leading to products such as (-1)(-1) = 1 and the rules for multiplying signed numbers. Interpret products of rational numbers by describing real-world contexts.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.2b",
+       "text": "Understand that integers can be divided, provided that the divisor is not zero, and every quotient of integers (with non-zero divisor) is a rational number. If p and q are integers, then -( p / q ) = (- p )/ q = p /(- q ). Interpret quotients of rational numbers by describing real-world contexts.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.2c",
+       "text": "Apply properties of operations as strategies to multiply and divide rational numbers.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.2d",
+       "text": "Convert a rational number to a decimal using long division; know that the decimal form of a rational number terminates in 0s or eventually repeats.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.NS.A.3",
+       "text": "Solve real-world and mathematical problems involving the four operations with rational numbers.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-tc",
+     "code": "M.G7.C1.TC",
+     "name": "Use properties of operations to generate equivalent expressions.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 2,
+      "equation-numeric": 3,
+      "multi-select": 2
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.75,
+      "adjustedGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "5-6",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.EE.A.1",
+       "text": "Apply properties of operations as strategies to add, subtract, factor, and expand linear expressions with rational coefficients.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.EE.A.2",
+       "text": "Understand that rewriting an expression in different forms in a problem context can shed light on the problem and how the quantities in it are related. For example, a + 0.05a = 1.05a means that \"increase by 5%\" is the same as \"multiply by 1.05.\"",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-td",
+     "code": "M.G7.C1.TD",
+     "name": "Solve real-life and mathematical problems using numerical and algebraic expressions and equations.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multi-select": 1,
+      "equation-numeric": 4,
+      "multiple-choice": 1,
+      "drag-drop": 1
+     },
+     "blueprint": {
+      "adjusted": 2.0,
+      "full": 4.25,
+      "adjustedGroup": {
+       "items": "4",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "8-9",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.EE.B.3",
+       "text": "Solve multi-step real-life and mathematical problems posed with positive and negative rational numbers in any form (whole numbers, fractions, and decimals), using tools strategically. Apply properties of operations to calculate with numbers in any form; convert between forms as appropriate; and assess the reasonableness of answers using mental computation and estimation strategies. For example: If a woman making $25 an hour gets a 10% raise, she will make an additional 1/10 of her salary an hour, or $2.50, for a new salary of $27.50. If you want to place a towel bar 9 3/4 inches long in the center of a door that is 27 1/2 inches wide, you will need to place the bar about 9 inches from each edge; this estimate can be used as a check on the exact computation.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.EE.B.4",
+       "text": "Use variables to represent quantities in a real-world or mathematical problem, and construct simple equations and inequalities to solve problems by reasoning about the quantities.",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.EE.B.4a",
+       "text": "Solve word problems leading to equations of the form px + q = r and p ( x + q ) = r , where p , q , and r are specific rational numbers. Solve equations of these forms fluently. Compare an algebraic solution to an arithmetic solution, identifying the sequence of the operations used in each approach. For example, the perimeter of a rectangle is 54 cm. Its length is 6 cm. What is its width?",
+       "emphasis": "major"
+      },
+      {
+       "code": "7.EE.B.4b",
+       "text": "Solve word problems leading to inequalities of the form px + q > r or px + q < r , where p , q , and r are specific rational numbers. Graph the solution set of the inequality and interpret it in the context of the problem. For example: As a salesperson, you are paid $50 per week plus $3 per sale. This week you want your pay to be at least $100. Write an inequality for the number of sales you need to make, and describe the solutions.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-te",
+     "code": "M.G7.C1.TE",
+     "name": "Draw, construct, and describe geometrical figures and describe the relationship between them.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "graphing": 2,
+      "equation-numeric": 5,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.25,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.G.A.1",
+       "text": "Solve problems involving scale drawings of geometric figures, including computing actual lengths and areas from a scale drawing and reproducing a scale drawing at a different scale.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.G.A.2",
+       "text": "Draw (freehand, with ruler and protractor, and with technology) geometric shapes with given conditions. Focus on constructing triangles from three measures of angles or sides, noticing when the conditions determine a unique triangle, more than one triangle, or no triangle.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.G.A.3",
+       "text": "Describe the two-dimensional figures that result from slicing three-dimensional figures, as in plane sections of right rectangular prisms and right rectangular pyramids.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-tf",
+     "code": "M.G7.C1.TF",
+     "name": "Solve real-life and mathematical problems involving angle measure, area, surface area, and volume.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 9,
+      "matching-table": 2
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.25,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.G.B.4",
+       "text": "Know the formulas for the area and circumference of a circle and use them to solve problems; give an informal derivation of the relationship between the circumference and area of a circle.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.G.B.5",
+       "text": "Use facts about supplementary, complementary, vertical, and adjacent angles in a multi-step problem to write and solve simple equations for an unknown angle in a figure.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.G.B.6",
+       "text": "Solve real-world and mathematical problems involving area, volume and surface area of two- and three-dimensional objects composed of triangles, quadrilaterals, polygons, cubes, and right prisms.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-tg",
+     "code": "M.G7.C1.TG",
+     "name": "Use random sampling to draw inferences about a population.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 3
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.SP.A.1",
+       "text": "Understand that statistics can be used to gain information about a population by examining a sample of the population; generalizations about a population from a sample are valid only if the sample is representative of that population. Understand that random sampling tends to produce representative samples and support valid inferences.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.A.2",
+       "text": "Use data from a random sample to draw inferences about a population with an unknown characteristic of interest. Generate multiple samples (or simulated samples) of the same size to gauge the variation in estimates or predictions. For example, estimate the mean word length in a book by randomly sampling words from the book; predict the winner of a school election based on randomly sampled survey data. Gauge how far off the estimate or prediction might be.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-th",
+     "code": "M.G7.C1.TH",
+     "name": "Draw informal comparative inferences about two populations.",
+     "emphasis": "additional",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.SP.B.3",
+       "text": "Informally assess the degree of visual overlap of two numerical data distributions with similar variabilities, measuring the difference between the centers by expressing it as a multiple of a measure of variability. For example, the mean height of players on the basketball team is 10 cm greater than the mean height of players on the soccer team, about twice the variability (mean absolute deviation) on either team; on a dot plot, the separation between the two distributions of heights is noticeable.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.B.4",
+       "text": "Use measures of center and measures of variability for numerical data from random samples to draw informal comparative inferences about two populations. For example, decide whether the words in a chapter of a seventh-grade science book are generally longer than the words in a chapter of a fourth-grade science book.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g7-c1-ti",
+     "code": "M.G7.C1.TI",
+     "name": "Investigate chance processes and develop, use, and evaluate probability models.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "matching-table": 1,
+      "multiple-choice": 2,
+      "equation-numeric": 3
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 3,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "7.SP.C.5",
+       "text": "Understand that the probability of a chance event is a number between 0 and 1 that expresses the likelihood of the event occurring. Larger numbers indicate greater likelihood. A probability near 0 indicates an unlikely event, a probability around 1/2 indicates an event that is neither unlikely nor likely, and a probability near 1 indicates a likely event.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.6",
+       "text": "Approximate the probability of a chance event by collecting data on the chance process that produces it and observing its long-run relative frequency, and predict the approximate relative frequency given the probability. For example, when rolling a number cube 600 times, predict that a 3 or 6 would be rolled roughly 200 times, but probably not exactly 200 times.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.7",
+       "text": "Develop a probability model and use it to find probabilities of events. Compare probabilities from a model to observed frequencies; if the agreement is not good, explain possible sources of the discrepancy.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.7a",
+       "text": "Develop a uniform probability model by assigning equal probability to all outcomes, and use the model to determine probabilities of events. For example, if a student is selected at random from a class, find the probability that Jane will be selected and the probability that a girl will be selected.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.7b",
+       "text": "Develop a probability model (which may not be uniform) by observing frequencies in data generated from a chance process. For example, find the approximate probability that a spinning penny will land heads up or that a tossed paper cup will land open-end down. Do the outcomes for the spinning penny appear to be equally likely based on the observed frequencies?",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.8",
+       "text": "Find probabilities of compound events using organized lists, tables, tree diagrams, and simulation.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.8a",
+       "text": "Understand that, just as with simple events, the probability of a compound event is the fraction of outcomes in the sample space for which the compound event occurs.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.8b",
+       "text": "Represent sample spaces for compound events using methods such as organized lists, tables and tree diagrams. For an event described in everyday language (e.g., \"rolling double sixes\"), identify the outcomes in the sample space which compose the event.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "7.SP.C.8c",
+       "text": "Design and use a simulation to generate frequencies for compound events. For example, use random digits as a simulation tool to approximate the answer to the question: If 40% of donors have type A blood, what is the probability that it will take at least 4 donors to find one with type A blood?",
+       "emphasis": "additional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "m-c2",
+   "name": "Problem Solving",
+   "description": "Students can solve a range of complex well-posed problems in pure and applied mathematics, making productive use of knowledge and problem-solving strategies.",
+   "targets": [
+    {
+     "slug": "m-g6-8-c2-ta",
+     "code": "M.G6-8.C2.TA",
+     "name": "Apply mathematics to solve well-posed problems in pure mathematics and those arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "equation-numeric": 4,
+      "fill-in-table": 1,
+      "hot-spot": 1,
+      "drag-drop": 1,
+      "graphing": 1
+     },
+     "blueprint": {
+      "adjusted": 2.0,
+      "full": 3.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-2",
+       "size": 1,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "1-2",
+       "size": 1,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c2-tb",
+     "code": "M.G6-8.C2.TB",
+     "name": "Select and use appropriate tools strategically.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 2,
+      "graphing": 1,
+      "fill-in-table": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c2-tc",
+     "code": "M.G6-8.C2.TC",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 1,
+      "matching-table": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c2-td",
+     "code": "M.G6-8.C2.TD",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c3",
+   "name": "Communicating Reasoning",
+   "description": "Students can clearly and precisely construct viable arguments to support their own reasoning and to critique the reasoning of others.",
+   "targets": [
+    {
+     "slug": "m-g6-8-c3-ta",
+     "code": "M.G6-8.C3.TA",
+     "name": "Test propositions or conjectures with specific examples.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 2.0,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-tb",
+     "code": "M.G6-8.C3.TB",
+     "name": "Construct, autonomously, chains of reasoning that will justify or refute propositions or conjectures.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multi-select": 1,
+      "multiple-choice": 3,
+      "drop-down": 1,
+      "equation-numeric": 3,
+      "graphing": 1,
+      "short-text": 2,
+      "fill-in-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.75,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-tc",
+     "code": "M.G6-8.C3.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 2,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.67,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-td",
+     "code": "M.G6-8.C3.TD",
+     "name": "Use the technique of breaking an argument into cases.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "matching-table": 1,
+      "multi-select": 1,
+      "equation-numeric": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 2.0,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-te",
+     "code": "M.G6-8.C3.TE",
+     "name": "Distinguish correct logic or reasoning from that which is flawed, and\u2014if there is a flaw in the argument\u2014explain what it is.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multiple-choice": 2,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.75,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-tf",
+     "code": "M.G6-8.C3.TF",
+     "name": "Base arguments on concrete referents such as objects, drawings, diagrams, and actions.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "drag-drop": 1,
+      "drop-down": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.67,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c3-tg",
+     "code": "M.G6-8.C3.TG",
+     "name": "At later grades, determine conditions under which an argument does and does not apply.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.33,
+      "full": 0.67,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 3,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c4",
+   "name": "Modeling and Data Analysis",
+   "description": "Students can analyze complex, real-world scenarios and can construct and use mathematical models to interpret and solve problems.",
+   "targets": [
+    {
+     "slug": "m-g6-8-c4-ta",
+     "code": "M.G6-8.C4.TA",
+     "name": "Apply mathematics to solve problems arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "drop-down": 1,
+      "equation-numeric": 2,
+      "graphing": 1,
+      "hot-spot": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-tb",
+     "code": "M.G6-8.C4.TB",
+     "name": "Construct, autonomously, chains of reasoning to justify mathematical models used, interpretations made, and solutions proposed for a complex problem.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-tc",
+     "code": "M.G6-8.C4.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "drop-down": 1,
+      "hot-spot": 1,
+      "multi-select": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-td",
+     "code": "M.G6-8.C4.TD",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "hot-spot": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-te",
+     "code": "M.G6-8.C4.TE",
+     "name": "Analyze the adequacy of and make improvements to an existing model or develop a mathematical model of a real phenomenon.",
+     "emphasis": "major",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "equation-numeric": 1,
+      "short-text": 1,
+      "multi-select": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-tf",
+     "code": "M.G6-8.C4.TF",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "drop-down": 1,
+      "equation-numeric": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g6-8-c4-tg",
+     "code": "M.G6-8.C4.TG",
+     "name": "Identify, analyze, and synthesize relevant external resources to pose or solve problems.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.0,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "0",
+       "pt": "",
+       "size": 1,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "0",
+       "pt": "",
+       "size": 1,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    }
+   ]
+  }
+ ]
+}

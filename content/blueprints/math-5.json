@@ -1,0 +1,1103 @@
+{
+ "subject": "math",
+ "grade": 5,
+ "formats": {
+  "taskModels": {
+   "equation-numeric": 53.917,
+   "drag-drop": 3.0,
+   "multiple-choice": 34.417,
+   "graphing": 4.083,
+   "fill-in-table": 0.667,
+   "hot-spot": 4.417,
+   "matching-table": 7.083,
+   "drop-down": 1.833,
+   "multi-select": 2.583
+  },
+  "taskModelShare": {
+   "equation-numeric": 0.4814,
+   "drag-drop": 0.0268,
+   "multiple-choice": 0.3073,
+   "graphing": 0.0365,
+   "fill-in-table": 0.006,
+   "hot-spot": 0.0394,
+   "matching-table": 0.0632,
+   "drop-down": 0.0164,
+   "multi-select": 0.0231
+  },
+  "blueprintShare": {
+   "adjusted": {
+    "equation-numeric": 0.3903,
+    "drag-drop": 0.0383,
+    "multiple-choice": 0.2595,
+    "graphing": 0.0307,
+    "fill-in-table": 0.0117,
+    "hot-spot": 0.0575,
+    "matching-table": 0.1213,
+    "drop-down": 0.0269,
+    "multi-select": 0.0636
+   },
+   "full": {
+    "equation-numeric": 0.4167,
+    "drag-drop": 0.0363,
+    "multiple-choice": 0.2652,
+    "graphing": 0.0308,
+    "fill-in-table": 0.0108,
+    "hot-spot": 0.0502,
+    "matching-table": 0.0985,
+    "drop-down": 0.0305,
+    "multi-select": 0.061
+   }
+  },
+  "blueprintItems": {
+   "adjusted": 19.3,
+   "full": 34.2
+  }
+ },
+ "claims": [
+  {
+   "claim": "m-c1",
+   "name": "Concepts and Procedures",
+   "description": "Students can explain and apply mathematical concepts and carry out mathematical procedures with precision and fluency.",
+   "targets": [
+    {
+     "slug": "m-g5-c1-ta",
+     "code": "M.G5.C1.TA",
+     "name": "Write and interpret numerical expressions.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 4,
+      "equation-numeric": 2
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.OA.A.1",
+       "text": "Use parentheses, brackets, or braces in numerical expressions, and evaluate expressions with these symbols.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "5.OA.A.2",
+       "text": "Write simple expressions that record calculations with numbers, and interpret numerical expressions without evaluating them. For example, express the calculation \"add 8 and 7, then multiply by 2\" as 2 \u00d7 (8 + 7). Recognize that 3 \u00d7 (18932 + 921) is three times as large as 18932 + 921, without having to calculate the indicated sum or product.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tb",
+     "code": "M.G5.C1.TB",
+     "name": "Analyze patterns and relationships.",
+     "emphasis": "additional",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 3,
+      "hot-spot": 1,
+      "graphing": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.OA.B.3",
+       "text": "Generate two numerical patterns using two given rules. Identify apparent relationships between corresponding terms. Form ordered pairs consisting of corresponding terms from the two patterns, and graph the ordered pairs on a coordinate plane. For example, given the rule \"Add 3\" and the starting number 0, and given the rule \"Add 6\" and the starting number 0, generate terms in the resulting sequences, and observe that the terms in one sequence are twice the corresponding terms in the other sequence. Explain informally why this is so.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tc",
+     "code": "M.G5.C1.TC",
+     "name": "Understand the place value system.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 3,
+      "multiple-choice": 2,
+      "matching-table": 3
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.75,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "3-4",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.NBT.A.1",
+       "text": "Recognize that in a multi-digit number, a digit in one place represents 10 times as much as it represents in the place to its right and 1/10 of what it represents in the place to its left.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.A.2",
+       "text": "Explain patterns in the number of zeros of the product when multiplying a number by powers of 10, and explain patterns in the placement of the decimal point when a decimal is multiplied or divided by a power of 10. Use whole-number exponents to denote powers of 10.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.A.3",
+       "text": "Read, write, and compare decimals to thousandths.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.A.3a",
+       "text": "Read and write decimals to thousandths using base-ten numerals, number names, and expanded form, e.g., 347.392 = 3 \u00d7 100 + 4 \u00d7 10 + 7 \u00d7 1 + 3 \u00d7 (1/10) + 9 \u00d7 (1/100) + 2 \u00d7 (1/1000).",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.A.3b",
+       "text": "Compare two decimals to thousandths based on meanings of the digits in each place, using > , =, and < symbols to record the results of comparisons.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.A.4",
+       "text": "Use place value understanding to round decimals to any place.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-td",
+     "code": "M.G5.C1.TD",
+     "name": "Perform operations with multi-digit whole numbers and with decimals to hundredths.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 10,
+      "multiple-choice": 5
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.75,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "3-4",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.NBT.B.5",
+       "text": "Fluently multiply multi-digit whole numbers using the standard algorithm.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.B.6",
+       "text": "Find whole-number quotients of whole numbers with up to four-digit dividends and two-digit divisors, using strategies based on place value, the properties of operations, and/or the relationship between multiplication and division. Illustrate and explain the calculation by using equations, rectangular arrays, and/or area models.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NBT.B.7",
+       "text": "Add, subtract, multiply, and divide decimals to hundredths, using concrete models or drawings and strategies based on place value, properties of operations, and/or the relationship between addition and subtraction; relate the strategy to a written method and explain the reasoning used.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-te",
+     "code": "M.G5.C1.TE",
+     "name": "Use equivalent fractions as a strategy to add and subtract fractions.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 3,
+      "multiple-choice": 4
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.75,
+      "adjustedGroup": {
+       "items": "3",
+       "pt": "0",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "5-6",
+       "pt": "0",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.NF.A.1",
+       "text": "Add and subtract fractions with unlike denominators (including mixed numbers) by replacing given fractions with equivalent fractions in such a way as to produce an equivalent sum or difference of fractions with like denominators. For example, 2/3 + 5/4 = 8/12 + 15/12 = 23/12. (In general, a/b + c/d = (ad + bc)/bd.)",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.A.2",
+       "text": "Solve word problems involving addition and subtraction of fractions referring to the same whole, including cases of unlike denominators, e.g., by using visual fraction models or equations to represent the problem. Use benchmark fractions and number sense of fractions to estimate mentally and assess the reasonableness of answers. For example, recognize an incorrect result 2/5 + 1/2 = 3/7, by observing that 3/7 < 1/2.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tf",
+     "code": "M.G5.C1.TF",
+     "name": "Apply and extend previous understandings of multiplication and division to multiply and divide fractions.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "multiple-choice": 3,
+      "equation-numeric": 8
+     },
+     "blueprint": {
+      "adjusted": 2.0,
+      "full": 4.5,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "4-5",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.NF.B.3",
+       "text": "Interpret a fraction as division of the numerator by the denominator (a/b = a \u00f7 b). Solve word problems involving division of whole numbers leading to answers in the form of fractions or mixed numbers, e.g., by using visual fraction models or equations to represent the problem. For example, interpret 3/4 as the result of dividing 3 by 4, noting that 3/4 multiplied by 4 equals 3, and that when 3 wholes are shared equally among 4 people each person has a share of size 3/4. If 9 people want to share a 50-pound sack of rice equally by weight, how many pounds of rice should each person get? Between what two whole numbers does your answer lie?",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.4",
+       "text": "Apply and extend previous understandings of multiplication to multiply a fraction or whole number by a fraction.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.4a",
+       "text": "Interpret the product ( a/b ) \u00d7 q as a parts of a partition of q into b equal parts; equivalently, as the result of a sequence of operations a \u00d7 q \u00f7 b . For example, use a visual fraction model to show (2/3) \u00d7 4 = 8/3, and create a story context for this equation. Do the same with (2/3) \u00d7 (4/5) = 8/15. (In general, (a/b) \u00d7 (c/d) = ac/bd.)",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.4b",
+       "text": "Find the area of a rectangle with fractional side lengths by tiling it with unit squares of the appropriate unit fraction side lengths, and show that the area is the same as would be found by multiplying the side lengths. Multiply fractional side lengths to find areas of rectangles, and represent fraction products as rectangular areas.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.5",
+       "text": "Interpret multiplication as scaling (resizing), by:",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.5a",
+       "text": "Comparing the size of a product to the size of one factor on the basis of the size of the other factor, without performing the indicated multiplication.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.5b",
+       "text": "Explaining why multiplying a given number by a fraction greater than 1 results in a product greater than the given number (recognizing multiplication by whole numbers greater than 1 as a familiar case); explaining why multiplying a given number by a fraction less than 1 results in a product smaller than the given number; and relating the principle of fraction equivalence a/b = ( n\u00d7a )/( n\u00d7b ) to the effect of multiplying a/b by 1.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.6",
+       "text": "Solve real world problems involving multiplication of fractions and mixed numbers, e.g., by using visual fraction models or equations to represent the problem.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.7",
+       "text": "Apply and extend previous understandings of division to divide unit fractions by whole numbers and whole numbers by unit fractions.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.7a",
+       "text": "Interpret division of a unit fraction by a non-zero whole number, and compute such quotients. For example, create a story context for (1/3) \u00f7 4, and use a visual fraction model to show the quotient. Use the relationship between multiplication and division to explain that (1/3) \u00f7 4 = 1/12 because (1/12) \u00d7 4 = 1/3.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.7b",
+       "text": "Interpret division of a whole number by a unit fraction, and compute such quotients. For example, create a story context for 4 \u00f7 (1/5), and use a visual fraction model to show the quotient. Use the relationship between multiplication and division to explain that 4 \u00f7 (1/5) = 20 because 20 \u00d7 (1/5) = 4.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.NF.B.7c",
+       "text": "Solve real world problems involving division of unit fractions by non-zero whole numbers and division of whole numbers by unit fractions, e.g., by using visual fraction models and equations to represent the problem. For example, how much chocolate will each person get if 3 people share 1/2 lb of chocolate equally? How many 1/3-cup servings are in 2 cups of raisins?",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tg",
+     "code": "M.G5.C1.TG",
+     "name": "Convert like measurement units within a given measurement system.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction",
+     "formats": {
+      "equation-numeric": 7
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.MD.A.1",
+       "text": "Convert among different-sized standard measurement units within a given measurement system (e.g., convert 5 cm to 0.05 m), and use these conversions in solving multi-step, real world problems.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-th",
+     "code": "M.G5.C1.TH",
+     "name": "Represent and interpret data.",
+     "emphasis": "additional",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "hot-spot": 1,
+      "multiple-choice": 1,
+      "equation-numeric": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 4,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.MD.B.2",
+       "text": "Make a line plot to display a data set of measurements in fractions of a unit (1/2, 1/4, 1/8). Use operations on fractions for this grade to solve problems involving information presented in line plots. For example, given different measurements of liquid in identical beakers, find the amount of liquid each beaker would contain if the total amount in all the beakers were redistributed equally.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-ti",
+     "code": "M.G5.C1.TI",
+     "name": "Geometric measurement: understand concepts of volume and relate volume to multiplication and to addition.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 10,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 1.5,
+      "full": 2.75,
+      "adjustedGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": {
+       "items": "5-6",
+       "pt": "",
+       "size": 2,
+       "category": "Priority Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.MD.C.3",
+       "text": "Recognize volume as an attribute of solid figures and understand concepts of volume measurement.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.3a",
+       "text": "A cube with side length 1 unit, called a \"unit cube,\" is said to have \"one cubic unit\" of volume, and can be used to measure volume.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.3b",
+       "text": "A solid figure which can be packed without gaps or overlaps using n unit cubes is said to have a volume of n cubic units.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.4",
+       "text": "Measure volumes by counting unit cubes, using cubic cm, cubic in, cubic ft, and improvised units.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.5",
+       "text": "Relate volume to the operations of multiplication and addition and solve real world and mathematical problems involving volume.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.5a",
+       "text": "Find the volume of a right rectangular prism with whole-number side lengths by packing it with unit cubes, and show that the volume is the same as would be found by multiplying the edge lengths, equivalently by multiplying the height by the area of the base. Represent threefold whole-number products as volumes, e.g., to represent the associative property of multiplication.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.5b",
+       "text": "Apply the formulas V = l \u00d7 w \u00d7 h and V = b \u00d7 h for rectangular prisms to find volumes of right rectangular prisms with whole-number edge lengths in the context of solving real world and mathematical problems.",
+       "emphasis": "major"
+      },
+      {
+       "code": "5.MD.C.5c",
+       "text": "Recognize volume as additive. Find volumes of solid figures composed of two non-overlapping right rectangular prisms by adding the volumes of the non-overlapping parts, applying this technique to solve real world problems.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tj",
+     "code": "M.G5.C1.TJ",
+     "name": "Graph points on the coordinate plane to solve real-world and mathematical problems.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction",
+     "formats": {
+      "multiple-choice": 5,
+      "hot-spot": 1,
+      "drag-drop": 1,
+      "graphing": 1
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.25,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.G.A.1",
+       "text": "Use a pair of perpendicular number lines, called axes, to define a coordinate system, with the intersection of the lines (the origin) arranged to coincide with the 0 on each line and a given point in the plane located by using an ordered pair of numbers, called its coordinates. Understand that the first number indicates how far to travel from the origin in the direction of one axis, and the second number indicates how far to travel in the direction of the second axis, with the convention that the names of the two axes and the coordinates correspond (e.g., x -axis and x -coordinate, y -axis and y -coordinate).",
+       "emphasis": "additional"
+      },
+      {
+       "code": "5.G.A.2",
+       "text": "Represent real world and mathematical problems by graphing points in the first quadrant of the coordinate plane, and interpret coordinate values of points in the context of the situation.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g5-c1-tk",
+     "code": "M.G5.C1.TK",
+     "name": "Classify two-dimensional figures into categories based on their properties.",
+     "emphasis": "additional",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "matching-table": 2
+     },
+     "blueprint": {
+      "adjusted": 1.0,
+      "full": 1.25,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": {
+       "items": "2-3",
+       "pt": "",
+       "size": 2,
+       "category": "Supporting Cluster"
+      }
+     },
+     "standards": [
+      {
+       "code": "5.G.B.3",
+       "text": "Understand that attributes belonging to a category of two-dimensional figures also belong to all subcategories of that category. For example, all rectangles have four right angles and squares are rectangles, so all squares have four right angles.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "5.G.B.4",
+       "text": "Classify two-dimensional figures in a hierarchy based on properties.",
+       "emphasis": "additional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "m-c2",
+   "name": "Problem Solving",
+   "description": "Students can solve a range of complex well-posed problems in pure and applied mathematics, making productive use of knowledge and problem-solving strategies.",
+   "targets": [
+    {
+     "slug": "m-g3-5-c2-ta",
+     "code": "M.G3-5.C2.TA",
+     "name": "Apply mathematics to solve well-posed problems in pure mathematics and those arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "equation-numeric": 5,
+      "drag-drop": 1,
+      "multiple-choice": 2,
+      "graphing": 1
+     },
+     "blueprint": {
+      "adjusted": 2.0,
+      "full": 3.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-2",
+       "size": 1,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "1-2",
+       "size": 1,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c2-tb",
+     "code": "M.G3-5.C2.TB",
+     "name": "Select and use appropriate tools strategically.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 3,
+      "graphing": 3,
+      "fill-in-table": 1,
+      "drag-drop": 1
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c2-tc",
+     "code": "M.G3-5.C2.TC",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "drag-drop": 1,
+      "equation-numeric": 4,
+      "multiple-choice": 3
+     },
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c2-td",
+     "code": "M.G3-5.C2.TD",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.17,
+      "full": 0.33,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 3,
+       "category": "Problem Solving (drawn across content domains)"
+      }
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c3",
+   "name": "Communicating Reasoning",
+   "description": "Students can clearly and precisely construct viable arguments to support their own reasoning and to critique the reasoning of others.",
+   "targets": [
+    {
+     "slug": "m-g3-5-c3-ta",
+     "code": "M.G3-5.C3.TA",
+     "name": "Test propositions or conjectures with specific examples.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 1,
+      "fill-in-table": 1,
+      "hot-spot": 2,
+      "drag-drop": 1,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 2.0,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-tb",
+     "code": "M.G3-5.C3.TB",
+     "name": "Construct, autonomously, chains of reasoning that will justify or refute propositions or conjectures.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "drag-drop": 1,
+      "hot-spot": 1,
+      "drop-down": 1,
+      "equation-numeric": 2
+     },
+     "blueprint": {
+      "adjusted": 0.75,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-tc",
+     "code": "M.G3-5.C3.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multiple-choice": 2
+     },
+     "blueprint": {
+      "adjusted": 0.5,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-td",
+     "code": "M.G3-5.C3.TD",
+     "name": "Use the technique of breaking an argument into cases.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "multi-select": 2,
+      "matching-table": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 2.0,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "0-2",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-te",
+     "code": "M.G3-5.C3.TE",
+     "name": "Distinguish correct logic or reasoning from that which is flawed, and\u2014if there is a flaw in the argument\u2014explain what it is.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "multi-select": 1,
+      "multiple-choice": 2,
+      "drop-down": 1
+     },
+     "blueprint": {
+      "adjusted": 0.75,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "3",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-tf",
+     "code": "M.G3-5.C3.TF",
+     "name": "Base arguments on concrete referents such as objects, drawings, diagrams, and actions.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "drop-down": 1,
+      "graphing": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 0.5,
+      "full": 1.0,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 2,
+       "category": "Communicating Reasoning (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c3-tg",
+     "code": "M.G3-5.C3.TG",
+     "name": "At later grades, determine conditions under which an argument does and does not apply.",
+     "emphasis": "",
+     "doks": "",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c4",
+   "name": "Modeling and Data Analysis",
+   "description": "Students can analyze complex, real-world scenarios and can construct and use mathematical models to interpret and solve problems.",
+   "targets": [
+    {
+     "slug": "m-g3-5-c4-ta",
+     "code": "M.G3-5.C4.TA",
+     "name": "Apply mathematics to solve problems arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "equation-numeric": 1,
+      "hot-spot": 1,
+      "matching-table": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-tb",
+     "code": "M.G3-5.C4.TB",
+     "name": "Construct, autonomously, chains of reasoning to justify mathematical models used, interpretations made, and solutions proposed for a complex problem.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-tc",
+     "code": "M.G3-5.C4.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {
+      "equation-numeric": 1,
+      "multi-select": 1,
+      "multiple-choice": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-td",
+     "code": "M.G3-5.C4.TD",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 1.25,
+      "full": 1.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "1-3",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-te",
+     "code": "M.G3-5.C4.TE",
+     "name": "Analyze the adequacy of and make improvements to an existing model or develop a mathematical model of a real phenomenon.",
+     "emphasis": "major",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {
+      "equation-numeric": 3,
+      "graphing": 1,
+      "multi-select": 1,
+      "drop-down": 1,
+      "multiple-choice": 2
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-tf",
+     "code": "M.G3-5.C4.TF",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {
+      "equation-numeric": 1
+     },
+     "blueprint": {
+      "adjusted": 0.25,
+      "full": 0.5,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 2,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g3-5-c4-tg",
+     "code": "M.G3-5.C4.TG",
+     "name": "Identify, analyze, and synthesize relevant external resources to pose or solve problems.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": 0.0,
+      "full": 0.0,
+      "adjustedGroup": {
+       "items": "0",
+       "pt": "",
+       "size": 1,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      },
+      "fullGroup": {
+       "items": "0",
+       "pt": "",
+       "size": 1,
+       "category": "Modeling and Data Analysis (drawn across content domains)"
+      }
+     },
+     "standards": []
+    }
+   ]
+  }
+ ]
+}
