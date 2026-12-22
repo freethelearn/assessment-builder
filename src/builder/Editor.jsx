@@ -133,7 +133,7 @@ export default function Editor({ item: original, onSave, onClose }) {
             <label className="block">
               <span className="text-sm font-semibold">Depth of knowledge</span>
               <select className={`${field} mt-1 w-28`} value={item.dok} onChange={(e) => up({ dok: Number(e.target.value) })}>
-                {[1, 2, 3].map((d) => <option key={d} value={d}>DOK {d}</option>)}
+                {[1, 2, 3, 4].map((d) => <option key={d} value={d}>DOK {d}</option>)}
               </select>
             </label>
           </div>

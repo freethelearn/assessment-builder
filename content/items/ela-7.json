@@ -72,7 +72,7 @@
       "dok": 2,
       "type": "multi-select",
       "passage": "e7-lit1",
-      "stem": "Which **two** parts of Amira's new design come from her conversation with Mr. Ortega? Select **two** answers.",
+      "stem": "Which **two** parts of Amira's new design come from her conversation with Mr. Ferraro? Select **two** answers.",
       "choices": [
         {"id": "a", "text": "the branches of an apricot orchard"},
         {"id": "b", "text": "a glass beaker for the science fair"},
@@ -81,7 +81,7 @@
         {"id": "e", "text": "the curling ocean wave"}
       ],
       "answer": ["a", "d"],
-      "explanation": "Mr. Ortega tells her about the apricot orchards and his father picking fruit. The beaker and falcon came from the council, and the wave was her original idea."
+      "explanation": "Mr. Ferraro tells her about the apricot orchards and his father picking fruit. The beaker and falcon came from the council, and the wave was her original idea."
     },
     {
       "id": "e7-lit1-05",
@@ -96,7 +96,7 @@
       "stem": "In paragraph 4, the blank wall is described as \"the color of old oatmeal, scuffed with sneaker marks along the bottom.\" What effect does this description have on the story?",
       "choices": [
         {"id": "a", "text": "It suggests that the wall is unsafe and may need to be torn down."},
-        {"id": "b", "text": "It shows that Mr. Ortega does not keep the school clean."},
+        {"id": "b", "text": "It shows that Mr. Ferraro does not keep the school clean."},
         {"id": "c", "text": "It hints that Amira is hungry and distracted during the conversation."},
         {"id": "d", "text": "It shows how dull the wall is now, which emphasizes how much the mural could change it."}
       ],
@@ -138,7 +138,7 @@
       "stem": "Answer Part A and Part B.",
       "parts": [
         {
-          "stem": "**Part A:** How does Mr. Ortega's story about the orchards affect the plot?",
+          "stem": "**Part A:** How does Mr. Ferraro's story about the orchards affect the plot?",
           "choices": [
             {"id": "a", "text": "It convinces Amira to give up on the mural project."},
             {"id": "b", "text": "It gives Amira a way to include the school's history while keeping her own idea, which leads to her new design."},
@@ -158,7 +158,7 @@
           "answer": "b"
         }
       ],
-      "explanation": "The new sketch keeps Amira's wave and turns it into the orchard Mr. Ortega described."
+      "explanation": "The new sketch keeps Amira's wave and turns it into the orchard Mr. Ferraro described."
     },
     {
       "id": "e7-lit1-08",
@@ -172,7 +172,7 @@
       "passage": "e7-lit1",
       "stem": "At the end of the story, Amira paints the word \"Ours\" instead of signing her name. Explain what this choice shows about how Amira has changed. Use details from the story to support your answer.",
       "answer": null,
-      "rubric": "2 points: Explains that Amira now sees the mural as belonging to the school community rather than only to herself, AND supports this with at least one detail from the story (for example, she designed the wave for herself; she reacted stiffly to the council's requests; she realized she never thought about future students; she included the orchard, the falcon, and the beaker; Mr. Ortega's reaction to the man on the ladder). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the word shows. 0 points: Incorrect, off topic, or no response."
+      "rubric": "2 points: Explains that Amira now sees the mural as belonging to the school community rather than only to herself, AND supports this with at least one detail from the story (for example, she designed the wave for herself; she reacted stiffly to the council's requests; she realized she never thought about future students; she included the orchard, the falcon, and the beaker; Mr. Ferraro's reaction to the man on the ladder). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the word shows. 0 points: Incorrect, off topic, or no response."
     },
     {
       "id": "e7-lit1-09",
@@ -204,15 +204,15 @@
       "dok": 2,
       "type": "multiple-choice",
       "passage": "e7-lit1",
-      "stem": "Read the sentence from paragraph 7.\n\n\"Mr. Ortega laughed, but **not unkindly**.\"\n\nA student first guesses that **not unkindly** means \"in a mean way.\" Which detail from paragraph 7 shows that this guess is **wrong**?",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Mr. Ferraro laughed, but **not unkindly**.\"\n\nA student first guesses that **not unkindly** means \"in a mean way.\" Which detail from paragraph 7 shows that this guess is **wrong**?",
       "choices": [
-        {"id": "a", "text": "Mr. Ortega goes on to share a memory about his father and the apricot orchards with Amira."},
-        {"id": "b", "text": "Mr. Ortega points his broom handle toward the parking lot."},
-        {"id": "c", "text": "Mr. Ortega says the place turned white and pink every spring."},
-        {"id": "d", "text": "Mr. Ortega pauses before he finishes speaking."}
+        {"id": "a", "text": "Mr. Ferraro goes on to share a memory about his father and the apricot orchards with Amira."},
+        {"id": "b", "text": "Mr. Ferraro points his broom handle toward the parking lot."},
+        {"id": "c", "text": "Mr. Ferraro says the place turned white and pink every spring."},
+        {"id": "d", "text": "Mr. Ferraro pauses before he finishes speaking."}
       ],
       "answer": "a",
-      "explanation": "Not unkindly means in a friendly way. Mr. Ortega does not mock Amira; he shares a personal memory that helps her."
+      "explanation": "Not unkindly means in a friendly way. Mr. Ferraro does not mock Amira; he shares a personal memory that helps her."
     },
     {
       "id": "e7-lit1-11",
@@ -224,7 +224,7 @@
       "dok": 2,
       "type": "multiple-choice",
       "passage": "e7-lit1",
-      "stem": "In paragraph 4, Mr. Ortega, the custodian, \"was sweeping the walkway nearby.\" Which pair of words has the **same relationship** as *custodian* and *sweeping*?",
+      "stem": "In paragraph 4, Mr. Ferraro, the custodian, \"was sweeping the walkway nearby.\" Which pair of words has the **same relationship** as *custodian* and *sweeping*?",
       "choices": [
         {"id": "a", "text": "chef : cooking"},
         {"id": "b", "text": "broom : dust"},
@@ -339,10 +339,10 @@
       "dok": 3,
       "type": "short-text",
       "passage": "e7-lit1",
-      "stem": "Amira and Mr. Ortega look at the same blank wall in paragraphs 4 through 7. Explain how the author develops and contrasts their points of view about the wall and the place where the school stands. Use details from the story.",
+      "stem": "Amira and Mr. Ferraro look at the same blank wall in paragraphs 4 through 7. Explain how the author develops and contrasts their points of view about the wall and the place where the school stands. Use details from the story.",
       "answer": null,
-      "rubric": "2 points: Explains the contrast (Amira sees the wall as a place for her own design and is upset that others want changes; Mr. Ortega sees the place as part of a longer history, remembering the apricot orchards his father worked in) AND supports it with details (for example, Amira \"glared at the blank wall\" and says the mural will \"look like an ad for school supplies\"; Mr. Ortega says, \"Nobody here remembers that anymore.\"). 1 point: Describes only one point of view, OR describes both without details. 0 points: Incorrect, off topic, or no response.",
-      "explanation": "Amira thinks about her own design, while Mr. Ortega thinks about the history of the land, and his view changes hers."
+      "rubric": "2 points: Explains the contrast (Amira sees the wall as a place for her own design and is upset that others want changes; Mr. Ferraro sees the place as part of a longer history, remembering the apricot orchards his father worked in) AND supports it with details (for example, Amira \"glared at the blank wall\" and says the mural will \"look like an ad for school supplies\"; Mr. Ferraro says, \"Nobody here remembers that anymore.\"). 1 point: Describes only one point of view, OR describes both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Amira thinks about her own design, while Mr. Ferraro thinks about the history of the land, and his view changes hers."
     },
     {
       "id": "e7-lit1-17",
@@ -377,7 +377,7 @@
           "answer": "a"
         }
       ],
-      "explanation": "Mr. Ortega remembers the orchards through his father's work, which makes the history personal. The account gives a wide view with no single person in it."
+      "explanation": "Mr. Ferraro remembers the orchards through his father's work, which makes the history personal. The account gives a wide view with no single person in it."
     },
     {
       "id": "e7-lit1-18",
@@ -933,7 +933,7 @@
       "claim": "e-c2",
       "target": "E.G7.C2.T4",
       "standards": ["W.7.2.a", "W.7.2.b", "W.7.2.c", "W.7.2.d", "W.7.2.e", "W.7.2.f", "W.7.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "Choose a process or system that you understand well, such as how your team prepares for a game, how a dish your family makes is cooked, how a club at your school is organized, or how a video game level is designed. Write an explanatory essay that explains the process or system to a reader who knows nothing about it.\n\nIn your essay, be sure to:\n\n- introduce the topic and preview what is to follow\n- organize ideas into clear categories or steps\n- develop the topic with relevant facts, definitions, details, and examples\n- use transitions to show how ideas connect\n- use precise language and keep a formal style\n- end with a conclusion that follows from the explanation",
       "answer": null,
@@ -1337,6 +1337,375 @@
       "stem": "Read this paragraph from an informational article about trades.\n\n*For hundreds of years, many people learned a trade such as shoemaking by working beside someone more experienced. A beginner started with simple tasks, watched closely, and slowly took on harder work until they could do the job alone.*\n\nHow does the play show this way of learning? How does the play make it feel different from the article? Use details from both texts.",
       "answer": null,
       "rubric": "2 points: Explains that the play shows learning by watching and then doing (Granddaughter watched a hundred times, then fixes the heel while Grandfather guides her; Grandfather learned from the man who owned the brush), AND explains that the play adds feeling and personal meaning that the article does not (the silent moment, the Customer's mother's boots, the gift of the brush). 1 point: Explains only the similarity or only the difference, or gives little support. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e7-inf1-22",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T9",
+      "standards": ["RI.7.2", "RI.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-inf1",
+      "stem": "Write an objective summary of paragraphs 6 through 9. State the central idea of these paragraphs and the key details that develop it. Do not include your own opinions.",
+      "answer": null,
+      "rubric": "2 points: States a central idea such as \"tree rings help answer questions in many fields\" and supports it with key details from at least three of the paragraphs (dating Pueblo buildings, the history of fires in sequoia groves, the bristlecone record of more than 8,000 years, planning for long droughts); stays objective. 1 point: States a central idea with only one or two details, or lists details without a central idea, or adds opinions. 0 points: Not a summary of these paragraphs.",
+      "explanation": "Paragraphs 6 through 9 each show a different use of tree rings: archaeology, fire history, ancient records and drought planning."
+    },
+    {
+      "id": "e7-inf1-23",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T12",
+      "standards": ["RI.7.3", "RI.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "According to paragraph 6, how did Andrew Ellicott Douglass's question about sunspots lead to a new use for tree rings?",
+      "choices": [
+        {"id": "a", "text": "He proved that sunspots cause droughts, so archaeologists began studying climate."},
+        {"id": "b", "text": "His search for climate clues in tree rings led him to cross-date old beams, which showed when Pueblo buildings were built."},
+        {"id": "c", "text": "He found fire scars in old beams that showed when ancient buildings had burned."},
+        {"id": "d", "text": "He invented the increment borer so archaeologists would not have to cut old beams."}
+      ],
+      "answer": "b",
+      "explanation": "Douglass started out looking for a link between sunspots and climate. That work led him to cross-date Pueblo beams, and archaeologists still use the method."
+    },
+    {
+      "id": "e7-inf1-24",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T13",
+      "standards": ["RI.7.5", "RI.7.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "How do paragraphs 6 through 9 contribute to the development of ideas in the article?",
+      "choices": [
+        {"id": "a", "text": "They explain, step by step, how to use an increment borer."},
+        {"id": "b", "text": "They give examples of questions tree rings have helped answer, from the age of buildings to the history of droughts."},
+        {"id": "c", "text": "They argue that people should stop cutting down old trees."},
+        {"id": "d", "text": "They compare tree rings with other ways scientists measure time."}
+      ],
+      "answer": "b",
+      "explanation": "After paragraphs 2 through 5 explain how rings form and how they are read, paragraphs 6 through 9 show what the method has been used for."
+    },
+    {
+      "id": "e7-inf1-25",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T13",
+      "standards": ["RI.7.5", "RI.7.1"],
+      "dok": 3,
+      "type": "multi-select",
+      "passage": "e7-inf1",
+      "stem": "Select the **two** ways paragraph 10 connects to paragraph 1.",
+      "choices": [
+        {"id": "a", "text": "Both paragraphs speak directly to the reader about looking at a tree stump."},
+        {"id": "b", "text": "Paragraph 10 returns to the idea from paragraph 1 that rings hold information, calling them a record people are still learning to read."},
+        {"id": "c", "text": "Both paragraphs explain how an increment borer works."},
+        {"id": "d", "text": "Paragraph 10 gives the Greek roots of dendrochronology that paragraph 1 left out."},
+        {"id": "e", "text": "Both paragraphs describe the giant sequoias of the Sierra Nevada."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The article opens and closes with the reader looking at a stump, and the ending restates the opening idea that rings hold information."
+    },
+    {
+      "id": "e7-inf1-26",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T13",
+      "standards": ["RI.7.7", "RI.7.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e7-inf1",
+      "stem": "A state park makes an audio tour based on paragraph 8. In the recording, a guide speaks over the sound of wind whistling across bare rock. Her voice rises with excitement when she says that some of the trees are more than 4,000 years old.\n\nSelect the **two** things the audio version does that the written paragraph does not.",
+      "choices": [
+        {"id": "a", "text": "It lets listeners hear what the windy mountain slope sounds like."},
+        {"id": "b", "text": "It uses the guide's voice to show how amazing the trees' age is."},
+        {"id": "c", "text": "It tells how old some of the trees are."},
+        {"id": "d", "text": "It names the mountains where the trees grow."},
+        {"id": "e", "text": "It explains that bristlecone wood resists decay."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Sound and tone of voice are things only the recording can add. The ages, the mountains and the wood that resists decay are already in the paragraph."
+    },
+    {
+      "id": "e7-inf1-27",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.9", "RI.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-inf1",
+      "stem": "Read this paragraph from a different text. It was written for this test.\n\n**Fire Was Once a Friend**\n\n*For centuries, small fires swept through California's sequoia groves every few years. The fires cleared out brush and opened the forest floor to sunlight, and young sequoias need that bare, sunny ground to sprout. When people began putting out nearly every fire in the 1900s, brush piled up. Now, when fires come, they can burn much hotter, hot enough to kill even giant trees.*\n\nBoth the article and this paragraph discuss fire in sequoia groves. How do the two authors present this information differently? Use one detail from each text.",
+      "answer": null,
+      "rubric": "2 points: Explains a difference in focus or purpose, for example that the article uses fire scars to show how scientists learn about the past, while the paragraph argues that small fires helped the groves and that stopping them caused a problem; gives one detail from each text (scars buried in the rings, a history of about two thousand years; young sequoias need sunny ground, brush piled up after the 1900s). 1 point: Names a difference with a detail from only one text, or gives details without explaining the difference. 0 points: No reasonable difference.",
+      "explanation": "The article focuses on how tree rings record fires; the paragraph focuses on why small fires mattered and what happened when people stopped them."
+    },
+    {
+      "id": "e7-inf1-28",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.a", "RI.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"By studying fire scars in giant sequoias in the Sierra Nevada, scientists have **reconstructed** a history of fires going back roughly two thousand years.\"\n\nWhat does **reconstructed** mean in this sentence?",
+      "choices": [
+        {"id": "a", "text": "built a new forest where an old one burned"},
+        {"id": "b", "text": "pieced together from evidence"},
+        {"id": "c", "text": "stopped from happening again"},
+        {"id": "d", "text": "measured with a ruler"}
+      ],
+      "answer": "b",
+      "explanation": "Scientists use the scars as clues to put together a history of past fires."
+    },
+    {
+      "id": "e7-inf1-29",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.b", "RI.7.4", "L.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "In paragraph 6, Andrew Ellicott Douglass is called an **astronomer**. The Greek root *astro* means \"star.\" What does an astronomer study?",
+      "choices": [
+        {"id": "a", "text": "rocks and minerals"},
+        {"id": "b", "text": "stars, planets and other objects in space"},
+        {"id": "c", "text": "ancient buildings"},
+        {"id": "d", "text": "weather and climate"}
+      ],
+      "answer": "b",
+      "explanation": "Astro means star, so an astronomer studies stars and other objects in space."
+    },
+    {
+      "id": "e7-inf1-30",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.b", "RI.7.4", "L.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"**Archaeologists** still use tree-ring dating today, because a well-preserved beam can show the exact year its tree was cut.\"\n\nThe Greek root *archae* means \"ancient,\" and the suffix *-ologist* means \"a person who studies.\" What is an **archaeologist**?",
+      "choices": [
+        {"id": "a", "text": "a person who studies ancient peoples and the things they left behind"},
+        {"id": "b", "text": "a person who builds arches"},
+        {"id": "c", "text": "a person who cuts down old trees"},
+        {"id": "d", "text": "a person who studies the weather"}
+      ],
+      "answer": "a",
+      "explanation": "Putting the parts together, an archaeologist is a person who studies the ancient past."
+    },
+    {
+      "id": "e7-inf1-31",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.5.b", "RI.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "In paragraph 2, early growth makes \"large, light-colored cells,\" and later growth makes cells that are \"smaller and darker.\" Which pair of words from the article has the **same relationship** as *light* and *dark*?",
+      "choices": [
+        {"id": "a", "text": "ring and tree"},
+        {"id": "b", "text": "wide and narrow"},
+        {"id": "c", "text": "borer and tool"},
+        {"id": "d", "text": "scorch and fire"}
+      ],
+      "answer": "b",
+      "explanation": "Light and dark are opposites, and so are wide and narrow. A ring is part of a tree, a borer is a kind of tool, and fire causes a scorch."
+    },
+    {
+      "id": "e7-lit1-19",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.4.d", "RL.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"...a huge, curling ocean wave in deep blues and greens, with a single small surfer balanced at its **crest**.\"\n\nA student guesses that **crest** means \"the bottom of a wave.\" Read the dictionary entry for **crest**.\n\n**crest** (krest)\n*noun* 1. the top of a wave or a hill 2. a tuft of feathers on a bird's head 3. a design used as the symbol of a family or group\n\nWhich statement is correct?",
+      "choices": [
+        {"id": "a", "text": "The guess is correct, because the surfer is low in the water."},
+        {"id": "b", "text": "The guess is wrong. Meaning 1 fits, so the surfer is balanced at the very top of the wave."},
+        {"id": "c", "text": "The guess is wrong. Meaning 2 fits, so the wave has feathers."},
+        {"id": "d", "text": "The guess is wrong. Meaning 3 fits, so the wave is the school's symbol."}
+      ],
+      "answer": "b",
+      "explanation": "A surfer rides on the top of a wave, which is meaning 1."
+    },
+    {
+      "id": "e7-lit1-20",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T7",
+      "standards": ["L.7.5.a", "RL.7.4", "L.7.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "In paragraph 6, Amira says the new mural is \"going to look like an ad for school supplies.\" What does this comparison show about how she feels?",
+      "choices": [
+        {"id": "a", "text": "She thinks the changes will make the mural cheerful but empty, more like selling something than like art."},
+        {"id": "b", "text": "She hopes a store will pay for the paint."},
+        {"id": "c", "text": "She wants the mural to show the supplies students use."},
+        {"id": "d", "text": "She thinks the mural will help the school raise money."}
+      ],
+      "answer": "a",
+      "explanation": "An ad tries to look bright and happy to sell a product. Amira worries the mascot and smiling kids will make her art feel like that."
+    },
+    {
+      "id": "e7-lit1-21",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.5.c", "RL.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "In paragraph 6, Amira says the council wants her to \"**stick** a mascot and a bunch of smiling kids on it.\" Why does she use the word **stick** instead of a word such as **include**?",
+      "choices": [
+        {"id": "a", "text": "**Stick** suggests the new parts would be added carelessly and would not belong in her design."},
+        {"id": "b", "text": "**Stick** shows that she plans to use tape or glue on the wall."},
+        {"id": "c", "text": "**Stick** shows that she is excited about the council's ideas."},
+        {"id": "d", "text": "**Stick** is a more formal word than **include**."}
+      ],
+      "answer": "a",
+      "explanation": "\"Include\" is neutral. \"Stick\" sounds careless, which shows Amira thinks the additions would be tacked on."
+    },
+    {
+      "id": "e7-w-08",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence is a **complex** sentence, with one independent clause and one dependent clause?",
+      "choices": [
+        {"id": "a", "text": "The bell rang, and the students left."},
+        {"id": "b", "text": "Because the bell rang early, the students left before the quiz."},
+        {"id": "c", "text": "The students left the room after the bell."},
+        {"id": "d", "text": "The bell rang, and the students left because the quiz was over."}
+      ],
+      "answer": "b",
+      "explanation": "Choice b has a dependent clause (\"Because the bell rang early\") and one independent clause. Choice a is compound, choice c is simple, and choice d is compound-complex."
+    },
+    {
+      "id": "e7-w-09",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student wants to combine these two sentences.\n\nThe volunteers painted the mural. It took them most of May.\n\nSelect the **two** sentences that combine the ideas correctly.",
+      "choices": [
+        {"id": "a", "text": "The volunteers painted the mural, which took them most of May."},
+        {"id": "b", "text": "It took the volunteers most of May to paint the mural."},
+        {"id": "c", "text": "The volunteers painted the mural it took them most of May."},
+        {"id": "d", "text": "The volunteers painted the mural, it took them most of May."},
+        {"id": "e", "text": "Most of May, which the volunteers painted the mural."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Choices a and b are complete, correctly punctuated sentences. Choice c is a run-on, choice d joins two sentences with only a comma, and choice e is a fragment."
+    },
+    {
+      "id": "e7-w-10",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence uses a comma correctly between coordinate adjectives?",
+      "choices": [
+        {"id": "a", "text": "It was a long, cold winter."},
+        {"id": "b", "text": "It was a long cold, winter."},
+        {"id": "c", "text": "We hiked up the, steep rocky trail."},
+        {"id": "d", "text": "The old, empty, building stood on the corner."}
+      ],
+      "answer": "a",
+      "explanation": "\"Long\" and \"cold\" each describe the winter, so a comma goes between them and none goes before the noun."
+    },
+    {
+      "id": "e7-w-11",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.2"],
+      "dok": 1,
+      "type": "multi-select",
+      "stem": "Select the **two** sentences that have no spelling errors.",
+      "choices": [
+        {"id": "a", "text": "The custodian swept the walkway every morning."},
+        {"id": "b", "text": "She recieved an award for her design."},
+        {"id": "c", "text": "The council made a definite decision."},
+        {"id": "d", "text": "It was a truely beautiful mural."},
+        {"id": "e", "text": "The volunteers were exausted by the end of May."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "The correct spellings are \"received,\" \"truly\" and \"exhausted.\""
+    },
+    {
+      "id": "e7-w-12",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T8",
+      "standards": ["L.7.3.a"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence from a student's article.\n\nThe mural that was painted on the wall by the students is big in size and large.\n\nWhich revision is the most concise without losing any meaning?",
+      "choices": [
+        {"id": "a", "text": "The students' mural on the wall is large."},
+        {"id": "b", "text": "The mural that the students painted is big in size."},
+        {"id": "c", "text": "The mural, which was painted on the wall by the students, is large and big."},
+        {"id": "d", "text": "The large mural painted on the wall is big."}
+      ],
+      "answer": "a",
+      "explanation": "Choice a keeps every idea once. \"Big in size and large\" says the same thing three ways."
+    },
+    {
+      "id": "e7-w-13",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T8",
+      "standards": ["L.7.3.a"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "Read the paragraph from a student's report. Select the **two** sentences that have extra words or repeated ideas the writer should cut.",
+      "selectable": [
+        {"id": "s1", "text": "Tree rings record the weather."},
+        {"id": "s2", "text": "Each and every ring marks one single year."},
+        {"id": "s3", "text": "Thin rings show dry years."},
+        {"id": "s4", "text": "In my personal opinion, I think dendrochronology is fascinating."},
+        {"id": "s5", "text": "Scientists still use this method today."}
+      ],
+      "answer": ["s2", "s4"],
+      "explanation": "\"Each and every\" and \"one single\" repeat the same idea, and \"In my personal opinion, I think\" says the same thing three times."
     }
   ]
 }

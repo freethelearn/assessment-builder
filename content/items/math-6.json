@@ -560,7 +560,7 @@
     {
       "id": "m6-c1-tg-03",
       "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TG",
-      "standards": ["6.EE.C.9"], "dok": 1, "type": "matching-table",
+      "standards": ["6.EE.C.9"], "dok": 2, "type": "matching-table",
       "stem": "Two situations are described below. For each quantity, decide whether it is the independent variable or the dependent variable.\n\nSituation 1: The total cost of ordering club T-shirts depends on how many shirts are ordered.\n\nSituation 2: A bean plant's height is recorded each day after it is planted.",
       "rows": [
         {"id": "r1", "text": "Situation 1: the number of shirts ordered"},
@@ -623,7 +623,7 @@
     {
       "id": "m6-c1-ti-01",
       "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
-      "standards": ["6.SP.A.1"], "dok": 1, "type": "matching-table",
+      "standards": ["6.SP.A.1"], "dok": 2, "type": "matching-table",
       "stem": "Is each question a statistical question?",
       "rows": [
         {"id": "r1", "text": "How many minutes do students in my class spend on homework each night?"},
@@ -1003,6 +1003,636 @@
       "stem": "A bakery mixes flour and sugar in the ratio 5 to 2. One morning the baker uses 12 cups of sugar. How many cups of flour and sugar together does the baker use?",
       "answer": ["42"],
       "explanation": "12 cups of sugar is $2 \\times 6$, so flour is $5 \\times 6 = 30$ cups. $30 + 12 = 42$ cups."
+    },
+    {
+      "id": "m6-c1-ta-10",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "A class garden has 8 tomato plants and 12 pepper plants. Is each statement true or false? Choose True or False for each statement.",
+      "rows": [
+        {"id": "r1", "text": "The ratio of tomato plants to pepper plants is 2 : 3."},
+        {"id": "r2", "text": "For every 3 tomato plants, there are 2 pepper plants."},
+        {"id": "r3", "text": "The ratio of pepper plants to all the plants is 12 : 20."},
+        {"id": "r4", "text": "For every 2 tomato plants, there are 3 pepper plants."},
+        {"id": "r5", "text": "The ratio of tomato plants to all the plants is 2 : 3."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "True", "r5": "False"},
+      "explanation": "8 : 12 is the same as 2 : 3, so there are 2 tomato plants for every 3 pepper plants. There are 20 plants in all, so tomato plants to all plants is 8 : 20, or 2 : 5."
+    },
+    {
+      "id": "m6-c1-ta-11",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "An animal shelter has 15 cats and 10 dogs. Select **all** the statements that describe a ratio in this situation correctly.",
+      "choices": [
+        {"id": "a", "text": "For every 3 cats, there are 2 dogs."},
+        {"id": "b", "text": "The ratio of dogs to cats is 3 : 2."},
+        {"id": "c", "text": "The ratio of cats to all the animals is 3 : 5."},
+        {"id": "d", "text": "For every 2 cats, there is 1 dog."},
+        {"id": "e", "text": "The ratio of dogs to all the animals is 2 : 3."},
+        {"id": "f", "text": "There are 3 dogs for every 2 cats."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "15 : 10 simplifies to 3 : 2, so there are 3 cats for every 2 dogs. There are 25 animals, so cats to all animals is 15 : 25, or 3 : 5, and dogs to all animals is 10 : 25, or 2 : 5."
+    },
+    {
+      "id": "m6-c1-ta-12",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3a", "6.RP.A.3"], "dok": 1, "type": "numeric",
+      "stem": "A lemonade recipe always uses lemon juice and water in the same ratio. The table shows equivalent ratios.\n\n| Lemon juice (cups) | Water (cups) |\n|---|---|\n| 2 | 7 |\n| 4 | 14 |\n| 6 | ? |\n| 10 | 35 |\n\nHow many cups of water belong in the empty space in the table?",
+      "answer": ["21"],
+      "explanation": "Each row multiplies 2 : 7 by the same number. 6 cups of lemon juice is $2 \\times 3$, so the water is $7 \\times 3 = 21$ cups."
+    },
+    {
+      "id": "m6-c1-ta-13",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3a", "6.RP.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "A trail mix uses 2 cups of peanuts for every 5 cups of raisins. Ana makes a table of equivalent ratios and plots each pair as the point (cups of peanuts, cups of raisins) on a coordinate plane. Does each point belong on her graph? Choose Yes or No for each point.",
+      "rows": [
+        {"id": "r1", "text": "$(4, 10)$"},
+        {"id": "r2", "text": "$(6, 15)$"},
+        {"id": "r3", "text": "$(5, 2)$"},
+        {"id": "r4", "text": "$(7, 10)$"},
+        {"id": "r5", "text": "$(8, 20)$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No", "r5": "Yes"},
+      "explanation": "Equivalent ratios multiply both 2 and 5 by the same number: $(4, 10)$, $(6, 15)$ and $(8, 20)$. $(5, 2)$ reverses the order, and $(7, 10)$ adds 5 to the peanuts instead of multiplying."
+    },
+    {
+      "id": "m6-c1-ta-14",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3b", "6.RP.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A printer prints 135 pages in 9 minutes. At this rate, how many pages does it print in 14 minutes?",
+      "answer": ["210"],
+      "explanation": "The unit rate is $135 \\div 9 = 15$ pages per minute. $15 \\times 14 = 210$ pages."
+    },
+    {
+      "id": "m6-c1-ta-15",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3b", "6.RP.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "A store sells bottles of juice in three packs.\n\n| Pack | Price |\n|---|---|\n| 6 bottles | 4.50 dollars |\n| 10 bottles | 7.00 dollars |\n| 12 bottles | 9.60 dollars |\n\nSelect **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "The 10-bottle pack has the lowest price per bottle."},
+        {"id": "b", "text": "The 6-bottle pack costs 0.75 dollar per bottle."},
+        {"id": "c", "text": "The 12-bottle pack has the lowest price per bottle because it has the most bottles."},
+        {"id": "d", "text": "The 12-bottle pack costs 0.80 dollar per bottle."},
+        {"id": "e", "text": "The 6-bottle pack costs about 1.33 dollars per bottle."}
+      ],
+      "answer": ["a", "b", "d"],
+      "explanation": "Divide price by bottles: $4.50 \\div 6 = 0.75$, $7.00 \\div 10 = 0.70$ and $9.60 \\div 12 = 0.80$ dollar per bottle. 1.33 is bottles per dollar, found by dividing the wrong way."
+    },
+    {
+      "id": "m6-c1-ta-16",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3c", "6.RP.A.3"], "dok": 1, "type": "numeric",
+      "stem": "A science class has 80 seeds to plant. 35% of the seeds are sunflower seeds. How many sunflower seeds does the class have?",
+      "answer": ["28"],
+      "explanation": "35% means 35 per 100. $\\frac{35}{100} \\times 80 = 28$ seeds."
+    },
+    {
+      "id": "m6-c1-ta-17",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3c", "6.RP.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the expressions that can be used to find 20% of 45.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{20}{100} \\times 45$"},
+        {"id": "b", "text": "$0.2 \\times 45$"},
+        {"id": "c", "text": "$45 \\div 5$"},
+        {"id": "d", "text": "$20 \\times 45$"},
+        {"id": "e", "text": "$45 \\div 20$"},
+        {"id": "f", "text": "$0.02 \\times 45$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "20% is $\\frac{20}{100}$, which is 0.2 or $\\frac{1}{5}$. Each of a, b and c gives 9. 0.02 is 2%, not 20%."
+    },
+    {
+      "id": "m6-c1-tc-04",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.2"], "dok": 1, "type": "numeric",
+      "stem": "$5{,}292 \\div 42 = \\square$",
+      "answer": ["126"],
+      "explanation": "$42 \\times 126 = 5{,}292$."
+    },
+    {
+      "id": "m6-c1-tc-05",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.2"], "dok": 2, "type": "numeric",
+      "stem": "A library orders 1,035 bookmarks. They come in packs of 23. How many packs does the library receive?",
+      "answer": ["45"],
+      "explanation": "$1{,}035 \\div 23 = 45$, because $23 \\times 45 = 1{,}035$."
+    },
+    {
+      "id": "m6-c1-tc-06",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.3"], "dok": 1, "type": "numeric",
+      "stem": "$47.3 - 18.65 = \\square$",
+      "answer": ["28.65"],
+      "explanation": "Line up the decimal points and write 47.3 as 47.30. $47.30 - 18.65 = 28.65$."
+    },
+    {
+      "id": "m6-c1-tc-07",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.3"], "dok": 2, "type": "numeric",
+      "stem": "Ribbon costs 0.38 dollar per foot. Maya spends 9.12 dollars on ribbon. How many feet of ribbon does she buy?",
+      "answer": ["24"],
+      "explanation": "$9.12 \\div 0.38$ is the same as $912 \\div 38 = 24$ feet."
+    },
+    {
+      "id": "m6-c1-tc-08",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.4"], "dok": 1, "type": "numeric",
+      "stem": "What is the greatest common factor of 48 and 72?",
+      "answer": ["24"],
+      "explanation": "$48 = 24 \\times 2$ and $72 = 24 \\times 3$. 2 and 3 have no common factor other than 1, so 24 is the greatest common factor."
+    },
+    {
+      "id": "m6-c1-tc-09",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TC",
+      "standards": ["6.NS.B.4"], "dok": 2, "type": "numeric",
+      "stem": "One light blinks every 6 seconds. Another light blinks every 9 seconds. They blink at the same time right now. In how many seconds will they next blink at the same time?",
+      "answer": ["18"],
+      "explanation": "Find the least common multiple of 6 and 9. Multiples of 6: 6, 12, 18. Multiples of 9: 9, 18. The least common multiple is 18."
+    },
+    {
+      "id": "m6-c1-td-16",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.5"], "dok": 1, "type": "matching-table",
+      "stem": "Which kind of number represents each situation? Choose one answer for each.",
+      "rows": [
+        {"id": "r1", "text": "A deposit of 25 dollars into a savings account"},
+        {"id": "r2", "text": "A temperature 8 degrees below zero"},
+        {"id": "r3", "text": "A submarine 300 feet below sea level"},
+        {"id": "r4", "text": "A balloon 40 feet above the ground"},
+        {"id": "r5", "text": "A boat floating at sea level"}
+      ],
+      "columns": ["Positive number", "Negative number", "Zero"],
+      "answer": {"r1": "Positive number", "r2": "Negative number", "r3": "Negative number", "r4": "Positive number", "r5": "Zero"},
+      "explanation": "Deposits and heights above a starting point are positive. Below zero and below sea level are negative. Sea level is the starting point, 0."
+    },
+    {
+      "id": "m6-c1-td-17",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "At a pool, positions are measured in meters from the surface of the water. Positions above the surface are positive and positions below it are negative. A diving board is at 3 meters. After a dive, the diver is at $-4$ meters. Which statement is correct?",
+      "choices": [
+        {"id": "a", "text": "The diver is 4 meters below the surface of the water."},
+        {"id": "b", "text": "The diver is 4 meters above the surface of the water."},
+        {"id": "c", "text": "The diver is 7 meters below the surface of the water."},
+        {"id": "d", "text": "The diver is 1 meter below the surface of the water."}
+      ],
+      "answer": "a",
+      "explanation": "The surface of the water is 0, and negative means below it, so $-4$ meters is 4 meters below the surface. 7 meters is the distance from the board to the diver."
+    },
+    {
+      "id": "m6-c1-td-18",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7a", "6.NS.C.7"], "dok": 1, "type": "multiple-choice",
+      "stem": "On a number line that goes from left to right, $-2$ is located to the right of $-6$. Which statement shows this?",
+      "choices": [
+        {"id": "a", "text": "$-2 > -6$"},
+        {"id": "b", "text": "$-2 < -6$"},
+        {"id": "c", "text": "$-6 > -2$"},
+        {"id": "d", "text": "$|-2| > |-6|$"}
+      ],
+      "answer": "a",
+      "explanation": "A number to the right is greater, so $-2 > -6$. Choice d compares distances from 0, and $|-2| = 2$ is less than $|-6| = 6$."
+    },
+    {
+      "id": "m6-c1-td-19",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7a", "6.NS.C.7"], "dok": 2, "type": "matching-table",
+      "stem": "Four points are on a number line. Point D is at $-8$, point E is at $-3.5$, point F is at $-1$ and point G is at 2. Is each statement true or false? Choose True or False for each statement.",
+      "rows": [
+        {"id": "r1", "text": "$-1 > -3.5$, so point F is to the right of point E."},
+        {"id": "r2", "text": "$-8 > -3.5$"},
+        {"id": "r3", "text": "Point D is to the left of every other point."},
+        {"id": "r4", "text": "$-3.5 < -8$"},
+        {"id": "r5", "text": "$2 > -1$, so point G is to the right of point F."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "False", "r5": "True"},
+      "explanation": "From left to right the points are D ($-8$), E ($-3.5$), F ($-1$) and G (2). A number to the left is less, so $-8 < -3.5$."
+    },
+    {
+      "id": "m6-c1-td-20",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7c", "6.NS.C.7"], "dok": 1, "type": "numeric",
+      "stem": "A lunch account has a balance of $-38$ dollars. Use absolute value to find the size of the debt. How many dollars are owed?",
+      "answer": ["38"],
+      "explanation": "$|-38| = 38$. A balance of $-38$ dollars means 38 dollars are owed."
+    },
+    {
+      "id": "m6-c1-td-21",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7c", "6.NS.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A fish is at $-18$ feet, which means 18 feet below sea level. A bird is at 11 feet above sea level. Which statement is correct?",
+      "choices": [
+        {"id": "a", "text": "The fish is farther from sea level, because $|-18| > |11|$. It is 7 feet farther."},
+        {"id": "b", "text": "The bird is farther from sea level, because $11 > -18$."},
+        {"id": "c", "text": "The fish is farther from sea level. It is 29 feet farther."},
+        {"id": "d", "text": "The bird is farther from sea level. It is 7 feet farther."}
+      ],
+      "answer": "a",
+      "explanation": "Distance from sea level is absolute value: $|-18| = 18$ and $|11| = 11$. $18 - 11 = 7$ feet. 29 feet is the distance between the fish and the bird."
+    },
+    {
+      "id": "m6-c1-td-22",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7d", "6.NS.C.7"], "dok": 2, "type": "multi-select",
+      "stem": "Kai's account balance is less than $-30$ dollars. Select **all** the statements that must be true.",
+      "choices": [
+        {"id": "a", "text": "Kai owes more than 30 dollars."},
+        {"id": "b", "text": "Kai owes less than 30 dollars."},
+        {"id": "c", "text": "Kai's balance could be $-45$ dollars."},
+        {"id": "d", "text": "Kai's balance could be $-20$ dollars."},
+        {"id": "e", "text": "The absolute value of Kai's balance is greater than 30."}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "A balance less than $-30$ is to the left of $-30$, such as $-45$. Its distance from 0 is greater than 30, so the debt is more than 30 dollars. $-20$ is greater than $-30$."
+    },
+    {
+      "id": "m6-c1-td-23",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7d", "6.NS.C.7"], "dok": 2, "type": "matching-table",
+      "stem": "One morning the temperature in Town A was $-12$ degrees Fahrenheit and the temperature in Town B was $-5$ degrees Fahrenheit. Is each statement true or false? Choose True or False for each statement.",
+      "rows": [
+        {"id": "r1", "text": "$-12 < -5$"},
+        {"id": "r2", "text": "$|-12| > |-5|$"},
+        {"id": "r3", "text": "Town A was warmer than Town B."},
+        {"id": "r4", "text": "Town A's temperature was farther from 0 degrees than Town B's."},
+        {"id": "r5", "text": "Because $12 > 5$, $-12 > -5$."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "True", "r5": "False"},
+      "explanation": "$-12$ is left of $-5$, so it is less and colder. Its absolute value, 12, is greater, so it is farther from 0. A greater absolute value does not mean a greater number when the numbers are negative."
+    },
+    {
+      "id": "m6-c1-td-24",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.8"], "dok": 2, "type": "numeric",
+      "stem": "A trail map is drawn on a coordinate plane where each unit is 1 mile. A campsite is at $(-4, -6)$ and a lake is at $(7, -6)$. How many miles apart are the campsite and the lake?",
+      "answer": ["11"],
+      "explanation": "The points have the same y-coordinate and are on opposite sides of the y-axis. The distance is $|-4| + |7| = 4 + 7 = 11$ miles."
+    },
+    {
+      "id": "m6-c1-td-25",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "Point A is at $(2, -3)$ on a coordinate plane. Point B has the same x-coordinate as point A, is 5 units away from point A, and is below point A. Which ordered pair names point B?",
+      "choices": [
+        {"id": "a", "text": "$(2, -8)$"},
+        {"id": "b", "text": "$(2, 2)$"},
+        {"id": "c", "text": "$(-3, -3)$"},
+        {"id": "d", "text": "$(2, -2)$"}
+      ],
+      "answer": "a",
+      "explanation": "Moving 5 units down from $(2, -3)$ keeps the x-coordinate 2 and changes the y-coordinate to $-3 - 5 = -8$. $(2, 2)$ is 5 units above point A."
+    },
+    {
+      "id": "m6-c1-te-10",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2b", "6.EE.A.2"], "dok": 1, "type": "multi-select",
+      "stem": "Look at the expression $7x + 3y - 12$. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "The expression has 3 terms."},
+        {"id": "b", "text": "The coefficient of $y$ is 3."},
+        {"id": "c", "text": "The coefficient of $x$ is 3."},
+        {"id": "d", "text": "$7x$ is a term of the expression."},
+        {"id": "e", "text": "The expression is a product of 3 factors."},
+        {"id": "f", "text": "12 is the coefficient of $y$."}
+      ],
+      "answer": ["a", "b", "d"],
+      "explanation": "The terms are $7x$, $3y$ and 12. A coefficient is the number that multiplies a variable, so 7 is the coefficient of $x$ and 3 is the coefficient of $y$."
+    },
+    {
+      "id": "m6-c1-te-11",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2b", "6.EE.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which expression is a quotient of two quantities, where the first quantity is a sum?",
+      "choices": [
+        {"id": "a", "text": "$(p + 4) \\div 3$"},
+        {"id": "b", "text": "$p + 4 \\div 3$"},
+        {"id": "c", "text": "$3(p + 4)$"},
+        {"id": "d", "text": "$\\frac{3}{p} + 4$"}
+      ],
+      "answer": "a",
+      "explanation": "In $(p + 4) \\div 3$ the sum $p + 4$ is one quantity that is divided by 3. Choices b and d are sums, and choice c is a product."
+    },
+    {
+      "id": "m6-c1-te-12",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2c", "6.EE.A.2"], "dok": 1, "type": "numeric",
+      "stem": "The surface area of a cube is $A = 6s^2$, where $s$ is the length of one edge. What is the surface area, in square centimeters, of a cube with edges 4 centimeters long?",
+      "answer": ["96"],
+      "explanation": "$4^2 = 16$ and $6 \\times 16 = 96$ square centimeters. Square first, then multiply."
+    },
+    {
+      "id": "m6-c1-te-13",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.2c", "6.EE.A.2"], "dok": 2, "type": "numeric",
+      "stem": "Evaluate $x^3 + 2x$ when $x = \\frac{1}{2}$.",
+      "answer": ["9/8", "1 1/8", "1.125"],
+      "explanation": "$\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$ and $2 \\times \\frac{1}{2} = 1$. $\\frac{1}{8} + 1 = 1\\frac{1}{8}$."
+    },
+    {
+      "id": "m6-c1-te-14",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.3"], "dok": 1, "type": "numeric",
+      "stem": "Use the distributive property to complete the equation.\n\n$30a + 45b = 15(2a + \\square b)$\n\nWhat number goes in the box?",
+      "answer": ["3"],
+      "explanation": "$45b = 15 \\times 3b$, so $30a + 45b = 15(2a + 3b)$."
+    },
+    {
+      "id": "m6-c1-te-15",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the expressions that are equivalent to $5y + 2 + 3y + 4$.",
+      "choices": [
+        {"id": "a", "text": "$8y + 6$"},
+        {"id": "b", "text": "$2(4y + 3)$"},
+        {"id": "c", "text": "$14y$"},
+        {"id": "d", "text": "$8y + 8$"},
+        {"id": "e", "text": "$5y + 3y + 6$"},
+        {"id": "f", "text": "$15y + 6$"}
+      ],
+      "answer": ["a", "b", "e"],
+      "explanation": "Combine like terms: $5y + 3y = 8y$ and $2 + 4 = 6$, so the expression is $8y + 6$, which is also $2(4y + 3)$. $14y$ wrongly combines terms that are not alike."
+    },
+    {
+      "id": "m6-c1-te-16",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.4"], "dok": 2, "type": "matching-table",
+      "stem": "Are the two expressions in each row equivalent? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "$y + y + y$ and $y^3$"},
+        {"id": "r2", "text": "$3(x + 2)$ and $3x + 6$"},
+        {"id": "r3", "text": "$4m - m$ and $4$"},
+        {"id": "r4", "text": "$2(a + b)$ and $2a + 2b$"},
+        {"id": "r5", "text": "$6n + 4$ and $10n$"}
+      ],
+      "columns": ["Equivalent", "Not equivalent"],
+      "answer": {"r1": "Not equivalent", "r2": "Equivalent", "r3": "Not equivalent", "r4": "Equivalent", "r5": "Not equivalent"},
+      "explanation": "$y + y + y = 3y$, not $y^3$ (try $y = 2$: 6 and 8). $4m - m = 3m$. $6n$ and 4 are not like terms. The distributive property makes rows 2 and 4 equivalent."
+    },
+    {
+      "id": "m6-c1-te-17",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.4"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which statement about the expressions $4x + 2$ and $2(2x + 1)$ is true?",
+      "choices": [
+        {"id": "a", "text": "They are equivalent, because they name the same number for every value of $x$."},
+        {"id": "b", "text": "They are equivalent only when $x = 1$."},
+        {"id": "c", "text": "They are not equivalent, because only one of them has parentheses."},
+        {"id": "d", "text": "They are not equivalent, because they have different coefficients."}
+      ],
+      "answer": "a",
+      "explanation": "$2(2x + 1) = 4x + 2$ by the distributive property, so the two expressions have the same value no matter what number $x$ is."
+    },
+    {
+      "id": "m6-c1-tf-07",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.5"], "dok": 2, "type": "matching-table",
+      "stem": "Does each value of $x$ make the inequality $18 - x > 10$ true? Choose True or False for each value.",
+      "rows": [
+        {"id": "r1", "text": "$x = 2$"},
+        {"id": "r2", "text": "$x = 8$"},
+        {"id": "r3", "text": "$x = 9.5$"},
+        {"id": "r4", "text": "$x = 0$"},
+        {"id": "r5", "text": "$x = 12$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "False", "r4": "True", "r5": "False"},
+      "explanation": "Substitute each value: $16 > 10$ and $18 > 10$ are true. $10 > 10$, $8.5 > 10$ and $6 > 10$ are false."
+    },
+    {
+      "id": "m6-c1-tf-08",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.5"], "dok": 1, "type": "multi-select",
+      "stem": "Which values of $k$ from the set $\\{3, 6, 9, 12, 15\\}$ make $\\frac{k}{3} < 4$ true? Select **all** that apply.",
+      "choices": [
+        {"id": "a", "text": "$k = 3$"},
+        {"id": "b", "text": "$k = 6$"},
+        {"id": "c", "text": "$k = 9$"},
+        {"id": "d", "text": "$k = 12$"},
+        {"id": "e", "text": "$k = 15$"}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "$\\frac{3}{3} = 1$, $\\frac{6}{3} = 2$ and $\\frac{9}{3} = 3$ are less than 4. $\\frac{12}{3} = 4$ is not less than 4."
+    },
+    {
+      "id": "m6-c1-tf-09",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.7"], "dok": 2, "type": "numeric",
+      "stem": "A bean plant grew 3.75 centimeters this week. It is now 12.5 centimeters tall. The equation $h + 3.75 = 12.5$ shows its height, $h$, at the start of the week. What is $h$, in centimeters?",
+      "answer": ["8.75", "8 3/4", "35/4"],
+      "explanation": "Subtract 3.75 from both sides: $h = 12.5 - 3.75 = 8.75$ centimeters."
+    },
+    {
+      "id": "m6-c1-tf-10",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "Bags of rice weigh 2.5 pounds each. Ella buys $b$ bags. Together they weigh 17.5 pounds. Which equation and solution are correct?",
+      "choices": [
+        {"id": "a", "text": "$2.5b = 17.5$, so $b = 7$"},
+        {"id": "b", "text": "$b + 2.5 = 17.5$, so $b = 15$"},
+        {"id": "c", "text": "$2.5b = 17.5$, so $b = 43.75$"},
+        {"id": "d", "text": "$17.5b = 2.5$, so $b = 7$"}
+      ],
+      "answer": "a",
+      "explanation": "Each bag is 2.5 pounds, so $b$ bags weigh $2.5b$ pounds. $b = 17.5 \\div 2.5 = 7$ bags. Choice c multiplies instead of dividing."
+    },
+    {
+      "id": "m6-c1-tf-11",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.8"], "dok": 1, "type": "matching-table",
+      "stem": "Let $x$ stand for the quantity in each situation. Which inequality represents each situation?",
+      "rows": [
+        {"id": "r1", "text": "A ride is for people older than 12 years."},
+        {"id": "r2", "text": "Fewer than 12 students signed up for the club."},
+        {"id": "r3", "text": "The board game costs more than 12 dollars."},
+        {"id": "r4", "text": "It took less than 12 minutes to finish the puzzle."}
+      ],
+      "columns": ["$x > 12$", "$x < 12$"],
+      "answer": {"r1": "$x > 12$", "r2": "$x < 12$", "r3": "$x > 12$", "r4": "$x < 12$"},
+      "explanation": "\"Older than\" and \"more than\" mean greater than, $x > 12$. \"Fewer than\" and \"less than\" mean less than, $x < 12$."
+    },
+    {
+      "id": "m6-c1-tf-12",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.8"], "dok": 2, "type": "multi-select",
+      "stem": "Consider the inequality $w < 7$. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "$w = 6.9$ is a solution."},
+        {"id": "b", "text": "$w = 7$ is a solution."},
+        {"id": "c", "text": "The inequality has infinitely many solutions."},
+        {"id": "d", "text": "On a number line, the solutions are shown with an open circle at 7 and an arrow pointing left."},
+        {"id": "e", "text": "On a number line, the solutions are shown with a closed circle at 7 and an arrow pointing right."},
+        {"id": "f", "text": "The only solutions are 0, 1, 2, 3, 4, 5 and 6."}
+      ],
+      "answer": ["a", "c", "d"],
+      "explanation": "Every number less than 7 is a solution, including decimals and negative numbers, so there are infinitely many. 7 itself is not a solution, so the circle at 7 is open, and the arrow points toward smaller numbers."
+    },
+    {
+      "id": "m6-c1-th-07",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.1"], "dok": 2, "type": "numeric",
+      "stem": "A garden plot is shaped like a trapezoid. Its parallel sides are 10 meters and 16 meters long, and the distance between them is 6 meters. What is the area of the garden plot, in square meters?",
+      "answer": ["78"],
+      "explanation": "Split the trapezoid into a 10 by 6 rectangle (60) and triangles with a total base of 6 and height 6 ($\\frac{1}{2} \\times 6 \\times 6 = 18$). $60 + 18 = 78$ square meters."
+    },
+    {
+      "id": "m6-c1-th-08",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.1"], "dok": 2, "type": "numeric",
+      "stem": "A patio is shaped like the letter L. It is made from a rectangle 10 feet long and 6 feet wide, with a rectangle 4 feet long and 3 feet wide cut out of one corner. What is the area of the patio, in square feet?",
+      "answer": ["48"],
+      "explanation": "The full rectangle is $10 \\times 6 = 60$ square feet. The cut-out corner is $4 \\times 3 = 12$ square feet. $60 - 12 = 48$ square feet."
+    },
+    {
+      "id": "m6-c1-th-09",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A small box is a rectangular prism $2\\frac{1}{2}$ inches long, 1 inch wide and $1\\frac{1}{2}$ inches high. How many cubes with edges $\\frac{1}{2}$ inch long are needed to fill the box with no gaps?",
+      "answer": ["30"],
+      "explanation": "Half-inch cubes fit 5 along the length, 2 along the width and 3 along the height. $5 \\times 2 \\times 3 = 30$ cubes. Each is $\\frac{1}{8}$ cubic inch, so the volume is $30 \\times \\frac{1}{8} = 3\\frac{3}{4}$ cubic inches, the same as $2\\frac{1}{2} \\times 1 \\times 1\\frac{1}{2}$."
+    },
+    {
+      "id": "m6-c1-th-10",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.2"], "dok": 1, "type": "numeric",
+      "stem": "The base of a rectangular prism has an area of $8\\frac{1}{4}$ square feet. The prism is $\\frac{2}{3}$ foot high. Use $V = Bh$ to find the volume of the prism, in cubic feet.",
+      "answer": ["5 1/2", "11/2", "5.5"],
+      "explanation": "$\\frac{33}{4} \\times \\frac{2}{3} = \\frac{66}{12} = 5\\frac{1}{2}$ cubic feet."
+    },
+    {
+      "id": "m6-c1-th-11",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.4"], "dok": 2, "type": "numeric",
+      "stem": "The net of a square pyramid is made of one square and four triangles. The square has sides 6 centimeters long. Each triangle has a base of 6 centimeters and a height of 5 centimeters. What is the surface area of the pyramid, in square centimeters?",
+      "answer": ["96"],
+      "explanation": "Square: $6 \\times 6 = 36$. Each triangle: $\\frac{1}{2} \\times 6 \\times 5 = 15$, and four triangles make 60. $36 + 60 = 96$ square centimeters."
+    },
+    {
+      "id": "m6-c1-th-12",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.4"], "dok": 2, "type": "numeric",
+      "stem": "The net of a triangular prism is made of 2 right triangles and 3 rectangles. Each triangle has legs 3 inches and 4 inches long and a longest side of 5 inches. The rectangles are 3 by 10 inches, 4 by 10 inches and 5 by 10 inches. What is the surface area of the prism, in square inches?",
+      "answer": ["132"],
+      "explanation": "Each right triangle is $\\frac{1}{2} \\times 3 \\times 4 = 6$, so the two triangles are 12. The rectangles are $30 + 40 + 50 = 120$. $12 + 120 = 132$ square inches."
+    },
+    {
+      "id": "m6-c1-ti-04",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the statistical questions.",
+      "choices": [
+        {"id": "a", "text": "How many hours of sleep do the students in my grade get on a school night?"},
+        {"id": "b", "text": "How many hours did I sleep last night?"},
+        {"id": "c", "text": "How many pages long are the books on the library's mystery shelf?"},
+        {"id": "d", "text": "How many pages are in this dictionary?"},
+        {"id": "e", "text": "How many minutes does it take students in our class to get to school?"},
+        {"id": "f", "text": "What time does the library open on Saturday?"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "A statistical question expects many different answers. Sleep hours across a grade, page counts of many books and travel times for a class all vary. The other questions have one answer."
+    },
+    {
+      "id": "m6-c1-ti-05",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Nadia wants to ask a statistical question about pets for a class survey. Which question should she ask?",
+      "choices": [
+        {"id": "a", "text": "How many pets does each student in our class have?"},
+        {"id": "b", "text": "Does Nadia's dog have spots?"},
+        {"id": "c", "text": "How many pets does Nadia have?"},
+        {"id": "d", "text": "What is the name of the class hamster?"}
+      ],
+      "answer": "a",
+      "explanation": "Asking each student how many pets they have will give answers that vary, so it is a statistical question. The other questions each have a single answer."
+    },
+    {
+      "id": "m6-c1-ti-06",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "A class collected data on how many minutes each student read last night. Does each statement describe the center, the spread or the shape of the distribution? Choose one answer for each.",
+      "rows": [
+        {"id": "r1", "text": "The median is 25 minutes."},
+        {"id": "r2", "text": "The times go from 5 minutes to 50 minutes."},
+        {"id": "r3", "text": "The data have one peak near 25 minutes and a long tail to the right."},
+        {"id": "r4", "text": "The interquartile range is 10 minutes."},
+        {"id": "r5", "text": "The mean is about 27 minutes."}
+      ],
+      "columns": ["Center", "Spread", "Shape"],
+      "answer": {"r1": "Center", "r2": "Spread", "r3": "Shape", "r4": "Spread", "r5": "Center"},
+      "explanation": "The mean and median describe the center. The range and interquartile range describe the spread. Peaks and tails describe the shape."
+    },
+    {
+      "id": "m6-c1-ti-07",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "A science class planted 7 seeds in each of 20 pots and counted how many seeds sprouted in each pot. The table shows the dot plot data.\n\n| Seeds sprouted | Number of pots |\n|---|---|\n| 1 | 1 |\n| 2 | 2 |\n| 3 | 4 |\n| 4 | 6 |\n| 5 | 4 |\n| 6 | 2 |\n| 7 | 1 |\n\nWhich statement best describes the shape of the distribution?",
+      "choices": [
+        {"id": "a", "text": "It is symmetric, with a peak at 4 seeds."},
+        {"id": "b", "text": "It is skewed, with a long tail toward 7 seeds."},
+        {"id": "c", "text": "It is skewed, with a long tail toward 1 seed."},
+        {"id": "d", "text": "It is spread evenly, with no peak."}
+      ],
+      "answer": "a",
+      "explanation": "The counts rise to 6 pots at 4 seeds and fall the same way on each side (1, 2, 4, 6, 4, 2, 1), so the distribution is symmetric with a peak at 4."
+    },
+    {
+      "id": "m6-c1-ti-08",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "A teacher summarized the scores on a science test. Is each statement a measure of center or a measure of variation? Choose one answer for each.",
+      "rows": [
+        {"id": "r1", "text": "The median score was 78 points."},
+        {"id": "r2", "text": "The interquartile range was 12 points."},
+        {"id": "r3", "text": "The mean absolute deviation was 4.5 points."},
+        {"id": "r4", "text": "The mean score was 80 points."},
+        {"id": "r5", "text": "The range of the scores was 33 points."}
+      ],
+      "columns": ["Measure of center", "Measure of variation"],
+      "answer": {"r1": "Measure of center", "r2": "Measure of variation", "r3": "Measure of variation", "r4": "Measure of center", "r5": "Measure of variation"},
+      "explanation": "The mean and median each summarize all the scores with one typical value. The range, interquartile range and mean absolute deviation each describe how much the scores vary."
+    },
+    {
+      "id": "m6-c1-ti-09",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TI",
+      "standards": ["6.SP.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Two teams recorded their long jump distances, in meters.\n\n| Team | Distances (meters) |\n|---|---|\n| Team A | 3.1, 3.2, 3.0, 3.1, 3.1 |\n| Team B | 2.5, 3.6, 3.1, 2.8, 3.5 |\n\nWhich statement is true?",
+      "choices": [
+        {"id": "a", "text": "Both teams have the same mean, but Team B's distances vary more."},
+        {"id": "b", "text": "Team B has a greater mean than Team A."},
+        {"id": "c", "text": "Team A's distances vary more than Team B's."},
+        {"id": "d", "text": "Both teams have the same mean, so their distances vary by the same amount."}
+      ],
+      "answer": "a",
+      "explanation": "Each team's distances add to 15.5, so both means are $15.5 \\div 5 = 3.1$ meters. Team A's distances are all within 0.1 meter of 3.1, while Team B's are spread from 2.5 to 3.6. One number for center does not tell how much the data vary."
+    },
+    {
+      "id": "m6-c1-tj-13",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.4"], "dok": 2, "type": "numeric",
+      "stem": "Here are the numbers of laps 10 students swam during a practice:\n\n12, 25, 31, 18, 22, 27, 35, 14, 29, 20\n\nA student makes a histogram with the intervals 10 to 19, 20 to 29 and 30 to 39. How tall should the bar for 20 to 29 be?",
+      "answer": ["5"],
+      "explanation": "The values from 20 to 29 are 25, 22, 27, 29 and 20. That is 5 values, so the bar is 5 tall."
+    },
+    {
+      "id": "m6-c1-tj-14",
+      "subject": "math", "grade": 6, "claim": "m-c1", "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.4"], "dok": 2, "type": "multiple-choice",
+      "stem": "Here are the numbers of books 9 students checked out of the library this month:\n\n4, 7, 8, 10, 12, 13, 15, 18, 21\n\nA box plot uses the minimum, first quartile, median, third quartile and maximum. Which list gives the five numbers for the box plot, in that order?",
+      "choices": [
+        {"id": "a", "text": "4, 7.5, 12, 16.5, 21"},
+        {"id": "b", "text": "4, 8, 12, 15, 21"},
+        {"id": "c", "text": "4, 10, 12, 13, 21"},
+        {"id": "d", "text": "4, 7.5, 12, 16.5, 17"}
+      ],
+      "answer": "a",
+      "explanation": "The median is the middle value, 12. The lower half is 4, 7, 8, 10, so Q1 is 7.5. The upper half is 13, 15, 18, 21, so Q3 is 16.5. The minimum is 4 and the maximum is 21."
     }
   ]
 }

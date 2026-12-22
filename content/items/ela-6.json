@@ -40,7 +40,7 @@
         {"id": "d", "text": "She has heard that he only recently learned to play."}
       ],
       "answer": "a",
-      "explanation": "Naomi has not lost in eleven months, and Benny is a third grader who has to kneel on his chair, so she assumes she will win."
+      "explanation": "Naomi has not lost in eleven months, and Benny is a third grader who kneels on his chair, so she assumes she will win."
     },
     {
       "id": "e6-lit1-03",
@@ -60,7 +60,7 @@
         {"id": "d", "text": "A loss can teach lessons that a win cannot."}
       ],
       "answer": "d",
-      "explanation": "Mr. Delgado says a loss tells you something you didn't know yet, and Naomi starts a list of what she learns."
+      "explanation": "Mr. Halvorsen says a loss tells you something you didn't know yet, and Naomi starts a list of what she learns."
     },
     {
       "id": "e6-lit1-04",
@@ -98,7 +98,7 @@
         {"id": "a", "text": "It introduces the conflict between Naomi and Benny."},
         {"id": "b", "text": "It is the turning point where Naomi realizes why she lost, which leads to her decision to talk to Benny."},
         {"id": "c", "text": "It describes the most exciting moment of the chess game."},
-        {"id": "d", "text": "It shows how the story ends for Naomi and Mr. Delgado."}
+        {"id": "d", "text": "It shows how the story ends for Naomi and Mr. Halvorsen."}
       ],
       "answer": "b",
       "explanation": "In paragraph 9 Naomi first understands that she never asked what Benny's moves were for. That realization leads her to ask Benny about his opening."
@@ -123,7 +123,7 @@
         {"id": "s6", "text": "Instead, she started a new sheet and gave it a title: Things I Didn't Know Yet."}
       ],
       "answer": ["s4", "s6"],
-      "explanation": "Mr. Delgado states the lesson, and Naomi's new list shows she has taken it to heart."
+      "explanation": "Mr. Halvorsen states the lesson, and Naomi's new list shows she has taken it to heart."
     },
     {
       "id": "e6-lit1-07",
@@ -138,7 +138,7 @@
       "stem": "Answer Part A and Part B.",
       "parts": [
         {
-          "stem": "**Part A:** Why does Mr. Delgado ask Naomi how Benny got his knight to that square?",
+          "stem": "**Part A:** Why does Mr. Halvorsen ask Naomi how Benny got his knight to that square?",
           "choices": [
             {"id": "a", "text": "He is checking whether she remembers the rules for moving a knight."},
             {"id": "b", "text": "He suspects that Benny broke a rule during the game."},
@@ -153,12 +153,12 @@
             {"id": "a", "text": "\"For a while he did not say anything.\""},
             {"id": "b", "text": "\"A loss tells you something you didn't know yet.\""},
             {"id": "c", "text": "\"Her neck went hot.\""},
-            {"id": "d", "text": "\"Naomi walked straight past Mr. Delgado and out to the parking lot, where she sat on the curb with her hood pulled over her head.\""}
+            {"id": "d", "text": "\"Naomi walked straight past Mr. Halvorsen and out to the parking lot, where she sat on the curb with her hood pulled over her head.\""}
           ],
           "answer": "b"
         }
       ],
-      "explanation": "Mr. Delgado's question leads to his point that losses teach something new."
+      "explanation": "Mr. Halvorsen's question leads to his point that losses teach something new."
     },
     {
       "id": "e6-lit1-08",
@@ -172,7 +172,7 @@
       "passage": "e6-lit1",
       "stem": "At the beginning of the story, Naomi keeps a list of her wins. At the end, she starts a new list called \"Things I Didn't Know Yet.\" Explain how the two lists show the way Naomi changes over the course of the story. Use details from the story to support your answer.",
       "answer": null,
-      "rubric": "2 points: Explains that the first list shows Naomi's pride in winning and that the second shows she now values learning from others and from losses, AND supports the explanation with at least one detail from the story (for example, the list spilling onto a second sheet; underestimating Benny; wanting to quit; Mr. Delgado's comment; asking Benny to show his opening). 1 point: Describes a change with no supporting detail, OR describes the lists without explaining what they show about Naomi. 0 points: Incorrect, off topic, or no response."
+      "rubric": "2 points: Explains that the first list shows Naomi's pride in winning and that the second shows she now values learning from others and from losses, AND supports the explanation with at least one detail from the story (for example, the list spilling onto a second sheet; underestimating Benny; wanting to quit; Mr. Halvorsen's comment; asking Benny to show his opening). 1 point: Describes a change with no supporting detail, OR describes the lists without explaining what they show about Naomi. 0 points: Incorrect, off topic, or no response."
     },
     {
       "id": "e6-lit1-09",
@@ -391,7 +391,7 @@
           "choices": [
             {"id": "a", "text": "by showing Benny's thoughts as he plans each move"},
             {"id": "b", "text": "by describing Naomi's body and thoughts as she realizes she is in trouble"},
-            {"id": "c", "text": "by having Mr. Delgado explain the game to the reader"},
+            {"id": "c", "text": "by having Mr. Halvorsen explain the game to the reader"},
             {"id": "d", "text": "by listing the moves of the game in order"}
           ],
           "answer": "b"
@@ -419,7 +419,7 @@
       "dok": 3,
       "type": "multiple-choice",
       "passage": "e6-lit1",
-      "stem": "In paragraph 3, the narrator describes Benny's dinosaur T-shirt, his humming, and how he \"had to kneel on his chair to reach the far side of the board.\" How do these details develop Naomi's point of view?",
+      "stem": "In paragraph 3, the narrator describes Benny's dinosaur T-shirt, his humming, and how he \"knelt on his chair to get a better look at the board.\" How do these details develop Naomi's point of view?",
       "choices": [
         {"id": "a", "text": "They show that Naomi sees Benny as a little kid who is no threat to her."},
         {"id": "b", "text": "They show that Naomi is afraid of Benny from the start."},
@@ -477,7 +477,7 @@
           "answer": "c"
         }
       ],
-      "explanation": "The poem packs the lesson into its last two lines, while the story needs Mr. Delgado's advice and Naomi's conversation with Benny to show it."
+      "explanation": "The poem packs the lesson into its last two lines, while the story needs Mr. Halvorsen's advice and Naomi's conversation with Benny to show it."
     },
     {
       "id": "e6-lit1-23",
@@ -1043,11 +1043,11 @@
         {"id": "s1", "text": "Our school's garden club meets every Tuesday after school."},
         {"id": "s2", "text": "Ms. Alvarez, who teaches seventh-grade science, started the club three years ago."},
         {"id": "s3", "text": "Last spring, the club planted tomatoes, peppers, and squash."},
-        {"id": "s4", "text": "Mr. Chen who runs the local food bank picks up the extra vegetables every Friday."},
+        {"id": "s4", "text": "Mr. Adeyemi who runs the local food bank picks up the extra vegetables every Friday."},
         {"id": "s5", "text": "Everyone in the club agrees that fresh food tastes better."}
       ],
       "answer": ["s4"],
-      "explanation": "The phrase \"who runs the local food bank\" adds extra information about Mr. Chen, so it should be set off with commas."
+      "explanation": "The phrase \"who runs the local food bank\" adds extra information about Mr. Adeyemi, so it should be set off with commas."
     },
     {
       "id": "e6-w-05",
@@ -1056,7 +1056,7 @@
       "claim": "e-c2",
       "target": "E.G6.C2.T2",
       "standards": ["W.6.3.a", "W.6.3.b", "W.6.3.c", "W.6.3.d", "W.6.3.e", "W.6.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "Write a story about a character who has to learn a new skill quickly in order to help someone else.\n\nIn your story, be sure to:\n\n- introduce the narrator or characters and the situation\n- organize events so they unfold naturally and logically\n- use dialogue, pacing, and description to develop the events and characters\n- use transition words to show shifts in time or setting\n- use precise words and sensory language\n- end with a conclusion that follows from the events",
       "answer": null,
@@ -1223,18 +1223,18 @@
       "claim": "e-c1",
       "target": "E.G6.C1.T8",
       "standards": ["RI.6.1"],
-      "dok": 1,
+      "dok": 2,
       "type": "multiple-choice",
       "passage": "e6-inf2",
-      "stem": "According to the article, what does a round dance tell other bees?",
+      "stem": "A round dance does not tell other bees which direction to fly. Based on the article, how are the bees still able to find the food?",
       "choices": [
-        {"id": "a", "text": "Food is close to the hive."},
-        {"id": "b", "text": "Food is in the same direction as the sun."},
-        {"id": "c", "text": "Food is more than two kilometers away."},
-        {"id": "d", "text": "The colony is about to swarm."}
+        {"id": "a", "text": "The food is close to the hive, so they can search nearby and follow the smell of the flowers."},
+        {"id": "b", "text": "The dancer flies out ahead of them and leads them to the flowers."},
+        {"id": "c", "text": "They wait until the dancer performs a waggle dance for the same flowers."},
+        {"id": "d", "text": "They fly toward the sun, because food is always in the direction of the sun."}
       ],
       "answer": "a",
-      "explanation": "Paragraph 3 says the round dance tells bees food is close by but does not give a direction."
+      "explanation": "Paragraph 3 says a round dance means the food is less than about 50 meters away, and paragraph 7 says recruits use the smell on the dancer's body to find the exact patch."
     },
     {
       "id": "e6-inf2-02",
@@ -1440,6 +1440,377 @@
       ],
       "answer": "b",
       "explanation": "Paragraph 1 asks how other bees know where to go, and the rest of the article explains the dances."
+    },
+    {
+      "id": "e6-lit1-24",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T2",
+      "standards": ["RL.6.2", "RL.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 10, Mr. Halvorsen says, \"A loss tells you something you didn't know yet.\" How does this statement help develop the theme of the story?",
+          "choices": [
+            {"id": "a", "text": "It states the idea that losing can teach something winning cannot, which Naomi comes to accept."},
+            {"id": "b", "text": "It shows that Mr. Halvorsen is disappointed that Naomi lost."},
+            {"id": "c", "text": "It warns Naomi that she will keep losing to younger players."},
+            {"id": "d", "text": "It explains why Benny was able to win the tournament."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best shows that Naomi has accepted this idea?",
+          "choices": [
+            {"id": "a", "text": "\"Naomi walked straight past Mr. Halvorsen and out to the parking lot, where she sat on the curb with her hood pulled over her head.\""},
+            {"id": "b", "text": "\"Naomi opened her mouth and then closed it again.\""},
+            {"id": "c", "text": "\"Instead, she started a new sheet and gave it a title: Things I Didn't Know Yet.\""},
+            {"id": "d", "text": "\"Her first two games went exactly as planned.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "Mr. Halvorsen's words state the theme, and Naomi's new list shows she now values what a loss can teach her."
+    },
+    {
+      "id": "e6-lit1-25",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T6",
+      "standards": ["RL.6.5", "RL.6.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "How does paragraph 2 contribute to the plot of the story?",
+      "choices": [
+        {"id": "a", "text": "It introduces a conflict between Naomi and her coach."},
+        {"id": "b", "text": "It shows how confident Naomi is, which makes her loss in round three more surprising."},
+        {"id": "c", "text": "It explains how Naomi first learned to play chess."},
+        {"id": "d", "text": "It shows that Naomi is nervous about the tournament."}
+      ],
+      "answer": "b",
+      "explanation": "Naomi wins easily and eats lunch \"with the calm of someone who already knew how the movie ended,\" so her loss to Benny is a turn the reader does not expect."
+    },
+    {
+      "id": "e6-lit1-26",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T6",
+      "standards": ["RL.6.5", "RL.6.1"],
+      "dok": 3,
+      "type": "multi-select",
+      "passage": "e6-lit1",
+      "stem": "Select the **two** ways the last paragraph connects to earlier parts of the story.",
+      "choices": [
+        {"id": "a", "text": "Naomi's list of wins from paragraph 1 is matched by a new list of things she has learned."},
+        {"id": "b", "text": "The name of Naomi's new list repeats the words Mr. Halvorsen used in paragraph 10."},
+        {"id": "c", "text": "Benny hums again, which shows he is nervous about teaching Naomi."},
+        {"id": "d", "text": "Naomi takes notes on her score sheet, which shows she plans to quit chess."},
+        {"id": "e", "text": "Benny sets his board on a trash can, which shows he lost his last game."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The story opens with a list of wins and ends with a new list, titled with Mr. Halvorsen's words \"something you didn't know yet.\""
+    },
+    {
+      "id": "e6-lit1-27",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.9", "RL.6.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e6-lit1",
+      "stem": "Read the poem. It was written for this test.\n\n**The Shortcut**\n\nI knew the way. I'd walked it twice.\nI didn't need a map.\nI didn't need my sister's advice.\nI didn't need to stop.\nTwo hours later, lost and cold,\nI asked a stranger the way.\nShe showed me a path I'd not been told,\nand I walk it every day.\n\nThe poem and the story share a theme: being too sure of yourself can keep you from learning something new. Select the **two** sentences from the story that best show this theme.",
+      "selectable": [
+        {"id": "s1", "text": "Twenty minutes later, they shook hands."},
+        {"id": "s2", "text": "She had been so busy setting her own trap that she had never asked what Benny's strange moves were for."},
+        {"id": "s3", "text": "\"You've won a lot of games,\" Mr. Halvorsen said, \"but a win only tells you that you were right. A loss tells you something you didn't know yet.\""},
+        {"id": "s4", "text": "After the final round, Naomi found Benny by the vending machines, eating pretzels."},
+        {"id": "s5", "text": "Benny's face lit up."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Like the speaker of the poem, Naomi was so sure of her own plan that she missed what she could learn, and Mr. Halvorsen points out what a loss can teach."
+    },
+    {
+      "id": "e6-lit1-28",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T7",
+      "standards": ["L.6.5.a", "RL.6.4", "L.6.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"By lunch, she was eating her sandwich with the calm of someone who already knew how the movie ended.\"\n\nWhat does this comparison suggest about Naomi?",
+      "choices": [
+        {"id": "a", "text": "She had watched a movie about chess the night before."},
+        {"id": "b", "text": "She was bored and wanted the tournament to be over."},
+        {"id": "c", "text": "She felt sure she already knew she would win the tournament."},
+        {"id": "d", "text": "She was calm because she did not care if she won."}
+      ],
+      "answer": "c",
+      "explanation": "Someone who knows how a movie ends feels no worry about what will happen. Naomi feels just as sure of winning."
+    },
+    {
+      "id": "e6-inf2-12",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.c", "RI.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "Read the sentence from paragraph 5.\n\n\"Bees dance on the **comb**, an upright wall of wax, so the dancer uses 'straight up' to stand for the direction of the sun.\"\n\nRead the dictionary entry for **comb**.\n\n**comb** (kohm)\n*noun* 1. a strip of plastic or metal with teeth, used to smooth hair 2. the red crest on the head of a rooster 3. a wall of six-sided wax cells that bees build to store honey and raise young\n*verb* 4. to search an area carefully\n\nWhich meaning of **comb** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "meaning 4"}
+      ],
+      "answer": "c",
+      "explanation": "The sentence is about bees dancing on \"an upright wall of wax,\" which matches meaning 3."
+    },
+    {
+      "id": "e6-inf2-13",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.6", "RI.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "Read the sentence from paragraph 3.\n\n\"When food is very close to the hive, less than about 50 meters away, a **forager** performs a round dance.\"\n\nBased on the article, what is a **forager**?",
+      "choices": [
+        {"id": "a", "text": "a bee that guards the entrance of the hive"},
+        {"id": "b", "text": "a bee that searches for food and brings it back to the hive"},
+        {"id": "c", "text": "a scientist who studies how bees dance"},
+        {"id": "d", "text": "a patch of flowers full of nectar"}
+      ],
+      "answer": "b",
+      "explanation": "The forager is the bee that found the food in paragraph 1 and comes back to dance about it."
+    },
+    {
+      "id": "e6-inf2-14",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T13",
+      "standards": ["RI.6.5", "RI.6.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e6-inf2",
+      "stem": "Select the **two** statements that best describe how paragraphs 3 through 6 are organized.",
+      "choices": [
+        {"id": "a", "text": "They explain two kinds of dances, starting with the round dance for food that is close."},
+        {"id": "b", "text": "They describe the two messages in the waggle run, first direction and then distance."},
+        {"id": "c", "text": "They tell the life story of the scientist who studied bees."},
+        {"id": "d", "text": "They argue that bees are smarter than other insects."},
+        {"id": "e", "text": "They explain how scout bees choose a new home."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Paragraph 3 covers the round dance and paragraph 4 the waggle dance; paragraphs 5 and 6 explain direction, then distance."
+    },
+    {
+      "id": "e6-inf2-15",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.8", "RI.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 1, the author claims that the honeybee dance is \"one of the most surprising discoveries in the study of animals.\" How does the author mainly support this claim?",
+          "choices": [
+            {"id": "a", "text": "by quoting several scientists who were surprised by the dance"},
+            {"id": "b", "text": "by showing that tiny insects can share exact directions and distances without speaking or pointing"},
+            {"id": "c", "text": "by comparing honeybees with birds that travel long distances"},
+            {"id": "d", "text": "by listing the kinds of flowers that honeybees visit"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Honeybees use dances for more than food.\""},
+            {"id": "b", "text": "\"If she waggles at an angle 40 degrees to the right of straight up, the food is 40 degrees to the right of the sun.\""},
+            {"id": "c", "text": "\"Scientists are still studying how the dance language works and how bees learn it.\""},
+            {"id": "d", "text": "\"She runs in small circles, first one way and then the other.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The article backs up its claim with precise details about how a dance gives direction and distance, such as the 40 degree example."
+    },
+    {
+      "id": "e6-inf2-16",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.8", "RI.6.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e6-inf2",
+      "stem": "After reading the article, a student wrote this paragraph for a speech. Some claims are supported with reasons or evidence, and some are not. Select the **two** claims that have **no** support.",
+      "selectable": [
+        {"id": "s1", "text": "Our town should plant more flowers where honeybees can feed."},
+        {"id": "s2", "text": "Honeybees carry pollen between the flowers of many fruits and vegetables people eat, so fewer bees can mean smaller harvests."},
+        {"id": "s3", "text": "Bees are the most important animals on Earth."},
+        {"id": "s4", "text": "After our park planted wildflowers last spring, the garden club counted more bees there in the summer."},
+        {"id": "s5", "text": "Everyone who mows a lawn dislikes bees."}
+      ],
+      "answer": ["s3", "s5"],
+      "explanation": "Sentences 2 and 4 give a reason and an example. Sentences 3 and 5 are broad claims with nothing to back them up."
+    },
+    {
+      "id": "e6-w-09",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence uses pronouns correctly?",
+      "choices": [
+        {"id": "a", "text": "Our coach gave the extra tickets to Dev and I."},
+        {"id": "b", "text": "Our coach gave the extra tickets to Dev and me."},
+        {"id": "c", "text": "Our coach gave the extra tickets to myself and Dev."},
+        {"id": "d", "text": "Our coach gave the extra tickets to Dev and myself."}
+      ],
+      "answer": "b",
+      "explanation": "\"Me\" is the object of the preposition \"to.\" \"I\" is a subject pronoun, and \"myself\" is used only when the subject did the action."
+    },
+    {
+      "id": "e6-w-10",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "Read the paragraph from a student's story. Select the sentence that has a vague pronoun, where the reader cannot tell who the pronoun refers to.",
+      "selectable": [
+        {"id": "s1", "text": "Mia and Jada planned a bake sale for the animal shelter."},
+        {"id": "s2", "text": "Mia baked muffins, and Jada made lemonade."},
+        {"id": "s3", "text": "When Mia called Jada, she said the oven was broken."},
+        {"id": "s4", "text": "The two friends decided to bake at a neighbor's house instead."},
+        {"id": "s5", "text": "The sale raised ninety dollars."}
+      ],
+      "answer": ["s3"],
+      "explanation": "In sentence 3, \"she\" could mean Mia or Jada."
+    },
+    {
+      "id": "e6-w-11",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence uses parentheses correctly to set off extra information?",
+      "choices": [
+        {"id": "a", "text": "The Pont du Gard (an ancient Roman bridge) still stands in France."},
+        {"id": "b", "text": "The Pont du Gard an ancient (Roman bridge) still stands in France."},
+        {"id": "c", "text": "The Pont du Gard (an ancient Roman bridge still stands) in France."},
+        {"id": "d", "text": "(The Pont du Gard) an ancient Roman bridge still stands in France."}
+      ],
+      "answer": "a",
+      "explanation": "The parentheses go around the whole extra phrase, \"an ancient Roman bridge,\" and the sentence still makes sense without it."
+    },
+    {
+      "id": "e6-w-12",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.2"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "Select the **two** sentences that use commas correctly to set off extra information.",
+      "choices": [
+        {"id": "a", "text": "My cousin, who lives in Fresno, plays the cello."},
+        {"id": "b", "text": "The bee which found the flowers, returned to dance."},
+        {"id": "c", "text": "Our neighbor, a retired pilot, fixed my bike."},
+        {"id": "d", "text": "The library, opens at nine on Saturdays."},
+        {"id": "e", "text": "My brother who is twelve, joined the team."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "In a and c, the extra information has a comma before and after it. The other sentences are missing a comma or have one where none belongs."
+    },
+    {
+      "id": "e6-w-13",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T8",
+      "standards": ["L.6.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a formal report about Roman aqueducts. Read the paragraph.\n\nThe Romans built aqueducts to carry water into their cities. **The engineers were super smart, and the whole thing was totally awesome.** Many aqueducts still stand today.\n\nWhich sentence should replace the bold sentence to keep the formal style?",
+      "choices": [
+        {"id": "a", "text": "Those engineers were geniuses, no doubt about it!"},
+        {"id": "b", "text": "You would not believe how cool the aqueducts were."},
+        {"id": "c", "text": "The engineers planned each aqueduct so the water flowed gently downhill the whole way."},
+        {"id": "d", "text": "The engineers were really, really good at their jobs."}
+      ],
+      "answer": "c",
+      "explanation": "Choice c gives information in a formal tone. The others use casual words and exaggeration."
+    },
+    {
+      "id": "e6-w-14",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T8",
+      "standards": ["L.6.3.b"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "A student is writing a formal letter to the city council. Select the **two** sentences that do not match the formal tone of the letter.",
+      "selectable": [
+        {"id": "s1", "text": "I am writing to ask the council to add a crosswalk on Maple Avenue."},
+        {"id": "s2", "text": "Kids cross there every day, and it's kinda scary."},
+        {"id": "s3", "text": "Last month, two cars did not stop for students in the street."},
+        {"id": "s4", "text": "Seriously, somebody's gonna get hurt."},
+        {"id": "s5", "text": "Thank you for considering this request."}
+      ],
+      "answer": ["s2", "s4"],
+      "explanation": "\"Kinda,\" \"seriously\" and \"gonna\" are casual. The other sentences keep a formal, respectful tone."
+    },
+    {
+      "id": "e6-w-15",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T8",
+      "standards": ["L.6.6"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is writing a science report about honeybees. Select the **two** sentences that use precise academic and science words.",
+      "choices": [
+        {"id": "a", "text": "Bees communicate the location of food through a series of movements."},
+        {"id": "b", "text": "Bees kind of tell each other where stuff is."},
+        {"id": "c", "text": "Scientists observed that the angle of the waggle run matches the angle of the food from the sun."},
+        {"id": "d", "text": "The bees do a little dance thing."},
+        {"id": "e", "text": "Bees go places and get things."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Choices a and c use precise words such as \"communicate,\" \"location,\" \"observed\" and \"angle.\" The others use vague, everyday words."
     }
   ]
 }

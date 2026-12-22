@@ -22,7 +22,7 @@ Every question lives in a plain JSON file under `content/items/`, one file per s
 | `claim` | yes | CAASPP claim slug from `content/blueprints/<subject>-<grade>.json`, e.g. `m-c1` |
 | `target` | yes | Target code from the same file, e.g. `M.G4.C1.TA` |
 | `standards` | yes | One or more CCSS codes listed under that target, e.g. `["4.OA.A.1"]` |
-| `dok` | yes | 1, 2 or 3 |
+| `dok` | yes | 1, 2, 3 or 4, inside the levels the target allows (its `doks` text in the blueprint). Only a `full-write` can be 4. `npm run check` fails on a level outside the range. |
 | `type` | yes | One of the types below |
 | `stem` | yes | The question. Text with light markup (below). |
 | `passage` | ELA reading | Passage id from `content/passages/` |

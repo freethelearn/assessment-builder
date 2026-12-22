@@ -81,10 +81,10 @@
     {
       "id": "m4-c1-tc-01",
       "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TC",
-      "standards": ["4.OA.C.5"], "dok": 1, "type": "numeric",
-      "stem": "A number pattern starts at 5. The rule is \"add 6.\" What is the 6th number in the pattern?",
-      "answer": ["35"],
-      "explanation": "The pattern is 5, 11, 17, 23, 29, 35."
+      "standards": ["4.OA.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A number pattern starts at 5. The rule is \"add 6.\" What is the first number in the pattern that is greater than 50?",
+      "answer": ["53"],
+      "explanation": "The pattern is 5, 11, 17, 23, 29, 35, 41, 47, 53. Every number is odd, because adding 6 to an odd number gives another odd number, so 53 is the first one past 50."
     },
     {
       "id": "m4-c1-tc-02",
@@ -746,6 +746,557 @@
       "stem": "Nico's trail mix recipe uses $\\frac{3}{4}$ cup of raisins for each batch. He wants to make 5 batches. He has 3 cups of raisins. How many more cups of raisins does he need?",
       "answer": ["3/4"],
       "explanation": "$5 \\times \\frac{3}{4} = \\frac{15}{4} = 3\\frac{3}{4}$ cups. $3\\frac{3}{4} - 3 = \\frac{3}{4}$ cup."
+    },
+    {
+      "id": "m4-c1-ta-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "The equation $32 = 4 \\times 8$ can be read as \"32 is 4 times as many as 8.\" It can also be read as \"32 is 8 times as many as $\\square$.\" What number goes in the box?",
+      "answer": ["4"],
+      "explanation": "$32 = 4 \\times 8$ is the same as $32 = 8 \\times 4$, so 32 is 8 times as many as 4."
+    },
+    {
+      "id": "m4-c1-ta-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Complete the statement so that it matches the equation $56 = 7 \\times 8$.\n\n56 is $\\square$ times as many as 8.",
+      "answer": ["7"],
+      "explanation": "$56 = 7 \\times 8$ means 56 is 7 times as many as 8."
+    },
+    {
+      "id": "m4-c1-ta-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.2"], "dok": 1, "type": "numeric",
+      "stem": "A blue kite string is 9 meters long. A red kite string is 5 times as long as the blue one. How many meters long is the red kite string?",
+      "answer": ["45"],
+      "explanation": "5 times as long as 9 meters is $5 \\times 9 = 45$ meters."
+    },
+    {
+      "id": "m4-c1-ta-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A bus can carry 48 people. A van can carry 6 people. The bus can carry how many times as many people as the van?",
+      "answer": ["8"],
+      "explanation": "$48 = \\square \\times 6$, and $48 \\div 6 = 8$. The bus carries 8 times as many people. Subtracting to get 42 finds how many more, not how many times as many."
+    },
+    {
+      "id": "m4-c1-ta-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A theater has 18 rows of seats with 24 seats in each row. So far, 375 tickets have been sold, one for each seat. How many seats do not have a ticket sold yet?",
+      "answer": ["57"],
+      "explanation": "There are $18 \\times 24 = 432$ seats. $432 - 375 = 57$ seats are left."
+    },
+    {
+      "id": "m4-c1-ta-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TA",
+      "standards": ["4.OA.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A craft club made 230 bracelets. They put 8 bracelets in each bag. After they fill as many bags as they can, how many bracelets are left over?",
+      "answer": ["6"],
+      "explanation": "$230 \\div 8 = 28$ R 6, because $28 \\times 8 = 224$ and $230 - 224 = 6$. The remainder is the number of bracelets left over."
+    },
+    {
+      "id": "m4-c1-td-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.1"], "dok": 1, "type": "numeric",
+      "stem": "What is the value of the digit 7 in 47,315?",
+      "answer": ["7000", "7,000"],
+      "explanation": "The 7 is in the thousands place, so its value is 7 thousands, or 7,000."
+    },
+    {
+      "id": "m4-c1-td-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "In 4,365, the digit 6 has a value of 60. In which number does the digit 6 have a value that is 10 times as much?",
+      "choices": [
+        {"id": "a", "text": "6,204"},
+        {"id": "b", "text": "2,617"},
+        {"id": "c", "text": "1,026"},
+        {"id": "d", "text": "3,061"}
+      ],
+      "answer": "b",
+      "explanation": "10 times 60 is 600, so the 6 must be in the hundreds place, as in 2,617. In 6,204 the 6 is worth 6,000, which is 100 times as much."
+    },
+    {
+      "id": "m4-c1-td-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Write this number in standard form.\n\n$40{,}000 + 3{,}000 + 60 + 5$",
+      "answer": ["43065", "43,065"],
+      "explanation": "There are 4 ten thousands, 3 thousands, 0 hundreds, 6 tens and 5 ones: 43,065."
+    },
+    {
+      "id": "m4-c1-td-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.2"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the numbers that are greater than 52,409.",
+      "choices": [
+        {"id": "a", "text": "52,490"},
+        {"id": "b", "text": "52,094"},
+        {"id": "c", "text": "59,204"},
+        {"id": "d", "text": "25,904"},
+        {"id": "e", "text": "52,410"},
+        {"id": "f", "text": "52,400"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Compare digits from the left. 52,490 has more tens, 59,204 has more thousands and 52,410 has more tens than 52,409. 52,094, 25,904 and 52,400 are less."
+    },
+    {
+      "id": "m4-c1-td-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.3"], "dok": 1, "type": "numeric",
+      "stem": "Round 604,851 to the nearest ten thousand.",
+      "answer": ["600000", "600,000"],
+      "explanation": "604,851 is between 600,000 and 610,000. The thousands digit is 4, so it rounds down to 600,000."
+    },
+    {
+      "id": "m4-c1-td-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TD",
+      "standards": ["4.NBT.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "Round 76,549 to each place. Choose the rounded number for each row.",
+      "rows": [
+        {"id": "r1", "text": "to the nearest ten"},
+        {"id": "r2", "text": "to the nearest hundred"},
+        {"id": "r3", "text": "to the nearest thousand"},
+        {"id": "r4", "text": "to the nearest ten thousand"}
+      ],
+      "columns": ["76,500", "76,550", "77,000", "80,000"],
+      "answer": {"r1": "76,550", "r2": "76,500", "r3": "77,000", "r4": "80,000"},
+      "explanation": "Look at the digit to the right of each place: 9 ones rounds up to 76,550; 4 tens rounds down to 76,500; 5 hundreds rounds up to 77,000; 6 thousands rounds up to 80,000."
+    },
+    {
+      "id": "m4-c1-te-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.4"], "dok": 1, "type": "numeric",
+      "stem": "$28{,}579 + 46{,}837 = \\square$",
+      "answer": ["75416", "75,416"],
+      "explanation": "Add each place and regroup: $28{,}579 + 46{,}837 = 75{,}416$."
+    },
+    {
+      "id": "m4-c1-te-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.4"], "dok": 2, "type": "numeric",
+      "stem": "A stadium has 52,306 seats. At one game, 37,849 seats were filled. How many seats were empty?",
+      "answer": ["14457", "14,457"],
+      "explanation": "$52{,}306 - 37{,}849 = 14{,}457$. Check: $37{,}849 + 14{,}457 = 52{,}306$."
+    },
+    {
+      "id": "m4-c1-te-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.5"], "dok": 1, "type": "numeric",
+      "stem": "$6 \\times 1{,}247 = \\square$",
+      "answer": ["7482", "7,482"],
+      "explanation": "$6 \\times 1{,}000 = 6{,}000$, $6 \\times 200 = 1{,}200$, $6 \\times 40 = 240$ and $6 \\times 7 = 42$. The sum is 7,482."
+    },
+    {
+      "id": "m4-c1-te-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.5"], "dok": 2, "type": "numeric",
+      "stem": "A box holds 36 crayons. How many crayons are in 24 boxes?",
+      "answer": ["864"],
+      "explanation": "$36 \\times 24 = (36 \\times 20) + (36 \\times 4) = 720 + 144 = 864$ crayons."
+    },
+    {
+      "id": "m4-c1-te-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.6"], "dok": 1, "type": "numeric",
+      "stem": "$2{,}184 \\div 7 = \\square$",
+      "answer": ["312"],
+      "explanation": "$7 \\times 300 = 2{,}100$, leaving 84, and $7 \\times 12 = 84$. So $2{,}184 \\div 7 = 312$."
+    },
+    {
+      "id": "m4-c1-te-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TE",
+      "standards": ["4.NBT.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which expression can be used to find $256 \\div 4$?",
+      "choices": [
+        {"id": "a", "text": "$(200 \\div 4) + 56$"},
+        {"id": "b", "text": "$(200 \\div 4) \\times (56 \\div 4)$"},
+        {"id": "c", "text": "$(200 \\div 4) + (56 \\div 4)$"},
+        {"id": "d", "text": "$(256 \\div 2) \\div 4$"}
+      ],
+      "answer": "c",
+      "explanation": "Split 256 into 200 and 56, divide each part by 4 and add: $50 + 14 = 64$."
+    },
+    {
+      "id": "m4-c1-tf-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Is each fraction equivalent to $\\frac{2}{3}$? Choose Yes or No for each fraction.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{4}{6}$"},
+        {"id": "r2", "text": "$\\frac{5}{6}$"},
+        {"id": "r3", "text": "$\\frac{8}{12}$"},
+        {"id": "r4", "text": "$\\frac{4}{5}$"},
+        {"id": "r5", "text": "$\\frac{10}{15}$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "No", "r3": "Yes", "r4": "No", "r5": "Yes"},
+      "explanation": "Multiplying the numerator and denominator of $\\frac{2}{3}$ by the same number gives $\\frac{4}{6}$, $\\frac{8}{12}$ and $\\frac{10}{15}$. $\\frac{5}{6}$ and $\\frac{4}{5}$ come from adding the same number to the top and bottom, which does not make an equivalent fraction."
+    },
+    {
+      "id": "m4-c1-tf-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Is each fraction greater than or less than $\\frac{1}{2}$?",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{3}{8}$"},
+        {"id": "r2", "text": "$\\frac{5}{8}$"},
+        {"id": "r3", "text": "$\\frac{4}{10}$"},
+        {"id": "r4", "text": "$\\frac{7}{12}$"},
+        {"id": "r5", "text": "$\\frac{2}{5}$"}
+      ],
+      "columns": ["Greater than $\\frac{1}{2}$", "Less than $\\frac{1}{2}$"],
+      "answer": {"r1": "Less than $\\frac{1}{2}$", "r2": "Greater than $\\frac{1}{2}$", "r3": "Less than $\\frac{1}{2}$", "r4": "Greater than $\\frac{1}{2}$", "r5": "Less than $\\frac{1}{2}$"},
+      "explanation": "Half of 8 is 4, half of 10 is 5, half of 12 is 6 and half of 5 is $2\\frac{1}{2}$. A fraction is greater than $\\frac{1}{2}$ when its numerator is more than half its denominator."
+    },
+    {
+      "id": "m4-c1-tf-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TF",
+      "standards": ["4.NF.A.2"], "dok": 2, "type": "multi-select",
+      "stem": "Select **all** the fractions that are greater than $\\frac{3}{5}$.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{2}{3}$"},
+        {"id": "b", "text": "$\\frac{7}{10}$"},
+        {"id": "c", "text": "$\\frac{1}{2}$"},
+        {"id": "d", "text": "$\\frac{4}{10}$"},
+        {"id": "e", "text": "$\\frac{5}{8}$"},
+        {"id": "f", "text": "$\\frac{3}{6}$"}
+      ],
+      "answer": ["a", "b", "e"],
+      "explanation": "With a common denominator: $\\frac{3}{5} = \\frac{6}{10}$, so $\\frac{7}{10}$ is greater and $\\frac{4}{10}$ is less. $\\frac{2}{3} = \\frac{10}{15}$ is more than $\\frac{9}{15}$, and $\\frac{5}{8} = \\frac{25}{40}$ is more than $\\frac{24}{40}$. $\\frac{1}{2}$ and $\\frac{3}{6}$ are both less."
+    },
+    {
+      "id": "m4-c1-tg-16",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3b", "4.NF.B.3"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$\\frac{7}{8} = \\frac{3}{8} + \\frac{\\square}{8}$",
+      "answer": ["4"],
+      "explanation": "7 eighths is 3 eighths plus 4 eighths."
+    },
+    {
+      "id": "m4-c1-tg-17",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3b", "4.NF.B.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which sum is equal to $2\\frac{1}{4}$?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{2}{4} + \\frac{1}{4}$"},
+        {"id": "b", "text": "$1 + \\frac{1}{4} + \\frac{1}{4}$"},
+        {"id": "c", "text": "$\\frac{4}{4} + \\frac{4}{4} + \\frac{1}{4}$"},
+        {"id": "d", "text": "$2 + \\frac{1}{2}$"}
+      ],
+      "answer": "c",
+      "explanation": "Each $\\frac{4}{4}$ is 1 whole, so $\\frac{4}{4} + \\frac{4}{4} + \\frac{1}{4} = 2\\frac{1}{4}$. The other sums are $\\frac{3}{4}$, $1\\frac{2}{4}$ and $2\\frac{1}{2}$."
+    },
+    {
+      "id": "m4-c1-tg-18",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3c", "4.NF.B.3"], "dok": 1, "type": "numeric",
+      "stem": "$2\\frac{3}{5} + 1\\frac{4}{5} = \\square$",
+      "answer": ["4 2/5", "22/5", "4.4"],
+      "explanation": "Add the wholes: $2 + 1 = 3$. Add the fifths: $\\frac{3}{5} + \\frac{4}{5} = \\frac{7}{5} = 1\\frac{2}{5}$. $3 + 1\\frac{2}{5} = 4\\frac{2}{5}$."
+    },
+    {
+      "id": "m4-c1-tg-19",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.3c", "4.NF.B.3"], "dok": 2, "type": "numeric",
+      "stem": "A hiking trail is $5\\frac{1}{4}$ miles long. Ivy has hiked $2\\frac{3}{4}$ miles. How many more miles does she need to hike to finish the trail?",
+      "answer": ["2 2/4", "2 1/2", "10/4", "5/2", "2.5"],
+      "explanation": "Rename $5\\frac{1}{4}$ as $4\\frac{5}{4}$. Then $4\\frac{5}{4} - 2\\frac{3}{4} = 2\\frac{2}{4}$, or $2\\frac{1}{2}$ miles."
+    },
+    {
+      "id": "m4-c1-tg-20",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.4c", "4.NF.B.4"], "dok": 2, "type": "numeric",
+      "stem": "One lap around a park path is $\\frac{3}{8}$ mile. Omar walks 4 laps. How many miles does Omar walk?",
+      "answer": ["12/8", "1 4/8", "1 1/2", "3/2", "1.5"],
+      "explanation": "$4 \\times \\frac{3}{8} = \\frac{12}{8} = 1\\frac{4}{8}$, or $1\\frac{1}{2}$ miles."
+    },
+    {
+      "id": "m4-c1-tg-21",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TG",
+      "standards": ["4.NF.B.4c", "4.NF.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "Each batch of pancakes uses $\\frac{2}{3}$ cup of milk. Mei makes 5 batches. Does each amount equal the cups of milk Mei uses? Choose Yes or No for each amount.",
+      "rows": [
+        {"id": "r1", "text": "$5 \\times \\frac{2}{3}$"},
+        {"id": "r2", "text": "$\\frac{10}{3}$"},
+        {"id": "r3", "text": "$3\\frac{1}{3}$"},
+        {"id": "r4", "text": "$\\frac{10}{15}$"},
+        {"id": "r5", "text": "$5\\frac{2}{3}$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "Yes", "r4": "No", "r5": "No"},
+      "explanation": "$5 \\times \\frac{2}{3} = \\frac{10}{3} = 3\\frac{1}{3}$ cups. $\\frac{10}{15}$ multiplies the denominator too, and $5\\frac{2}{3}$ adds 5 instead of multiplying."
+    },
+    {
+      "id": "m4-c1-th-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.5"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$\\frac{6}{10} = \\frac{\\square}{100}$",
+      "answer": ["60"],
+      "explanation": "Each tenth is 10 hundredths, so 6 tenths is 60 hundredths."
+    },
+    {
+      "id": "m4-c1-th-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.5"], "dok": 2, "type": "matching-table",
+      "stem": "Is each equation true or false?",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{4}{10} + \\frac{25}{100} = \\frac{65}{100}$"},
+        {"id": "r2", "text": "$\\frac{3}{10} + \\frac{7}{100} = \\frac{10}{100}$"},
+        {"id": "r3", "text": "$\\frac{8}{100} + \\frac{2}{10} = \\frac{28}{100}$"},
+        {"id": "r4", "text": "$\\frac{5}{10} + \\frac{5}{100} = \\frac{10}{110}$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "False"},
+      "explanation": "Change tenths to hundredths before adding: $\\frac{40}{100} + \\frac{25}{100} = \\frac{65}{100}$ and $\\frac{8}{100} + \\frac{20}{100} = \\frac{28}{100}$. $\\frac{3}{10} + \\frac{7}{100} = \\frac{37}{100}$ and $\\frac{5}{10} + \\frac{5}{100} = \\frac{55}{100}$."
+    },
+    {
+      "id": "m4-c1-th-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.6"], "dok": 1, "type": "numeric",
+      "stem": "A runner has finished $\\frac{62}{100}$ of a race. Write $\\frac{62}{100}$ as a decimal.",
+      "answer": ["0.62", ".62"],
+      "explanation": "62 hundredths is written 0.62."
+    },
+    {
+      "id": "m4-c1-th-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.6"], "dok": 1, "type": "matching-table",
+      "stem": "Choose the fraction that is equal to each decimal.",
+      "rows": [
+        {"id": "r1", "text": "0.3"},
+        {"id": "r2", "text": "0.03"},
+        {"id": "r3", "text": "0.30"},
+        {"id": "r4", "text": "0.33"}
+      ],
+      "columns": ["$\\frac{3}{10}$", "$\\frac{3}{100}$", "$\\frac{33}{100}$"],
+      "answer": {"r1": "$\\frac{3}{10}$", "r2": "$\\frac{3}{100}$", "r3": "$\\frac{3}{10}$", "r4": "$\\frac{33}{100}$"},
+      "explanation": "0.3 is 3 tenths and 0.30 is 30 hundredths, which is also 3 tenths. 0.03 is 3 hundredths and 0.33 is 33 hundredths."
+    },
+    {
+      "id": "m4-c1-th-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.7"], "dok": 2, "type": "numeric",
+      "stem": "One water bottle holds 0.5 liter. Another water bottle holds 0.45 liter. How many liters does the larger bottle hold?",
+      "answer": ["0.5", "0.50", ".5"],
+      "explanation": "0.5 is 50 hundredths, which is more than 45 hundredths, so the 0.5 liter bottle is larger."
+    },
+    {
+      "id": "m4-c1-th-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TH",
+      "standards": ["4.NF.C.7"], "dok": 2, "type": "matching-table",
+      "stem": "Is each comparison true or false?",
+      "rows": [
+        {"id": "r1", "text": "$0.7 > 0.65$"},
+        {"id": "r2", "text": "$0.09 > 0.1$"},
+        {"id": "r3", "text": "$0.50 = 0.5$"},
+        {"id": "r4", "text": "$0.38 < 0.4$"},
+        {"id": "r5", "text": "$0.6 < 0.06$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "True", "r4": "True", "r5": "False"},
+      "explanation": "Write each pair in hundredths: 70 > 65, 9 < 10, 50 = 50, 38 < 40 and 60 > 6."
+    },
+    {
+      "id": "m4-c1-ti-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.1"], "dok": 1, "type": "numeric",
+      "stem": "How many inches are in 7 feet?",
+      "answer": ["84"],
+      "explanation": "There are 12 inches in 1 foot, so 7 feet is $7 \\times 12 = 84$ inches."
+    },
+    {
+      "id": "m4-c1-ti-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Is each measurement conversion correct? Choose Yes or No for each one.",
+      "rows": [
+        {"id": "r1", "text": "3 yards = 9 feet"},
+        {"id": "r2", "text": "5 kilograms = 500 grams"},
+        {"id": "r3", "text": "4 hours = 240 minutes"},
+        {"id": "r4", "text": "6 pounds = 60 ounces"},
+        {"id": "r5", "text": "2 kilometers = 2,000 meters"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "No", "r3": "Yes", "r4": "No", "r5": "Yes"},
+      "explanation": "1 yard is 3 feet, 1 hour is 60 minutes and 1 kilometer is 1,000 meters, so those are correct. 5 kilograms is 5,000 grams, and 6 pounds is $6 \\times 16 = 96$ ounces."
+    },
+    {
+      "id": "m4-c1-ti-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A movie is 1 hour 45 minutes long. Felix has watched 58 minutes of it. How many minutes of the movie are left?",
+      "answer": ["47"],
+      "explanation": "1 hour 45 minutes is $60 + 45 = 105$ minutes. $105 - 58 = 47$ minutes."
+    },
+    {
+      "id": "m4-c1-ti-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A piece of ribbon is 2 meters long. Zoe cuts 4 pieces from it that are each 35 centimeters long. How many centimeters of ribbon are left?",
+      "answer": ["60"],
+      "explanation": "2 meters is 200 centimeters. Zoe uses $4 \\times 35 = 140$ centimeters, and $200 - 140 = 60$ centimeters are left."
+    },
+    {
+      "id": "m4-c1-ti-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.3"], "dok": 1, "type": "numeric",
+      "stem": "A rectangular garden is 14 feet long and 9 feet wide. What is the area of the garden in square feet?",
+      "answer": ["126"],
+      "explanation": "The area of a rectangle is length times width: $14 \\times 9 = 126$ square feet."
+    },
+    {
+      "id": "m4-c1-ti-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TI",
+      "standards": ["4.MD.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "A rectangle has a perimeter of 30 centimeters. Could the rectangle have each pair of side lengths? Choose Yes or No for each pair.",
+      "rows": [
+        {"id": "r1", "text": "10 cm and 5 cm"},
+        {"id": "r2", "text": "12 cm and 3 cm"},
+        {"id": "r3", "text": "6 cm and 5 cm"},
+        {"id": "r4", "text": "8 cm and 7 cm"},
+        {"id": "r5", "text": "15 cm and 15 cm"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "Yes", "r5": "No"},
+      "explanation": "The perimeter is 2 times the sum of the length and width, so the two side lengths must add to 15. $10 + 5$, $12 + 3$ and $8 + 7$ do. $6 + 5 = 11$ gives 22 cm, and $15 + 15 = 30$ gives 60 cm."
+    },
+    {
+      "id": "m4-c1-tk-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5a", "4.MD.C.5"], "dok": 1, "type": "numeric",
+      "stem": "An angle turns through $\\frac{1}{3}$ of a full circle. How many degrees is the angle?",
+      "answer": ["120"],
+      "explanation": "A full circle is 360 degrees, and $360 \\div 3 = 120$ degrees."
+    },
+    {
+      "id": "m4-c1-tk-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5a", "4.MD.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "An angle measures 60 degrees. What fraction of a full circle does the angle turn through?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{1}{60}$"},
+        {"id": "b", "text": "$\\frac{1}{4}$"},
+        {"id": "c", "text": "$\\frac{1}{6}$"},
+        {"id": "d", "text": "$\\frac{1}{3}$"}
+      ],
+      "answer": "c",
+      "explanation": "A full circle is 360 degrees, and $6 \\times 60 = 360$, so 60 degrees is $\\frac{1}{6}$ of a full circle."
+    },
+    {
+      "id": "m4-c1-tk-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5b", "4.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A fan blade turns through 5 one-degree angles each second. How many seconds does it take the blade to turn through a right angle?",
+      "answer": ["18"],
+      "explanation": "A right angle is 90 one-degree angles. $90 \\div 5 = 18$ seconds."
+    },
+    {
+      "id": "m4-c1-tk-10",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.5b", "4.MD.C.5"], "dok": 1, "type": "numeric",
+      "stem": "A toy robot turns through an angle of 10 degrees each time a button is pressed. Kofi presses the button 9 times. Through how many degrees has the robot turned in all?",
+      "answer": ["90"],
+      "explanation": "Each press adds 10 one-degree angles. $9 \\times 10 = 90$ degrees."
+    },
+    {
+      "id": "m4-c1-tk-11",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A straight angle measures 180 degrees. It is split into three angles that do not overlap. Two of the angles measure 45 degrees and 70 degrees. How many degrees does the third angle measure?",
+      "answer": ["65"],
+      "explanation": "$45 + 70 = 115$ degrees, and $180 - 115 = 65$ degrees."
+    },
+    {
+      "id": "m4-c1-tk-12",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TK",
+      "standards": ["4.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "Angle ABC is made of two angles that do not overlap, angle ABD and angle DBC. Angle ABD measures 38 degrees and angle DBC measures 57 degrees. How many degrees does angle ABC measure?",
+      "answer": ["95"],
+      "explanation": "The measure of the whole angle is the sum of the parts: $38 + 57 = 95$ degrees."
+    },
+    {
+      "id": "m4-c1-tl-04",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Choose the name that best fits each description.",
+      "rows": [
+        {"id": "r1", "text": "a straight path that goes on forever in both directions"},
+        {"id": "r2", "text": "part of a line that has two endpoints"},
+        {"id": "r3", "text": "part of a line that has one endpoint and goes on forever in one direction"},
+        {"id": "r4", "text": "one side of a triangle"},
+        {"id": "r5", "text": "a path that starts at a flashlight and keeps going in one direction"}
+      ],
+      "columns": ["Line", "Line segment", "Ray"],
+      "answer": {"r1": "Line", "r2": "Line segment", "r3": "Ray", "r4": "Line segment", "r5": "Ray"},
+      "explanation": "A line has no endpoints, a line segment has two and a ray has one. A side of a triangle starts and stops at two corners, so it is a line segment."
+    },
+    {
+      "id": "m4-c1-tl-05",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Each capital letter below is written with straight segments in block style. In which letter do two segments meet to make a right angle?",
+      "choices": [
+        {"id": "a", "text": "V"},
+        {"id": "b", "text": "N"},
+        {"id": "c", "text": "L"},
+        {"id": "d", "text": "A"}
+      ],
+      "answer": "c",
+      "explanation": "In L, a vertical segment meets a horizontal segment, so they are perpendicular and form a right angle. The slanted segments in V, N and A do not meet at right angles."
+    },
+    {
+      "id": "m4-c1-tl-06",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "The angle measures of some triangles are given. Classify each triangle.",
+      "rows": [
+        {"id": "r1", "text": "90°, 50°, 40°"},
+        {"id": "r2", "text": "60°, 60°, 60°"},
+        {"id": "r3", "text": "120°, 30°, 30°"},
+        {"id": "r4", "text": "30°, 60°, 90°"},
+        {"id": "r5", "text": "80°, 55°, 45°"}
+      ],
+      "columns": ["Right triangle", "Acute triangle", "Obtuse triangle"],
+      "answer": {"r1": "Right triangle", "r2": "Acute triangle", "r3": "Obtuse triangle", "r4": "Right triangle", "r5": "Acute triangle"},
+      "explanation": "A triangle with a 90° angle is a right triangle, one with an angle greater than 90° is obtuse, and one with all angles less than 90° is acute."
+    },
+    {
+      "id": "m4-c1-tl-07",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "A shape has 4 sides. It has exactly one pair of parallel sides and two right angles. Which shape could it be?",
+      "choices": [
+        {"id": "a", "text": "a rectangle"},
+        {"id": "b", "text": "a square"},
+        {"id": "c", "text": "a rhombus"},
+        {"id": "d", "text": "a trapezoid"}
+      ],
+      "answer": "d",
+      "explanation": "Rectangles, squares and rhombuses all have two pairs of parallel sides. A trapezoid can have exactly one pair of parallel sides and two right angles."
+    },
+    {
+      "id": "m4-c1-tl-08",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.3"], "dok": 1, "type": "numeric",
+      "stem": "How many lines of symmetry does a square have?",
+      "answer": ["4"],
+      "explanation": "A square folds onto itself along its 2 diagonals and along the 2 lines through the middles of opposite sides, for 4 lines of symmetry."
+    },
+    {
+      "id": "m4-c1-tl-09",
+      "subject": "math", "grade": 4, "claim": "m-c1", "target": "M.G4.C1.TL",
+      "standards": ["4.G.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which shape has **exactly** 2 lines of symmetry?",
+      "choices": [
+        {"id": "a", "text": "a square"},
+        {"id": "b", "text": "a triangle with 3 equal sides"},
+        {"id": "c", "text": "a rectangle that is not a square"},
+        {"id": "d", "text": "a regular hexagon, with 6 equal sides and 6 equal angles"}
+      ],
+      "answer": "c",
+      "explanation": "A rectangle that is not a square folds onto itself only along the 2 lines through the middles of opposite sides. A square has 4, an equilateral triangle has 3 and a regular hexagon has 6."
     }
   ]
 }

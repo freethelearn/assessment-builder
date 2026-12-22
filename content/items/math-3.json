@@ -13,7 +13,7 @@
     {
       "id": "m3-c1-ta-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
-      "standards": ["3.OA.A.2"], "dok": 2, "type": "multiple-choice",
+      "standards": ["3.OA.A.2"], "dok": 1, "type": "multiple-choice",
       "stem": "Which situation can be shown by $42 \\div 7$?",
       "choices": [
         {"id": "a", "text": "Lena has 42 stickers. She puts them into 7 equal piles. How many stickers are in each pile?"},
@@ -59,7 +59,7 @@
     {
       "id": "m3-c1-tb-01",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
-      "standards": ["3.OA.B.5"], "dok": 2, "type": "matching-table",
+      "standards": ["3.OA.B.5"], "dok": 1, "type": "matching-table",
       "stem": "Does each expression have the same value as $7 \\times 6$? Choose Yes or No for each expression.",
       "rows": [
         {"id": "r1", "text": "$6 \\times 7$"},
@@ -180,7 +180,7 @@
     {
       "id": "m3-c1-te-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
-      "standards": ["3.NBT.A.2"], "dok": 2, "type": "numeric",
+      "standards": ["3.NBT.A.2"], "dok": 1, "type": "numeric",
       "stem": "A farmers market sold 603 peaches on Saturday and 278 peaches on Sunday. How many more peaches were sold on Saturday than on Sunday?",
       "answer": ["325"],
       "explanation": "$603 - 278 = 325$. Regroup across the zero in the tens place."
@@ -394,7 +394,7 @@
       "id": "m3-c1-tg-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
       "standards": ["3.MD.A.2"], "dok": 1, "type": "numeric",
-      "stem": "Each water cooler holds 18 liters. Coach Reyes fills 3 coolers for field day. How many liters of water is that in all?",
+      "stem": "Each water cooler holds 18 liters. The coach fills 3 coolers for field day. How many liters of water is that in all?",
       "answer": ["54"],
       "explanation": "$3 \\times 18 = 54$ liters."
     },
@@ -439,10 +439,10 @@
     {
       "id": "m3-c1-ti-01",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
-      "standards": ["3.MD.C.7b", "3.MD.C.7"], "dok": 1, "type": "numeric",
-      "stem": "A rectangular rug is 6 feet long and 4 feet wide. What is the area of the rug in square feet?",
-      "answer": ["24"],
-      "explanation": "$6 \\times 4 = 24$ square feet."
+      "standards": ["3.MD.C.7b", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular patio is 6 feet long and 4 feet wide. Rosa is covering it with square tiles that are 1 foot on each side. She has already laid 15 tiles. How many more tiles does she need to cover the whole patio?",
+      "answer": ["9"],
+      "explanation": "The patio's area is $6 \\times 4 = 24$ square feet, so it takes 24 one-foot tiles. $24 - 15 = 9$ more tiles."
     },
     {
       "id": "m3-c1-ti-02",
@@ -609,24 +609,24 @@
     {
       "id": "m3-c1-tj-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TJ",
-      "standards": ["3.MD.D.8"], "dok": 2, "type": "numeric",
-      "stem": "A rectangular dog pen has a perimeter of 30 feet. Each of the longer sides is 9 feet. How many feet long is each of the shorter sides?",
-      "answer": ["6"],
-      "explanation": "The two long sides use $9 + 9 = 18$ feet. That leaves $30 - 18 = 12$ feet for two short sides, so each is 6 feet."
+      "standards": ["3.MD.D.8"], "dok": 1, "type": "numeric",
+      "stem": "A rectangular dog pen is 9 feet long and 6 feet wide. A fence goes all the way around the pen. How many feet of fence are there?",
+      "answer": ["30"],
+      "explanation": "The perimeter is $9 + 6 + 9 + 6 = 30$ feet."
     },
     {
       "id": "m3-c1-tj-03",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TJ",
-      "standards": ["3.MD.D.8"], "dok": 2, "type": "multiple-choice",
-      "stem": "Which two rectangles have the **same perimeter** but **different areas**?",
+      "standards": ["3.MD.D.8"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which rectangle has a **perimeter** of 16 centimeters?",
       "choices": [
-        {"id": "a", "text": "a 2 cm by 6 cm rectangle and a 3 cm by 5 cm rectangle"},
-        {"id": "b", "text": "a 2 cm by 6 cm rectangle and a 3 cm by 4 cm rectangle"},
-        {"id": "c", "text": "a 4 cm by 4 cm rectangle and a 2 cm by 8 cm rectangle"},
-        {"id": "d", "text": "a 1 cm by 5 cm rectangle and a 5 cm by 1 cm rectangle"}
+        {"id": "a", "text": "a 3 cm by 5 cm rectangle"},
+        {"id": "b", "text": "a 2 cm by 8 cm rectangle"},
+        {"id": "c", "text": "a 3 cm by 4 cm rectangle"},
+        {"id": "d", "text": "a 1 cm by 16 cm rectangle"}
       ],
       "answer": "a",
-      "explanation": "Both rectangles in choice a have a perimeter of 16 cm, but their areas are 12 and 15 square cm. Choices b and c have the same area and different perimeters. Choice d is the same rectangle turned."
+      "explanation": "$3 + 5 + 3 + 5 = 16$ cm. The 2 cm by 8 cm and 1 cm by 16 cm rectangles have an area of 16 square cm, but their perimeters are 20 cm and 34 cm. The 3 cm by 4 cm rectangle has a perimeter of 14 cm."
     },
     {
       "id": "m3-c1-tk-01",
@@ -662,7 +662,7 @@
       "id": "m3-c1-tk-03",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
       "standards": ["3.G.A.2"], "dok": 1, "type": "numeric",
-      "stem": "Mr. Chen cuts a rectangular pan of cornbread into 8 pieces that each have the same area. What fraction of the whole pan is one piece?",
+      "stem": "Mr. Bianchi cuts a rectangular pan of cornbread into 8 pieces that each have the same area. What fraction of the whole pan is one piece?",
       "answer": ["1/8"],
       "explanation": "The whole is split into 8 equal parts, so each part is $\\frac{1}{8}$ of the area."
     },
@@ -838,6 +838,412 @@
       "stem": "Kai rides his bike around a 9-mile loop 3 times each week. His sister rides around a 6-mile loop 4 times each week. How many more miles does Kai ride each week than his sister?",
       "answer": ["3"],
       "explanation": "Kai rides $3 \\times 9 = 27$ miles. His sister rides $4 \\times 6 = 24$ miles. $27 - 24 = 3$."
+    },
+    {
+      "id": "m3-c1-ta-07",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Ms. Novak has 32 crayons. She puts them into boxes with 4 crayons in each box. The number of boxes she fills can be written as $32 \\div 4$. How many boxes does she fill?",
+      "answer": ["8"],
+      "explanation": "$32 \\div 4$ here means 32 crayons put into groups of 4. There are 8 groups, so she fills 8 boxes."
+    },
+    {
+      "id": "m3-c1-ta-08",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.2"], "dok": 1, "type": "numeric",
+      "stem": "The expression $54 \\div 6$ shows 54 apples shared equally among 6 baskets. How many apples go in each basket?",
+      "answer": ["9"],
+      "explanation": "$54 \\div 6$ is the number in each of 6 equal shares. $6 \\times 9 = 54$, so each basket gets 9 apples."
+    },
+    {
+      "id": "m3-c1-ta-09",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.3"], "dok": 1, "type": "numeric",
+      "stem": "Jamal has a rope that is 48 feet long. He cuts it into pieces that are each 6 feet long. How many pieces does he cut?",
+      "answer": ["8"],
+      "explanation": "$48 \\div 6 = 8$, so he cuts 8 pieces."
+    },
+    {
+      "id": "m3-c1-ta-10",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.3"], "dok": 1, "type": "numeric",
+      "stem": "A pet store has 36 fish. It puts the same number of fish in each of 4 tanks. How many fish are in each tank?",
+      "answer": ["9"],
+      "explanation": "$36 \\div 4 = 9$ because $4 \\times 9 = 36$."
+    },
+    {
+      "id": "m3-c1-ta-11",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.4"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$8 \\times \\square = 48$",
+      "answer": ["6"],
+      "explanation": "$8 \\times 6 = 48$."
+    },
+    {
+      "id": "m3-c1-ta-12",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.4"], "dok": 1, "type": "numeric",
+      "stem": "What number makes this equation true?\n\n$7 = 56 \\div \\square$",
+      "answer": ["8"],
+      "explanation": "$56 \\div 8 = 7$ because $7 \\times 8 = 56$."
+    },
+    {
+      "id": "m3-c1-tb-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.5"], "dok": 1, "type": "numeric",
+      "stem": "Ella knows that $6 \\times 5 = 30$ and $6 \\times 2 = 12$. She uses these two facts to find $6 \\times 7$. What is $6 \\times 7$?",
+      "answer": ["42"],
+      "explanation": "7 is $5 + 2$, so $6 \\times 7 = (6 \\times 5) + (6 \\times 2) = 30 + 12 = 42$."
+    },
+    {
+      "id": "m3-c1-tb-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.6"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which multiplication fact can help you find $72 \\div 8$?",
+      "choices": [
+        {"id": "a", "text": "$8 \\times 7 = 56$"},
+        {"id": "b", "text": "$6 \\times 12 = 72$"},
+        {"id": "c", "text": "$8 \\times 9 = 72$"},
+        {"id": "d", "text": "$9 \\times 9 = 81$"}
+      ],
+      "answer": "c",
+      "explanation": "$72 \\div 8$ asks what number times 8 makes 72. $8 \\times 9 = 72$, so $72 \\div 8 = 9$."
+    },
+    {
+      "id": "m3-c1-tb-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
+      "standards": ["3.OA.B.6"], "dok": 1, "type": "matching-table",
+      "stem": "Choose the multiplication fact that can be used to solve each division problem.",
+      "rows": [
+        {"id": "r1", "text": "$24 \\div 4 = \\square$"},
+        {"id": "r2", "text": "$24 \\div 8 = \\square$"},
+        {"id": "r3", "text": "$24 \\div 6 = \\square$"},
+        {"id": "r4", "text": "$24 \\div 3 = \\square$"}
+      ],
+      "columns": ["$4 \\times 6 = 24$", "$3 \\times 8 = 24$"],
+      "answer": {"r1": "$4 \\times 6 = 24$", "r2": "$3 \\times 8 = 24$", "r3": "$4 \\times 6 = 24$", "r4": "$3 \\times 8 = 24$"},
+      "explanation": "Dividing by 4 or by 6 uses the fact $4 \\times 6 = 24$. Dividing by 3 or by 8 uses the fact $3 \\times 8 = 24$."
+    },
+    {
+      "id": "m3-c1-td-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.8"], "dok": 2, "type": "numeric",
+      "stem": "Sam had 50 stickers. He gave 8 stickers to his brother. Then he shared the rest equally among 6 friends. How many stickers did each friend get?",
+      "answer": ["7"],
+      "explanation": "$50 - 8 = 42$ stickers were left. $42 \\div 6 = 7$ stickers for each friend."
+    },
+    {
+      "id": "m3-c1-td-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.9"], "dok": 2, "type": "numeric",
+      "stem": "Look at this pattern. Each number is 6 more than the number before it.\n\n6, 12, 18, 24, 30, ...\n\nWhat is the 9th number in the pattern?",
+      "answer": ["54"],
+      "explanation": "The pattern lists the products of 6, so the 9th number is $9 \\times 6 = 54$."
+    },
+    {
+      "id": "m3-c1-td-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TD",
+      "standards": ["3.OA.D.9"], "dok": 2, "type": "numeric",
+      "stem": "Kara starts at 7 and adds 4 each time to make a pattern.\n\n7, 11, 15, 19, ...\n\nWhat is the first number in her pattern that is greater than 40?",
+      "answer": ["43"],
+      "explanation": "Keep adding 4: 23, 27, 31, 35, 39, 43. The numbers are always odd, because an odd number plus 4 is odd, and 43 is the first one past 40."
+    },
+    {
+      "id": "m3-c1-te-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Round 347 to the nearest ten.",
+      "answer": ["350"],
+      "explanation": "347 is between 340 and 350. The ones digit is 7, so it is closer to 350."
+    },
+    {
+      "id": "m3-c1-te-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A library has 649 picture books. What is 649 rounded to the nearest hundred?",
+      "answer": ["600"],
+      "explanation": "649 is between 600 and 700, and the tens digit is 4, so it is closer to 600. Rounding to 650 first and then to 700 is a common mistake."
+    },
+    {
+      "id": "m3-c1-te-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.2"], "dok": 1, "type": "numeric",
+      "stem": "$405 - 168 = \\square$",
+      "answer": ["237"],
+      "explanation": "Regroup 1 hundred into 9 tens and 10 ones: 15 ones minus 8 is 7, 9 tens minus 6 is 3, and 3 hundreds minus 1 is 2. The answer is 237."
+    },
+    {
+      "id": "m3-c1-te-07",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.2"], "dok": 1, "type": "numeric",
+      "stem": "A bake sale sold 276 cookies on Friday and 158 cookies on Saturday. How many cookies did it sell in all?",
+      "answer": ["434"],
+      "explanation": "$276 + 158 = 434$."
+    },
+    {
+      "id": "m3-c1-te-08",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.3"], "dok": 1, "type": "numeric",
+      "stem": "$9 \\times 40 = \\square$",
+      "answer": ["360"],
+      "explanation": "$9 \\times 4 = 36$, so 9 groups of 4 tens is 36 tens, or 360."
+    },
+    {
+      "id": "m3-c1-te-09",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TE",
+      "standards": ["3.NBT.A.3"], "dok": 1, "type": "matching-table",
+      "stem": "Does each expression have a value of 240? Choose Yes or No for each expression.",
+      "rows": [
+        {"id": "r1", "text": "$8 \\times 30$"},
+        {"id": "r2", "text": "$6 \\times 40$"},
+        {"id": "r3", "text": "$4 \\times 50$"},
+        {"id": "r4", "text": "$3 \\times 80$"},
+        {"id": "r5", "text": "$2 \\times 20$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "Yes", "r5": "No"},
+      "explanation": "$8 \\times 30$, $6 \\times 40$ and $3 \\times 80$ are each 24 tens, or 240. $4 \\times 50 = 200$ and $2 \\times 20 = 40$."
+    },
+    {
+      "id": "m3-c1-tf-16",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2b", "3.NF.A.2"], "dok": 1, "type": "numeric",
+      "stem": "On a number line, Diego marks off lengths of $\\frac{1}{4}$, starting at 0. He marks off 3 of these lengths. What number is at the end of his last length?",
+      "answer": ["3/4", "0.75"],
+      "explanation": "3 lengths of $\\frac{1}{4}$ from 0 end at $\\frac{3}{4}$."
+    },
+    {
+      "id": "m3-c1-tf-17",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2b", "3.NF.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Point P is at $\\frac{5}{6}$ on a number line from 0 to 1. Which statement describes where P is?",
+      "choices": [
+        {"id": "a", "text": "The space from 0 to 1 is split into 5 equal parts, and P is 6 parts from 0."},
+        {"id": "b", "text": "The space from 0 to 1 is split into 6 equal parts, and P is 5 parts from 0."},
+        {"id": "c", "text": "The space from 0 to 1 is split into 6 equal parts, and P is 5 parts from 1."},
+        {"id": "d", "text": "The space from 0 to 1 is split into 11 equal parts, and P is 5 parts from 0."}
+      ],
+      "answer": "b",
+      "explanation": "The denominator 6 tells how many equal parts are between 0 and 1. The numerator 5 tells how many of those parts P is from 0."
+    },
+    {
+      "id": "m3-c1-tf-18",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3b", "3.NF.A.3"], "dok": 1, "type": "numeric",
+      "stem": "What number makes the fractions equivalent?\n\n$\\frac{2}{3} = \\frac{\\square}{6}$",
+      "answer": ["4"],
+      "explanation": "Sixths are thirds cut in half, so each third is 2 sixths. 2 thirds is 4 sixths: $\\frac{2}{3} = \\frac{4}{6}$."
+    },
+    {
+      "id": "m3-c1-tf-19",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3b", "3.NF.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "Are the two fractions in each pair equivalent? Choose Yes or No for each pair.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{1}{4}$ and $\\frac{2}{8}$"},
+        {"id": "r2", "text": "$\\frac{3}{4}$ and $\\frac{6}{8}$"},
+        {"id": "r3", "text": "$\\frac{2}{3}$ and $\\frac{3}{4}$"},
+        {"id": "r4", "text": "$\\frac{1}{3}$ and $\\frac{3}{6}$"},
+        {"id": "r5", "text": "$\\frac{4}{6}$ and $\\frac{2}{3}$"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "Yes", "r3": "No", "r4": "No", "r5": "Yes"},
+      "explanation": "$\\frac{1}{4} = \\frac{2}{8}$, $\\frac{3}{4} = \\frac{6}{8}$ and $\\frac{4}{6} = \\frac{2}{3}$ name the same point on a number line. $\\frac{3}{6}$ equals $\\frac{1}{2}$, not $\\frac{1}{3}$, and $\\frac{2}{3}$ is less than $\\frac{3}{4}$."
+    },
+    {
+      "id": "m3-c1-tf-20",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3d", "3.NF.A.3"], "dok": 1, "type": "matching-table",
+      "stem": "Both fractions in each row are parts of the same size whole. Is the first fraction greater than ($>$) or less than ($<$) the second fraction?",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{3}{8}$ and $\\frac{5}{8}$"},
+        {"id": "r2", "text": "$\\frac{2}{3}$ and $\\frac{2}{6}$"},
+        {"id": "r3", "text": "$\\frac{1}{4}$ and $\\frac{1}{2}$"},
+        {"id": "r4", "text": "$\\frac{5}{6}$ and $\\frac{1}{6}$"}
+      ],
+      "columns": ["Greater than ($>$)", "Less than ($<$)"],
+      "answer": {"r1": "Less than ($<$)", "r2": "Greater than ($>$)", "r3": "Less than ($<$)", "r4": "Greater than ($>$)"},
+      "explanation": "With the same denominator, more parts is greater: $\\frac{3}{8} < \\frac{5}{8}$ and $\\frac{5}{6} > \\frac{1}{6}$. With the same numerator, larger parts are greater: thirds are larger than sixths and fourths are smaller than halves."
+    },
+    {
+      "id": "m3-c1-tf-21",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3d", "3.NF.A.3"], "dok": 2, "type": "multi-select",
+      "stem": "All the fractions below are parts of the same size whole. Select **all** the fractions that are greater than $\\frac{3}{6}$.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{5}{6}$"},
+        {"id": "b", "text": "$\\frac{2}{6}$"},
+        {"id": "c", "text": "$\\frac{3}{4}$"},
+        {"id": "d", "text": "$\\frac{3}{8}$"},
+        {"id": "e", "text": "$\\frac{4}{6}$"},
+        {"id": "f", "text": "$\\frac{1}{6}$"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "$\\frac{5}{6}$ and $\\frac{4}{6}$ have more sixths than $\\frac{3}{6}$. $\\frac{3}{4}$ has 3 parts that are larger than sixths. $\\frac{3}{8}$ has 3 parts that are smaller than sixths, so it is less."
+    },
+    {
+      "id": "m3-c1-tg-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.1"], "dok": 1, "type": "numeric",
+      "stem": "On a clock, the hour hand is between the 2 and the 3. The minute hand points 2 small marks past the 7. What time does the clock show? Type the time, like 4:15.",
+      "answer": ["2:37"],
+      "explanation": "The hour is 2. The 7 on the clock stands for 35 minutes, and 2 more minute marks makes 37 minutes, so the time is 2:37."
+    },
+    {
+      "id": "m3-c1-tg-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Ruth started reading at 6:40 p.m. She read for 35 minutes. What time did she stop reading?",
+      "choices": [
+        {"id": "a", "text": "7:05 p.m."},
+        {"id": "b", "text": "7:15 p.m."},
+        {"id": "c", "text": "7:35 p.m."},
+        {"id": "d", "text": "6:05 p.m."}
+      ],
+      "answer": "b",
+      "explanation": "20 minutes after 6:40 is 7:00, and 15 more minutes is 7:15 p.m."
+    },
+    {
+      "id": "m3-c1-tg-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TG",
+      "standards": ["3.MD.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Hana has 32 kilograms of potting soil. She puts the same amount of soil into each of 8 large pots. How many kilograms of soil go into each pot?",
+      "answer": ["4"],
+      "explanation": "$32 \\div 8 = 4$ kilograms in each pot."
+    },
+    {
+      "id": "m3-c1-th-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Students voted for their favorite fruit. They made a bar graph where each square stands for 5 students. The table shows how many squares are in each bar.\n\n| Fruit | Squares in the bar |\n|---|---|\n| Apple | 4 |\n| Banana | 6 |\n| Grape | 3 |\n| Orange | 5 |\n\nHow many students voted in all?",
+      "choices": [
+        {"id": "a", "text": "18"},
+        {"id": "b", "text": "23"},
+        {"id": "c", "text": "30"},
+        {"id": "d", "text": "90"}
+      ],
+      "answer": "d",
+      "explanation": "There are $4 + 6 + 3 + 5 = 18$ squares, and each square stands for 5 students. $18 \\times 5 = 90$ students. 18 counts squares, not students."
+    },
+    {
+      "id": "m3-c1-th-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.4"], "dok": 2, "type": "numeric",
+      "stem": "Students measured their pencils to the nearest half inch and made a line plot. The table shows how many X marks are above each length.\n\n| Length (inches) | Number of pencils |\n|---|---|\n| $4$ | 2 |\n| $4\\frac{1}{2}$ | 5 |\n| $5$ | 3 |\n| $5\\frac{1}{2}$ | 4 |\n| $6$ | 1 |\n\nHow many pencils are longer than 5 inches?",
+      "answer": ["5"],
+      "explanation": "Lengths longer than 5 inches are $5\\frac{1}{2}$ and 6 inches. $4 + 1 = 5$ pencils. Pencils that are exactly 5 inches are not longer than 5 inches."
+    },
+    {
+      "id": "m3-c1-th-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TH",
+      "standards": ["3.MD.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "A class measured pieces of ribbon to the nearest quarter inch and made a line plot. The table shows how many X marks are above each length.\n\n| Length (inches) | Number of pieces |\n|---|---|\n| $2\\frac{1}{4}$ | 3 |\n| $2\\frac{1}{2}$ | 1 |\n| $2\\frac{3}{4}$ | 4 |\n| $3$ | 2 |\n\nIs each statement true or false?",
+      "rows": [
+        {"id": "r1", "text": "The most common length is $2\\frac{3}{4}$ inches."},
+        {"id": "r2", "text": "The class measured 10 pieces of ribbon."},
+        {"id": "r3", "text": "The same number of pieces are $2\\frac{1}{2}$ inches long and 3 inches long."},
+        {"id": "r4", "text": "2 pieces are shorter than $2\\frac{1}{2}$ inches."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "False"},
+      "explanation": "$2\\frac{3}{4}$ has the most X marks (4), and $3 + 1 + 4 + 2 = 10$ pieces. There is 1 piece at $2\\frac{1}{2}$ but 2 pieces at 3 inches, and 3 pieces (the $2\\frac{1}{4}$ inch ones) are shorter than $2\\frac{1}{2}$ inches."
+    },
+    {
+      "id": "m3-c1-ti-16",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7b", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular rug is 8 feet long and 6 feet wide. It lies on a rectangular floor that is 10 feet long and 9 feet wide. How many square feet of the floor are **not** covered by the rug?",
+      "answer": ["42"],
+      "explanation": "The floor is $10 \\times 9 = 90$ square feet and the rug is $8 \\times 6 = 48$ square feet. $90 - 48 = 42$ square feet are not covered."
+    },
+    {
+      "id": "m3-c1-ti-17",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7b", "3.MD.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A rectangular poster has an area of 36 square inches. The poster is 9 inches long. How wide is the poster?",
+      "choices": [
+        {"id": "a", "text": "4 inches"},
+        {"id": "b", "text": "9 inches"},
+        {"id": "c", "text": "27 inches"},
+        {"id": "d", "text": "45 inches"}
+      ],
+      "answer": "a",
+      "explanation": "Length times width is the area, so $9 \\times \\square = 36$. $9 \\times 4 = 36$, so the poster is 4 inches wide. 27 and 45 come from subtracting and adding instead."
+    },
+    {
+      "id": "m3-c1-ti-18",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7c", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangle is 6 units wide and 9 units long. Ben splits the 9-unit side into 5 units and 4 units, which makes two smaller rectangles. He writes this equation for the area.\n\n$6 \\times 9 = (6 \\times 5) + (6 \\times \\square)$\n\nWhat number goes in the box?",
+      "answer": ["4"],
+      "explanation": "The two smaller rectangles are 6 by 5 and 6 by 4. Their areas add up to the area of the 6 by 9 rectangle: $30 + 24 = 54$."
+    },
+    {
+      "id": "m3-c1-ti-19",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7c", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A garden is a rectangle 4 meters wide and 13 meters long. Lucy splits the 13-meter side into 10 meters and 3 meters to find the area.\n\n$4 \\times 13 = (4 \\times 10) + (4 \\times 3)$\n\nWhat is the area of the garden in square meters?",
+      "answer": ["52"],
+      "explanation": "$4 \\times 10 = 40$ and $4 \\times 3 = 12$. $40 + 12 = 52$ square meters."
+    },
+    {
+      "id": "m3-c1-ti-20",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7d", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangle is 7 meters long and 5 meters wide. A smaller rectangle, 3 meters long and 2 meters wide, is cut out of one corner. What is the area of the shape that is left, in square meters?",
+      "answer": ["29"],
+      "explanation": "The large rectangle has an area of $7 \\times 5 = 35$ square meters. The cut-out part is $3 \\times 2 = 6$ square meters. $35 - 6 = 29$ square meters."
+    },
+    {
+      "id": "m3-c1-ti-21",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7d", "3.MD.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A patio is shaped like the letter L. It is made of a rectangle that is 6 feet by 4 feet and a rectangle that is 3 feet by 2 feet. The rectangles do not overlap. Which expression gives the area of the patio in square feet?",
+      "choices": [
+        {"id": "a", "text": "$(6 + 4) + (3 + 2)$"},
+        {"id": "b", "text": "$(6 \\times 4) + (3 \\times 2)$"},
+        {"id": "c", "text": "$(6 + 3) \\times (4 + 2)$"},
+        {"id": "d", "text": "$(6 \\times 4) \\times (3 \\times 2)$"}
+      ],
+      "answer": "b",
+      "explanation": "Find the area of each rectangle and add them: $24 + 6 = 30$ square feet."
+    },
+    {
+      "id": "m3-c1-tk-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Does each shape **always** have 4 right angles? Choose Always or Not always for each shape.",
+      "rows": [
+        {"id": "r1", "text": "a square"},
+        {"id": "r2", "text": "a rectangle"},
+        {"id": "r3", "text": "a rhombus"},
+        {"id": "r4", "text": "a quadrilateral"}
+      ],
+      "columns": ["Always", "Not always"],
+      "answer": {"r1": "Always", "r2": "Always", "r3": "Not always", "r4": "Not always"},
+      "explanation": "Squares and rectangles always have 4 right angles. A rhombus only needs 4 equal sides, and a quadrilateral only needs 4 sides, so they can have angles that are not right angles."
+    },
+    {
+      "id": "m3-c1-tk-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.2"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which shape is split into fourths?",
+      "choices": [
+        {"id": "a", "text": "A rectangle cut into 4 parts, where one part is bigger than the other three"},
+        {"id": "b", "text": "A square cut into 4 smaller squares that are all the same size"},
+        {"id": "c", "text": "A circle cut into 3 parts that are all the same size"},
+        {"id": "d", "text": "A hexagon cut into 4 parts of different sizes"}
+      ],
+      "answer": "b",
+      "explanation": "Fourths are 4 parts with equal area. Only the square is cut into 4 parts that are all the same size."
+    },
+    {
+      "id": "m3-c1-tk-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TK",
+      "standards": ["3.G.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular flag has an area of 24 square inches. It is split into 3 parts that each have the same area. Each part is $\\frac{1}{3}$ of the flag. What is the area of one part, in square inches?",
+      "answer": ["8"],
+      "explanation": "3 equal parts of 24 square inches is $24 \\div 3 = 8$ square inches each."
     }
   ]
 }

@@ -59,7 +59,7 @@
     {
       "id": "m8-c1-tb-02",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
-      "standards": ["8.EE.A.4"], "dok": 2, "type": "numeric",
+      "standards": ["8.EE.A.4"], "dok": 1, "type": "numeric",
       "stem": "A memory card holds about $2.4 \\times 10^{12}$ bytes. Each photo takes about $3 \\times 10^{6}$ bytes. About how many photos can the card hold? Enter the number in standard form.",
       "answer": ["800000", "800,000"],
       "explanation": "$\\frac{2.4 \\times 10^{12}}{3 \\times 10^{6}} = 0.8 \\times 10^{6} = 8 \\times 10^{5} = 800{,}000$ photos."
@@ -519,10 +519,10 @@
     {
       "id": "m8-c1-ti-01",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TI",
-      "standards": ["8.G.C.9"], "dok": 1, "type": "numeric",
-      "stem": "A water tank is a cylinder with a radius of 3 feet and a height of 10 feet. Using 3.14 for $\\pi$, what is the volume of the tank in cubic feet?",
-      "answer": ["282.6", "282.60"],
-      "explanation": "$V = \\pi r^2 h \\approx 3.14 \\times 9 \\times 10 = 282.6$ cubic feet."
+      "standards": ["8.G.C.9"], "dok": 2, "type": "numeric",
+      "stem": "A water tank is a cylinder with a radius of 3 feet and a height of 10 feet. A second tank is a cone with the same radius and the same height. Using 3.14 for $\\pi$, how many more cubic feet of water does the cylinder hold than the cone?",
+      "answer": ["188.4", "188.40"],
+      "explanation": "Cylinder: $3.14 \\times 9 \\times 10 = 282.6$ cubic feet. Cone: $\\frac{1}{3} \\times 282.6 = 94.2$ cubic feet. $282.6 - 94.2 = 188.4$ cubic feet."
     },
     {
       "id": "m8-c1-ti-02",
@@ -832,6 +832,554 @@
       "stem": "A hiking trail climbs at a steady rate. At the trailhead (mile 0) the elevation is 1,200 feet. At mile 6 the elevation is 2,700 feet. At what mile marker is the elevation 2,200 feet?",
       "answer": ["4"],
       "explanation": "The trail climbs $\\frac{2{,}700 - 1{,}200}{6} = 250$ feet per mile. $1{,}200 + 250m = 2{,}200$ gives $m = 4$."
+    },
+    {
+      "id": "m8-c1-ta-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TA",
+      "standards": ["8.NS.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Write the repeating decimal $0.1\\overline{6}$ as a fraction in simplest form.",
+      "answer": ["1/6"],
+      "explanation": "Let $x = 0.1666...$. Then $10x = 1.666...$ and $100x = 16.666...$. Subtracting, $90x = 15$, so $x = \\frac{15}{90} = \\frac{1}{6}$."
+    },
+    {
+      "id": "m8-c1-ta-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TA",
+      "standards": ["8.NS.A.2"], "dok": 1, "type": "multiple-choice",
+      "stem": "Between which two whole numbers is $\\sqrt{55}$ on a number line?",
+      "choices": [
+        {"id": "a", "text": "7 and 8"},
+        {"id": "b", "text": "5 and 6"},
+        {"id": "c", "text": "27 and 28"},
+        {"id": "d", "text": "6 and 7"}
+      ],
+      "answer": "a",
+      "explanation": "$7^2 = 49$ and $8^2 = 64$. Since 55 is between 49 and 64, $\\sqrt{55}$ is between 7 and 8."
+    },
+    {
+      "id": "m8-c1-ta-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TA",
+      "standards": ["8.NS.A.2"], "dok": 2, "type": "numeric",
+      "stem": "Without a calculator, estimate $\\sqrt{30}$ to the nearest tenth.",
+      "answer": ["5.5"],
+      "explanation": "$5.4^2 = 29.16$ and $5.5^2 = 30.25$, so $\\sqrt{30}$ is between 5.4 and 5.5. $5.45^2 = 29.7025$, which is less than 30, so $\\sqrt{30}$ is closer to 5.5."
+    },
+    {
+      "id": "m8-c1-tb-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.1"], "dok": 1, "type": "numeric",
+      "stem": "What is the value of $\\frac{5^4 \\times 5^{-6}}{5^{-3}}$?",
+      "answer": ["5"],
+      "explanation": "$5^4 \\times 5^{-6} = 5^{-2}$. Then $\\frac{5^{-2}}{5^{-3}} = 5^{-2 - (-3)} = 5^1 = 5$."
+    },
+    {
+      "id": "m8-c1-tb-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which value is equal to $(2^{-3})^2$?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{1}{64}$"},
+        {"id": "b", "text": "$\\frac{1}{32}$"},
+        {"id": "c", "text": "$-64$"},
+        {"id": "d", "text": "$\\frac{1}{2}$"}
+      ],
+      "answer": "a",
+      "explanation": "A power of a power multiplies the exponents: $(2^{-3})^2 = 2^{-6} = \\frac{1}{2^6} = \\frac{1}{64}$. A negative exponent does not make the value negative."
+    },
+    {
+      "id": "m8-c1-tb-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.2"], "dok": 1, "type": "numeric",
+      "stem": "What is the positive solution of $x^2 = \\frac{49}{64}$?",
+      "answer": ["7/8", "0.875"],
+      "explanation": "$x = \\sqrt{\\frac{49}{64}} = \\frac{7}{8}$, because $\\frac{7}{8} \\times \\frac{7}{8} = \\frac{49}{64}$."
+    },
+    {
+      "id": "m8-c1-tb-10",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.2"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "$\\sqrt{144} = 12$"},
+        {"id": "b", "text": "$\\sqrt{36} = 18$"},
+        {"id": "c", "text": "$\\sqrt[3]{64} = 4$"},
+        {"id": "d", "text": "$\\sqrt{2}$ is a rational number."},
+        {"id": "e", "text": "$\\sqrt[3]{8} = \\frac{8}{3}$"},
+        {"id": "f", "text": "$\\sqrt{50}$ is an irrational number."}
+      ],
+      "answer": ["a", "c", "f"],
+      "explanation": "$12^2 = 144$ and $4^3 = 64$. 50 is not a perfect square, so $\\sqrt{50}$ is irrational, and so is $\\sqrt{2}$. $\\sqrt{36} = 6$ and $\\sqrt[3]{8} = 2$."
+    },
+    {
+      "id": "m8-c1-tb-11",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.4"], "dok": 1, "type": "numeric",
+      "stem": "Multiply. Write your answer in standard form.\n\n$(6 \\times 10^4) \\times (3 \\times 10^{-2})$",
+      "answer": ["1800", "1,800", "1.8 \\times 10^3"],
+      "explanation": "$6 \\times 3 = 18$ and $10^4 \\times 10^{-2} = 10^2$. $18 \\times 10^2 = 1{,}800$."
+    },
+    {
+      "id": "m8-c1-tb-12",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.4"], "dok": 1, "type": "multiple-choice",
+      "stem": "What is $(3.2 \\times 10^5) + (4.5 \\times 10^4)$ written in scientific notation?",
+      "choices": [
+        {"id": "a", "text": "$3.65 \\times 10^5$"},
+        {"id": "b", "text": "$7.7 \\times 10^9$"},
+        {"id": "c", "text": "$7.7 \\times 10^5$"},
+        {"id": "d", "text": "$3.65 \\times 10^4$"}
+      ],
+      "answer": "a",
+      "explanation": "$320{,}000 + 45{,}000 = 365{,}000 = 3.65 \\times 10^5$. The numbers 3.2 and 4.5 cannot be added directly because they are multiplied by different powers of 10."
+    },
+    {
+      "id": "m8-c1-tc-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TC",
+      "standards": ["8.EE.B.5"], "dok": 2, "type": "numeric",
+      "stem": "Two pumps fill tanks at constant rates. Pump A fills $g = 4.5t$ gallons in $t$ minutes. The table shows Pump B.\n\n| Minutes | 2 | 5 | 8 |\n|---|---|---|---|\n| Gallons | 10 | 25 | 40 |\n\nHow many more gallons per minute does Pump B fill than Pump A?",
+      "answer": ["0.5", ".5", "1/2"],
+      "explanation": "Pump A's unit rate is 4.5 gallons per minute. Pump B's is $10 \\div 2 = 5$ gallons per minute. $5 - 4.5 = 0.5$ gallon per minute."
+    },
+    {
+      "id": "m8-c1-tc-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TC",
+      "standards": ["8.EE.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "A line passes through the origin and the point $(5, -2)$. Which equation represents the line?",
+      "choices": [
+        {"id": "a", "text": "$y = -\\frac{2}{5}x$"},
+        {"id": "b", "text": "$y = -\\frac{5}{2}x$"},
+        {"id": "c", "text": "$y = \\frac{2}{5}x$"},
+        {"id": "d", "text": "$y = x - 2$"}
+      ],
+      "answer": "a",
+      "explanation": "A line through the origin has the equation $y = mx$. The slope is $\\frac{-2 - 0}{5 - 0} = -\\frac{2}{5}$. Choice b divides the run by the rise."
+    },
+    {
+      "id": "m8-c1-tc-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TC",
+      "standards": ["8.EE.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A line passes through $(1, 2)$ and $(4, 8)$. A slope triangle is drawn between these two points. A second slope triangle on the same line starts at $(4, 8)$ and has a horizontal side 5 units long. The two triangles are similar. How many units long is the vertical side of the second triangle?",
+      "answer": ["10"],
+      "explanation": "The first triangle has a horizontal side of 3 and a vertical side of 6, so the slope is $\\frac{6}{3} = 2$. Similar triangles keep the same ratio, so the vertical side is $2 \\times 5 = 10$ units."
+    },
+    {
+      "id": "m8-c1-td-10",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.7a", "8.EE.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which equation has no solution?",
+      "choices": [
+        {"id": "a", "text": "$3(x + 2) = 3x + 5$"},
+        {"id": "b", "text": "$3(x + 2) = 3x + 6$"},
+        {"id": "c", "text": "$3(x + 2) = 2x + 6$"},
+        {"id": "d", "text": "$3x + 2 = 2 + 3x$"}
+      ],
+      "answer": "a",
+      "explanation": "Choice a becomes $3x + 6 = 3x + 5$, so $6 = 5$, which is never true. Choices b and d are true for every $x$, and choice c has one solution, $x = 0$."
+    },
+    {
+      "id": "m8-c1-td-11",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.7a", "8.EE.C.7"], "dok": 2, "type": "numeric",
+      "stem": "In the equation $5x - 4 + 2x = 7x + k$, what value of $k$ makes the equation have infinitely many solutions?",
+      "answer": ["-4"],
+      "explanation": "The left side simplifies to $7x - 4$. The equation $7x - 4 = 7x + k$ is true for every $x$ only when $k = -4$."
+    },
+    {
+      "id": "m8-c1-td-12",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.7b", "8.EE.C.7"], "dok": 2, "type": "numeric",
+      "stem": "Solve for $x$.\n\n$\\frac{2}{3}(6x - 9) = 4x + 2 - x$",
+      "answer": ["8"],
+      "explanation": "The left side is $4x - 6$ and the right side is $3x + 2$. $4x - 6 = 3x + 2$ gives $x = 8$."
+    },
+    {
+      "id": "m8-c1-td-13",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.7b", "8.EE.C.7"], "dok": 2, "type": "numeric",
+      "stem": "Solve for $x$.\n\n$0.4(5x + 10) - 3 = 1.5x + 2$",
+      "answer": ["2"],
+      "explanation": "Distribute: $2x + 4 - 3 = 1.5x + 2$, so $2x + 1 = 1.5x + 2$. Then $0.5x = 1$ and $x = 2$."
+    },
+    {
+      "id": "m8-c1-td-14",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8b", "8.EE.C.8"], "dok": 2, "type": "numeric",
+      "stem": "Solve the system of equations. What is the value of $x$?\n\n$2x + 3y = 12$\n\n$4x - 3y = 6$",
+      "answer": ["3"],
+      "explanation": "Adding the equations gives $6x = 18$, so $x = 3$. Then $2(3) + 3y = 12$ gives $y = 2$. Check: $4(3) - 3(2) = 6$."
+    },
+    {
+      "id": "m8-c1-td-15",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8b", "8.EE.C.8"], "dok": 1, "type": "multiple-choice",
+      "stem": "How many solutions does this system of equations have?\n\n$3x + 2y = 5$\n\n$3x + 2y = 6$",
+      "choices": [
+        {"id": "a", "text": "No solution, because $3x + 2y$ cannot equal both 5 and 6"},
+        {"id": "b", "text": "Exactly one solution"},
+        {"id": "c", "text": "Infinitely many solutions, because the left sides are the same"},
+        {"id": "d", "text": "Exactly two solutions"}
+      ],
+      "answer": "a",
+      "explanation": "The same expression cannot equal 5 and 6 at once. The graphs are parallel lines, so the system has no solution."
+    },
+    {
+      "id": "m8-c1-te-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.1"], "dok": 1, "type": "matching-table",
+      "stem": "Does each table represent $y$ as a function of $x$? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "$x$: 1, 2, 3, 4 and $y$: 5, 5, 5, 5"},
+        {"id": "r2", "text": "$x$: 2, 2, 3, 4 and $y$: 1, 3, 5, 7"},
+        {"id": "r3", "text": "$x$: $-1$, 0, 1, 2 and $y$: 1, 0, 1, 4"},
+        {"id": "r4", "text": "$x$: 0, 1, 1, 2 and $y$: 0, 1, $-1$, 4"}
+      ],
+      "columns": ["Function", "Not a function"],
+      "answer": {"r1": "Function", "r2": "Not a function", "r3": "Function", "r4": "Not a function"},
+      "explanation": "A function gives each input exactly one output. Repeated outputs are fine, as in rows 1 and 3. In rows 2 and 4 one input has two different outputs."
+    },
+    {
+      "id": "m8-c1-te-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "A function has the rule $y = 3x - 5$. Which ordered pair is on the graph of the function?",
+      "choices": [
+        {"id": "a", "text": "$(4, 7)$"},
+        {"id": "b", "text": "$(7, 4)$"},
+        {"id": "c", "text": "$(-1, -2)$"},
+        {"id": "d", "text": "$(0, 5)$"}
+      ],
+      "answer": "a",
+      "explanation": "The graph is the set of pairs (input, output). For the input 4, the output is $3(4) - 5 = 7$. For 7 the output is 16, for $-1$ it is $-8$, and for 0 it is $-5$."
+    },
+    {
+      "id": "m8-c1-te-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Function A is $y = -2x + 6$. The graph of Function B is a straight line through $(0, 1)$ and $(2, 7)$. Which statement is true?",
+      "choices": [
+        {"id": "a", "text": "Function B has the greater rate of change, and Function A has the greater initial value."},
+        {"id": "b", "text": "Function A has the greater rate of change and the greater initial value."},
+        {"id": "c", "text": "Function B has the greater rate of change and the greater initial value."},
+        {"id": "d", "text": "The two functions have the same rate of change."}
+      ],
+      "answer": "a",
+      "explanation": "Function B's rate of change is $\\frac{7 - 1}{2 - 0} = 3$, which is greater than $-2$. Function A's initial value is 6, which is greater than Function B's initial value of 1."
+    },
+    {
+      "id": "m8-c1-te-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.2"], "dok": 2, "type": "multi-select",
+      "stem": "Two phone plans charge for text messages.\n\nPlan P costs 20 dollars plus 0.10 dollar for each text.\n\nPlan Q is shown in the table.\n\n| Texts | 0 | 50 | 100 |\n|---|---|---|---|\n| Cost (dollars) | 15 | 22.50 | 30 |\n\nBoth costs are linear functions of the number of texts. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "Plan P has a greater initial value than Plan Q."},
+        {"id": "b", "text": "Plan Q has a greater rate of change than Plan P."},
+        {"id": "c", "text": "The two plans have the same rate of change."},
+        {"id": "d", "text": "For 100 texts, Plan P costs 30 dollars."},
+        {"id": "e", "text": "Plan Q has an initial value of 22.50 dollars."},
+        {"id": "f", "text": "For 100 texts, Plan P costs less than Plan Q."}
+      ],
+      "answer": ["a", "b", "d"],
+      "explanation": "Plan P starts at 20 dollars and adds 0.10 per text. Plan Q starts at 15 dollars and adds $7.50 \\div 50 = 0.15$ per text. For 100 texts, both plans cost 30 dollars."
+    },
+    {
+      "id": "m8-c1-te-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.3"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the equations that define linear functions.",
+      "choices": [
+        {"id": "a", "text": "$y = 4x - 1$"},
+        {"id": "b", "text": "$y = x^2 + 1$"},
+        {"id": "c", "text": "$y = \\frac{x}{2}$"},
+        {"id": "d", "text": "$A = s^2$"},
+        {"id": "e", "text": "$y = -3$"},
+        {"id": "f", "text": "$y = \\frac{2}{x}$"}
+      ],
+      "answer": ["a", "c", "e"],
+      "explanation": "Linear functions can be written as $y = mx + b$: $y = 4x - 1$, $y = \\frac{1}{2}x$ and $y = 0x - 3$. Squaring the input or dividing by the input makes a function that is not linear."
+    },
+    {
+      "id": "m8-c1-te-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TE",
+      "standards": ["8.F.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which table shows a function that is **not** linear?",
+      "choices": [
+        {"id": "a", "text": "$x$: 1, 2, 3, 4 and $y$: 1, 4, 9, 16"},
+        {"id": "b", "text": "$x$: 1, 2, 3, 4 and $y$: 3, 5, 7, 9"},
+        {"id": "c", "text": "$x$: 0, 2, 4, 6 and $y$: 10, 7, 4, 1"},
+        {"id": "d", "text": "$x$: 1, 2, 3, 4 and $y$: $-2$, $-2$, $-2$, $-2$"}
+      ],
+      "answer": "a",
+      "explanation": "In choice a the $y$-values go up by 3, 5 and 7, so the rate of change is not constant. Choices b, c and d change by the same amount each step (2, $-3$ and 0)."
+    },
+    {
+      "id": "m8-c1-tf-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TF",
+      "standards": ["8.F.B.4"], "dok": 2, "type": "numeric",
+      "stem": "A candle burns at a constant rate. Two hours after it is lit, it is 16 centimeters tall. Five hours after it is lit, it is 10 centimeters tall. How tall, in centimeters, was the candle when it was lit?",
+      "answer": ["20"],
+      "explanation": "The candle loses $\\frac{16 - 10}{5 - 2} = 2$ centimeters per hour. Two hours before it was 16 centimeters tall, it was $16 + 2 \\times 2 = 20$ centimeters, so $h = 20 - 2t$."
+    },
+    {
+      "id": "m8-c1-tf-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TF",
+      "standards": ["8.F.B.5"], "dok": 2, "type": "matching-table",
+      "stem": "A graph shows the depth of water in a bathtub, in inches, over 20 minutes. It is made of three straight pieces that connect the points $(0, 0)$, $(5, 12)$, $(15, 12)$ and $(20, 0)$. Is each statement true or false? Choose True or False for each statement.",
+      "rows": [
+        {"id": "r1", "text": "The depth is increasing from 0 to 5 minutes."},
+        {"id": "r2", "text": "The depth stays the same from 5 to 15 minutes."},
+        {"id": "r3", "text": "The depth is decreasing from 15 to 20 minutes."},
+        {"id": "r4", "text": "The tub fills faster than it drains."},
+        {"id": "r5", "text": "The depth is a linear function of time over the whole 20 minutes."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "True", "r4": "False", "r5": "False"},
+      "explanation": "The depth rises 12 inches in 5 minutes and falls 12 inches in 5 minutes, so the tub fills and drains at the same rate. The graph changes direction, so it is not one straight line."
+    },
+    {
+      "id": "m8-c1-tf-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TF",
+      "standards": ["8.F.B.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "A ball is thrown straight up and then falls back to the ground. Which description best fits the graph of the ball's height over time?",
+      "choices": [
+        {"id": "a", "text": "The height increases, then decreases, and the graph is not linear."},
+        {"id": "b", "text": "The height increases at a constant rate the whole time."},
+        {"id": "c", "text": "The height decreases, then increases, and the graph is linear."},
+        {"id": "d", "text": "The height stays the same, then decreases."}
+      ],
+      "answer": "a",
+      "explanation": "The ball rises to a highest point and then falls, so the height increases and then decreases. The ball slows down as it rises and speeds up as it falls, so the graph is curved, not linear."
+    },
+    {
+      "id": "m8-c1-tg-13",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Triangle ABC has vertices $A(1, 1)$, $B(4, 1)$ and $C(1, 3)$. Triangle DEF has vertices $D(-1, -1)$, $E(-4, -1)$ and $F(-1, -3)$. Which transformation takes triangle ABC to triangle DEF, showing that the triangles are congruent?",
+      "choices": [
+        {"id": "a", "text": "A rotation of 180° about the origin"},
+        {"id": "b", "text": "A reflection across the x-axis"},
+        {"id": "c", "text": "A translation 2 units left and 2 units down"},
+        {"id": "d", "text": "A reflection across the y-axis"}
+      ],
+      "answer": "a",
+      "explanation": "A 180° rotation about the origin changes $(x, y)$ to $(-x, -y)$: A goes to D, B to E and C to F. A reflection across the x-axis would send A to $(1, -1)$, and the translation would send B to $(2, -1)$."
+    },
+    {
+      "id": "m8-c1-tg-14",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Rectangle R has vertices $(0, 0)$, $(4, 0)$, $(4, 2)$ and $(0, 2)$. Is each rectangle congruent to rectangle R? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "$(1, 1)$, $(5, 1)$, $(5, 3)$, $(1, 3)$"},
+        {"id": "r2", "text": "$(0, 0)$, $(0, 4)$, $(-2, 4)$, $(-2, 0)$"},
+        {"id": "r3", "text": "$(0, 0)$, $(8, 0)$, $(8, 4)$, $(0, 4)$"},
+        {"id": "r4", "text": "$(0, 0)$, $(4, 0)$, $(4, -2)$, $(0, -2)$"},
+        {"id": "r5", "text": "$(0, 0)$, $(4, 0)$, $(4, 3)$, $(0, 3)$"}
+      ],
+      "columns": ["Congruent to R", "Not congruent to R"],
+      "answer": {"r1": "Congruent to R", "r2": "Congruent to R", "r3": "Not congruent to R", "r4": "Congruent to R", "r5": "Not congruent to R"},
+      "explanation": "Row 1 is a translation, row 2 is a 90° rotation about the origin and row 4 is a reflection across the x-axis, so each is a 4 by 2 rectangle. Row 3 is 8 by 4 and row 5 is 4 by 3, so no sequence of rigid motions makes them."
+    },
+    {
+      "id": "m8-c1-tg-15",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.3"], "dok": 1, "type": "numeric",
+      "stem": "Point P is at $(-2, 5)$. It is dilated by a scale factor of 3 with the center of dilation at the origin. What is the x-coordinate of the image P'?",
+      "answer": ["-6"],
+      "explanation": "A dilation centered at the origin multiplies each coordinate by the scale factor: $(-2 \\times 3, 5 \\times 3) = (-6, 15)$."
+    },
+    {
+      "id": "m8-c1-tg-16",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "Each rule describes what happens to every point $(x, y)$ of a figure. Which kind of transformation does each rule describe? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "$(x, y) \\to (x + 3, y)$"},
+        {"id": "r2", "text": "$(x, y) \\to (-x, y)$"},
+        {"id": "r3", "text": "$(x, y) \\to (-y, x)$"},
+        {"id": "r4", "text": "$(x, y) \\to (2x, 2y)$"},
+        {"id": "r5", "text": "$(x, y) \\to (x, -y)$"}
+      ],
+      "columns": ["Translation", "Reflection", "Rotation", "Dilation"],
+      "answer": {"r1": "Translation", "r2": "Reflection", "r3": "Rotation", "r4": "Dilation", "r5": "Reflection"},
+      "explanation": "Adding to a coordinate slides the figure. Changing the sign of one coordinate reflects across an axis. $(x, y) \\to (-y, x)$ is a 90° counterclockwise rotation about the origin. Multiplying both coordinates by 2 is a dilation."
+    },
+    {
+      "id": "m8-c1-tg-17",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.4"], "dok": 2, "type": "multiple-choice",
+      "stem": "Triangle JKL has vertices $J(0, 0)$, $K(2, 0)$ and $L(0, 1)$. Triangle MNP has vertices $M(0, 0)$, $N(0, 4)$ and $P(-2, 0)$. Which sequence of transformations takes triangle JKL to triangle MNP, showing that the triangles are similar?",
+      "choices": [
+        {"id": "a", "text": "A dilation by a scale factor of 2 centered at the origin, then a rotation of 90° counterclockwise about the origin"},
+        {"id": "b", "text": "A dilation by a scale factor of 2 centered at the origin, then a reflection across the x-axis"},
+        {"id": "c", "text": "A rotation of 90° counterclockwise about the origin only"},
+        {"id": "d", "text": "A dilation by a scale factor of $\\frac{1}{2}$ centered at the origin, then a rotation of 90° counterclockwise about the origin"}
+      ],
+      "answer": "a",
+      "explanation": "The dilation gives $(0, 0)$, $(4, 0)$ and $(0, 2)$. Rotating 90° counterclockwise changes $(x, y)$ to $(-y, x)$, giving $(0, 0)$, $(0, 4)$ and $(-2, 0)$, which are M, N and P."
+    },
+    {
+      "id": "m8-c1-tg-18",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.4"], "dok": 2, "type": "numeric",
+      "stem": "A rectangle is 4 centimeters wide and 6 centimeters long. It is dilated and then translated. In the image, the shorter side is 10 centimeters. How many centimeters long is the longer side of the image?",
+      "answer": ["15"],
+      "explanation": "The scale factor is $10 \\div 4 = 2.5$. A dilation multiplies every length by the same factor, so the longer side is $6 \\times 2.5 = 15$ centimeters. The translation does not change lengths."
+    },
+    {
+      "id": "m8-c1-tg-19",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.5"], "dok": 2, "type": "numeric",
+      "stem": "In triangle ABC, side BC is extended past C. The exterior angle at C measures 128 degrees. Angle A measures 57 degrees. What is the measure of angle B, in degrees?",
+      "answer": ["71"],
+      "explanation": "An exterior angle equals the sum of the two interior angles that are not next to it: $57 + B = 128$, so $B = 71$ degrees."
+    },
+    {
+      "id": "m8-c1-tg-20",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.5"], "dok": 2, "type": "matching-table",
+      "stem": "Parallel lines p and q are cut by a transversal t. One of the interior angles where t crosses line p measures 72°. What is the measure of each angle described? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "The angle at line q that corresponds to the 72° angle"},
+        {"id": "r2", "text": "The angle at line q that is alternate interior to the 72° angle"},
+        {"id": "r3", "text": "The angle at line p that forms a straight line with the 72° angle"},
+        {"id": "r4", "text": "The angle at line q that is a same-side interior angle with the 72° angle"},
+        {"id": "r5", "text": "The angle at line p that is vertical to the 72° angle"}
+      ],
+      "columns": ["72°", "108°"],
+      "answer": {"r1": "72°", "r2": "72°", "r3": "108°", "r4": "108°", "r5": "72°"},
+      "explanation": "When parallel lines are cut by a transversal, corresponding angles and alternate interior angles are equal, and vertical angles are always equal. Angles that form a straight line, and same-side interior angles, add to 180°: $180 - 72 = 108$."
+    },
+    {
+      "id": "m8-c1-th-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "A triangle has sides 9, 12 and 15 centimeters long. Which reasoning shows whether it is a right triangle?",
+      "choices": [
+        {"id": "a", "text": "$9^2 + 12^2 = 81 + 144 = 225 = 15^2$, so by the converse of the Pythagorean Theorem it is a right triangle."},
+        {"id": "b", "text": "$9 + 12 > 15$, so it is a right triangle."},
+        {"id": "c", "text": "$9^2 + 15^2 = 306$, which is not $12^2$, so it is not a right triangle."},
+        {"id": "d", "text": "$9 + 12 = 21$, which is not 15, so it is not a right triangle."}
+      ],
+      "answer": "a",
+      "explanation": "The converse says that if the squares of the two shorter sides add to the square of the longest side, the triangle is a right triangle. The longest side must be the one tested, so choice c tests the wrong side."
+    },
+    {
+      "id": "m8-c1-th-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A proof of the Pythagorean Theorem uses a large square with sides of length $a + b$. Inside it are four right triangles, each with legs $a$ and $b$, and a tilted square whose sides are the hypotenuse $c$. So $(a + b)^2 = 4 \\times \\frac{1}{2}ab + c^2$. When $a = 3$ and $b = 4$, what is the area of the tilted square?",
+      "answer": ["25"],
+      "explanation": "The large square has area $7^2 = 49$. The four triangles have area $4 \\times \\frac{1}{2} \\times 3 \\times 4 = 24$. The tilted square is $49 - 24 = 25$, which equals $3^2 + 4^2$."
+    },
+    {
+      "id": "m8-c1-th-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.7"], "dok": 2, "type": "numeric",
+      "stem": "A box is a rectangular prism 12 inches long, 4 inches wide and 3 inches tall. What is the length, in inches, of the longest straight rod that fits inside the box, from a bottom corner to the opposite top corner?",
+      "answer": ["13"],
+      "explanation": "The diagonal of the bottom is $\\sqrt{12^2 + 4^2} = \\sqrt{160}$. The rod is $\\sqrt{160 + 3^2} = \\sqrt{169} = 13$ inches."
+    },
+    {
+      "id": "m8-c1-th-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangular park is 60 meters wide and 80 meters long. Kim walks from one corner to the opposite corner along the diagonal instead of walking along two sides. How many meters shorter is Kim's walk?",
+      "answer": ["40"],
+      "explanation": "The diagonal is $\\sqrt{60^2 + 80^2} = \\sqrt{10{,}000} = 100$ meters. Walking along two sides is $60 + 80 = 140$ meters. $140 - 100 = 40$ meters."
+    },
+    {
+      "id": "m8-c1-th-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.8"], "dok": 2, "type": "numeric",
+      "stem": "What is the distance between the points $(-3, -1)$ and $(5, 5)$ on a coordinate plane?",
+      "answer": ["10"],
+      "explanation": "The horizontal distance is $5 - (-3) = 8$ and the vertical distance is $5 - (-1) = 6$. $\\sqrt{8^2 + 6^2} = \\sqrt{100} = 10$."
+    },
+    {
+      "id": "m8-c1-th-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
+      "standards": ["8.G.B.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "Points $A(1, 2)$, $B(4, 6)$ and $C(-2, 6)$ are on a coordinate plane. Which statement is true?",
+      "choices": [
+        {"id": "a", "text": "$AB = 5$ units and $AC = 5$ units."},
+        {"id": "b", "text": "$AB = 7$ units."},
+        {"id": "c", "text": "$AC = 25$ units."},
+        {"id": "d", "text": "$BC = 5$ units."}
+      ],
+      "answer": "a",
+      "explanation": "$AB = \\sqrt{3^2 + 4^2} = 5$ and $AC = \\sqrt{3^2 + 4^2} = 5$. B and C have the same y-coordinate, so $BC = 4 - (-2) = 6$. Choice b adds the legs, and choice c forgets the square root."
+    },
+    {
+      "id": "m8-c1-tj-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Each data set would be shown on a scatter plot. What kind of association does each data set show? Choose one answer for each row.",
+      "rows": [
+        {"id": "r1", "text": "$x$: 1, 2, 3, 4, 5 and $y$: 3, 5, 6, 8, 9"},
+        {"id": "r2", "text": "$x$: 1, 2, 3, 4, 5 and $y$: 20, 17, 15, 11, 8"},
+        {"id": "r3", "text": "$x$: 1, 2, 3, 4, 5 and $y$: 7, 2, 9, 3, 6"},
+        {"id": "r4", "text": "$x$: 2, 4, 6, 8, 10 and $y$: 50, 41, 35, 22, 18"}
+      ],
+      "columns": ["Positive association", "Negative association", "No association"],
+      "answer": {"r1": "Positive association", "r2": "Negative association", "r3": "No association", "r4": "Negative association"},
+      "explanation": "In row 1, $y$ goes up as $x$ goes up. In rows 2 and 4, $y$ goes down as $x$ goes up. In row 3, $y$ jumps up and down with no pattern."
+    },
+    {
+      "id": "m8-c1-tj-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "A class recorded the number of hours of sunlight, $x$, and the growth in centimeters, $y$, of 8 bean plants. The table shows the scatter plot data.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | 2 | 4 | 5 | 7 | 8 | 10 | 3 | 13 |\n\nWhich statement best describes the scatter plot?",
+      "choices": [
+        {"id": "a", "text": "A positive linear association with an outlier at $(7, 3)$"},
+        {"id": "b", "text": "A negative linear association with an outlier at $(8, 13)$"},
+        {"id": "c", "text": "No association"},
+        {"id": "d", "text": "A positive linear association with an outlier at $(8, 13)$"}
+      ],
+      "answer": "a",
+      "explanation": "Most points rise steadily, by about 1.5 centimeters for each hour, which is a positive linear association. The point $(7, 3)$ is far below that pattern. $(8, 13)$ fits the pattern."
+    },
+    {
+      "id": "m8-c1-tj-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "A café models its daily hot drink sales with the line $y = -2x + 180$, where $x$ is the outside temperature in degrees Fahrenheit and $y$ is the number of hot drinks sold. What does the slope tell you?",
+      "choices": [
+        {"id": "a", "text": "For each 1-degree increase in temperature, the café sells about 2 fewer hot drinks."},
+        {"id": "b", "text": "When the temperature is 0 degrees, the café sells about 2 hot drinks."},
+        {"id": "c", "text": "For each additional hot drink sold, the temperature drops 2 degrees."},
+        {"id": "d", "text": "The café sells about 180 hot drinks for each degree of temperature."}
+      ],
+      "answer": "a",
+      "explanation": "The slope, $-2$, is the change in drinks sold for each 1-degree change in temperature. The intercept, 180, is the predicted sales at 0 degrees."
+    },
+    {
+      "id": "m8-c1-tj-10",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A science class fit the line $y = 0.8x + 3$ to data on a pea plant, where $x$ is the number of days since planting and $y$ is the plant's height in centimeters. Use the line to predict the plant's height, in centimeters, on day 20.",
+      "answer": ["19"],
+      "explanation": "$0.8 \\times 20 + 3 = 16 + 3 = 19$ centimeters."
+    },
+    {
+      "id": "m8-c1-tj-11",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.4"], "dok": 2, "type": "numeric",
+      "stem": "200 students were asked whether they have a curfew and whether they do chores at home.\n\n| | Does chores | No chores | Total |\n|---|---|---|---|\n| Has a curfew | 72 | 18 | 90 |\n| No curfew | 40 | 70 | 110 |\n| Total | 112 | 88 | 200 |\n\nWhat percent of the students who have a curfew also do chores?",
+      "answer": ["80", "80%"],
+      "explanation": "Use the row for students with a curfew: $\\frac{72}{90} = 0.8$, or 80%."
+    },
+    {
+      "id": "m8-c1-tj-12",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.4"], "dok": 2, "type": "multiple-choice",
+      "stem": "100 students were asked whether they play a musical instrument and whether they like science class.\n\n| | Likes science | Does not like science | Total |\n|---|---|---|---|\n| Plays an instrument | 45 | 15 | 60 |\n| Does not play an instrument | 12 | 28 | 40 |\n\nWhich statement is supported by the table?",
+      "choices": [
+        {"id": "a", "text": "There is an association: 75% of students who play an instrument like science, compared with 30% of students who do not."},
+        {"id": "b", "text": "There is no association, because more students play an instrument than do not."},
+        {"id": "c", "text": "There is no association, because 45 and 28 are the two largest numbers in the table."},
+        {"id": "d", "text": "There is an association: 12% of students who do not play an instrument like science."}
+      ],
+      "answer": "a",
+      "explanation": "Compare row relative frequencies: $\\frac{45}{60} = 75\\%$ and $\\frac{12}{40} = 30\\%$. The percents are very different, which suggests an association. 12 of 40 is 30%, not 12%."
     }
   ]
 }

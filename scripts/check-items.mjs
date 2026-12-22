@@ -55,7 +55,11 @@ for (const f of readdirSync(idir).filter((f) => f.endsWith('.json'))) {
   try { data = JSON.parse(readFileSync(join(idir, f), 'utf8')); } catch (e) { bad(f, `not valid JSON: ${e.message}`); continue; }
   const bp = JSON.parse(readFileSync(join(root, 'content/blueprints', `${data.subject}-${data.grade}.json`), 'utf8'));
   const targets = new Map();
-  for (const c of bp.claims) for (const t of c.targets) targets.set(t.code, { claim: c.claim, standards: new Set(t.standards.map((s) => s.code)) });
+  // A target's allowed depth-of-knowledge levels come from its "doks" text,
+  // e.g. "Level 1: Recall and Reproduction; Level 2: Skills and Concepts".
+  // An empty "doks" means the blueprint gives no range, and any level passes.
+  const levels = (d) => [...String(d || '').matchAll(/Level (\d)/g)].map((m) => Number(m[1]));
+  for (const c of bp.claims) for (const t of c.targets) targets.set(t.code, { claim: c.claim, standards: new Set(t.standards.map((s) => s.code)), doks: levels(t.doks) });
   for (const it of data.items || []) {
     count++;
     const w = `${f} ${it.id || '(no id)'}`;
@@ -70,7 +74,9 @@ for (const f of readdirSync(idir).filter((f) => f.endsWith('.json'))) {
       if (!Array.isArray(it.standards) || !it.standards.length) bad(w, 'needs at least one standard');
       else if (t.standards.size) for (const s of it.standards) if (!t.standards.has(s)) bad(w, `standard ${s} is not listed under ${it.target}`);
     }
-    if (![1, 2, 3].includes(it.dok)) bad(w, 'dok must be 1, 2 or 3');
+    if (![1, 2, 3, 4].includes(it.dok)) bad(w, 'dok must be 1, 2, 3 or 4');
+    else if (it.dok === 4 && it.type !== 'full-write') bad(w, 'only a full write can be dok 4');
+    else if (t && t.doks.length && !t.doks.includes(it.dok)) bad(w, `dok ${it.dok} is outside ${it.target}, which allows ${t.doks.join(', ')}`);
     if (!TYPES.has(it.type)) { bad(w, `unknown type ${it.type}`); continue; }
     if (!it.stem || String(it.stem).trim().length < 8) bad(w, 'stem is missing or too short');
     if (/—/.test(JSON.stringify(it))) bad(w, 'contains an em dash');

@@ -261,7 +261,7 @@
       "claim": "e-c1",
       "target": "E.G8.C1.T3",
       "standards": ["L.8.5.c", "RL.8.4"],
-      "dok": 3,
+      "dok": 2,
       "type": "multiple-choice",
       "passage": "e8-lit1",
       "stem": "Read the sentences from paragraph 6.\n\n\"Priya had imagined this moment a hundred times. In her imagination, she always felt **triumphant**.\"\n\nWhy is **triumphant** a more meaningful word choice here than **happy**?",
@@ -866,7 +866,7 @@
       "claim": "e-c2",
       "target": "E.G8.C2.T7",
       "standards": ["W.8.1.a", "W.8.1.b", "W.8.1.c", "W.8.1.d", "W.8.1.e", "W.8.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "Some schools require every eighth grader to complete ten hours of community service before moving on to high school. Supporters say service teaches responsibility and connects students to their community. Others say it adds stress and should be a choice, not a requirement. Write an argumentative essay for your school board stating whether your school should require community service for eighth graders.\n\nIn your essay, be sure to:\n\n- introduce a clear claim\n- acknowledge and respond to an opposing claim\n- support your claim with logical reasoning and relevant evidence or examples\n- use words, phrases, and clauses that show how your ideas connect\n- keep a formal style\n- end with a conclusion that follows from your argument",
       "answer": null,
@@ -1296,6 +1296,418 @@
       ],
       "answer": "a",
       "explanation": "The paragraph is organized with \"First,\" \"Second\" and \"Third\" to explain limits after the article describes how warnings help."
+    },
+    {
+      "id": "e8-lit1-18",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T2",
+      "standards": ["RL.8.2", "RL.8.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does Priya's secret wish in paragraph 3 help develop the theme of the story?",
+          "choices": [
+            {"id": "a", "text": "It shows the jealousy Priya has to move past, which makes the generosity between the friends at the end mean more."},
+            {"id": "b", "text": "It shows that Priya caused Lena's cold, which is why she feels guilty."},
+            {"id": "c", "text": "It shows that Priya does not want to be in the play at all."},
+            {"id": "d", "text": "It shows that Lena knew about the wish all along."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best shows how Priya moves past that jealousy?",
+          "choices": [
+            {"id": "a", "text": "\"On the afternoon of opening night, Priya's phone buzzed during sixth period.\""},
+            {"id": "b", "text": "\"Then she turned, walked to the edge of the stage, and held out her hand toward the dark wings.\""},
+            {"id": "c", "text": "\"The first act went by in a blur of lights.\""},
+            {"id": "d", "text": "\"By four o'clock, they were both in the music room with Ms. Whitfield, the director.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The wish shows Priya's jealousy; at the curtain call she shares the applause with Lena, which shows a theme about friendship winning out over jealousy."
+    },
+    {
+      "id": "e8-lit1-19",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T5",
+      "standards": ["RL.8.3", "RL.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "In paragraph 8, Lena writes, \"Act 2, slow down on the storm speech. You always rush it.\" How does this note affect the story?",
+      "choices": [
+        {"id": "a", "text": "It shows that Lena wants Priya to make a mistake on stage."},
+        {"id": "b", "text": "It reveals how closely Lena has paid attention to Priya, and it later helps Priya give the storm speech well."},
+        {"id": "c", "text": "It causes Priya to forget a line in the first act."},
+        {"id": "d", "text": "It makes Ms. Whitfield decide to change the storm speech."}
+      ],
+      "answer": "b",
+      "explanation": "Lena remembered a speech she heard once, months ago. In paragraph 10, Priya hears the advice, slows down, and the audience goes quiet."
+    },
+    {
+      "id": "e8-lit1-20",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T6",
+      "standards": ["RL.8.5", "RL.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Here is another way the story could begin, telling events in the order they happened.\n\n*In third grade, Priya and Lena became best friends. In February of eighth grade, the cast list for the spring play went up. Lena got the lead role, and Priya became her understudy. For six weeks, Priya watched every rehearsal from the third row.*\n\nHow is the opening of the original story different from this version, and what is the effect?",
+      "choices": [
+        {"id": "a", "text": "The original starts on opening night, so the reader knows right away that Priya will perform."},
+        {"id": "b", "text": "The original opens by showing how well Priya knows every line of a part that is not hers, so the reader feels her frustration before learning how she got there."},
+        {"id": "c", "text": "The original tells events in time order, while this version jumps back and forth in time."},
+        {"id": "d", "text": "The original leaves out that Priya and Lena are friends, so the ending is a surprise."}
+      ],
+      "answer": "b",
+      "explanation": "The story opens in the middle of the six weeks, with Priya mouthing every line from the third row, and only then explains the cast list and the friendship."
+    },
+    {
+      "id": "e8-lit1-21",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T5",
+      "standards": ["RL.8.6", "RL.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "The reader knows something about Priya that Lena does not. How does this create tension in paragraph 8, when Lena fastens Priya's costume and writes her notes?",
+      "choices": [
+        {"id": "a", "text": "The reader knows about Priya's secret wish, so Lena's kindness makes Priya's guilt feel sharper."},
+        {"id": "b", "text": "The reader knows that Lena is pretending to be sick."},
+        {"id": "c", "text": "The reader knows that Priya will forget most of her lines."},
+        {"id": "d", "text": "The reader knows that Ms. Whitfield is angry at Lena."}
+      ],
+      "answer": "a",
+      "explanation": "Only the reader knows about the wish in paragraph 3. Watching Lena help Priya, the reader feels the gap between Priya's wish and Lena's generosity."
+    },
+    {
+      "id": "e8-lit1-22",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T4",
+      "standards": ["RL.8.6", "RL.8.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e8-lit1",
+      "stem": "The narrator lets the reader in on things the other characters do not know. Select the **two** sentences that reveal Priya's private thoughts, which no other character in the story knows.",
+      "selectable": [
+        {"id": "s1", "text": "She never told anyone about the thought that came to her sometimes in the dark, the small, mean wish she was ashamed of: that Lena would get sick, just for one night."},
+        {"id": "s2", "text": "Ms. Whitfield turned to Priya. \"Are you ready?\""},
+        {"id": "s3", "text": "But she could not shake the feeling that she had been waiting for it."},
+        {"id": "s4", "text": "Someone reached over and did it for her."},
+        {"id": "s5", "text": "The applause grew louder."}
+      ],
+      "answer": ["s1", "s3"],
+      "explanation": "Only the reader learns about Priya's wish and her feeling that she had been waiting for Lena to get sick. The other sentences describe things anyone could see or hear."
+    },
+    {
+      "id": "e8-lit1-23",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T4",
+      "standards": ["RL.8.9", "RL.8.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e8-lit1",
+      "stem": "Read this summary of an ancient Greek legend.\n\n*Pythias was sentenced to death by a king. He asked to go home one last time to say goodbye to his family. The king agreed only when Pythias's friend Damon offered to stay in prison in his place. If Pythias did not come back, Damon would die instead. Pythias returned just in time, and the king was so moved by the two friends' loyalty that he set them both free.*\n\nLike the legend, \"Understudy\" shows friends putting each other ahead of themselves. Select the **two** sentences from the story that best show this pattern.",
+      "selectable": [
+        {"id": "s1", "text": "On the afternoon of opening night, Priya's phone buzzed during sixth period."},
+        {"id": "s2", "text": "She held up a spiral notebook and wrote in quick, large letters: YOU KNOW THIS BETTER THAN I DO."},
+        {"id": "s3", "text": "The first act went by in a blur of lights."},
+        {"id": "s4", "text": "Then she turned, walked to the edge of the stage, and held out her hand toward the dark wings."},
+        {"id": "s5", "text": "Priya bowed once."}
+      ],
+      "answer": ["s2", "s4"],
+      "explanation": "Lena helps Priya succeed in the role Lena wanted, and Priya brings Lena onstage to share the applause. Each puts the other first, like Damon and Pythias."
+    },
+    {
+      "id": "e8-lit1-24",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T7",
+      "standards": ["L.8.5.a", "RL.8.4", "L.8.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read the sentence from paragraph 11.\n\n\"At curtain call, the cast stepped forward in a line, and the applause rose like a wave.\"\n\nWhat does the comparison suggest about the applause?",
+      "choices": [
+        {"id": "a", "text": "It was wet and cold, like the ocean in the play."},
+        {"id": "b", "text": "It grew louder and fuller, building the way a wave rises."},
+        {"id": "c", "text": "It started loud and quickly died away."},
+        {"id": "d", "text": "It came only from the people in the front row."}
+      ],
+      "answer": "b",
+      "explanation": "A wave swells as it rises, so the comparison shows the applause building into a big sound."
+    },
+    {
+      "id": "e8-inf2-12",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T13",
+      "standards": ["RI.8.5", "RI.8.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e8-inf2",
+      "stem": "Paragraph 1 begins by describing lightning and thunder. Select the **two** reasons the author most likely begins the article this way.",
+      "choices": [
+        {"id": "a", "text": "to connect a new idea to something most readers have already experienced"},
+        {"id": "b", "text": "to introduce the idea of a fast signal arriving before a slower one"},
+        {"id": "c", "text": "to explain that lightning can cause earthquakes"},
+        {"id": "d", "text": "to show that thunderstorms are more dangerous than earthquakes"},
+        {"id": "e", "text": "to give the exact speed of sound"}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Readers know you see lightning before you hear thunder. That everyday example sets up the gap between fast P-waves and slower, stronger waves."
+    },
+    {
+      "id": "e8-inf2-13",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.8", "RI.8.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e8-inf2",
+      "stem": "After reading the article, a student wrote this paragraph claiming that every school should practice what to do when an earthquake alert arrives. Select the sentence that is **not relevant** to the student's claim.",
+      "selectable": [
+        {"id": "s1", "text": "Every school should practice what to do when an earthquake alert arrives."},
+        {"id": "s2", "text": "An alert can arrive a few seconds before strong shaking, which is enough time to get under a desk."},
+        {"id": "s3", "text": "Alerts can also play public announcements, which could reach every classroom at once."},
+        {"id": "s4", "text": "During a thunderstorm, you see lightning before you hear thunder."},
+        {"id": "s5", "text": "Students who have practiced will know what to do without stopping to think."}
+      ],
+      "answer": ["s4"],
+      "explanation": "The fact about lightning is from the article, but it does not support the claim that schools should practice responding to alerts."
+    },
+    {
+      "id": "e8-inf2-14",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.8", "RI.8.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-inf2",
+      "stem": "In paragraph 9, the author claims that a few seconds of warning can \"turn a moment of surprise into a moment of action.\" Does the article give enough evidence to support this claim? Explain, using details from the article.",
+      "answer": null,
+      "rubric": "2 points: Takes a position and evaluates the evidence with at least two details, for example that the article explains how alerts travel faster than the damaging waves (paragraph 4), that a few seconds is enough to Drop, Cover, and Hold On (paragraph 5), and that machines can slow trains or close valves (paragraph 5); may also note the limits in paragraph 7, such as alerts arriving late for people near the start of the earthquake. 1 point: Takes a position with only one relevant detail, or lists details without judging whether they are enough. 0 points: No relevant evaluation.",
+      "explanation": "Paragraphs 4 and 5 give evidence that alerts can arrive in time and that people and machines can act; paragraph 7 shows the claim does not hold for everyone."
+    },
+    {
+      "id": "e8-inf2-15",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.a", "RI.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read the sentence from paragraph 5.\n\n\"...to get down, take cover under a **sturdy** table or desk, and hold on until the shaking stops.\"\n\nWhat does **sturdy** mean in this sentence?",
+      "choices": [
+        {"id": "a", "text": "strong and solid"},
+        {"id": "b", "text": "small and light"},
+        {"id": "c", "text": "tall and narrow"},
+        {"id": "d", "text": "old and worn"}
+      ],
+      "answer": "a",
+      "explanation": "A table that protects you from falling objects during shaking must be strong and solid."
+    },
+    {
+      "id": "e8-inf2-16",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.c", "RI.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read the sentence from paragraph 3.\n\n\"There, computers **estimate** where the earthquake started, how large it is, and how strong the shaking will be in different places.\"\n\nRead the dictionary entry for **estimate**.\n\n**estimate**\n*verb* (ES-tuh-mayt) 1. to make a careful judgment about an amount, size or value from the information you have 2. to form an opinion of a person\n*noun* (ES-tuh-mit) 3. a written statement of how much a job will cost\n\nWhich meaning and pronunciation of **estimate** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, pronounced ES-tuh-mayt"},
+        {"id": "b", "text": "meaning 2, pronounced ES-tuh-mayt"},
+        {"id": "c", "text": "meaning 3, pronounced ES-tuh-mit"},
+        {"id": "d", "text": "meaning 1, pronounced ES-tuh-mit"}
+      ],
+      "answer": "a",
+      "explanation": "The computers are making careful judgments from sensor data, and \"estimate\" is used as a verb, so it is pronounced ES-tuh-mayt."
+    },
+    {
+      "id": "e8-inf2-17",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.d", "RI.8.4", "L.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read the sentence from paragraph 5.\n\n\"Alerts can trigger automatic actions such as slowing a train, closing **valves**, or playing a public announcement.\"\n\nA student guesses that **valves** means \"warning lights.\" Read the dictionary entry for **valve**.\n\n**valve** (valv)\n*noun* 1. a device that opens or closes to control the flow of a liquid or gas through a pipe 2. a part of a brass instrument, such as a trumpet, that is pressed to change the note\n\nWhich statement is correct?",
+      "choices": [
+        {"id": "a", "text": "The guess is correct, because alerts turn on lights."},
+        {"id": "b", "text": "The guess is wrong. Meaning 1 fits, so the alert can shut off the flow of water or gas in pipes."},
+        {"id": "c", "text": "The guess is wrong. Meaning 2 fits, so the alert plays music."},
+        {"id": "d", "text": "The guess is wrong. No meaning in the entry fits the sentence."}
+      ],
+      "answer": "b",
+      "explanation": "Closing a valve stops what flows through a pipe, an action that can prevent damage during shaking."
+    },
+    {
+      "id": "e8-inf2-18",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T14",
+      "standards": ["L.8.5.a", "L.8.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read the sentence from paragraph 9.\n\n\"What they can do is use the speed of a warning to **win back** a little time.\"\n\nWhat does the author mean by **win back** a little time?",
+      "choices": [
+        {"id": "a", "text": "Scientists compete with each other to build the fastest alert system."},
+        {"id": "b", "text": "An alert gives people a few seconds they would otherwise lose to surprise."},
+        {"id": "c", "text": "Earthquakes happen later than they would without the alert system."},
+        {"id": "d", "text": "People who get alerts can stop the shaking sooner."}
+      ],
+      "answer": "b",
+      "explanation": "Time is not a prize, but the phrase shows that the warning gains back seconds that people would otherwise not have."
+    },
+    {
+      "id": "e8-inf2-19",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.5.b", "RI.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "In paragraph 3, the author explains that ShakeAlert uses \"a network of sensors.\" Which pair of words has the **same relationship** as *sensor* and *network*?",
+      "choices": [
+        {"id": "a", "text": "alert and warning"},
+        {"id": "b", "text": "fast and slow"},
+        {"id": "c", "text": "player and team"},
+        {"id": "d", "text": "shaking and damage"}
+      ],
+      "answer": "c",
+      "explanation": "A sensor is one part of a network, the way a player is one part of a team. The other pairs are synonyms, antonyms, and cause and effect."
+    },
+    {
+      "id": "e8-inf2-20",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.5.c", "RI.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read the sentence from paragraph 2.\n\n\"When an earthquake begins, rock deep underground suddenly slips, and energy **races** outward through the ground as waves.\"\n\nWhy does the author use **races** instead of a word such as **moves**?",
+      "choices": [
+        {"id": "a", "text": "**Races** suggests great speed, which helps readers picture how fast the waves travel."},
+        {"id": "b", "text": "**Races** suggests a contest, which shows that the waves are trying to win."},
+        {"id": "c", "text": "**Races** suggests the waves are slow and steady."},
+        {"id": "d", "text": "**Races** is a more scientific word than **moves**."}
+      ],
+      "answer": "a",
+      "explanation": "\"Moves\" is neutral. \"Races\" adds the feeling of speed, which fits waves that travel miles in a second."
+    },
+    {
+      "id": "e8-w-11",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence uses the subjunctive mood correctly?",
+      "choices": [
+        {"id": "a", "text": "If I was the director, I will add another rehearsal."},
+        {"id": "b", "text": "If I were the director, I would add another rehearsal."},
+        {"id": "c", "text": "If I am the director, I would add another rehearsal."},
+        {"id": "d", "text": "If I be the director, I add another rehearsal."}
+      ],
+      "answer": "b",
+      "explanation": "For a situation that is not true, the subjunctive uses \"were,\" paired here with \"would.\""
+    },
+    {
+      "id": "e8-w-12",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A gerund is a verb form ending in *-ing* that is used as a noun. Select the **two** sentences that contain a gerund.",
+      "choices": [
+        {"id": "a", "text": "Running lines with a friend helps actors remember them."},
+        {"id": "b", "text": "The running water filled the sink."},
+        {"id": "c", "text": "Priya enjoys acting in school plays."},
+        {"id": "d", "text": "She wanted to rehearse one more time."},
+        {"id": "e", "text": "Smiling, Lena handed her the notebook."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "\"Running lines\" is the subject of sentence a, and \"acting\" is what Priya enjoys in sentence c. \"Running water\" and \"Smiling\" are participles that describe, and \"to rehearse\" is an infinitive."
+    },
+    {
+      "id": "e8-w-13",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T8",
+      "standards": ["L.8.3.a"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A school newsletter reports: *Mistakes were made during the fire drill.* Why might a writer choose the passive voice for this sentence?",
+      "choices": [
+        {"id": "a", "text": "to avoid naming who made the mistakes"},
+        {"id": "b", "text": "to make the sentence sound more exciting"},
+        {"id": "c", "text": "to show that the mistakes will happen in the future"},
+        {"id": "d", "text": "to give readers a command"}
+      ],
+      "answer": "a",
+      "explanation": "Passive voice puts the action first and can leave out who did it, so the sentence does not blame anyone."
+    },
+    {
+      "id": "e8-w-14",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T8",
+      "standards": ["L.8.3.a"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student is writing a lab report and wants every sentence in the active voice. Select the **two** sentences that are written in the passive voice.",
+      "selectable": [
+        {"id": "s1", "text": "We measured the water every hour."},
+        {"id": "s2", "text": "The temperature was recorded by Jordan."},
+        {"id": "s3", "text": "Maya poured the salt into the beaker."},
+        {"id": "s4", "text": "The beaker was heated for ten minutes."},
+        {"id": "s5", "text": "We compared our results with another group."}
+      ],
+      "answer": ["s2", "s4"],
+      "explanation": "In sentences 2 and 4, the subject receives the action (\"was recorded,\" \"was heated\"). In the others, the subject does the action."
     }
   ]
 }

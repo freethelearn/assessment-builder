@@ -893,7 +893,7 @@
       "claim": "e-c2",
       "target": "E.G5.C2.T7",
       "standards": ["W.5.1.a", "W.5.1.b", "W.5.1.c", "W.5.1.d", "W.5.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "Your school is thinking about letting every student choose one extra class each year, such as coding, art, music, gardening, or a world language. Some people think this is a good idea. Others think students should spend that time on reading and math. Write an opinion essay for your principal explaining whether your school should let students choose an extra class.\n\nIn your essay, be sure to:\n\n- state your opinion clearly\n- give reasons supported by facts and details\n- organize your reasons in a logical order\n- use linking words and phrases such as *for instance*, *in addition*, and *consequently*\n- end with a conclusion related to your opinion",
       "answer": null,
@@ -1353,6 +1353,273 @@
       ],
       "answer": "b",
       "explanation": "The word \"but\" shows a contrast: the customer was kind about the mistake, yet the narrator still felt embarrassed."
+    },
+    {
+      "id": "e5-inf1-22",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T9",
+      "standards": ["RI.5.2", "RI.5.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-inf1",
+      "stem": "One idea in the article is that the Golden Gate Bridge was built to handle strong winds. Select the **two** details that best support this idea.",
+      "choices": [
+        {"id": "a", "text": "A suspension bridge is designed to move, so the deck can sway a little in the wind."},
+        {"id": "b", "text": "Bundling many small wires makes each main cable both strong and flexible."},
+        {"id": "c", "text": "The towers rise 746 feet above the water."},
+        {"id": "d", "text": "The bright color helps ships and planes see the bridge through the fog."},
+        {"id": "e", "text": "The bridge opened in 1937 after more than four years of construction."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Paragraphs 6 and 7 explain that the bridge and its cables can bend and sway, and that a bridge that could not bend might crack."
+    },
+    {
+      "id": "e5-inf1-23",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T9",
+      "standards": ["RI.5.2", "RI.5.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-inf1",
+      "stem": "Write a short summary of paragraphs 3 through 5. Include the main idea and the most important details, in your own words.",
+      "answer": null,
+      "rubric": "2 points: States the main idea that the parts of the bridge work together to hold up the load, and includes key details in order: the towers, main cables, suspenders and deck; the deck pulls on the suspenders, which pull on the cables, which press the towers down; the anchorages hold the cable ends. Uses own words and no opinions. 1 point: States the main idea with few details, or lists details with no main idea. 0 points: Not a summary of these paragraphs.",
+      "explanation": "A good summary names the four parts, tells how the load passes from the deck to the towers, and mentions the anchorages."
+    },
+    {
+      "id": "e5-inf1-24",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T12",
+      "standards": ["RI.5.3", "RI.5.1"],
+      "dok": 3,
+      "type": "multi-select",
+      "passage": "e5-inf1",
+      "stem": "Select the **two** statements that correctly explain how parts of the bridge depend on each other.",
+      "choices": [
+        {"id": "a", "text": "The deck pulls down on the suspenders, and the suspenders pull down on the main cables."},
+        {"id": "b", "text": "The anchorages keep the main cables from sliding toward the middle of the bridge."},
+        {"id": "c", "text": "The towers hold up the deck from below, like the legs of a table."},
+        {"id": "d", "text": "The deck pushes the towers sideways toward the ocean."},
+        {"id": "e", "text": "The suspenders push the main cables up over the towers."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Paragraph 4 says the deck pulls on the suspenders and the suspenders pull on the cables. Paragraph 5 says the anchorages keep the cables from sliding."
+    },
+    {
+      "id": "e5-inf1-25",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T13",
+      "standards": ["RI.5.5", "RI.5.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "How is the structure of paragraph 2 different from the structure of paragraph 4?",
+      "choices": [
+        {"id": "a", "text": "Paragraph 2 compares two kinds of bridges, and paragraph 4 explains a chain of causes and effects."},
+        {"id": "b", "text": "Paragraph 2 tells events in time order, and paragraph 4 describes a problem and its solution."},
+        {"id": "c", "text": "Both paragraphs tell events in the order they happened."},
+        {"id": "d", "text": "Paragraph 2 explains causes and effects, and paragraph 4 compares two bridges."}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 2 compares bridges that rest on supports with bridges that hang. Paragraph 4 shows how each part pulls or presses on the next."
+    },
+    {
+      "id": "e5-inf1-26",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T13",
+      "standards": ["RI.5.5", "RI.5.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read this paragraph from a different text about the Golden Gate. It was written for this test.\n\n*Before the bridge opened, the only way to cross the Golden Gate was by ferry. On foggy days the ferries ran slowly, and long lines of cars waited at the docks. People in the growing towns north of the strait needed a faster way to reach San Francisco. A bridge was the answer.*\n\nHow is the structure of this paragraph different from the structure of paragraph 3 of the article?",
+      "choices": [
+        {"id": "a", "text": "This paragraph tells events in time order, and paragraph 3 compares two bridges."},
+        {"id": "b", "text": "This paragraph describes a problem and a solution, and paragraph 3 describes the parts of the bridge one at a time."},
+        {"id": "c", "text": "This paragraph compares two ways to travel, and paragraph 3 explains a problem and a solution."},
+        {"id": "d", "text": "Both paragraphs describe a problem and a solution."}
+      ],
+      "answer": "b",
+      "explanation": "The new paragraph names a problem (slow, crowded ferries) and a solution (a bridge). Paragraph 3 describes the four main parts in order: first, second, third, finally."
+    },
+    {
+      "id": "e5-inf1-27",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.8", "RI.5.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-inf1",
+      "stem": "In paragraph 8, the author says the bridge's famous color \"has a purpose too.\" Explain how the author supports this point. Use details from the paragraph.",
+      "answer": null,
+      "rubric": "2 points: Explains that the author gives two reasons: the architect thought the color fit well with the hills and the sky, and the bright color helps ships and planes see the bridge through the fog. 1 point: Gives only one reason, or lists details without connecting them to the point. 0 points: No reasons from the paragraph.",
+      "explanation": "The author supports the point with two reasons, one about how the color looks and one about safety in fog."
+    },
+    {
+      "id": "e5-inf1-28",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.9", "RI.5.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-inf1",
+      "stem": "Read this paragraph from a different text about the Golden Gate. It was written for this test.\n\n*Before the bridge opened, the only way to cross the Golden Gate was by ferry. On foggy days the ferries ran slowly, and long lines of cars waited at the docks. People in the growing towns north of the strait needed a faster way to reach San Francisco. A bridge was the answer.*\n\nThen answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Using information from **both** texts, which statement best explains why the bridge was both needed and hard to build?",
+          "choices": [
+            {"id": "a", "text": "People needed a faster way to cross than the ferries, but the deep water, strong currents, fog and wind made building difficult."},
+            {"id": "b", "text": "The ferries had stopped running, and the steel for the cables was hard to find."},
+            {"id": "c", "text": "Ships could not see the strait in the fog, and the towns did not want a bridge."},
+            {"id": "d", "text": "The bridge needed to be orange, and orange paint was expensive."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"In a suspension bridge, the road actually hangs.\""},
+            {"id": "b", "text": "\"The water there is deep, the currents are strong, and thick fog and powerful winds sweep through often.\""},
+            {"id": "c", "text": "\"Each main cable is not one solid piece of steel.\""},
+            {"id": "d", "text": "\"Today, tens of thousands of vehicles cross the Golden Gate Bridge every day.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The new paragraph shows why the bridge was needed, and paragraph 1 of the article shows why it was hard to build."
+    },
+    {
+      "id": "e5-lit2-12",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T6",
+      "standards": ["RL.5.5", "RL.5.1"],
+      "dok": 3,
+      "type": "multi-select",
+      "passage": "e5-lit2",
+      "stem": "Select the **two** events near the end of the story that connect back to events earlier in the story.",
+      "choices": [
+        {"id": "a", "text": "The narrator says \"No onions, got it\" and circles the words, which connects to the onion mix-up in paragraph 5."},
+        {"id": "b", "text": "The narrator keeps the messy ticket, which connects to the aunt keeping her first menu in paragraph 7."},
+        {"id": "c", "text": "The narrator sits on a bucket, which connects to the soccer games ending in paragraph 4."},
+        {"id": "d", "text": "The aunt hums while she cooks, which connects to the second rush in paragraph 10."},
+        {"id": "e", "text": "The line stretches around a tree, which connects to the narrator turning eleven in paragraph 1."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The ending shows the narrator fixing the onion mistake and keeping a reminder of a hard day, the same way the aunt kept her first menu."
+    },
+    {
+      "id": "e5-lit2-13",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T5",
+      "standards": ["RL.5.6", "RL.5.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e5-lit2",
+      "stem": "Because the narrator tells the story, the reader learns how the narrator feels about the lunch rush. Select the **two** sentences from paragraphs 4 and 5 that show the narrator's feelings, not just what happened.",
+      "selectable": [
+        {"id": "s1", "text": "Suddenly the line stretched past the trash cans and around a tree."},
+        {"id": "s2", "text": "A father with three kids changed his order twice."},
+        {"id": "s3", "text": "Then I mixed up two orders."},
+        {"id": "s4", "text": "She was polite about it, but I felt my face burn."},
+        {"id": "s5", "text": "I wanted to crawl under the counter and stay there until summer was over."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "Only the narrator could tell the reader about feeling embarrassed and wanting to hide. The other sentences report events anyone could see."
+    },
+    {
+      "id": "e5-w-12",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentence.\n\nBy the time the bus arrived, we _______ for twenty minutes.\n\nWhich verb correctly completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "have waited"},
+        {"id": "b", "text": "had waited"},
+        {"id": "c", "text": "will wait"},
+        {"id": "d", "text": "wait"}
+      ],
+      "answer": "b",
+      "explanation": "The waiting happened before another past event (the bus arriving), so the past perfect \"had waited\" is correct."
+    },
+    {
+      "id": "e5-w-13",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.1"],
+      "dok": 1,
+      "type": "multi-select",
+      "stem": "Select the **two** sentences that use paired conjunctions (such as *either/or*, *neither/nor* and *both/and*) correctly.",
+      "choices": [
+        {"id": "a", "text": "Neither Sam nor Eli forgot the tickets."},
+        {"id": "b", "text": "Both the teacher or the students cheered."},
+        {"id": "c", "text": "Either we leave now, or we will miss the start of the game."},
+        {"id": "d", "text": "Whether you agree nor not, the plan is set."},
+        {"id": "e", "text": "Neither the map or the guide showed the trail."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Neither goes with nor, and either goes with or. \"Both ... or,\" \"whether ... nor\" and \"neither ... or\" are mismatched pairs."
+    },
+    {
+      "id": "e5-w-14",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T8",
+      "standards": ["L.5.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Read the sentences from a student's report.\n\nMany people said a bridge could never be built across the Golden Gate. _______, the bridge opened in 1937.\n\nWhich word or phrase best connects the two ideas?",
+      "choices": [
+        {"id": "a", "text": "For example"},
+        {"id": "b", "text": "Similarly"},
+        {"id": "c", "text": "However"},
+        {"id": "d", "text": "In addition"}
+      ],
+      "answer": "c",
+      "explanation": "The second sentence goes against what people expected in the first, so a contrast word like \"however\" fits."
+    },
+    {
+      "id": "e5-w-15",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T8",
+      "standards": ["L.5.6", "W.5.2.d"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is writing a report about how bridges stay up. The student needs one word that means \"a pulling force\" and one word that means \"a pushing force.\" Select the **two** words the student should use.",
+      "choices": [
+        {"id": "a", "text": "tension"},
+        {"id": "b", "text": "anchorage"},
+        {"id": "c", "text": "compression"},
+        {"id": "d", "text": "strait"},
+        {"id": "e", "text": "suspender"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Tension is a pulling force and compression is a pushing force. An anchorage, a strait and a suspender are things, not forces."
     }
   ]
 }

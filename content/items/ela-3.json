@@ -1045,7 +1045,7 @@
       "claim": "e-c2",
       "target": "E.G3.C2.T2",
       "standards": ["W.3.3.a", "W.3.3.b", "W.3.3.c", "W.3.3.d", "W.3.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "Imagine that one morning you find a tiny door at the bottom of a tree in your schoolyard. Write a story about what happens when you open the door.\n\nIn your story, be sure to:\n\n- introduce the characters and the setting\n- tell the events in an order that makes sense, using words like *first*, *then*, and *after that*\n- use dialogue and describe what the characters do, think, and feel\n- give your story an ending",
       "answer": null,
@@ -1411,7 +1411,7 @@
       "claim": "e-c1",
       "target": "E.G3.C1.T4",
       "standards": ["RL.3.3", "RL.3.1"],
-      "dok": 2,
+      "dok": 3,
       "type": "ebsr",
       "passage": "e3-lit2",
       "stem": "Answer Part A and Part B.",
@@ -1526,6 +1526,256 @@
       "stem": "Read this part of a different story.\n\n*The boy planted sunflower seeds in a pot on the porch. He watered them every day. On the fourth day, he still saw only dirt. \"Gardens are boring,\" he said, and he dumped the pot into the trash.*\n\nHow is the boy in this story different from the narrator of \"The Seed Library\"? Use details from both stories in your answer.",
       "answer": null,
       "rubric": "2 points: Explains a clear difference (for example, the boy gives up when nothing grows, but the narrator keeps waiting and the seeds grow), AND uses a detail from each story (the boy dumps the pot on the fourth day; the narrator listens to Grandpa, waits, and sees a green loop on the tenth day). 1 point: Names a difference with details from only one story, or with no details. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e3-inf1-21",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T9",
+      "standards": ["RI.3.2", "RI.3.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** What is the main idea of paragraphs 5 and 6?",
+          "choices": [
+            {"id": "a", "text": "Sea urchins are small, round animals with spines."},
+            {"id": "b", "text": "Sea otters keep kelp forests healthy by eating the sea urchins that eat kelp."},
+            {"id": "c", "text": "Kelp can grow as much as two feet in one day."},
+            {"id": "d", "text": "Many fish and crabs hide among the kelp."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Sea urchins are small, round animals covered in spines.\""},
+            {"id": "b", "text": "\"Fish hide among the long, flat blades.\""},
+            {"id": "c", "text": "\"Because otters eat sea urchins, they keep the number of urchins low.\""},
+            {"id": "d", "text": "\"Long ago, people hunted sea otters for their soft fur.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "Paragraph 5 tells how urchins destroy kelp, and paragraph 6 tells how otters stop that by eating urchins."
+    },
+    {
+      "id": "e3-inf1-22",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.3", "RI.3.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e3-inf1",
+      "stem": "Think about what would happen to a kelp forest if all the sea otters disappeared. Select **two** sentences from paragraphs 5 and 6 that tell what would happen.",
+      "selectable": [
+        {"id": "s1", "text": "Sea urchins are small, round animals covered in spines."},
+        {"id": "s2", "text": "When there are too many urchins, they chew through the bottoms of the kelp stalks, and the kelp floats away."},
+        {"id": "s3", "text": "A healthy forest can turn into a bare, rocky sea floor called an urchin barren."},
+        {"id": "s4", "text": "With fewer urchins, the kelp can keep growing."},
+        {"id": "s5", "text": "The forest stays healthy, and the fish, crabs, and other animals that live there keep their home."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Without otters, there would be too many urchins. They would chew through the kelp, and the forest could become an urchin barren."
+    },
+    {
+      "id": "e3-inf1-23",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T13",
+      "standards": ["RI.3.5", "RI.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "The article is going on a website, and each part will get a heading. Which heading fits best above paragraphs 5 and 6?",
+      "choices": [
+        {"id": "a", "text": "How Otters Stay Warm"},
+        {"id": "b", "text": "Too Many Urchins"},
+        {"id": "c", "text": "Hunted for Fur"},
+        {"id": "d", "text": "What Is a Keystone?"}
+      ],
+      "answer": "b",
+      "explanation": "Paragraphs 5 and 6 are about what happens when there are too many urchins and how otters keep their numbers low."
+    },
+    {
+      "id": "e3-inf1-24",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T13",
+      "standards": ["RI.3.5", "RI.3.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-inf1",
+      "stem": "The article uses some hard words, such as **blubber**, **urchin barren** and **keystone species**. How does the article help readers understand these words? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "It tells what each word means in the same sentence or the sentences right after it."},
+        {"id": "b", "text": "It compares a keystone species to the top stone of an arch."},
+        {"id": "c", "text": "It lists the words in a glossary at the end."},
+        {"id": "d", "text": "It shows a labeled diagram for each word."},
+        {"id": "e", "text": "It puts each word in a box on the side of the page."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "Blubber is \"a thick layer of fat,\" an urchin barren is \"a bare, rocky sea floor,\" and paragraph 8 explains a keystone species by comparing it to the stone at the top of an arch. The article has no glossary, diagram or side box."
+    },
+    {
+      "id": "e3-inf1-25",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.8", "RI.3.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-inf1",
+      "stem": "How does paragraph 8 connect to what the author explains in paragraph 6? Use details from **both** paragraphs in your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that paragraph 6 tells how otters keep the kelp forest healthy by eating urchins, and paragraph 8 uses the keystone in an arch to show that the forest would fall apart without otters; uses a detail from each paragraph. 1 point: Gives a connection with a detail from only one paragraph, or details with no clear connection. 0 points: No connection, or not supported by the article.",
+      "explanation": "Paragraph 6 shows the cause and effect, and paragraph 8 sums it up with a comparison: like the top stone in an arch, the otter holds the forest together."
+    },
+    {
+      "id": "e3-lit2-13",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T7",
+      "standards": ["L.3.5.a", "RL.3.4", "L.3.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "Read the sentence from paragraph 4.\n\n\"Seeds work in the dark,\" he said.\n\nWhat does Grandpa mean?",
+      "choices": [
+        {"id": "a", "text": "Seeds only grow at night."},
+        {"id": "b", "text": "Seeds are growing under the dirt even though no one can see it."},
+        {"id": "c", "text": "Seeds should be kept in a dark drawer until spring."},
+        {"id": "d", "text": "Seeds have jobs, just like people do."}
+      ],
+      "answer": "b",
+      "explanation": "Seeds do not really work. Grandpa means they are changing and growing under the dirt where the narrator cannot see."
+    },
+    {
+      "id": "e3-lit2-14",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.5.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "In paragraph 4, the narrator checks the dirt every morning and wonders if the seeds are doing anything. Four children say how they feel about seeds they planted. Which child is the **most** certain the seeds will grow?",
+      "choices": [
+        {"id": "a", "text": "\"I wonder if they will grow.\""},
+        {"id": "b", "text": "\"I guess they could grow.\""},
+        {"id": "c", "text": "\"I know they will grow.\""},
+        {"id": "d", "text": "\"I think they might grow.\""}
+      ],
+      "answer": "c",
+      "explanation": "\"Know\" shows the most certainty. \"Think,\" \"guess\" and \"wonder\" all show less."
+    },
+    {
+      "id": "e3-lit2-15",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.c", "RL.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "Read the sentence from paragraph 6.\n\n\"But Grandpa said to leave the last pods on the vine until they dried out and turned brown and **crackly**.\"\n\nThe root word of **crackly** is *crack*. What does **crackly** mean?",
+      "choices": [
+        {"id": "a", "text": "soft and wet"},
+        {"id": "b", "text": "dry and making snapping sounds"},
+        {"id": "c", "text": "bright and shiny"},
+        {"id": "d", "text": "long and bumpy"}
+      ],
+      "answer": "b",
+      "explanation": "Something crackly makes small cracking sounds, like dry pods do when you touch them."
+    },
+    {
+      "id": "e3-w-12",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence uses quotation marks and a comma correctly?",
+      "choices": [
+        {"id": "a", "text": "\"Let's plant the beans today\" said Grandpa."},
+        {"id": "b", "text": "\"Let's plant the beans today, said Grandpa.\""},
+        {"id": "c", "text": "\"Let's plant the beans today,\" said Grandpa."},
+        {"id": "d", "text": "Let's plant the beans today,\" said Grandpa."}
+      ],
+      "answer": "c",
+      "explanation": "The words Grandpa says go inside the quotation marks, with a comma before the closing quotation mark."
+    },
+    {
+      "id": "e3-w-13",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.2"],
+      "dok": 1,
+      "type": "multi-select",
+      "stem": "Select the **two** sentences that are written correctly.",
+      "choices": [
+        {"id": "a", "text": "The library is at 42 Elm Street, Mill Town, California."},
+        {"id": "b", "text": "Our class went to see the otters at the aquarium on tuesday."},
+        {"id": "c", "text": "The two dogs' leashes were hanging by the door."},
+        {"id": "d", "text": "The childrens' books are on the bottom shelf."},
+        {"id": "e", "text": "We will visit our cousins in april."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Choice a puts a comma between the town and the state. Choice c uses dogs' for more than one dog. Tuesday and April need capital letters, and children's is the correct possessive."
+    },
+    {
+      "id": "e3-w-14",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.3.a"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "Read the sentence from a student's story.\n\nThe wind **blew** through the tall grass.\n\nThe student wants the reader to know the wind was soft and gentle. Which word should replace **blew**?",
+      "choices": [
+        {"id": "a", "text": "roared"},
+        {"id": "b", "text": "howled"},
+        {"id": "c", "text": "whispered"},
+        {"id": "d", "text": "slammed"}
+      ],
+      "answer": "c",
+      "explanation": "\"Whispered\" makes the wind sound quiet and gentle. The other words make it sound loud or strong."
+    },
+    {
+      "id": "e3-w-15",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.3.a"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "Read the paragraph from a student's story. Select the **two** sentences where the writer chose words that help the reader **hear** the storm.",
+      "selectable": [
+        {"id": "s1", "text": "The storm came in the afternoon."},
+        {"id": "s2", "text": "Thunder boomed over the hills."},
+        {"id": "s3", "text": "Rain drummed on the roof of our car."},
+        {"id": "s4", "text": "We waited inside until it was over."},
+        {"id": "s5", "text": "Then we drove home."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "\"Boomed\" and \"drummed\" are sound words. The other sentences do not describe sounds."
     }
   ]
 }

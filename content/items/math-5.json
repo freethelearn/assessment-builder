@@ -433,7 +433,7 @@
     {
       "id": "m5-c1-tg-02",
       "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TG",
-      "standards": ["5.MD.A.1"], "dok": 2, "type": "numeric",
+      "standards": ["5.MD.A.1"], "dok": 1, "type": "numeric",
       "stem": "A cooler holds 3 gallons of lemonade. Each cup holds 1 pint. How many cups can be filled from the cooler?\n\n(1 gallon = 4 quarts, 1 quart = 2 pints)",
       "answer": ["24"],
       "explanation": "3 gallons is $3 \\times 4 = 12$ quarts, which is $12 \\times 2 = 24$ pints."
@@ -636,7 +636,7 @@
     {
       "id": "m5-c1-tj-03",
       "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
-      "standards": ["5.G.A.2"], "dok": 2, "type": "multiple-choice",
+      "standards": ["5.G.A.2"], "dok": 1, "type": "multiple-choice",
       "stem": "Luca earns the same amount for each hour he helps at a farm stand. The table shows his earnings.\n\n| Hours (x) | Dollars earned (y) |\n|---|---|\n| 1 | 12 |\n| 2 | 24 |\n| 3 | 36 |\n\nThe points are graphed on a coordinate plane. Which point would also be on the graph?",
       "choices": [
         {"id": "a", "text": "(5, 60)"},
@@ -680,7 +680,7 @@
     {
       "id": "m5-c1-tk-03",
       "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
-      "standards": ["5.G.B.4"], "dok": 1, "type": "multiple-choice",
+      "standards": ["5.G.B.4"], "dok": 2, "type": "multiple-choice",
       "stem": "A quadrilateral has 4 sides of equal length and no right angles. Which name best describes it?",
       "choices": [
         {"id": "a", "text": "rhombus"},
@@ -756,11 +756,11 @@
       "id": "m5-c3-tc-01",
       "subject": "math", "grade": 5, "claim": "m-c3", "target": "M.G3-5.C3.TC",
       "standards": ["5.NF.B.4a"], "dok": 2, "type": "multiple-choice",
-      "stem": "At Oak School, $\\frac{1}{2}$ of the fifth graders walk to school. At Pine School, $\\frac{1}{2}$ of the fifth graders also walk to school. Ian says, \"The same number of fifth graders walk to school at both schools.\"\n\nWhat must be true for Ian's statement to be correct?",
+      "stem": "At School A, $\\frac{1}{2}$ of the fifth graders walk to school. At School B, $\\frac{1}{2}$ of the fifth graders also walk to school. Ian says, \"The same number of fifth graders walk to school at both schools.\"\n\nWhat must be true for Ian's statement to be correct?",
       "choices": [
         {"id": "a", "text": "Both schools have the same number of fifth graders."},
         {"id": "b", "text": "Both schools are the same distance from the students' homes."},
-        {"id": "c", "text": "Pine School has more fifth graders than Oak School."},
+        {"id": "c", "text": "School B has more fifth graders than School A."},
         {"id": "d", "text": "Every fifth grader at both schools walks to school."}
       ],
       "answer": "a",
@@ -857,6 +857,401 @@
       "stem": "A moving company charges 3 dollars for each cubic foot of space. A family ships one box that is 4 feet by 3 feet by 2 feet and another box that is 2 feet by 2 feet by 2 feet. How many dollars does the company charge in all?",
       "answer": ["96"],
       "explanation": "The boxes have volumes $4 \\times 3 \\times 2 = 24$ and $2 \\times 2 \\times 2 = 8$ cubic feet. $24 + 8 = 32$, and $32 \\times 3 = 96$ dollars."
+    },
+    {
+      "id": "m5-c1-ta-04",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Evaluate the expression.\n\n$(36 \\div 4) + 3 \\times (8 - 5)$",
+      "answer": ["18"],
+      "explanation": "Parentheses first: $36 \\div 4 = 9$ and $8 - 5 = 3$. Then multiply: $3 \\times 3 = 9$. Then add: $9 + 9 = 18$."
+    },
+    {
+      "id": "m5-c1-ta-05",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.1"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which expression has a value of 20?",
+      "choices": [
+        {"id": "a", "text": "$4 \\times 2 + 3$"},
+        {"id": "b", "text": "$(4 + 2) \\times 3$"},
+        {"id": "c", "text": "$4 \\times (2 + 3)$"},
+        {"id": "d", "text": "$4 + 2 \\times 3$"}
+      ],
+      "answer": "c",
+      "explanation": "$4 \\times (2 + 3) = 4 \\times 5 = 20$. The others are $8 + 3 = 11$, $6 \\times 3 = 18$ and $4 + 6 = 10$."
+    },
+    {
+      "id": "m5-c1-ta-06",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TA",
+      "standards": ["5.OA.A.2"], "dok": 1, "type": "numeric",
+      "stem": "Without calculating, answer this question. The value of $3 \\times (48 + 52)$ is how many times as large as the value of $48 + 52$?",
+      "answer": ["3"],
+      "explanation": "$3 \\times (48 + 52)$ means 3 groups of the sum $48 + 52$, so it is 3 times as large."
+    },
+    {
+      "id": "m5-c1-tc-10",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Look at the number 4.44. The value of the 4 in the ones place is how many times the value of the 4 in the hundredths place?",
+      "answer": ["100"],
+      "explanation": "The 4 in the ones place is worth 4 and the 4 in the hundredths place is worth 0.04. Each place to the left is 10 times as much, so two places is $10 \\times 10 = 100$ times."
+    },
+    {
+      "id": "m5-c1-tc-11",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Is each statement true or false?",
+      "rows": [
+        {"id": "r1", "text": "The value of the 3 in 0.3 is 10 times the value of the 3 in 0.03."},
+        {"id": "r2", "text": "The value of the 8 in 80 is $\\frac{1}{10}$ of the value of the 8 in 800."},
+        {"id": "r3", "text": "The value of the 5 in 5.2 is 10 times the value of the 5 in 52."},
+        {"id": "r4", "text": "The value of the 7 in 0.07 is $\\frac{1}{10}$ of the value of the 7 in 0.7."},
+        {"id": "r5", "text": "The value of the 2 in 2.6 is 100 times the value of the 2 in 0.26."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "True", "r5": "False"},
+      "explanation": "Moving one place left multiplies a digit's value by 10, and one place right gives $\\frac{1}{10}$ of it. The 5 in 5.2 is worth 5, which is $\\frac{1}{10}$ of the 50 in 52. The 2 in 2.6 is worth 2, which is 10 times the 0.2 in 0.26, not 100 times."
+    },
+    {
+      "id": "m5-c1-tc-12",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.2"], "dok": 1, "type": "numeric",
+      "stem": "$48.6 \\div 10^2 = \\square$",
+      "answer": ["0.486", ".486"],
+      "explanation": "$10^2 = 100$. Dividing by 100 moves each digit two places to the right: 0.486."
+    },
+    {
+      "id": "m5-c1-tc-13",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "Choose the power of 10 that makes each equation true.",
+      "rows": [
+        {"id": "r1", "text": "$3.2 \\times \\square = 320$"},
+        {"id": "r2", "text": "$0.75 \\times \\square = 750$"},
+        {"id": "r3", "text": "$6.1 \\times \\square = 61$"},
+        {"id": "r4", "text": "$0.004 \\times \\square = 4$"}
+      ],
+      "columns": ["$10^1$", "$10^2$", "$10^3$"],
+      "answer": {"r1": "$10^2$", "r2": "$10^3$", "r3": "$10^1$", "r4": "$10^3$"},
+      "explanation": "Count how many places each digit moves to the left: 3.2 to 320 is 2 places, 0.75 to 750 is 3, 6.1 to 61 is 1 and 0.004 to 4 is 3."
+    },
+    {
+      "id": "m5-c1-tc-14",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.3b", "5.NBT.A.3"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which number is the greatest?",
+      "choices": [
+        {"id": "a", "text": "0.709"},
+        {"id": "b", "text": "0.79"},
+        {"id": "c", "text": "0.097"},
+        {"id": "d", "text": "0.7"}
+      ],
+      "answer": "b",
+      "explanation": "All four have 7 tenths except 0.097. Comparing hundredths, 0.79 has 9 hundredths while 0.709 and 0.7 have 0, so 0.79 is the greatest. More digits does not mean greater."
+    },
+    {
+      "id": "m5-c1-tc-15",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TC",
+      "standards": ["5.NBT.A.3b", "5.NBT.A.3"], "dok": 2, "type": "numeric",
+      "stem": "Four friends measured their long jumps in meters.\n\n| Friend | Jump (meters) |\n|---|---|\n| Ari | 2.35 |\n| Bea | 2.305 |\n| Cal | 2.5 |\n| Dev | 2.053 |\n\nHow long was the shortest jump, in meters?",
+      "answer": ["2.053"],
+      "explanation": "All the jumps have 2 ones. Compare tenths: 2.053 has 0 tenths and the others have 3 or 5 tenths, so 2.053 meters is the shortest."
+    },
+    {
+      "id": "m5-c1-td-04",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.5"], "dok": 1, "type": "numeric",
+      "stem": "$1{,}208 \\times 35 = \\square$",
+      "answer": ["42280", "42,280"],
+      "explanation": "$1{,}208 \\times 30 = 36{,}240$ and $1{,}208 \\times 5 = 6{,}040$. $36{,}240 + 6{,}040 = 42{,}280$."
+    },
+    {
+      "id": "m5-c1-td-05",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.5"], "dok": 2, "type": "numeric",
+      "stem": "A farm packs 144 eggs in each crate. It ships 56 crates to a market. How many eggs does it ship?",
+      "answer": ["8064", "8,064"],
+      "explanation": "$144 \\times 50 = 7{,}200$ and $144 \\times 6 = 864$. $7{,}200 + 864 = 8{,}064$ eggs."
+    },
+    {
+      "id": "m5-c1-td-06",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.6"], "dok": 1, "type": "numeric",
+      "stem": "$3{,}672 \\div 24 = \\square$",
+      "answer": ["153"],
+      "explanation": "$24 \\times 150 = 3{,}600$, leaving 72, and $24 \\times 3 = 72$. So $3{,}672 \\div 24 = 153$."
+    },
+    {
+      "id": "m5-c1-td-07",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "A theater has 1,350 seats. The seats are in rows of 45 seats each. How many rows of seats are there?",
+      "choices": [
+        {"id": "a", "text": "3"},
+        {"id": "b", "text": "30"},
+        {"id": "c", "text": "300"},
+        {"id": "d", "text": "1,305"}
+      ],
+      "answer": "b",
+      "explanation": "$1{,}350 \\div 45 = 30$, because $45 \\times 30 = 1{,}350$. 3 and 300 come from a place value slip, and 1,305 subtracts instead of dividing."
+    },
+    {
+      "id": "m5-c1-td-08",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.7"], "dok": 1, "type": "numeric",
+      "stem": "$6.4 \\times 0.3 = \\square$",
+      "answer": ["1.92"],
+      "explanation": "$64 \\times 3 = 192$. There are 2 decimal places in all in the factors (tenths times tenths is hundredths), so the product is 1.92."
+    },
+    {
+      "id": "m5-c1-td-09",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TD",
+      "standards": ["5.NBT.B.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A board is 4.8 meters long. It is cut into pieces that are each 0.6 meter long. How many pieces are there?",
+      "choices": [
+        {"id": "a", "text": "0.8"},
+        {"id": "b", "text": "8"},
+        {"id": "c", "text": "80"},
+        {"id": "d", "text": "0.08"}
+      ],
+      "answer": "b",
+      "explanation": "$4.8 \\div 0.6$ is the same as 48 tenths divided by 6 tenths, which is $48 \\div 6 = 8$ pieces."
+    },
+    {
+      "id": "m5-c1-te-04",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.1"], "dok": 1, "type": "numeric",
+      "stem": "$\\frac{5}{6} - \\frac{3}{8} = \\square$",
+      "answer": ["11/24"],
+      "explanation": "Use the common denominator 24: $\\frac{20}{24} - \\frac{9}{24} = \\frac{11}{24}$."
+    },
+    {
+      "id": "m5-c1-te-05",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which expression is equal to $\\frac{3}{5} + \\frac{1}{3}$?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{4}{8}$"},
+        {"id": "b", "text": "$\\frac{3}{15} + \\frac{1}{15}$"},
+        {"id": "c", "text": "$\\frac{9}{15} + \\frac{5}{15}$"},
+        {"id": "d", "text": "$\\frac{3}{15} + \\frac{5}{15}$"}
+      ],
+      "answer": "c",
+      "explanation": "$\\frac{3}{5} = \\frac{9}{15}$ and $\\frac{1}{3} = \\frac{5}{15}$, so the sum is $\\frac{9}{15} + \\frac{5}{15}$. Adding tops and bottoms, or changing only the denominators, does not keep the same value."
+    },
+    {
+      "id": "m5-c1-te-06",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TE",
+      "standards": ["5.NF.A.2"], "dok": 2, "type": "numeric",
+      "stem": "Rina had $3\\frac{1}{2}$ cups of flour. She used $1\\frac{3}{4}$ cups to bake bread. How many cups of flour does she have left?",
+      "answer": ["1 3/4", "7/4", "1.75"],
+      "explanation": "$3\\frac{1}{2} = 3\\frac{2}{4} = 2\\frac{6}{4}$. $2\\frac{6}{4} - 1\\frac{3}{4} = 1\\frac{3}{4}$ cups."
+    },
+    {
+      "id": "m5-c1-tf-19",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.5a", "5.NF.B.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "Without multiplying, which statement compares $4 \\times \\frac{3}{8}$ with $\\frac{3}{8}$?",
+      "choices": [
+        {"id": "a", "text": "$4 \\times \\frac{3}{8}$ is 4 more than $\\frac{3}{8}$."},
+        {"id": "b", "text": "$4 \\times \\frac{3}{8}$ is 4 times as large as $\\frac{3}{8}$."},
+        {"id": "c", "text": "$4 \\times \\frac{3}{8}$ is $\\frac{1}{4}$ as large as $\\frac{3}{8}$."},
+        {"id": "d", "text": "$4 \\times \\frac{3}{8}$ is equal to $\\frac{3}{8}$."}
+      ],
+      "answer": "b",
+      "explanation": "Multiplying by 4 scales $\\frac{3}{8}$ up to 4 times its size."
+    },
+    {
+      "id": "m5-c1-tf-20",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.5a", "5.NF.B.5"], "dok": 2, "type": "numeric",
+      "stem": "The product $\\square \\times 18$ is half as large as 18. What number goes in the box?",
+      "answer": ["1/2", "0.5"],
+      "explanation": "Multiplying 18 by $\\frac{1}{2}$ scales it to half its size, which is 9."
+    },
+    {
+      "id": "m5-c1-tf-21",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.5b", "5.NF.B.5"], "dok": 2, "type": "matching-table",
+      "stem": "Without multiplying, decide whether each product is greater than, less than or equal to 24.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{5}{4} \\times 24$"},
+        {"id": "r2", "text": "$\\frac{2}{3} \\times 24$"},
+        {"id": "r3", "text": "$\\frac{6}{6} \\times 24$"},
+        {"id": "r4", "text": "$1\\frac{1}{2} \\times 24$"},
+        {"id": "r5", "text": "$\\frac{9}{10} \\times 24$"}
+      ],
+      "columns": ["Greater than 24", "Less than 24", "Equal to 24"],
+      "answer": {"r1": "Greater than 24", "r2": "Less than 24", "r3": "Equal to 24", "r4": "Greater than 24", "r5": "Less than 24"},
+      "explanation": "Multiplying by a number greater than 1 ($\\frac{5}{4}$, $1\\frac{1}{2}$) gives more than 24, by a number less than 1 ($\\frac{2}{3}$, $\\frac{9}{10}$) gives less, and by $\\frac{6}{6} = 1$ gives 24."
+    },
+    {
+      "id": "m5-c1-tf-22",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.5b", "5.NF.B.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which number could go in the box so that $\\square \\times 36$ is **less than** 36?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{4}{3}$"},
+        {"id": "b", "text": "$\\frac{3}{3}$"},
+        {"id": "c", "text": "$\\frac{5}{8}$"},
+        {"id": "d", "text": "$\\frac{9}{4}$"}
+      ],
+      "answer": "c",
+      "explanation": "Only a fraction less than 1 makes the product smaller than 36. $\\frac{5}{8}$ is less than 1. $\\frac{3}{3} = 1$ keeps it at 36, and $\\frac{4}{3}$ and $\\frac{9}{4}$ make it larger."
+    },
+    {
+      "id": "m5-c1-tf-23",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A nature trail is $4\\frac{1}{2}$ miles long. Jo has walked $\\frac{2}{3}$ of the trail. How many miles has Jo walked?",
+      "answer": ["3"],
+      "explanation": "$\\frac{2}{3} \\times 4\\frac{1}{2} = \\frac{2}{3} \\times \\frac{9}{2} = \\frac{18}{6} = 3$ miles."
+    },
+    {
+      "id": "m5-c1-tf-24",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.6"], "dok": 2, "type": "numeric",
+      "stem": "A recipe uses $\\frac{3}{4}$ cup of sugar for each batch of muffins. Tia makes $2\\frac{1}{2}$ batches. How many cups of sugar does she use?",
+      "answer": ["15/8", "1 7/8", "1.875"],
+      "explanation": "$2\\frac{1}{2} \\times \\frac{3}{4} = \\frac{5}{2} \\times \\frac{3}{4} = \\frac{15}{8} = 1\\frac{7}{8}$ cups."
+    },
+    {
+      "id": "m5-c1-tf-25",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.7c", "5.NF.B.7"], "dok": 2, "type": "numeric",
+      "stem": "A pet shop has 5 pounds of birdseed. It fills bags that each hold $\\frac{1}{4}$ pound. How many bags can it fill?",
+      "answer": ["20"],
+      "explanation": "$5 \\div \\frac{1}{4} = 20$, because each pound fills 4 bags and $5 \\times 4 = 20$."
+    },
+    {
+      "id": "m5-c1-tf-26",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TF",
+      "standards": ["5.NF.B.7c", "5.NF.B.7"], "dok": 2, "type": "numeric",
+      "stem": "Four friends share $\\frac{1}{3}$ of a pan of lasagna equally. What fraction of the whole pan does each friend get?",
+      "answer": ["1/12"],
+      "explanation": "$\\frac{1}{3} \\div 4 = \\frac{1}{12}$, because $4 \\times \\frac{1}{12} = \\frac{4}{12} = \\frac{1}{3}$."
+    },
+    {
+      "id": "m5-c1-ti-13",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5a", "5.MD.C.5"], "dok": 1, "type": "numeric",
+      "stem": "A rectangular prism has a base with an area of 18 square centimeters. Its height is 7 centimeters. What is its volume in cubic centimeters?",
+      "answer": ["126"],
+      "explanation": "Each layer is 18 unit cubes, and there are 7 layers. $18 \\times 7 = 126$ cubic centimeters."
+    },
+    {
+      "id": "m5-c1-ti-14",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5a", "5.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A box has a bottom that is 8 inches long and 5 inches wide. It is filled with 160 one-inch cubes, packed in layers with no gaps or overlaps. How many layers of cubes are there?",
+      "answer": ["4"],
+      "explanation": "Each layer holds $8 \\times 5 = 40$ cubes. $160 \\div 40 = 4$ layers, so the box is 4 inches tall."
+    },
+    {
+      "id": "m5-c1-ti-15",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5b", "5.MD.C.5"], "dok": 1, "type": "numeric",
+      "stem": "Use $V = l \\times w \\times h$. A rectangular prism is 9 meters long, 4 meters wide and 2 meters high. What is its volume in cubic meters?",
+      "answer": ["72"],
+      "explanation": "$9 \\times 4 \\times 2 = 72$ cubic meters."
+    },
+    {
+      "id": "m5-c1-ti-16",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5c", "5.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "Two boxes are stacked to make a display. The bottom box is 8 inches long, 5 inches wide and 2 inches high. The top box is 4 inches long, 5 inches wide and 3 inches high. What is the total volume of the display in cubic inches?",
+      "answer": ["140"],
+      "explanation": "The bottom box is $8 \\times 5 \\times 2 = 80$ cubic inches and the top box is $4 \\times 5 \\times 3 = 60$ cubic inches. $80 + 60 = 140$ cubic inches."
+    },
+    {
+      "id": "m5-c1-ti-17",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TI",
+      "standards": ["5.MD.C.5c", "5.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A planter is made of two rectangular prisms that do not overlap. Its total volume is 100 cubic feet. One part is 4 feet long, 3 feet wide and 5 feet high. The other part is 4 feet long and 2 feet wide. How many feet high is the other part?",
+      "answer": ["5"],
+      "explanation": "The first part is $4 \\times 3 \\times 5 = 60$ cubic feet, so the other part is $100 - 60 = 40$ cubic feet. Its base is $4 \\times 2 = 8$ square feet, and $40 \\div 8 = 5$ feet high."
+    },
+    {
+      "id": "m5-c1-tj-04",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "A point on a coordinate plane is at (4, 9). What does the 9 tell you?",
+      "choices": [
+        {"id": "a", "text": "how far to move from the origin in the direction of the $x$-axis"},
+        {"id": "b", "text": "how far to move from the origin in the direction of the $y$-axis"},
+        {"id": "c", "text": "that the point is 9 units to the left of the origin"},
+        {"id": "d", "text": "that the point is on the $y$-axis"}
+      ],
+      "answer": "b",
+      "explanation": "In an ordered pair, the first number is the distance along the $x$-axis and the second number is the distance in the direction of the $y$-axis. So the point is 4 units right and 9 units up from the origin."
+    },
+    {
+      "id": "m5-c1-tj-05",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "Which point is on the $x$-axis?",
+      "choices": [
+        {"id": "a", "text": "(0, 5)"},
+        {"id": "b", "text": "(5, 5)"},
+        {"id": "c", "text": "(5, 0)"},
+        {"id": "d", "text": "(1, 5)"}
+      ],
+      "answer": "c",
+      "explanation": "A point on the $x$-axis has a $y$-coordinate of 0. (0, 5) is on the $y$-axis."
+    },
+    {
+      "id": "m5-c1-tj-06",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TJ",
+      "standards": ["5.G.A.2"], "dok": 1, "type": "numeric",
+      "stem": "A bean plant was 3 centimeters tall and then grew 2 centimeters each week. Points (week, height) were graphed on a coordinate plane: (0, 3), (1, 5), (2, 7), (3, 9). If the pattern continues, what is the $y$-coordinate of the point for week 6?",
+      "answer": ["15"],
+      "explanation": "The height goes up 2 each week. In 6 weeks it grows $6 \\times 2 = 12$ centimeters, so the height is $3 + 12 = 15$ and the point is (6, 15)."
+    },
+    {
+      "id": "m5-c1-tk-04",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.3"], "dok": 2, "type": "matching-table",
+      "stem": "Every parallelogram has opposite sides that are equal in length. Does each shape **always** have opposite sides that are equal in length?",
+      "rows": [
+        {"id": "r1", "text": "a rectangle"},
+        {"id": "r2", "text": "a square"},
+        {"id": "r3", "text": "a rhombus"},
+        {"id": "r4", "text": "a trapezoid with only one pair of parallel sides"},
+        {"id": "r5", "text": "a quadrilateral"}
+      ],
+      "columns": ["Always", "Not always"],
+      "answer": {"r1": "Always", "r2": "Always", "r3": "Always", "r4": "Not always", "r5": "Not always"},
+      "explanation": "Rectangles, squares and rhombuses are all parallelograms, so they have every property of a parallelogram. A trapezoid with only one pair of parallel sides is not a parallelogram, and many quadrilaterals are not parallelograms."
+    },
+    {
+      "id": "m5-c1-tk-05",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.3"], "dok": 2, "type": "multiple-choice",
+      "stem": "Every parallelogram has opposite angles that are equal in measure. A rhombus is a parallelogram. Which statement must be true?",
+      "choices": [
+        {"id": "a", "text": "Every parallelogram has 4 equal sides."},
+        {"id": "b", "text": "Every rhombus has opposite angles that are equal in measure."},
+        {"id": "c", "text": "Every rhombus has 4 right angles."},
+        {"id": "d", "text": "Every shape with equal opposite angles is a rhombus."}
+      ],
+      "answer": "b",
+      "explanation": "A rhombus is a kind of parallelogram, so it has every property that all parallelograms have, including equal opposite angles. The other statements do not follow and are false."
+    },
+    {
+      "id": "m5-c1-tk-06",
+      "subject": "math", "grade": 5, "claim": "m-c1", "target": "M.G5.C1.TK",
+      "standards": ["5.G.B.4"], "dok": 2, "type": "matching-table",
+      "stem": "Choose the **most specific** name for each quadrilateral.",
+      "rows": [
+        {"id": "r1", "text": "4 right angles and 4 equal sides"},
+        {"id": "r2", "text": "4 right angles and sides that are not all equal"},
+        {"id": "r3", "text": "4 equal sides, with angles of 60°, 120°, 60° and 120°"},
+        {"id": "r4", "text": "2 pairs of parallel sides, no right angles and sides that are not all equal"},
+        {"id": "r5", "text": "exactly one pair of parallel sides"}
+      ],
+      "columns": ["Square", "Rectangle", "Rhombus", "Parallelogram", "Trapezoid"],
+      "answer": {"r1": "Square", "r2": "Rectangle", "r3": "Rhombus", "r4": "Parallelogram", "r5": "Trapezoid"},
+      "explanation": "A square is the most specific name for a shape with 4 right angles and 4 equal sides. With right angles but not 4 equal sides it is a rectangle, with 4 equal sides but no right angles it is a rhombus, and a parallelogram with neither is just a parallelogram. One pair of parallel sides makes a trapezoid."
     }
   ]
 }

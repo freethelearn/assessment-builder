@@ -81,7 +81,7 @@
         {"id": "e", "text": "The paddle was too short to reach the water."}
       ],
       "answer": ["a", "c"],
-      "explanation": "In paragraph 7, Mateo says the boat is too skinny to stop it from rolling and that water came in where the cardboard bends."
+      "explanation": "In paragraph 7, Mateo says the boat is too narrow to keep it from rolling and that water came in where the cardboard bends."
     },
     {
       "id": "e4-lit1-05",
@@ -420,7 +420,7 @@
         {
           "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
           "choices": [
-            {"id": "a", "text": "\"Every spring, the Riverside Community Pool held a cardboard boat race.\""},
+            {"id": "a", "text": "\"Every spring, the town pool held a cardboard boat race.\""},
             {"id": "b", "text": "\"Mateo had seen two problems that she had not noticed at all.\""},
             {"id": "c", "text": "\"Can I help?\" he asked almost every day."},
             {"id": "d", "text": "\"Mateo painted a new name on the side: The Steady.\""}
@@ -440,7 +440,7 @@
       "dok": 3,
       "type": "multiple-choice",
       "passage": "e4-lit1",
-      "stem": "Read this retelling of the backyard test, told by Mateo.\n\nI had wanted to help for two whole weeks. When the boat started to tip, my stomach dropped. I could see right away that the bottom was too skinny, but I was afraid my sister would just say \"I've got it\" again. So I waited until she was sitting on the edge of the pool before I said anything.\n\nHow is this retelling different from the way the story is told?",
+      "stem": "Read this retelling of the backyard test, told by Mateo.\n\nI had wanted to help for two whole weeks. When the boat started to tip, my stomach dropped. I could see right away that the bottom was too narrow, but I was afraid my sister would just say \"I've got it\" again. So I waited until she was sitting on the edge of the pool before I said anything.\n\nHow is this retelling different from the way the story is told?",
       "choices": [
         {"id": "a", "text": "It is told in first person by Mateo, so the reader learns his feelings and why he waited to speak."},
         {"id": "b", "text": "It is told in third person, so the reader learns what every character is thinking."},
@@ -1025,7 +1025,7 @@
       "claim": "e-c2",
       "target": "E.G4.C2.T4",
       "standards": ["W.4.2.a", "W.4.2.b", "W.4.2.c", "W.4.2.d", "W.4.2.e", "W.4.4"],
-      "dok": 3,
+      "dok": 4,
       "type": "full-write",
       "stem": "A new student is joining your class. Think about a place in your community that you know well, such as a park, library, market, or beach. Write an informative essay for the new student that explains what the place is, what people do there, and why it is important to your community.\n\nIn your essay, be sure to:\n\n- introduce the place clearly\n- group related information into paragraphs\n- use facts, details, and examples\n- use linking words such as *also*, *another*, and *because*\n- end with a concluding section",
       "answer": null,
@@ -1390,18 +1390,18 @@
       "claim": "e-c1",
       "target": "E.G4.C1.T11",
       "standards": ["RI.4.3", "RI.4.1"],
-      "dok": 2,
+      "dok": 3,
       "type": "ebsr",
       "passage": "e4-inf2",
       "stem": "Answer Part A and Part B.",
       "parts": [
         {
-          "stem": "**Part A:** Why did keepers feed some chicks with puppets?",
+          "stem": "**Part A:** What can the reader conclude about the keepers who raised condor chicks in the zoos?",
           "choices": [
-            {"id": "a", "text": "The puppets helped the chicks learn to fly."},
-            {"id": "b", "text": "The chicks would not eat unless they saw a puppet."},
-            {"id": "c", "text": "The keepers wanted the chicks to stay away from people after they were set free."},
-            {"id": "d", "text": "The puppets kept the chicks from eating lead."}
+            {"id": "a", "text": "They wanted the condors to stay in the zoos for good."},
+            {"id": "b", "text": "They believed puppets could teach the chicks how to fly."},
+            {"id": "c", "text": "They were already planning for the day the young birds would live in the wild."},
+            {"id": "d", "text": "They were mainly worried about lead in the chicks' food."}
           ],
           "answer": "c"
         },
@@ -1416,7 +1416,7 @@
           "answer": "a"
         }
       ],
-      "explanation": "Paragraph 6 says the puppets kept chicks from getting used to people, which would be dangerous in the wild."
+      "explanation": "Paragraph 6 says keepers used puppets so the chicks would not get used to people, which would be dangerous once they were set free. That shows the keepers were thinking ahead to the birds' life in the wild."
     },
     {
       "id": "e4-inf2-07",
@@ -1512,6 +1512,251 @@
       ],
       "answer": "b",
       "explanation": "The paragraphs move from 1982 to 1987 to 1992 to 2024, telling what happened in order."
+    },
+    {
+      "id": "e4-lit1-24",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T2",
+      "standards": ["RL.4.2", "RL.4.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-lit1",
+      "stem": "Write a short summary of \"The Cardboard Regatta.\" Tell the most important events from the beginning, middle and end of the story. Do not include your opinions.",
+      "answer": null,
+      "rubric": "2 points: A brief summary in order that includes Lucía building The Swift alone and refusing Mateo's help, the boat tipping in the test, Mateo pointing out the problems and the two rebuilding it together, and The Steady making it across in the race; no opinions or minor details. 1 point: Includes some key events but leaves out the beginning, middle or end, or adds opinions or small details. 0 points: Not a summary of the story.",
+      "explanation": "A summary tells the key events in order in the student's own words, without opinions."
+    },
+    {
+      "id": "e4-lit1-25",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T5",
+      "standards": ["RL.4.6", "RL.4.1"],
+      "dok": 3,
+      "type": "multi-select",
+      "passage": "e4-lit1",
+      "stem": "The story is told by a narrator who is not a character. Suppose Mateo told the story instead, using \"I.\" Select **two** things the reader would most likely learn that the story does not tell now.",
+      "choices": [
+        {"id": "a", "text": "what Mateo was thinking each time Lucía said \"I've got it\""},
+        {"id": "b", "text": "how Mateo felt while he watched The Swift tip over"},
+        {"id": "c", "text": "more about Lucía's private thoughts during the backyard test"},
+        {"id": "d", "text": "which team won the race"},
+        {"id": "e", "text": "what name was painted on the second boat"}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "A first-person narrator shares his own thoughts and feelings. Mateo could not tell Lucía's private thoughts, and the winner and the boat's name are already in the story."
+    },
+    {
+      "id": "e4-lit1-26",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T4",
+      "standards": ["RL.4.9", "RL.4.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e4-lit1",
+      "stem": "Read this summary of \"The Giant Turnip,\" a folktale told in many countries.\n\n*An old man planted a turnip that grew bigger than any turnip he had ever seen. He pulled and pulled, but he could not get it out of the ground. His wife came to help, then their granddaughter, then the dog, the cat and finally a tiny mouse. When they all pulled together, the turnip popped out of the ground.*\n\nSelect **two** sentences from \"The Cardboard Regatta\" that show the same theme as the folktale.",
+      "selectable": [
+        {"id": "s1", "text": "This year, Lucía was finally old enough to enter, and she had already decided that she would build her boat all by herself."},
+        {"id": "s2", "text": "She painted the sides blue and wrote The Swift across the front in silver letters."},
+        {"id": "s3", "text": "That week, the two of them rebuilt the boat together."},
+        {"id": "s4", "text": "On race day, Lucía did not finish first."},
+        {"id": "s5", "text": "\"Next year,\" Lucía told him, handing him the paddle, \"we're building it together from the start.\""}
+      ],
+      "answer": ["s3", "s5"],
+      "explanation": "Both stories show that a hard job goes better when people work together. Lucía and Mateo rebuild the boat together, and Lucía plans to work with him from the start next year."
+    },
+    {
+      "id": "e4-inf2-12",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T13",
+      "standards": ["RI.4.5", "RI.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "How is the information in paragraph 4 mainly organized?",
+      "choices": [
+        {"id": "a", "text": "It compares condors with other large birds."},
+        {"id": "b", "text": "It explains a cause and its effects, showing how lead from bullets ends up poisoning condors."},
+        {"id": "c", "text": "It tells events in time order, from 1982 to today."},
+        {"id": "d", "text": "It describes what a condor looks like from head to tail."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 4 explains how pieces of lead bullets stay in meat, how condors swallow them, and how the lead poisons them."
+    },
+    {
+      "id": "e4-inf2-13",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.9", "RI.4.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-inf2",
+      "stem": "Read this paragraph from another text about condors. It was written for this test.\n\n**Condors at the Canyon**\n\n*Visitors at the Grand Canyon sometimes look up and see a California condor soaring over the canyon walls. Each wild condor wears a tag with a number on its wing, so scientists can tell the birds apart. Many condors also carry a small transmitter that sends out a signal. Scientists use the tags and signals to follow where the birds go and to find birds that may be sick.*\n\nThen answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Using information from **both** texts, what is one reason scientists keep track of each wild condor?",
+          "choices": [
+            {"id": "a", "text": "so visitors at the Grand Canyon can see condors up close"},
+            {"id": "b", "text": "so they can find birds that may have lead poisoning and treat them"},
+            {"id": "c", "text": "so they can count how many eggs each condor lays in a year"},
+            {"id": "d", "text": "so they can bring every condor back to the zoos"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Instead of flapping, a condor often soars on rising air, circling slowly over hills and canyons.\""},
+            {"id": "b", "text": "\"By 1987, all of the remaining wild condors had been captured.\""},
+            {"id": "c", "text": "\"Teams still catch wild condors to test their blood for lead and to treat birds that are sick.\""},
+            {"id": "d", "text": "\"A female lays just one egg at a time, so the population cannot grow back quickly when birds die.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The excerpt says scientists track condors to find birds that may be sick, and the article says teams test wild condors for lead and treat sick birds."
+    },
+    {
+      "id": "e4-inf2-14",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.9", "RI.4.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-inf2",
+      "stem": "Read this paragraph from another text about condors. It was written for this test.\n\n**Condors at the Canyon**\n\n*Visitors at the Grand Canyon sometimes look up and see a California condor soaring over the canyon walls. Each wild condor wears a tag with a number on its wing, so scientists can tell the birds apart. Many condors also carry a small transmitter that sends out a signal. Scientists use the tags and signals to follow where the birds go and to find birds that may be sick.*\n\nWhat do the article and this paragraph **together** show about how people help condors today? Use one detail from the article and one detail from the paragraph.",
+      "answer": null,
+      "rubric": "2 points: States that people still watch over and care for wild condors, with one detail from the article (such as teams testing blood for lead and treating sick birds, or the law requiring bullets without lead) and one from the paragraph (wing tags, transmitters, following the birds to find sick ones). 1 point: A reasonable idea with a detail from only one text. 0 points: No reasonable idea, or details not from the texts.",
+      "explanation": "The article tells about lead testing, treatment and the 2019 law; the paragraph tells how tags and transmitters help scientists find sick birds."
+    },
+    {
+      "id": "e4-inf2-15",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.b", "RI.4.4", "L.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "Read the sentence from paragraph 3.\n\n\"A female lays just one egg at a time, so the **population** cannot grow back quickly when birds die.\"\n\nThe word **population** comes from the Latin root *popul*, which means \"people.\" What does **population** mean in this sentence?",
+      "choices": [
+        {"id": "a", "text": "the places where condors build their nests"},
+        {"id": "b", "text": "the number of condors living in the wild"},
+        {"id": "c", "text": "the people who study condors"},
+        {"id": "d", "text": "the speed at which young condors grow"}
+      ],
+      "answer": "b",
+      "explanation": "A population is the number of people, or here animals, living in a place. The sentence is about how many condors there are."
+    },
+    {
+      "id": "e4-w-14",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "Which sentence puts the describing words in the correct order?",
+      "choices": [
+        {"id": "a", "text": "She wore a red small wool hat."},
+        {"id": "b", "text": "She wore a wool small red hat."},
+        {"id": "c", "text": "She wore a small red wool hat."},
+        {"id": "d", "text": "She wore a red wool small hat."}
+      ],
+      "answer": "c",
+      "explanation": "Size comes before color, and color comes before what something is made of: small, red, wool."
+    },
+    {
+      "id": "e4-w-15",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "stem": "Read the paragraph from a student's report. Two sentences are not complete, correct sentences. One is a fragment and one is a run-on. Select the **two** sentences that need to be fixed.",
+      "selectable": [
+        {"id": "s1", "text": "Our class planted a garden behind the library."},
+        {"id": "s2", "text": "Because the soil was so dry."},
+        {"id": "s3", "text": "We watered it every morning it grew fast."},
+        {"id": "s4", "text": "By June, the tomatoes were bright red."},
+        {"id": "s5", "text": "Everyone took some home to share."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "\"Because the soil was so dry\" is a fragment. \"We watered it every morning it grew fast\" joins two sentences with no punctuation or joining word."
+    },
+    {
+      "id": "e4-w-16",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.3.a"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing about a science experiment. Read the sentence.\n\nThe water **got hot** after a while.\n\nWhich revision gives the most precise information?",
+      "choices": [
+        {"id": "a", "text": "The water got really, really hot after a while."},
+        {"id": "b", "text": "The water was kind of hot after some time."},
+        {"id": "c", "text": "The water reached 80 degrees Celsius after five minutes."},
+        {"id": "d", "text": "The water got very hot pretty fast."}
+      ],
+      "answer": "c",
+      "explanation": "Choice c gives an exact temperature and an exact time, so the reader knows just what happened."
+    },
+    {
+      "id": "e4-w-17",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.3.a"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "Read the sentence from a student's story.\n\n\"I lost my library book,\" Ava **said**.\n\nThe student wants to show that Ava spoke very quietly. Select the **two** words that could replace **said**.",
+      "choices": [
+        {"id": "a", "text": "shouted"},
+        {"id": "b", "text": "mumbled"},
+        {"id": "c", "text": "announced"},
+        {"id": "d", "text": "whispered"},
+        {"id": "e", "text": "laughed"}
+      ],
+      "answer": ["b", "d"],
+      "explanation": "\"Mumbled\" and \"whispered\" both describe speaking quietly. The other words describe loud or cheerful speech."
+    },
+    {
+      "id": "e4-w-18",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.3.b"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student wants to use punctuation to show strong feeling in a story. Select the **two** sentences where an exclamation point fits best.",
+      "choices": [
+        {"id": "a", "text": "We finally won the championship!"},
+        {"id": "b", "text": "The library opens at nine!"},
+        {"id": "c", "text": "Watch out for that falling branch!"},
+        {"id": "d", "text": "My shoes are under the bed!"},
+        {"id": "e", "text": "The bus comes at eight every morning!"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Winning a championship and a warning about a falling branch show strong feeling. The other sentences state plain facts."
     }
   ]
 }

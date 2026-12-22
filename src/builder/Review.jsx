@@ -39,7 +39,7 @@ function Meter({ items, shares, subject }) {
       <div>
         <div className="font-semibold">Depth of knowledge</div>
         <div className="mt-1 flex gap-2">
-          {[1, 2, 3].map((d) => <span key={d} className="chip">DOK {d}: {b.byDok[d] || 0}</span>)}
+          {[1, 2, 3, 4].filter((d) => d < 4 || b.byDok[d]).map((d) => <span key={d} className="chip">DOK {d}: {b.byDok[d] || 0}</span>)}
         </div>
       </div>
       {subject === 'math' && (
