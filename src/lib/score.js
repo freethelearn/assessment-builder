@@ -1,9 +1,10 @@
 // Scoring for the practice view. Questions a computer cannot score (short
 // answers and full writing) are left for the teacher.
+import { scoreGraph, graphAnswered, scoreDrag, dragAnswered } from './graph.js';
 
 const same = (a, b) => {
-  const x = [...(a || [])].sort();
-  const y = [...(b || [])].sort();
+  const x = [...(Array.isArray(a) ? a : [])].sort();
+  const y = [...(Array.isArray(b) ? b : [])].sort();
   return x.length === y.length && x.every((v, i) => v === y[i]);
 };
 
@@ -61,6 +62,14 @@ export function scoreItem(item, response) {
       const points = a && b ? 2 : a ? 1 : 0;
       return { auto: true, correct: a && b, points, max: 2 };
     }
+    case 'drag-drop': {
+      const ok = scoreDrag(item, response);
+      return { auto: true, correct: ok, points: ok ? 1 : 0, max: 1 };
+    }
+    case 'graphing': {
+      const ok = scoreGraph(item, response);
+      return { auto: true, correct: ok, points: ok ? 1 : 0, max: 1 };
+    }
     default:
       return { auto: false, correct: null, points: 0, max: item.type === 'full-write' ? 4 : 2 };
   }
@@ -71,6 +80,8 @@ export function isAnswered(item, response) {
   switch (item.type) {
     case 'multi-select': case 'hot-text': return Array.isArray(response) && response.length > 0;
     case 'matching-table': return (item.rows || []).every((r) => response[r.id]);
+    case 'drag-drop': return dragAnswered(item, response);
+    case 'graphing': return graphAnswered(item, response);
     case 'ebsr': return Array.isArray(response) && response[0] != null && response[1] != null && (!Array.isArray(response[1]) || response[1].length > 0);
     default: return String(response).trim() !== '';
   }

@@ -1811,6 +1811,255 @@
       ],
       "answer": ["a", "c"],
       "explanation": "Choices a and c use precise words such as \"communicate,\" \"location,\" \"observed\" and \"angle.\" The others use vague, everyday words."
+    },
+    {
+      "id": "e6-dd-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T2",
+      "standards": ["RL.6.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e6-lit1",
+      "stem": "Put these events from \"Things I Didn't Know Yet\" in the order they happen.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Naomi wins her first two games easily."},
+        {"id": "t2", "text": "Naomi sees that her round three opponent is a third grader."},
+        {"id": "t3", "text": "Benny forks Naomi's queen and rook."},
+        {"id": "t4", "text": "Mr. Halvorsen asks Naomi how Benny got his knight to that square."},
+        {"id": "t5", "text": "Benny shows Naomi his opening by the vending machines."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "Naomi wins early, meets Benny, loses to his fork, talks with her coach, and then asks Benny to teach her."
+    },
+    {
+      "id": "e6-dd-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T6b",
+      "standards": ["W.6.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an argument. The claim is: **Our school library should stay open until 5:00 p.m.** Sort each sentence.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "Our school library should stay open until 5:00 p.m."},
+        {"id": "t2", "text": "Many students do not have a quiet place to study at home."},
+        {"id": "t3", "text": "Last year, 40 students signed a request asking for later library hours."},
+        {"id": "t4", "text": "The library already has computers that sit unused after 3:00 p.m."},
+        {"id": "t5", "text": "The library carpet is blue."},
+        {"id": "t6", "text": "Some students like to read comics."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Claim"},
+        {"id": "b2", "label": "Reason or evidence"},
+        {"id": "b3", "label": "Not relevant"}
+      ],
+      "answer": {"t1":"b1","t2":"b2","t3":"b2","t4":"b2","t5":"b3","t6":"b3"},
+      "explanation": "The first sentence is the claim. A quiet place to study, the signed request and the unused computers support it. The carpet color and comics do not."
+    },
+    {
+      "id": "e6-dd-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T9",
+      "standards": ["L.6.1"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "Put the word groups in order to make a sentence in which every pronoun clearly refers to one person. One tile is not used.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "When Maria"},
+        {"id": "t2", "text": "met Jordan at the library,"},
+        {"id": "t3", "text": "Maria"},
+        {"id": "t4", "text": "she"},
+        {"id": "t5", "text": "showed him her science project."}
+      ],
+      "answer": ["t1","t2","t3","t5"],
+      "explanation": "Using \"Maria\" instead of \"she\" makes it clear who showed the project. \"Him\" can only mean Jordan."
+    },
+    {
+      "id": "e6-lis1-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lis1",
+      "stem": "What is the main idea of the presentation?",
+      "choices": [
+        {"id": "a", "text": "Death Valley is one of the hottest places on Earth."},
+        {"id": "b", "text": "Scientists solved the mystery of the moving rocks by watching and gathering evidence."},
+        {"id": "c", "text": "Strong winds push rocks across mud in the desert."},
+        {"id": "d", "text": "GPS trackers are useful for finding lost objects."}
+      ],
+      "answer": "b",
+      "explanation": "The speaker explains the mystery, how scientists watched, and what they found."
+    },
+    {
+      "id": "e6-lis1-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e6-lis1",
+      "stem": "Put the events that move the rocks in the order the speaker describes them.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Rain forms a shallow pond on the playa."},
+        {"id": "t2", "text": "A thin layer of ice forms on a cold night."},
+        {"id": "t3", "text": "The morning sun breaks the ice into large sheets."},
+        {"id": "t4", "text": "A light breeze pushes the ice sheets against the rocks."}
+      ],
+      "answer": ["t1","t2","t3","t4"],
+      "explanation": "Water, then ice, then broken sheets, then wind pushing the sheets and the rocks."
+    },
+    {
+      "id": "e6-lis1-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.2"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e6-lis1",
+      "stem": "Which tools did the scientists use to study the rocks? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "GPS trackers"},
+        {"id": "b", "text": "a weather station"},
+        {"id": "c", "text": "cameras"},
+        {"id": "d", "text": "metal detectors"},
+        {"id": "e", "text": "drones that lifted the rocks"}
+      ],
+      "answer": ["a","b","c"],
+      "explanation": "The speaker names GPS trackers, a weather station and cameras."
+    },
+    {
+      "id": "e6-lis1-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-lis1",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: What point does the speaker make at the end of the presentation?",
+          "choices": [
+            {"id": "a", "text": "Guesses are more useful than observations."},
+            {"id": "b", "text": "Watching closely and collecting evidence is how the question was answered."},
+            {"id": "c", "text": "The mystery may never be fully solved."},
+            {"id": "d", "text": "Scientists should not spend time on small mysteries."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "Part B: Which sentence from the presentation best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Some tracks run straight.\""},
+            {"id": "b", "text": "\"Others thought sheets of ice might be involved.\""},
+            {"id": "c", "text": "\"The mystery was solved not by a clever guess, but by patient observation.\""},
+            {"id": "d", "text": "\"It is flat, cracked and almost perfectly level.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The last paragraph states the point directly."
+    },
+    {
+      "id": "e6-lis2-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e6-lis2",
+      "stem": "Decide whether Dana supports each claim with reasons or evidence.",
+      "columns": ["Supported","Not supported"],
+      "rows": [
+        {"id": "r1", "text": "Many students are not getting the sleep they need."},
+        {"id": "r2", "text": "Doctors recommend a later start time."},
+        {"id": "r3", "text": "Every single student in the district wants school to start later."},
+        {"id": "r4", "text": "Many of Dana's classmates feel too tired in first period."}
+      ],
+      "answer": {"r1":"Supported","r2":"Supported","r3":"Not supported","r4":"Supported"},
+      "explanation": "Dana gives the sleep clock explanation, the doctors' recommendation and her survey. She gives no evidence that every student agrees."
+    },
+    {
+      "id": "e6-lis2-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-lis2",
+      "stem": "What time does Dana's school start now?",
+      "choices": [
+        {"id": "a", "text": "7:30"},
+        {"id": "b", "text": "7:45"},
+        {"id": "c", "text": "8:00"},
+        {"id": "d", "text": "8:30"}
+      ],
+      "answer": "b",
+      "explanation": "Dana says, \"Our school starts at 7:45.\" 8:30 is the time the doctors recommend."
+    },
+    {
+      "id": "e6-lis2-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.3"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lis2",
+      "stem": "Which part of Dana's speech is the weakest support for her argument?",
+      "choices": [
+        {"id": "a", "text": "the explanation of the teenage sleep clock"},
+        {"id": "b", "text": "the recommendation from children's doctors"},
+        {"id": "c", "text": "the results of her survey of thirty classmates"},
+        {"id": "d", "text": "the statement that every student in the district agrees"}
+      ],
+      "answer": "d",
+      "explanation": "Dana did not ask every student, so she cannot know they all agree."
+    },
+    {
+      "id": "e6-lis2-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c3",
+      "target": "E.G6.C3.T4",
+      "standards": ["SL.6.3"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lis2",
+      "stem": "How does Dana respond to the worry that a later start could make it harder for families to get to work?",
+      "choices": [
+        {"id": "a", "text": "She says the worry is not important."},
+        {"id": "b", "text": "She calls it a fair concern and suggests asking families first."},
+        {"id": "c", "text": "She says families should change their work hours."},
+        {"id": "d", "text": "She does not mention the worry."}
+      ],
+      "answer": "b",
+      "explanation": "Dana says it is a fair concern and the board should ask families before deciding."
     }
   ]
 }

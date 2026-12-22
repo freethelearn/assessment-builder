@@ -10,11 +10,17 @@ export const TYPES = {
   ebsr: { name: 'Two-part question (evidence)', short: 'Two-part', auto: true },
   'short-text': { name: 'Short written answer', short: 'Short answer', auto: false },
   'full-write': { name: 'Full writing task', short: 'Full write', auto: false },
+  'drag-drop': { name: 'Drag and drop (sort or put in order)', short: 'Drag and drop', auto: true },
+  graphing: { name: 'Graphing (plot points, lines and bars)', short: 'Graphing', auto: true },
 };
 
+// Types added in release 1.2. The builder gives them a small share in ELA,
+// where the CAASPP blueprint lists none, so they still turn up in a build.
+export const NEW_TYPES = ['drag-drop', 'graphing'];
+
 // CAASPP reports item formats with its own names. Each maps to the nearest
-// type this builder supports today; graphing, drag and drop and hot spot
-// questions come in a later release.
+// type this builder supports; hot spot questions are written as select all,
+// and fill-in tables as typed answers.
 export const FORMAT_TO_TYPE = {
   'equation-numeric': 'numeric',
   'multiple-choice': 'multiple-choice',
@@ -24,9 +30,9 @@ export const FORMAT_TO_TYPE = {
   ebsr: 'ebsr',
   'short-text': 'short-text',
   'full-write': 'full-write',
-  graphing: 'numeric',
+  graphing: 'graphing',
   'fill-in-table': 'numeric',
-  'drag-drop': 'matching-table',
+  'drag-drop': 'drag-drop',
   'hot-spot': 'multi-select',
   'drop-down': 'multiple-choice',
 };
@@ -81,6 +87,8 @@ export function blankItem(type, base) {
     case 'ebsr': return { ...common, stem: 'This question has two parts. Answer Part A, then Part B.', parts: [{ stem: 'Part A: ', choices: abc(4), answer: 'a' }, { stem: 'Part B: Which evidence supports the answer to Part A?', choices: abc(4), answer: 'a' }] };
     case 'short-text': return { ...common, answer: null, rubric: '2 points: \n1 point: \n0 points: ' };
     case 'full-write': return { ...common, answer: null, rubric: '4 points: \n3 points: \n2 points: \n1 point: ' };
+    case 'drag-drop': return { ...common, mode: 'sort', tiles: [{ id: 't1', text: '' }, { id: 't2', text: '' }, { id: 't3', text: '' }, { id: 't4', text: '' }], bins: [{ id: 'b1', label: '' }, { id: 'b2', label: '' }], answer: { t1: 'b1', t2: 'b1', t3: 'b2', t4: 'b2' } };
+    case 'graphing': return { ...common, graph: { kind: 'points', x: { min: 0, max: 10, step: 1 }, y: { min: 0, max: 10, step: 1 } }, answer: [[2, 3]] };
     default: return common;
   }
 }

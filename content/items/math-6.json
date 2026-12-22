@@ -1633,6 +1633,203 @@
       ],
       "answer": "a",
       "explanation": "The median is the middle value, 12. The lower half is 4, 7, 8, 10, so Q1 is 7.5. The upper half is 13, 15, 18, 21, so Q3 is 16.5. The minimum is 4 and the maximum is 21."
+    },
+    {
+      "id": "m6-gr-01",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.6c"],
+      "dok": 1,
+      "type": "graphing",
+      "stem": "Plot the point $(-3, 4)$.",
+      "graph": {"kind":"points","x":{"min":-6,"max":6,"step":1,"label":"x"},"y":{"min":-6,"max":6,"step":1,"label":"y"},"maxPoints":3},
+      "answer": [[-3,4]],
+      "explanation": "Move 3 units left of the origin, then 4 units up."
+    },
+    {
+      "id": "m6-gr-02",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.6b"],
+      "dok": 2,
+      "type": "graphing",
+      "stem": "Point A is at $(2, -5)$. Plot the point that is the reflection of point A across the x-axis.",
+      "graph": {"kind":"points","x":{"min":-6,"max":6,"step":1,"label":"x"},"y":{"min":-6,"max":6,"step":1,"label":"y"},"maxPoints":3},
+      "answer": [[2,5]],
+      "explanation": "Reflecting across the x-axis keeps x the same and changes the sign of y: $(2, 5)$."
+    },
+    {
+      "id": "m6-gr-03",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.6c"],
+      "dok": 1,
+      "type": "graphing",
+      "stem": "Mark $-2.5$ on the number line.",
+      "graph": {"kind":"numberline","x":{"min":-5,"max":5,"step":0.5},"maxPoints":2},
+      "answer": [-2.5],
+      "explanation": "$-2.5$ is halfway between $-3$ and $-2$."
+    },
+    {
+      "id": "m6-gr-04",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7c"],
+      "dok": 2,
+      "type": "graphing",
+      "stem": "Mark every number on the number line whose absolute value is 3.",
+      "graph": {"kind":"numberline","x":{"min":-5,"max":5,"step":1},"maxPoints":4},
+      "answer": [-3,3],
+      "explanation": "Absolute value is distance from 0. Both $-3$ and $3$ are 3 units from 0."
+    },
+    {
+      "id": "m6-gr-05",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TA",
+      "standards": ["6.RP.A.3a"],
+      "dok": 2,
+      "type": "graphing",
+      "stem": "A recipe uses 2 cups of oats for every 3 cups of milk.\n\n| Oats (cups) | 2 | 4 | 6 |\n|---|---|---|---|\n| Milk (cups) | 3 | ? | ? |\n\nComplete the table in your head, then plot the three pairs (oats, milk).",
+      "graph": {"kind":"points","x":{"min":0,"max":10,"step":1,"label":"Oats (cups)"},"y":{"min":0,"max":10,"step":1,"label":"Milk (cups)"},"maxPoints":5},
+      "answer": [[2,3],[4,6],[6,9]],
+      "explanation": "Doubling and tripling the ratio gives 4 to 6 and 6 to 9."
+    },
+    {
+      "id": "m6-gr-06",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TH",
+      "standards": ["6.G.A.3"],
+      "dok": 1,
+      "type": "graphing",
+      "stem": "Three corners of a rectangle are at $(-2, 3)$, $(4, 3)$ and $(4, -1)$. Plot the fourth corner.",
+      "graph": {"kind":"points","x":{"min":-6,"max":6,"step":1,"label":"x"},"y":{"min":-6,"max":6,"step":1,"label":"y"},"maxPoints":2},
+      "answer": [[-2,-1]],
+      "explanation": "The fourth corner shares its x with $(-2, 3)$ and its y with $(4, -1)$."
+    },
+    {
+      "id": "m6-gr-07",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.4"],
+      "dok": 2,
+      "type": "graphing",
+      "stem": "These are the minutes 12 students spent reading last night.\n\n5, 12, 18, 22, 25, 8, 30, 15, 35, 20, 28, 14\n\nMake a histogram. Each bar counts the students in that interval.",
+      "graph": {"kind":"bars","categories":["0 to 9","10 to 19","20 to 29","30 to 39"],"y":{"min":0,"max":6,"step":1,"label":"Students"},"x":{"label":"Minutes reading"}},
+      "answer": [2,4,4,2],
+      "explanation": "0 to 9: 5, 8. 10 to 19: 12, 18, 15, 14. 20 to 29: 22, 25, 20, 28. 30 to 39: 30, 35."
+    },
+    {
+      "id": "m6-dd-01",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TE",
+      "standards": ["6.EE.A.4"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Sort the expressions. Is each one equivalent to $3(x + 2)$?",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "$3x + 6$"},
+        {"id": "t2", "text": "$3x + 2$"},
+        {"id": "t3", "text": "$x + x + x + 6$"},
+        {"id": "t4", "text": "$6 + 3x$"},
+        {"id": "t5", "text": "$3(2 + x)$"},
+        {"id": "t6", "text": "$3x + 5$"}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Equivalent to $3(x + 2)$"},
+        {"id": "b2", "label": "Not equivalent"}
+      ],
+      "answer": {"t1":"b1","t2":"b2","t3":"b1","t4":"b1","t5":"b1","t6":"b2"},
+      "explanation": "$3(x + 2) = 3x + 6$. Changing the order of terms does not change the value."
+    },
+    {
+      "id": "m6-dd-02",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TF",
+      "standards": ["6.EE.B.5"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Which values of $x$ make $2x + 1 > 7$ true? Sort each value.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "0"},
+        {"id": "t2", "text": "2"},
+        {"id": "t3", "text": "3"},
+        {"id": "t4", "text": "3.5"},
+        {"id": "t5", "text": "4"},
+        {"id": "t6", "text": "10"}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Makes it true"},
+        {"id": "b2", "label": "Makes it false"}
+      ],
+      "answer": {"t1":"b2","t2":"b2","t3":"b2","t4":"b1","t5":"b1","t6":"b1"},
+      "explanation": "When $x = 3$, $2x + 1 = 7$, which is not greater than 7. Only values greater than 3 work."
+    },
+    {
+      "id": "m6-dd-03",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TD",
+      "standards": ["6.NS.C.7a"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Put the numbers in order from least to greatest.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "$-3$"},
+        {"id": "t2", "text": "$-\\frac{1}{2}$"},
+        {"id": "t3", "text": "$0.25$"},
+        {"id": "t4", "text": "$-1.5$"},
+        {"id": "t5", "text": "$2$"}
+      ],
+      "answer": ["t1","t4","t2","t3","t5"],
+      "explanation": "On a number line, $-3$ is farthest left, then $-1.5$, $-\\frac{1}{2}$, $0.25$ and $2$."
+    },
+    {
+      "id": "m6-dd-04",
+      "subject": "math",
+      "grade": 6,
+      "claim": "m-c1",
+      "target": "M.G6.C1.TJ",
+      "standards": ["6.SP.B.5c"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Sort each measure. Does it describe the center of a data set, or how spread out the data are?",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "mean"},
+        {"id": "t2", "text": "median"},
+        {"id": "t3", "text": "range"},
+        {"id": "t4", "text": "interquartile range"},
+        {"id": "t5", "text": "mean absolute deviation"}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Measure of center"},
+        {"id": "b2", "label": "Measure of variability"}
+      ],
+      "answer": {"t1":"b1","t2":"b1","t3":"b2","t4":"b2","t5":"b2"},
+      "explanation": "Mean and median describe a typical value. Range, interquartile range and mean absolute deviation describe spread."
     }
   ]
 }

@@ -5,6 +5,8 @@ import { loadConfig, DEFAULT_CONFIG, SUBJECT_NAME } from '../lib/content.js';
 import { decodeAssessment } from '../lib/share.js';
 import { scoreItem, isAnswered } from '../lib/score.js';
 import Question, { Passage } from '../components/Question.jsx';
+import Listen from '../components/Listen.jsx';
+import { describe } from '../components/Graph.jsx';
 import { OpenSourceBanner, Logo } from '../components/Chrome.jsx';
 import { TYPES } from '../lib/types.js';
 
@@ -113,10 +115,10 @@ export default function Take() {
         <div className="mx-auto mt-4 max-w-6xl px-5"><div className="rounded-xl bg-brand/25 px-4 py-3 text-sm">{a.instructions}</div></div>
       )}
 
-      <main className={`mx-auto mt-6 grid max-w-6xl gap-6 px-5 ${passage ? 'lg:grid-cols-2' : ''}`}>
+      <main className={`mx-auto mt-6 grid max-w-6xl grid-cols-1 gap-6 px-5 ${passage ? 'lg:grid-cols-2' : ''}`}>
         {passage && (
           <div className="max-h-[75vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-sm lg:sticky lg:top-4">
-            <Passage passage={passage} compact />
+            {passage.kind === 'listening' ? <Listen key={passage.id} passage={passage} /> : <Passage passage={passage} compact />}
           </div>
         )}
         <div className={`rounded-2xl bg-white p-6 shadow-sm ${passage ? '' : 'mx-auto w-full max-w-3xl'}`}>
@@ -131,6 +133,7 @@ export default function Take() {
               {reviewScore && <div className={`mb-3 rounded-lg px-3 py-2 text-sm font-semibold ${!reviewScore.auto ? 'bg-ink/5' : reviewScore.correct ? 'bg-emerald-100' : 'bg-red-100'}`}>{!reviewScore.auto ? 'Your teacher scores this one.' : reviewScore.correct ? 'Correct' : 'Not quite. The correct answer is marked.'}</div>}
               <Question item={item} number={i + 1} mode={reviewScore?.auto ? 'key' : 'take'} value={responses[i]} />
               {item.type === 'numeric' && <p className="mt-2 text-sm">Your answer: {responses[i] || '(blank)'}</p>}
+              {item.type === 'graphing' && <p className="mt-2 text-sm">Your graph: {describe(item, responses[i])}</p>}
             </>
           ) : (
             <Question item={item} number={i + 1} mode="take" value={responses[i]} onChange={(v) => setResponses({ ...responses, [i]: v })} />

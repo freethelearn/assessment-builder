@@ -57,7 +57,7 @@ function Card({ item, index, total, passage, onSwap, canSwap, onEdit, onRemove, 
     <li className="rounded-2xl border border-ink/10 bg-white shadow-sm" {...dragProps}>
       {passage && (
         <details className="border-b border-ink/10 px-5 py-3">
-          <summary className="cursor-pointer text-sm font-semibold">Passage: {passage.title} <span className="font-normal text-ink/60">(shown once, before its questions)</span></summary>
+          <summary className="cursor-pointer text-sm font-semibold">{passage.kind === 'listening' ? 'Listening' : 'Passage'}: {passage.title} <span className="font-normal text-ink/60">{passage.kind === 'listening' ? '(students hear it read aloud; the script is in the answer key)' : '(shown once, before its questions)'}</span></summary>
           <div className="mt-3 max-h-96 overflow-y-auto pr-2"><Passage passage={passage} compact /></div>
         </details>
       )}
@@ -131,7 +131,7 @@ export default function Review({ state, set, pool, shares, passages, onEdit, onN
     seen.add(it.passage);
     return passages.find((p) => p.id === it.passage);
   };
-  const types = Object.keys(TYPES).filter((t) => pool.some((it) => it.type === t) || (state.subject === 'math' ? ['multiple-choice', 'multi-select', 'numeric', 'matching-table', 'short-text'] : Object.keys(TYPES)).includes(t));
+  const types = Object.keys(TYPES).filter((t) => pool.some((it) => it.type === t) || (state.subject === 'math' ? ['multiple-choice', 'multi-select', 'numeric', 'matching-table', 'drag-drop', 'graphing', 'short-text'] : Object.keys(TYPES).filter((x) => x !== 'graphing')).includes(t));
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-8">

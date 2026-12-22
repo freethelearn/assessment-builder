@@ -1708,6 +1708,255 @@
       ],
       "answer": ["s2", "s4"],
       "explanation": "In sentences 2 and 4, the subject receives the action (\"was recorded,\" \"was heated\"). In the others, the subject does the action."
+    },
+    {
+      "id": "e8-dd-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T2",
+      "standards": ["RL.8.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e8-lit1",
+      "stem": "Put these events from \"Understudy\" in the order they happen. One event does not happen in the story.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Lena texts Priya that her voice is gone."},
+        {"id": "t2", "text": "Ms. Whitfield asks Priya if she is ready to play Maren."},
+        {"id": "t3", "text": "Lena fastens the clasp on Priya's costume backstage."},
+        {"id": "t4", "text": "Priya holds out her hand toward the wings at curtain call."},
+        {"id": "t5", "text": "Lena hands Priya the notebook in the parking lot."},
+        {"id": "t6", "text": "Priya forgets the storm speech and stops the play."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "Priya forgets one line but covers it smoothly; she never stops the play."
+    },
+    {
+      "id": "e8-dd-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T6b",
+      "standards": ["W.8.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an argument. The claim is: **Our city should add protected bike lanes on Main Street.** Sort each sentence by how well it supports the claim.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "A city traffic count found that about 300 people ride bikes on Main Street each weekday."},
+        {"id": "t2", "text": "Protected lanes separate bikes from cars with a curb or posts."},
+        {"id": "t3", "text": "Bikes are better than cars in every possible way."},
+        {"id": "t4", "text": "Everyone I know would ride a bike if the lanes were built."},
+        {"id": "t5", "text": "Some drivers worry that the lanes will remove parking spaces."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Relevant evidence or reasoning"},
+        {"id": "b2", "label": "Weak or unsupported"},
+        {"id": "b3", "label": "Opposing concern"}
+      ],
+      "answer": {"t1":"b1","t2":"b1","t3":"b2","t4":"b2","t5":"b3"},
+      "explanation": "The traffic count and how protected lanes work are relevant support. \"Every possible way\" and \"everyone I know\" are sweeping claims with no evidence. The parking worry is an opposing concern."
+    },
+    {
+      "id": "e8-dd-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.1"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "Rewrite the sentence in the active voice: \"The winning goal was scored by Ana in the last minute.\" Put the word groups in order. Two tiles are not used.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "Ana"},
+        {"id": "t2", "text": "scored"},
+        {"id": "t3", "text": "the winning goal"},
+        {"id": "t4", "text": "in the last minute."},
+        {"id": "t5", "text": "was scored"},
+        {"id": "t6", "text": "by Ana"}
+      ],
+      "answer": ["t1","t2","t3","t4"],
+      "explanation": "In the active voice the person doing the action comes first: Ana scored the winning goal in the last minute."
+    },
+    {
+      "id": "e8-lis1-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lis1",
+      "stem": "Which statement best expresses the central idea of the presentation?",
+      "choices": [
+        {"id": "a", "text": "The sky is blue because it reflects the color of the ocean."},
+        {"id": "b", "text": "Scattering of sunlight by gas molecules explains both the blue sky and red sunsets."},
+        {"id": "c", "text": "Sunsets are red because the sun cools down in the evening."},
+        {"id": "d", "text": "Our eyes cannot see violet light at all."}
+      ],
+      "answer": "b",
+      "explanation": "The speaker uses scattering to explain both colors."
+    },
+    {
+      "id": "e8-lis1-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.2"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e8-lis1",
+      "stem": "Decide whether each statement is true or false, according to the presentation.",
+      "columns": ["True","False"],
+      "rows": [
+        {"id": "r1", "text": "Sunlight is a mix of every color."},
+        {"id": "r2", "text": "Red light has shorter waves than blue light."},
+        {"id": "r3", "text": "Blue light is scattered more than red light."},
+        {"id": "r4", "text": "Violet light is scattered less than blue light."}
+      ],
+      "answer": {"r1":"True","r2":"False","r3":"True","r4":"False"},
+      "explanation": "Red has the longest waves. Violet is scattered even more than blue."
+    },
+    {
+      "id": "e8-lis1-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.2"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-lis1",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: According to the presentation, why is the sky not violet, even though violet light is scattered the most?",
+          "choices": [
+            {"id": "a", "text": "Violet light never reaches Earth."},
+            {"id": "b", "text": "Our eyes are much more sensitive to blue."},
+            {"id": "c", "text": "Violet light is scattered only at sunset."},
+            {"id": "d", "text": "Nitrogen absorbs all violet light."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "Part B: Which sentence from the presentation supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Sunlight looks white, but it is a mix of every color of the rainbow.\""},
+            {"id": "b", "text": "\"Red light has the longest waves.\""},
+            {"id": "c", "text": "\"Violet light is scattered even more than blue, but our eyes are much more sensitive to blue, so blue is the color we notice.\""},
+            {"id": "d", "text": "\"The air itself has no color.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The speaker gives the eye's sensitivity as the reason we notice blue."
+    },
+    {
+      "id": "e8-lis1-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lis1",
+      "stem": "How does the speaker explain red and orange sunsets?",
+      "choices": [
+        {"id": "a", "text": "Sunlight passes through more air, so most of the blue is scattered away first."},
+        {"id": "b", "text": "The sun gives off only red light in the evening."},
+        {"id": "c", "text": "Clouds turn the light orange."},
+        {"id": "d", "text": "Gas molecules grow larger at night."}
+      ],
+      "answer": "a",
+      "explanation": "At sunset light travels through more atmosphere, leaving mostly the longer red, orange and yellow waves."
+    },
+    {
+      "id": "e8-lis2-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.3"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e8-lis2",
+      "stem": "Which reasons does the speaker give for having a repair club? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "Repair skills save money."},
+        {"id": "b", "text": "Repair keeps things out of the trash."},
+        {"id": "c", "text": "Repair teaches problem solving."},
+        {"id": "d", "text": "Repair is required for high school."},
+        {"id": "e", "text": "Repair clubs are easy to start."}
+      ],
+      "answer": ["a","b","c"],
+      "explanation": "The speaker gives money, waste and problem solving as the three reasons."
+    },
+    {
+      "id": "e8-lis2-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.3"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lis2",
+      "stem": "Which claim in the speech is not supported by sound reasoning or evidence?",
+      "choices": [
+        {"id": "a", "text": "The club fixed thirty items since September."},
+        {"id": "b", "text": "Fixing an item keeps it out of a landfill."},
+        {"id": "c", "text": "Repair uses the same kind of thinking as a lab experiment."},
+        {"id": "d", "text": "People who learn to repair things always become engineers."}
+      ],
+      "answer": "d",
+      "explanation": "\"Always\" is a sweeping claim, and the speaker gives no evidence for it."
+    },
+    {
+      "id": "e8-lis2-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e8-lis2",
+      "stem": "The speaker uses different kinds of support. Match each detail to the kind of support it is.",
+      "columns": ["Numbers from the club","Personal story","Opinion of an adult"],
+      "rows": [
+        {"id": "r1", "text": "Students brought in forty-one items, and the club fixed thirty."},
+        {"id": "r2", "text": "The first thing the speaker fixed was a desk lamp."},
+        {"id": "r3", "text": "The science teacher says repair is like a lab experiment."}
+      ],
+      "answer": {"r1":"Numbers from the club","r2":"Personal story","r3":"Opinion of an adult"},
+      "explanation": "Each detail is a different kind of support: data, experience and an adult's view."
+    },
+    {
+      "id": "e8-lis2-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c3",
+      "target": "E.G8.C3.T4",
+      "standards": ["SL.8.3"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lis2",
+      "stem": "Why does the speaker tell about making a desk lamp worse before making it better?",
+      "choices": [
+        {"id": "a", "text": "to answer students who think they are not handy enough"},
+        {"id": "b", "text": "to warn students not to fix lamps"},
+        {"id": "c", "text": "to prove the club fixed thirty items"},
+        {"id": "d", "text": "to explain how a lamp works"}
+      ],
+      "answer": "a",
+      "explanation": "The story comes right after \"Some students tell me they are not handy enough,\" to show that beginners can learn."
     }
   ]
 }

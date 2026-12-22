@@ -1,4 +1,5 @@
 import Question, { Passage } from '../components/Question.jsx';
+import { ListenPaper } from '../components/Listen.jsx';
 import { SUBJECT_NAME } from '../lib/content.js';
 import { TYPES } from '../lib/types.js';
 
@@ -19,8 +20,9 @@ export default function PrintDoc({ assessment, mode }) {
         if (p) seen.add(p.id);
         return (
           <div key={it.id + i}>
-            {p && mode === 'paper' && <Passage passage={p} />}
-            {p && mode === 'key' && <p className="mb-3 mt-6 font-semibold">Questions {i + 1} on: {p.title}</p>}
+            {p && p.kind === 'listening' && <ListenPaper passage={p} mode={mode} />}
+            {p && p.kind !== 'listening' && mode === 'paper' && <Passage passage={p} />}
+            {p && p.kind !== 'listening' && mode === 'key' && <p className="mb-3 mt-6 font-semibold">Questions {i + 1} on: {p.title}</p>}
             <div className="question">
               {mode === 'key' && <div className="mb-1 text-xs text-ink/70">{TYPES[it.type]?.short} · {(it.standards || []).join(', ')} · DOK {it.dok}</div>}
               <Question item={it} number={i + 1} mode={mode} />

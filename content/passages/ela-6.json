@@ -65,6 +65,39 @@
         "Honeybees use dances for more than food. When a colony grows large, part of it may leave to start a new colony, a process called swarming. Scout bees search for a new home, such as a hollow tree, and dance to recruit other scouts to the places they have found.",
         "A single bee is tiny, yet a colony can share directions to food far from the hive. Scientists are still studying how the dance language works and how bees learn it. The next time you see a bee on a flower, remember that she may soon be telling her sisters exactly where to find it."
       ]
+    },
+    {
+      "id": "e6-lis1",
+      "grade": 6,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "The Rocks That Move by Themselves",
+      "intro": "Listen to a presentation about a mystery in Death Valley.",
+      "paragraphs": [
+        "In Death Valley National Park, there is a dry lakebed called Racetrack Playa. It is flat, cracked and almost perfectly level. Scattered across it are rocks, some weighing hundreds of pounds, and behind many of them are long tracks carved into the ground. Some tracks run straight. Others curve or zigzag. For decades, no one had ever seen the rocks move.",
+        "People came up with many explanations. Some guessed that strong winds pushed the rocks across mud. Others thought sheets of ice might be involved. Without anyone watching the rocks move, there was no way to know who was right.",
+        "So a team of scientists decided to watch. They placed rocks with small GPS trackers on the playa and set up a weather station and cameras that took pictures every few minutes. Then they waited.",
+        "In the winter of 2013 to 2014, they finally saw it happen. After rain, a shallow pond covered part of the playa. On cold nights, a thin layer of ice formed on top. When the morning sun warmed the ice, it broke into large, thin sheets. A light breeze pushed the floating sheets, and the sheets pushed the rocks through the soft mud underneath. The rocks moved only a few meters per minute, slowly enough that a person standing nearby might not even notice.",
+        "The mystery was solved not by a clever guess, but by patient observation. The scientists did not just think about the problem. They went out and gathered evidence."
+      ]
+    },
+    {
+      "id": "e6-lis2",
+      "grade": 6,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "Start School Later",
+      "intro": "Listen to a student speak at a school board meeting about school start times.",
+      "paragraphs": [
+        "Good evening, members of the board. My name is Dana, and I am a sixth grader. I am here to ask you to start middle school later in the morning.",
+        "Here is my first reason. During the teenage years, the body's sleep clock shifts later. Health experts explain that many teenagers do not feel sleepy until later at night, even if they go to bed early. So when school starts very early, many students are not getting the sleep they need.",
+        "My second reason is that doctors have taken a position on this. The American Academy of Pediatrics, a large group of children's doctors, recommends that middle and high schools start at 8:30 in the morning or later. Our school starts at 7:45.",
+        "My third reason is from my own class. I asked thirty classmates how they feel during first period, and twenty-two said they often feel too tired to pay attention.",
+        "Some people worry that a later start would make it harder for families to get to work on time. That is a fair concern, and I think the board should ask families before deciding.",
+        "Finally, I know that every single student in this district wants school to start later. A later start time is simply the right choice. Thank you for listening."
+      ]
     }
   ]
 }

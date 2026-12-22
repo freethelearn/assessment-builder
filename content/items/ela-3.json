@@ -1776,6 +1776,252 @@
       ],
       "answer": ["s2", "s3"],
       "explanation": "\"Boomed\" and \"drummed\" are sound words. The other sentences do not describe sounds."
+    },
+    {
+      "id": "e3-dd-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e3-lit1",
+      "stem": "Put these events from \"Slow Eyes\" in the order they happen in the story.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Sofia hurries from pool to pool and says there is nothing there."},
+        {"id": "t2", "text": "Tomás calls Sofia to come look at a small pool."},
+        {"id": "t3", "text": "Sofia sees a hermit crab and an anemone in the pool."},
+        {"id": "t4", "text": "Sofia sits by each pool and counts to one hundred."},
+        {"id": "t5", "text": "Sofia tells the class that the pools are not empty."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "Sofia rushes, Tomás calls her back, she sees the animals, she changes how she looks, and she shares what she learned on the bus."
+    },
+    {
+      "id": "e3-dd-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T6b",
+      "standards": ["W.3.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an opinion piece. The opinion is: **Our school should have a class garden.** Sort each sentence. Does it give a reason that supports the opinion, or not?",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "A garden would let us see how plants grow from seeds."},
+        {"id": "t2", "text": "We could use the vegetables we grow in our cooking lessons."},
+        {"id": "t3", "text": "My cousin has a red bike."},
+        {"id": "t4", "text": "Working in a garden teaches us to take care of living things."},
+        {"id": "t5", "text": "Some people like to play soccer at recess."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Supports the opinion"},
+        {"id": "b2", "label": "Does not support the opinion"}
+      ],
+      "answer": {"t1":"b1","t2":"b1","t3":"b2","t4":"b1","t5":"b2"},
+      "explanation": "Seeing plants grow, cooking with the vegetables and caring for living things are reasons for a garden. The bike and soccer sentences are off topic."
+    },
+    {
+      "id": "e3-dd-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.1"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Put the word groups in order to make a complete sentence. Start with the capital letter and end with the period.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "The tired puppy"},
+        {"id": "t2", "text": "curled up"},
+        {"id": "t3", "text": "on the rug"},
+        {"id": "t4", "text": "and fell asleep."}
+      ],
+      "answer": ["t1","t2","t3","t4"],
+      "explanation": "The tired puppy curled up on the rug and fell asleep."
+    },
+    {
+      "id": "e3-lis1-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lis1",
+      "stem": "What is the presentation mostly about?",
+      "choices": [
+        {"id": "a", "text": "how to collect fall leaves for a project"},
+        {"id": "b", "text": "why leaves turn colors and fall in autumn"},
+        {"id": "c", "text": "which trees grow best in cold places"},
+        {"id": "d", "text": "how trees drink water from the ground"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker explains what happens inside a leaf that makes its colors change."
+    },
+    {
+      "id": "e3-lis1-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.2"],
+      "dok": 1,
+      "type": "multi-select",
+      "passage": "e3-lis1",
+      "stem": "According to the presentation, what does a leaf use to make food for the tree? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "sunlight"},
+        {"id": "b", "text": "soil"},
+        {"id": "c", "text": "water"},
+        {"id": "d", "text": "air"},
+        {"id": "e", "text": "seeds"}
+      ],
+      "answer": ["a","c","d"],
+      "explanation": "The speaker says a leaf uses sunlight, water and air."
+    },
+    {
+      "id": "e3-lis1-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lis1",
+      "stem": "The speaker says \"here is the surprising part.\" What is the surprising part?",
+      "choices": [
+        {"id": "a", "text": "The yellow and orange colors were in the leaf all summer."},
+        {"id": "b", "text": "Leaves fall off trees in the winter."},
+        {"id": "c", "text": "Chlorophyll is green."},
+        {"id": "d", "text": "Some trees keep their leaves all year."}
+      ],
+      "answer": "a",
+      "explanation": "The speaker says the yellow and orange were hidden under the green the whole time."
+    },
+    {
+      "id": "e3-lis1-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e3-lis1",
+      "stem": "Decide whether the speaker says each statement.",
+      "columns": ["Speaker says it","Speaker does not say it"],
+      "rows": [
+        {"id": "r1", "text": "In the fall, trees stop making new chlorophyll."},
+        {"id": "r2", "text": "Many maples make red color in the fall."},
+        {"id": "r3", "text": "Leaves change color because they get too much rain."},
+        {"id": "r4", "text": "Sunny days and cool nights help make more red."}
+      ],
+      "answer": {"r1":"Speaker says it","r2":"Speaker says it","r3":"Speaker does not say it","r4":"Speaker says it"},
+      "explanation": "Rain is never given as a reason in the presentation."
+    },
+    {
+      "id": "e3-lis2-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lis2",
+      "stem": "What do students get when they bring a book to the library?",
+      "choices": [
+        {"id": "a", "text": "a new pencil"},
+        {"id": "b", "text": "one ticket"},
+        {"id": "c", "text": "extra recess"},
+        {"id": "d", "text": "a library card"}
+      ],
+      "answer": "b",
+      "explanation": "Nora says, \"For each book you bring, you will get one ticket.\""
+    },
+    {
+      "id": "e3-lis2-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.3"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lis2",
+      "stem": "Why is the Reading Club holding a Book Swap Day?",
+      "choices": [
+        {"id": "a", "text": "The library needs to clear its shelves."},
+        {"id": "b", "text": "Students said they wanted more new books."},
+        {"id": "c", "text": "The school wants to raise money."},
+        {"id": "d", "text": "The librarian is leaving the school."}
+      ],
+      "answer": "b",
+      "explanation": "Nora says the most common answer from students was that they wanted new books."
+    },
+    {
+      "id": "e3-lis2-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.2"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-lis2",
+      "stem": "Which rules for Book Swap Day does Nora give? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Bring a book you have already read."},
+        {"id": "b", "text": "Bring a book with no missing pages."},
+        {"id": "c", "text": "Bring only chapter books."},
+        {"id": "d", "text": "Bring your books on Friday morning."},
+        {"id": "e", "text": "Write your name inside the book."}
+      ],
+      "answer": ["a","b"],
+      "explanation": "The books should be ones students have read and in good shape. They are dropped off during the week, not on Friday."
+    },
+    {
+      "id": "e3-lis2-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c3",
+      "target": "E.G3.C3.T4",
+      "standards": ["SL.3.3"],
+      "dok": 2,
+      "type": "ebsr",
+      "passage": "e3-lis2",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: What will happen if a student has no book to bring?",
+          "choices": [
+            {"id": "a", "text": "The student cannot visit the library on Friday."},
+            {"id": "b", "text": "The student can still take home a book."},
+            {"id": "c", "text": "The student has to buy a book first."},
+            {"id": "d", "text": "The student will help set up the tables."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "Part B: Which detail from the announcement supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Drop it off in the library any morning this week.\""},
+            {"id": "b", "text": "\"Your class will get a turn to visit.\""},
+            {"id": "c", "text": "\"Our librarian has saved extra tickets so that everyone can take home a book.\""},
+            {"id": "d", "text": "\"It also gives the books on your shelf at home a second life.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The extra tickets mean students without a book still get one."
     }
   ]
 }

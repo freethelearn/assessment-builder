@@ -1757,6 +1757,253 @@
       ],
       "answer": ["a", "c"],
       "explanation": "Winning a championship and a warning about a falling branch show strong feeling. The other sentences state plain facts."
+    },
+    {
+      "id": "e4-dd-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T2",
+      "standards": ["RL.4.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e4-lit1",
+      "stem": "Put these events from \"The Cardboard Regatta\" in the order they happen.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Lucía tells Mateo she does not need his help."},
+        {"id": "t2", "text": "The Swift tips over in Mrs. Abbott's pool."},
+        {"id": "t3", "text": "Mateo explains why the boat rolled over."},
+        {"id": "t4", "text": "Lucía and Mateo rebuild the boat to be wider."},
+        {"id": "t5", "text": "Lucía paddles all the way across the pool on race day."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "Lucía works alone, the test fails, Mateo spots the problems, they rebuild together, and the new boat finishes the race."
+    },
+    {
+      "id": "e4-dd-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T6b",
+      "standards": ["W.4.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an opinion piece. The opinion is: **Our town should build a skate park.** Sort each sentence.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "Kids need a safe place to skate that is away from cars."},
+        {"id": "t2", "text": "Many students already skate in the grocery store parking lot."},
+        {"id": "t3", "text": "Skateboards come in many colors."},
+        {"id": "t4", "text": "A skate park would give teenagers a place to meet and be active."},
+        {"id": "t5", "text": "My favorite food is pizza."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Reason or fact that supports the opinion"},
+        {"id": "b2", "label": "Does not support the opinion"}
+      ],
+      "answer": {"t1":"b1","t2":"b1","t3":"b2","t4":"b1","t5":"b2"},
+      "explanation": "Safety, the parking lot problem and a place to be active support the opinion. Colors of skateboards and pizza do not."
+    },
+    {
+      "id": "e4-dd-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.1"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Put the word groups in order to make a sentence with the adjectives in the usual order.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "She wore"},
+        {"id": "t2", "text": "a"},
+        {"id": "t3", "text": "small"},
+        {"id": "t4", "text": "red"},
+        {"id": "t5", "text": "wool"},
+        {"id": "t6", "text": "hat."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5","t6"],
+      "explanation": "Size comes before color, and color comes before material: a small red wool hat."
+    },
+    {
+      "id": "e4-lis1-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lis1",
+      "stem": "What is the main idea of the presentation?",
+      "choices": [
+        {"id": "a", "text": "Kelp is a kind of seaweed that grows very tall."},
+        {"id": "b", "text": "Sea otters help protect kelp forests by eating sea urchins."},
+        {"id": "c", "text": "Sea otters sleep wrapped in kelp."},
+        {"id": "d", "text": "Sea urchins are round and covered with spines."}
+      ],
+      "answer": "b",
+      "explanation": "The other choices are details. The speaker's main point is that otters keep urchins in check so kelp can grow."
+    },
+    {
+      "id": "e4-lis1-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lis1",
+      "stem": "According to the presentation, how do sea otters stay warm?",
+      "choices": [
+        {"id": "a", "text": "They have a thick layer of fat."},
+        {"id": "b", "text": "They have very thick fur and eat a lot."},
+        {"id": "c", "text": "They sleep in warm, shallow water."},
+        {"id": "d", "text": "They stay inside the kelp all day."}
+      ],
+      "answer": "b",
+      "explanation": "The speaker says otters do not have a thick fat layer; they have the thickest fur of any animal and eat a lot."
+    },
+    {
+      "id": "e4-lis1-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e4-lis1",
+      "stem": "The speaker explains a chain of events. Decide whether each statement is part of that explanation.",
+      "columns": ["Part of the explanation","Not part of it"],
+      "rows": [
+        {"id": "r1", "text": "Sea urchins eat kelp."},
+        {"id": "r2", "text": "Without otters, urchins can chew through a kelp forest."},
+        {"id": "r3", "text": "Kelp forests grow only in warm water."},
+        {"id": "r4", "text": "When otters eat urchins, the kelp can grow back."}
+      ],
+      "answer": {"r1":"Part of the explanation","r2":"Part of the explanation","r3":"Not part of it","r4":"Part of the explanation"},
+      "explanation": "The speaker never says kelp grows only in warm water; the presentation describes cold water."
+    },
+    {
+      "id": "e4-lis1-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lis1",
+      "stem": "What does the speaker mean by **urchin barrens**?",
+      "choices": [
+        {"id": "a", "text": "places where urchins and otters live together"},
+        {"id": "b", "text": "bare places where urchins have eaten the kelp"},
+        {"id": "c", "text": "shells that otters leave behind"},
+        {"id": "d", "text": "deep water where kelp cannot grow"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker uses the term for places left bare after urchins eat the kelp."
+    },
+    {
+      "id": "e4-lis2-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lis2",
+      "stem": "About how long did it take the Pony Express to carry a letter across the West?",
+      "choices": [
+        {"id": "a", "text": "two days"},
+        {"id": "b", "text": "ten days"},
+        {"id": "c", "text": "six weeks"},
+        {"id": "d", "text": "a year and a half"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker says \"about ten days.\" Two days and a year and a half are other numbers from the presentation."
+    },
+    {
+      "id": "e4-lis2-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.3"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lis2",
+      "stem": "Why did the Pony Express close?",
+      "choices": [
+        {"id": "a", "text": "The riders went on strike."},
+        {"id": "b", "text": "The horses could not cross the mountains in winter."},
+        {"id": "c", "text": "A telegraph line could send messages almost instantly."},
+        {"id": "d", "text": "Stagecoaches became faster."}
+      ],
+      "answer": "c",
+      "explanation": "Two days after the cross-country telegraph line was finished, the Pony Express announced it was closing."
+    },
+    {
+      "id": "e4-lis2-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.2"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e4-lis2",
+      "stem": "Which details explain how the Pony Express moved mail so quickly? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Riders changed to fresh horses at stations."},
+        {"id": "b", "text": "A new rider took over after many stations."},
+        {"id": "c", "text": "Mail was carried in a leather cover."},
+        {"id": "d", "text": "The route was about nineteen hundred miles long."},
+        {"id": "e", "text": "Riders crossed deserts and rivers."}
+      ],
+      "answer": ["a","b"],
+      "explanation": "Fresh horses and fresh riders kept the mail moving fast. The other details are true but do not explain the speed."
+    },
+    {
+      "id": "e4-lis2-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c3",
+      "target": "E.G4.C3.T4",
+      "standards": ["SL.4.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-lis2",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: Why does the speaker begin by talking about how fast a message travels today?",
+          "choices": [
+            {"id": "a", "text": "to show how much slower mail was in 1860"},
+            {"id": "b", "text": "to explain how the telegraph works"},
+            {"id": "c", "text": "to describe the riders' jobs"},
+            {"id": "d", "text": "to tell where the route started"}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "Part B: Which sentence from the presentation best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"In 1860, it could take weeks.\""},
+            {"id": "b", "text": "\"The work was hard.\""},
+            {"id": "c", "text": "\"The route was about nineteen hundred miles long.\""},
+            {"id": "d", "text": "\"People still tell its story today.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The speaker sets less than a second next to weeks to show the difference."
     }
   ]
 }

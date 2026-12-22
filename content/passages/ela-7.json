@@ -77,6 +77,39 @@
         "**GRANDFATHER:** *(smiling, handing her the old brush)* Then you had better keep this, too.",
         "*(Lights fade.)*"
       ]
+    },
+    {
+      "id": "e7-lis1",
+      "grade": 7,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "Fighting Sound With Sound",
+      "intro": "Listen to a presentation about how noise-canceling headphones work.",
+      "paragraphs": [
+        "Imagine you are on a long bus ride. The engine hums the whole way, a low, steady sound you stop noticing until it is gone. Some headphones can make that hum almost disappear. They do it with a clever trick: they fight sound with more sound.",
+        "To understand the trick, you need to know what sound is. Sound travels through the air as a wave. The air is pushed together in some places and spread apart in others, over and over. Your ear feels those pushes and pulls, and your brain hears them as sound.",
+        "Noise-canceling headphones have tiny microphones on the outside of each ear cup. The microphones listen to the noise around you. A small computer chip inside the headphones then makes a new sound wave that is the exact opposite of the noise. Where the noise pushes the air together, the new wave spreads it apart. When the two waves meet, they cancel each other out, and much of the noise is gone before it reaches your ear.",
+        "This works best on sounds that are low and steady, like an engine or an air conditioner, because the chip can predict what comes next. It works less well on sudden or changing sounds, like a voice or a door slamming. That is why you might still hear someone call your name.",
+        "So the next time the world goes quiet inside a pair of headphones, remember that it is not silence. It is two sounds erasing each other."
+      ]
+    },
+    {
+      "id": "e7-lis2",
+      "grade": 7,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "Trade the Lawn for Native Plants",
+      "intro": "Listen to a student give a presentation to a city council about yards.",
+      "paragraphs": [
+        "Good evening. I am a seventh grader, and I am here to ask the council to give families a reason to replace their grass lawns with native plants.",
+        "Native plants are plants that grew in this region before people brought in plants from other places. They are adapted to our rainfall, so once they are settled, many of them need little or no extra water. A grass lawn, on the other hand, usually needs to be watered often during our long, dry summers. In a state that has faced serious droughts, that matters.",
+        "Native plants also help wildlife. Many local bees, butterflies and birds depend on native plants for food and shelter. A plain lawn offers them very little.",
+        "At my house, we replaced half of our front lawn with native plants two years ago. Our water bill went down in the summer, and this spring my little sister counted eleven kinds of butterflies in the yard.",
+        "I am asking the council to offer families a small payment for each square foot of lawn they replace, as some cities in California have done.",
+        "And besides, lawns are boring. Everyone I know thinks so. Thank you."
+      ]
     }
   ]
 }

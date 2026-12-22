@@ -64,6 +64,41 @@
         "The system is also still growing. The more sensors there are, the sooner an earthquake can be detected. The U.S. Geological Survey expects the network to include nearly 1,700 sensors when it is complete.",
         "Scientists cannot stop earthquakes, and they cannot tell when the next one will strike. What they can do is use the speed of a warning to win back a little time. Those few seconds, used well, can keep a train from going too fast, keep a student under a desk instead of near a window, and turn a moment of surprise into a moment of action."
       ]
+    },
+    {
+      "id": "e8-lis1",
+      "grade": 8,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "Why the Sky Is Blue",
+      "intro": "Listen to a presentation about the color of the sky.",
+      "paragraphs": [
+        "Look up on a clear afternoon and the sky is blue. Look toward the horizon at sunset and it may be orange or red. The air itself has no color, so where do these colors come from? The answer has to do with sunlight and the tiny particles that make up our air.",
+        "Sunlight looks white, but it is a mix of every color of the rainbow. Each color travels as a wave of a different length. Red light has the longest waves. Blue and violet light have the shortest.",
+        "As sunlight passes through the atmosphere, it runs into molecules of gas, mostly nitrogen and oxygen. These molecules are much smaller than the waves of light. When light hits them, some of it bounces off in every direction. This is called scattering, and it does not treat all colors equally. Short blue waves are scattered much more than long red waves.",
+        "So when you look at any part of the sky away from the sun, you are seeing blue light that has been bounced around the atmosphere and sent toward your eyes. Violet light is scattered even more than blue, but our eyes are much more sensitive to blue, so blue is the color we notice.",
+        "At sunset, sunlight reaches you by traveling through much more air. By the time it arrives, most of the blue has been scattered away along the path. What is left are the longer waves: yellow, orange and red.",
+        "The same light makes both the blue afternoon and the red evening. The difference is how much air the light travels through to reach you."
+      ]
+    },
+    {
+      "id": "e8-lis2",
+      "grade": 8,
+      "kind": "listening",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "title": "Every School Needs a Repair Club",
+      "intro": "Listen to a student give a presentation at a school assembly.",
+      "paragraphs": [
+        "Raise your hand if you have ever thrown away something because one small part broke. A backpack with a broken zipper. Headphones with a loose wire. A chair with one wobbly leg. Now keep your hand up if you knew how to fix it. Most hands just went down.",
+        "That is why I believe every school should have a repair club where students learn to fix everyday things.",
+        "First, repair skills save money. Since our club started in September, students have brought in forty-one items. We fixed thirty of them. That is thirty things nobody had to buy again.",
+        "Second, repair keeps things out of the trash. Every item we fix is one less item in a landfill. It also means fewer new things have to be made, shipped and packaged.",
+        "Third, repair teaches problem solving. When you fix something, you have to figure out how it works, test ideas, and try again when the first idea fails. Our club advisor, who teaches science, says it uses the same kind of thinking as a lab experiment.",
+        "Some students tell me they are not handy enough to fix anything. I was not either. The first thing I tried to fix was a desk lamp, and I made it worse before I made it better.",
+        "Finally, people who learn to repair things always become engineers when they grow up. So join the club on Thursdays in Room 12, and bring something broken."
+      ]
     }
   ]
 }

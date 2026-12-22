@@ -3,6 +3,7 @@
 A free, open source tool for building common assessments that look like CAASPP, California's Smarter Balanced state test. Grades 3 to 8, ELA and math.
 
 - **Builder.** A teacher picks a grade, a subject and what the unit covers. The builder chooses a mix of question types in the same proportions CAASPP uses for that grade. The teacher can swap, edit, reorder or write questions.
+- **Question types.** The ones students meet on CAASPP: multiple choice, multi-select, typed numbers, matching tables, short answer, two-part evidence questions, hot text, full writes, drag and drop, graphing, and listening sets that the browser reads aloud.
 - **Downloads.** A printed student copy and an answer key (or Save as PDF), plus an assessment file that reopens in the builder.
 - **Student view.** Students take the assessment on screen: one question at a time, passages beside their questions, flags for review, and a practice score at the end.
 - **Nothing stored.** There are no accounts, no database and no server code. An assessment lives in the downloaded file and inside the student link itself (after the `#`, which browsers never send to a server). Student answers stay in the student's browser tab.
@@ -61,7 +62,7 @@ npm run coverage   # questions per standard; add --gaps for the thin ones
 ## Roadmap
 
 1. Grades 3 to 8, ELA and math (this release).
-2. Listening questions with audio; graphing, drag and drop and hot spot questions.
+2. Hot spot questions (graphing, drag and drop and listening arrived in 1.2).
 3. Kindergarten to grade 2, and grade 11.
 4. An optional add-on that sends student answers to a Google Sheet the district owns.
 

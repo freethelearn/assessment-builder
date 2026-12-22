@@ -1706,6 +1706,254 @@
       ],
       "answer": ["s2", "s4"],
       "explanation": "\"Each and every\" and \"one single\" repeat the same idea, and \"In my personal opinion, I think\" says the same thing three times."
+    },
+    {
+      "id": "e7-dd-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T2",
+      "standards": ["RL.7.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e7-lit1",
+      "stem": "Put these events from \"The Wall by the Cafeteria\" in the order they happen.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Jaylen reads the student council's list of requests for the mural."},
+        {"id": "t2", "text": "Mr. Ferraro tells Amira about the apricot orchards."},
+        {"id": "t3", "text": "Amira brings a new sketch to the council meeting."},
+        {"id": "t4", "text": "Volunteers paint the mural during May."},
+        {"id": "t5", "text": "Amira paints the word \"Ours\" among the roots of the first tree."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "The council asks for changes, Mr. Ferraro shares the history, Amira redesigns, the crew paints, and Amira signs it \"Ours.\""
+    },
+    {
+      "id": "e7-dd-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T6b",
+      "standards": ["W.7.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an argument. The claim is: **Our school should add a ten-minute break between second and third period.** Sort each sentence.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "Our school should add a ten-minute break between second and third period."},
+        {"id": "t2", "text": "Short breaks can help students pay attention when they return to class."},
+        {"id": "t3", "text": "Right now, students go almost three hours without a chance to eat a snack."},
+        {"id": "t4", "text": "The school day would need to end five minutes later to fit the break."},
+        {"id": "t5", "text": "Third period is my favorite class."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "Claim"},
+        {"id": "b2", "label": "Supports the claim"},
+        {"id": "b3", "label": "Counterclaim or concern"},
+        {"id": "b4", "label": "Not relevant"}
+      ],
+      "answer": {"t1":"b1","t2":"b2","t3":"b2","t4":"b3","t5":"b4"},
+      "explanation": "Attention and the long stretch without food support the claim. The later end time is a concern a writer would answer. A favorite class is not relevant."
+    },
+    {
+      "id": "e7-dd-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T9",
+      "standards": ["L.7.1"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "Put the word groups in order so the sentence has no misplaced modifier. The phrase \"covered in mud\" must describe the dog.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "Covered in mud,"},
+        {"id": "t2", "text": "the dog"},
+        {"id": "t3", "text": "ran through"},
+        {"id": "t4", "text": "the kitchen."}
+      ],
+      "answer": ["t1","t2","t3","t4"],
+      "explanation": "\"Covered in mud\" goes right next to \"the dog.\" Putting it next to \"the kitchen\" would say the kitchen was muddy."
+    },
+    {
+      "id": "e7-lis1-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lis1",
+      "stem": "What is the presentation mainly about?",
+      "choices": [
+        {"id": "a", "text": "why bus engines are loud"},
+        {"id": "b", "text": "how headphones cancel noise by making an opposite sound wave"},
+        {"id": "c", "text": "how the human ear is built"},
+        {"id": "d", "text": "why people should wear headphones on buses"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker explains the opposite-wave trick that noise-canceling headphones use."
+    },
+    {
+      "id": "e7-lis1-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e7-lis1",
+      "stem": "Put the steps of how noise-canceling headphones work in the order the speaker describes.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Microphones on the ear cups pick up the noise around you."},
+        {"id": "t2", "text": "A chip makes a sound wave that is the opposite of the noise."},
+        {"id": "t3", "text": "The two waves meet and cancel each other out."},
+        {"id": "t4", "text": "Much less noise reaches your ear."}
+      ],
+      "answer": ["t1","t2","t3","t4"],
+      "explanation": "The headphones listen, make an opposite wave, the waves cancel, and less noise is heard."
+    },
+    {
+      "id": "e7-lis1-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.2"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e7-lis1",
+      "stem": "Based on the presentation, how well would noise-canceling headphones work on each sound?",
+      "columns": ["Works well","Works less well"],
+      "rows": [
+        {"id": "r1", "text": "the steady hum of an airplane engine"},
+        {"id": "r2", "text": "a friend calling your name"},
+        {"id": "r3", "text": "an air conditioner running all afternoon"},
+        {"id": "r4", "text": "a door slamming"}
+      ],
+      "answer": {"r1":"Works well","r2":"Works less well","r3":"Works well","r4":"Works less well"},
+      "explanation": "Low, steady sounds are easy to predict and cancel. Sudden or changing sounds are not."
+    },
+    {
+      "id": "e7-lis1-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.2"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-lis1",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: Why does the speaker explain what sound is before describing the headphones?",
+          "choices": [
+            {"id": "a", "text": "so listeners can understand how one wave can cancel another"},
+            {"id": "b", "text": "to show that sound is not important"},
+            {"id": "c", "text": "to describe how loud a bus is"},
+            {"id": "d", "text": "to explain why microphones are small"}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "Part B: Which sentence from the presentation best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"The engine hums the whole way.\""},
+            {"id": "b", "text": "\"Where the noise pushes the air together, the new wave spreads it apart.\""},
+            {"id": "c", "text": "\"That is why you might still hear someone call your name.\""},
+            {"id": "d", "text": "\"Some headphones can make that hum almost disappear.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The pushing and spreading of air, explained first, is what makes the canceling make sense."
+    },
+    {
+      "id": "e7-lis2-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.3"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lis2",
+      "stem": "What does the speaker want the city council to do?",
+      "choices": [
+        {"id": "a", "text": "ban grass lawns in the city"},
+        {"id": "b", "text": "pay families to replace lawns with native plants"},
+        {"id": "c", "text": "plant native plants in city parks"},
+        {"id": "d", "text": "count the butterflies in the city"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker asks the council to offer a small payment for each square foot of lawn replaced."
+    },
+    {
+      "id": "e7-lis2-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e7-lis2",
+      "stem": "Decide whether the speaker supports each claim with reasons or evidence.",
+      "columns": ["Supported","Not supported"],
+      "rows": [
+        {"id": "r1", "text": "Native plants need less water than lawns."},
+        {"id": "r2", "text": "Native plants help local wildlife."},
+        {"id": "r3", "text": "Everyone thinks lawns are boring."}
+      ],
+      "answer": {"r1":"Supported","r2":"Supported","r3":"Not supported"},
+      "explanation": "The speaker explains rainfall adaptation and the family's lower water bill, and describes bees, butterflies and birds. The last claim is an opinion with no evidence."
+    },
+    {
+      "id": "e7-lis2-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.3"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lis2",
+      "stem": "The speaker describes replacing half of the front lawn at home. What does this example add to the argument?",
+      "choices": [
+        {"id": "a", "text": "proof that every family will save the same amount"},
+        {"id": "b", "text": "a personal example of lower water use and more butterflies"},
+        {"id": "c", "text": "a reason the council should not act"},
+        {"id": "d", "text": "a definition of native plants"}
+      ],
+      "answer": "b",
+      "explanation": "It is one family's experience that matches the speaker's two main reasons. It does not prove the result for every family."
+    },
+    {
+      "id": "e7-lis2-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c3",
+      "target": "E.G7.C3.T4",
+      "standards": ["SL.7.2"],
+      "dok": 1,
+      "type": "multi-select",
+      "passage": "e7-lis2",
+      "stem": "According to the speaker, which animals depend on native plants? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "bees"},
+        {"id": "b", "text": "butterflies"},
+        {"id": "c", "text": "birds"},
+        {"id": "d", "text": "deer"},
+        {"id": "e", "text": "squirrels"}
+      ],
+      "answer": ["a","b","c"],
+      "explanation": "The speaker names local bees, butterflies and birds."
     }
   ]
 }

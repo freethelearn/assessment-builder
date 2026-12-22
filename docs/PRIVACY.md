@@ -8,6 +8,7 @@ This site does not collect, store or send anything a teacher builds or a student
 - **Student answers** stay in the student's open browser tab. They are not written to the device's storage and are gone when the tab closes.
 - **No analytics, cookies, ads or tracking scripts.**
 - **Fonts and the math renderer** are bundled with the site, so pages make no requests to outside services.
+- **Listening scripts** are read aloud by the voice built into the student's browser or device. The site picks a voice that runs on the device when there is one. Some browsers also offer online voices; if one of those is the only English voice, the browser sends the script text (never anything the student types) to the browser maker to be spoken.
 
 A district that hosts its own copy and turns on response collection decides where those answers go, under its own policies and agreements.
 

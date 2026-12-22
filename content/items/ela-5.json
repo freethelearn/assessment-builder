@@ -1620,6 +1620,253 @@
       ],
       "answer": ["a", "c"],
       "explanation": "Tension is a pulling force and compression is a pushing force. An anchorage, a strait and a suspender are things, not forces."
+    },
+    {
+      "id": "e5-dd-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.2"],
+      "dok": 2,
+      "type": "drag-drop",
+      "passage": "e5-lit1",
+      "stem": "Put these events from \"Uncle Ernesto's Notebooks\" in the order they happen.",
+      "mode": "order",
+      "tiles": [
+        {"id": "t1", "text": "Ms. Patel announces the oral history project."},
+        {"id": "t2", "text": "The narrator knocks on Uncle Ernesto's door the Sunday before the report is due."},
+        {"id": "t3", "text": "Uncle Ernesto shows the narrator his box of notebooks."},
+        {"id": "t4", "text": "The narrator holds up a notebook during the class presentation."},
+        {"id": "t5", "text": "The narrator sits next to Uncle Ernesto at dinner and asks about tractors."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "The project is assigned, the interview happens, the notebooks come out, the report is presented, and the narrator keeps listening at dinner."
+    },
+    {
+      "id": "e5-dd-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T6b",
+      "standards": ["W.5.1.b"],
+      "dok": 2,
+      "type": "drag-drop",
+      "stem": "A student is writing an opinion essay. The opinion is: **Fifth graders should be allowed to bring water bottles to class.** Sort each sentence.",
+      "mode": "sort",
+      "tiles": [
+        {"id": "t1", "text": "Fifth graders should be allowed to bring water bottles to class."},
+        {"id": "t2", "text": "Drinking water helps people focus."},
+        {"id": "t3", "text": "Students lose class time walking to the drinking fountain."},
+        {"id": "t4", "text": "Many water bottles can be refilled instead of thrown away."},
+        {"id": "t5", "text": "Our class has a pet fish named Bubbles."}
+      ],
+      "bins": [
+        {"id": "b1", "label": "The opinion"},
+        {"id": "b2", "label": "A reason that supports it"},
+        {"id": "b3", "label": "Does not belong"}
+      ],
+      "answer": {"t1":"b1","t2":"b2","t3":"b2","t4":"b2","t5":"b3"},
+      "explanation": "The first sentence states the opinion. Focus, class time and less waste are reasons. The class fish is off topic."
+    },
+    {
+      "id": "e5-dd-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.1"],
+      "dok": 1,
+      "type": "drag-drop",
+      "stem": "Put the word groups in order to make a sentence that uses the correlative conjunction \"either ... or\" correctly.",
+      "mode": "order",
+      "layout": "row",
+      "tiles": [
+        {"id": "t1", "text": "We can"},
+        {"id": "t2", "text": "either"},
+        {"id": "t3", "text": "walk to the park"},
+        {"id": "t4", "text": "or"},
+        {"id": "t5", "text": "ride our bikes."}
+      ],
+      "answer": ["t1","t2","t3","t4","t5"],
+      "explanation": "We can either walk to the park or ride our bikes. \"Either\" comes before the first choice and \"or\" before the second."
+    },
+    {
+      "id": "e5-lis1-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lis1",
+      "stem": "What is the speaker's main point about tardigrades?",
+      "choices": [
+        {"id": "a", "text": "They are easy to find without a microscope."},
+        {"id": "b", "text": "They can survive conditions that would kill most animals."},
+        {"id": "c", "text": "They are related to bears."},
+        {"id": "d", "text": "They live only in outer space."}
+      ],
+      "answer": "b",
+      "explanation": "Most of the presentation explains how much tardigrades can survive."
+    },
+    {
+      "id": "e5-lis1-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lis1",
+      "stem": "Why are tardigrades called \"water bears\"?",
+      "choices": [
+        {"id": "a", "text": "They eat fish like bears do."},
+        {"id": "b", "text": "They live in rivers with bears."},
+        {"id": "c", "text": "They look like chubby bears and walk slowly."},
+        {"id": "d", "text": "They sleep all winter."}
+      ],
+      "answer": "c",
+      "explanation": "The speaker says their shape and slow, lumbering walk gave them the nickname."
+    },
+    {
+      "id": "e5-lis1-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.2"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e5-lis1",
+      "stem": "Decide whether each statement about a tun is true or false, based on the presentation.",
+      "columns": ["True","False"],
+      "rows": [
+        {"id": "r1", "text": "A tardigrade forms a tun when its home dries out."},
+        {"id": "r2", "text": "A tardigrade in a tun can last for years."},
+        {"id": "r3", "text": "A tun is a kind of shell the tardigrade finds and climbs into."},
+        {"id": "r4", "text": "A tardigrade can start walking again when water returns."}
+      ],
+      "answer": {"r1":"True","r2":"True","r3":"False","r4":"True"},
+      "explanation": "A tun is the tardigrade itself, curled into a dry ball. It does not find a shell."
+    },
+    {
+      "id": "e5-lis1-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.3"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-lis1",
+      "stem": "The speaker says, \"Not every tardigrade survives these tests, but many do.\" Why does the speaker include this sentence?",
+      "choices": [
+        {"id": "a", "text": "to show that the tests were not done well"},
+        {"id": "b", "text": "to be accurate about what the tests found"},
+        {"id": "c", "text": "to suggest that tardigrades are not tough after all"},
+        {"id": "d", "text": "to explain how the tests were done"}
+      ],
+      "answer": "b",
+      "explanation": "The speaker is careful not to claim more than the evidence shows."
+    },
+    {
+      "id": "e5-lis2-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.3"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-lis2",
+      "stem": "Which reasons does Marcus give for starting a compost program? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "It would cut down on trash."},
+        {"id": "b", "text": "It would make soil for the school garden."},
+        {"id": "c", "text": "It would be easy to do."},
+        {"id": "d", "text": "It would earn money for the school."},
+        {"id": "e", "text": "It would make lunch longer."}
+      ],
+      "answer": ["a","b","c"],
+      "explanation": "Marcus gives three reasons: less trash, soil for the garden, and that it is easy."
+    },
+    {
+      "id": "e5-lis2-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.3"],
+      "dok": 2,
+      "type": "matching-table",
+      "passage": "e5-lis2",
+      "stem": "Decide whether Marcus supports each claim with a reason or evidence.",
+      "columns": ["Supported","Not supported"],
+      "rows": [
+        {"id": "r1", "text": "A compost program would cut down on trash."},
+        {"id": "r2", "text": "Composting would not make the cafeteria smell bad."},
+        {"id": "r3", "text": "Composting is the best idea anyone has ever had for our school."}
+      ],
+      "answer": {"r1":"Supported","r2":"Supported","r3":"Not supported"},
+      "explanation": "He weighed the food scraps and explained the lids and daily emptying. He gives no evidence that it is the best idea ever."
+    },
+    {
+      "id": "e5-lis2-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lis2",
+      "stem": "How did Marcus's class find out how much food is thrown away?",
+      "choices": [
+        {"id": "a", "text": "They asked the cafeteria workers."},
+        {"id": "b", "text": "They weighed the food scraps for one week."},
+        {"id": "c", "text": "They read a report from the city."},
+        {"id": "d", "text": "They counted the trash bags in the dumpster."}
+      ],
+      "answer": "b",
+      "explanation": "Marcus says his class weighed the food scraps from their lunch tables for one week."
+    },
+    {
+      "id": "e5-lis2-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c3",
+      "target": "E.G5.C3.T4",
+      "standards": ["SL.5.3"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-lis2",
+      "stem": "This question has two parts. Answer Part A, then Part B.",
+      "parts": [
+        {
+          "stem": "Part A: How does Marcus respond to people who might disagree with him?",
+          "choices": [
+            {"id": "a", "text": "He says their worry has already been planned for."},
+            {"id": "b", "text": "He says they should not vote."},
+            {"id": "c", "text": "He agrees that composting is a bad idea."},
+            {"id": "d", "text": "He ignores what they might say."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "Part B: Which detail from the speech supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"We collected about twelve pounds of banana peels, apple cores and crusts.\""},
+            {"id": "b", "text": "\"The bins have lids, and the garden club would empty them every afternoon.\""},
+            {"id": "c", "text": "\"My class has already signed up to help for the first month.\""},
+            {"id": "d", "text": "\"Please vote yes.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Marcus names the worry about smell and then explains the lids and daily emptying."
     }
   ]
 }

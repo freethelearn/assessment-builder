@@ -32,4 +32,4 @@ Passages are in `content/passages/ela-<grade>.json`. A passage you add must be o
 
 ## Standards and the CAASPP mix
 
-`content/blueprints/<subject>-<grade>.json` lists each CAASPP claim and target, the Common Core standards under it, and the share of each question type on the test. The builder uses the shares to decide how many of each type to include. You should rarely need to change these files.
+`content/blueprints/<subject>-<grade>.json` lists each CAASPP claim and target, the Common Core standards under it, and the share of each question type on the test. The builder uses the shares to decide how many of each type to include. Drag and drop and graphing questions get a small share (about 3 in 100) when a blueprint does not list one, so builds include them. You should rarely need to change these files.

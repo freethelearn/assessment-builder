@@ -1,6 +1,6 @@
 // How many questions of each type, and which ones. Pure functions, no
 // browser APIs, so they run under `npm test` too.
-import { FORMAT_TO_TYPE } from './types.js';
+import { FORMAT_TO_TYPE, NEW_TYPES } from './types.js';
 
 export function rng(seed) {
   let a = seed >>> 0;
@@ -125,7 +125,11 @@ export function buildAssessment({ pool, n, shares, seed = Date.now(), subject, p
   const rest = pool.filter((it) => it.type !== 'full-write');
   const available = {};
   for (const it of rest) available[it.type] = (available[it.type] || 0) + 1;
-  const counts = allocate(n - reserve, shares, available);
+  // Drag and drop and graphing get a small share where the blueprint has none
+  // (ELA), so a teacher who picked them still sees them in a build.
+  const weights = { ...shares };
+  for (const t of NEW_TYPES) if (!weights[t]) weights[t] = 0.03;
+  const counts = allocate(n - reserve, weights, available);
   let chosen = [];
   for (const [type, c] of Object.entries(counts)) chosen.push(...spread(rest.filter((it) => it.type === type), c, rand));
   if (reserve) {

@@ -115,13 +115,17 @@ function ElaScope({ passages, bank, scope, setScope }) {
     setScope({ ...scope, parts: [...next] });
   };
   const options = [
-    ...passages.map((p) => ({
-      k: p.id,
-      title: p.title,
-      kind: p.form === 'drama' ? 'Play' : p.kind === 'literary' ? 'Story' : 'Article',
-      hint: `${p.kind === 'literary' ? 'Literary' : 'Informational'} passage, ${p.paragraphs.join(' ').split(/\s+/).length} words`,
-      n: count((it) => it.passage === p.id),
-    })),
+    ...passages.map((p) => {
+      const words = p.paragraphs.join(' ').split(/\s+/).length;
+      const listening = p.kind === 'listening';
+      return {
+        k: p.id,
+        title: p.title,
+        kind: listening ? 'Listening' : p.form === 'drama' ? 'Play' : p.kind === 'literary' ? 'Story' : 'Article',
+        hint: listening ? `Students hear it read aloud, about ${Math.max(1, Math.round(words / 140))} minute${Math.round(words / 140) > 1 ? 's' : ''}` : `${p.kind === 'literary' ? 'Literary' : 'Informational'} passage, ${words} words`,
+        n: count((it) => it.passage === p.id),
+      };
+    }),
     { k: 'writing', title: 'Writing: revise and edit', kind: 'Writing', hint: 'Short student drafts to improve: introductions, transitions, word choice, grammar', n: count((it) => it.claim === 'e-c2' && it.type !== 'full-write') },
     { k: 'research', title: 'Research', kind: 'Research', hint: 'Choosing and using sources', n: count((it) => it.claim === 'e-c4') },
   ];

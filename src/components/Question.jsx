@@ -3,6 +3,8 @@
 //   paper - the printed student copy
 //   key   - the printed answer key
 import { Markup, InlineMarkup } from '../lib/markup.jsx';
+import DragDrop from './DragDrop.jsx';
+import Graph from './Graph.jsx';
 
 const LETTER = (i) => 'ABCDEF'[i];
 
@@ -133,12 +135,14 @@ export function typeHint(item) {
     case 'multi-select': return 'Select all that apply.';
     case 'hot-text': return 'Select the sentence or sentences.';
     case 'matching-table': return 'Choose one answer in each row.';
+    case 'drag-drop': return item.mode === 'sort' ? 'Put each tile in the group where it belongs.' : item.layout === 'row' ? 'Put tiles in the boxes.' : 'Put the steps in order.';
+    case 'graphing': return '';
     default: return '';
   }
 }
 
 export default function Question({ item, number, mode = 'paper', value, onChange = () => {} }) {
-  const showHint = mode !== 'take' && typeHint(item) && !/select|choose|circle/i.test(item.stem);
+  const showHint = mode !== 'take' && item.type !== 'drag-drop' && typeHint(item) && !/select|choose|circle/i.test(item.stem);
   return (
     <div className="question">
       <div className="flex gap-3">
@@ -151,6 +155,8 @@ export default function Question({ item, number, mode = 'paper', value, onChange
           {item.type === 'multi-select' && <Choices name={item.id} multi choices={item.choices} answer={item.answer} mode={mode} value={value} onChange={onChange} />}
           {item.type === 'matching-table' && <MatchingTable item={item} mode={mode} value={value} onChange={onChange} />}
           {item.type === 'hot-text' && <HotText item={item} mode={mode} value={value} onChange={onChange} />}
+          {item.type === 'drag-drop' && <DragDrop key={item.id} item={item} mode={mode} value={value} onChange={onChange} />}
+          {item.type === 'graphing' && <Graph key={item.id} item={item} mode={mode} value={value} onChange={onChange} />}
 
           {item.type === 'ebsr' && item.parts.map((p, i) => {
             const v = value || [];
@@ -214,6 +220,18 @@ export default function Question({ item, number, mode = 'paper', value, onChange
 
 export function Passage({ passage, compact = false }) {
   if (!passage) return null;
+  if (passage.kind === 'listening') {
+    return (
+      <article>
+        <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">Listening script · students hear this and do not see it</div>
+        <h3 className="mt-1 font-display text-2xl font-bold">{passage.title}</h3>
+        {passage.intro && <p className="mt-2 italic text-ink/70">{passage.intro}</p>}
+        <div className="mt-3 space-y-3 leading-7">
+          {passage.paragraphs.map((p, i) => <p key={i}><InlineMarkup text={p} /></p>)}
+        </div>
+      </article>
+    );
+  }
   return (
     <article className={compact ? '' : 'passage'}>
       <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">{passage.form === 'drama' ? 'Read the play' : passage.kind === 'literary' ? 'Read the story' : 'Read the article'}</div>

@@ -2,7 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { allocate, buildAssessment, typeShares, swapCandidates } from '../src/lib/plan.js';
-import { scoreItem, numericMatches } from '../src/lib/score.js';
+import { scoreItem, numericMatches, isAnswered } from '../src/lib/score.js';
+import { emptyGraph } from '../src/lib/graph.js';
 
 const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 
@@ -45,17 +46,25 @@ for (const g of [3, 4, 5, 6, 7, 8]) {
   });
 }
 
-test('every auto-scored question scores full marks on its own key', () => {
+test('every auto-scored question scores full marks on its own key and zero on an empty answer', () => {
+  let n = 0;
   for (const subj of ['math', 'ela']) for (const g of [3, 4, 5, 6, 7, 8]) {
     for (const it of load(`content/items/${subj}-${g}.json`).items) {
       let r;
       if (it.type === 'numeric') r = it.answer[0];
       else if (it.type === 'ebsr') r = it.parts.map((p) => p.answer);
-      else r = it.answer;
+      else r = JSON.parse(JSON.stringify(it.answer));
       const s = scoreItem(it, r);
-      if (s.auto) assert.equal(s.points, s.max, `${it.id} does not score on its own key`);
+      if (!s.auto) continue;
+      n++;
+      assert.equal(s.points, s.max, `${it.id} does not score on its own key`);
+      assert.ok(isAnswered(it, r), `${it.id}: its own key does not count as answered`);
+      for (const empty of [undefined, null, '', [], {}]) assert.equal(scoreItem(it, empty).points, 0, `${it.id} scores on an empty answer (${JSON.stringify(empty)})`);
+      if (it.type === 'graphing') assert.equal(scoreItem(it, emptyGraph(it)).points, 0, `${it.id} scores on a blank graph`);
+      if (it.type === 'drag-drop') assert.equal(scoreItem(it, it.mode === 'sort' ? {} : it.answer.map(() => null)).points, 0, `${it.id} scores with no tiles placed`);
     }
   }
+  assert.ok(n > 1000);
 });
 
 test('numeric answers accept equal values', () => {
