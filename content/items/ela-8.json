@@ -8,7 +8,7 @@
       "grade": 8,
       "claim": "e-c1",
       "target": "E.G8.C1.T3",
-      "standards": ["L.8.4.a", "RL.8.4"],
+      "standards": ["L.8.4.a", "RL.8.4", "L.8.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e8-lit1",
@@ -89,7 +89,7 @@
       "grade": 8,
       "claim": "e-c1",
       "target": "E.G8.C1.T7",
-      "standards": ["L.8.5.a", "RL.8.4"],
+      "standards": ["L.8.5.a", "RL.8.4", "L.8.5"],
       "dok": 3,
       "type": "multiple-choice",
       "passage": "e8-lit1",
@@ -175,12 +175,202 @@
       "rubric": "2 points: Explains that Lena had her own fear or envy but chose to support Priya, AND that Priya, who once secretly wished for Lena's failure, now gives Lena credit; supports both points with details from the story (for example, the secret wish; crying into her pillow; Lena's notes; pulling Lena onstage; calling Lena the best coach). 1 point: Explains only Lena's message or only Priya's change, OR gives a reasonable explanation with no details from the story. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e8-lit1-09",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.4.b", "RL.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"Backstage, as the **audience** filed in, Priya's hands shook so badly that she could not fasten the clasp on her costume.\"\n\nThe word **audience** comes from the Latin root *aud*, which means \"hear.\" Which word from paragraph 10 shares this root?",
+      "choices": [
+        {"id": "a", "text": "auditorium"},
+        {"id": "b", "text": "advice"},
+        {"id": "c", "text": "act"},
+        {"id": "d", "text": "breathe"}
+      ],
+      "answer": "a",
+      "explanation": "An auditorium is a room where an audience gathers to hear and watch a performance. Both words come from aud."
+    },
+    {
+      "id": "e8-lit1-10",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.4.c", "RL.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"Backstage, as the audience filed in, Priya's hands shook so badly that she could not fasten the **clasp** on her costume.\"\n\nRead the dictionary entry for **clasp**.\n\n**clasp** (klasp)\n*noun* 1. a small metal piece that holds two parts of something together\n*noun* 2. a firm hold with the hand\n*verb* 3. to hold something tightly\n\nWhich meaning and part of speech of **clasp** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, a noun"},
+        {"id": "b", "text": "meaning 2, a noun"},
+        {"id": "c", "text": "meaning 3, a verb"},
+        {"id": "d", "text": "meaning 1, a verb"}
+      ],
+      "answer": "a",
+      "explanation": "Priya is trying to close her costume, so the clasp is a small fastener. It names a thing, so it is a noun."
+    },
+    {
+      "id": "e8-lit1-11",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.4.d", "RL.8.4", "L.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read the sentence from paragraph 10.\n\n\"Between scenes she hurried into the **wings**, and every time, Lena was there with the notebook and a new message.\"\n\nA student guesses that **wings** means \"the areas at the sides of a stage that the audience cannot see.\" Which sentence from the story best confirms this guess?",
+      "choices": [
+        {"id": "a", "text": "\"Then she turned, walked to the edge of the stage, and held out her hand toward the dark wings.\""},
+        {"id": "b", "text": "\"The first act went by in a blur of lights.\""},
+        {"id": "c", "text": "\"At curtain call, the cast stepped forward in a line, and the applause rose like a wave.\""},
+        {"id": "d", "text": "\"Lena's face was pale, and her nose was red from a cold that had arrived overnight.\""}
+      ],
+      "answer": "a",
+      "explanation": "The wings are at the edge of the stage and dark, and Lena has to step out of them into the light, so they are hidden areas at the side of the stage."
+    },
+    {
+      "id": "e8-lit1-12",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.5.b", "RL.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "In paragraph 1, Priya knows \"the long speech in Act Two\" of the play. Which pair of words has the **same relationship** as *act* and *play*?",
+      "choices": [
+        {"id": "a", "text": "chapter : novel"},
+        {"id": "b", "text": "actor : stage"},
+        {"id": "c", "text": "loud : quiet"},
+        {"id": "d", "text": "script : read"}
+      ],
+      "answer": "a",
+      "explanation": "An act is one part of a play, just as a chapter is one part of a novel. The relationship is part to whole."
+    },
+    {
+      "id": "e8-lit1-13",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T3",
+      "standards": ["L.8.5.c", "RL.8.4"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read the sentences from paragraph 6.\n\n\"Priya had imagined this moment a hundred times. In her imagination, she always felt **triumphant**.\"\n\nWhy is **triumphant** a more meaningful word choice here than **happy**?",
+      "choices": [
+        {"id": "a", "text": "Triumphant suggests the joy of winning, which shows that Priya had pictured getting the role as a victory over Lena."},
+        {"id": "b", "text": "Triumphant suggests that Priya was calm and relaxed."},
+        {"id": "c", "text": "Triumphant suggests that Priya was worried about forgetting her lines."},
+        {"id": "d", "text": "Triumphant suggests that Priya wanted Lena to get well quickly."}
+      ],
+      "answer": "a",
+      "explanation": "Triumphant means feeling great joy over a victory. The word reveals that Priya's daydream was about winning, which is why she now feels guilty."
+    },
+    {
+      "id": "e8-lit1-14",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T6",
+      "standards": ["RL.8.5", "RL.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "Read this short story, which is told only through notes in a notebook.\n\n*Note 1:* You know this better than I do.\n*Note 2:* Slow down on the storm speech.\n*Note 3:* Perfect. Breathe.\n*Note 4:* I'm glad it was you.\n\n\"Understudy\" tells the events in order through a narrator who shares Priya's thoughts. How does the structure of the notebook story change its effect compared with \"Understudy\"?",
+      "choices": [
+        {"id": "a", "text": "The notebook story leaves the reader to guess what happened between the notes, while \"Understudy\" explains the events and shows Priya's guilt and fear."},
+        {"id": "b", "text": "The notebook story explains Priya's secret wish in more detail than \"Understudy\" does."},
+        {"id": "c", "text": "The notebook story has more dialogue between Priya and Ms. Whitfield."},
+        {"id": "d", "text": "The notebook story describes the setting more fully than \"Understudy\" does."}
+      ],
+      "answer": "a",
+      "explanation": "With only Lena's notes, the reader must fill in the events and feelings. \"Understudy\" uses narration to show Priya's wish, her guilt and her fear."
+    },
+    {
+      "id": "e8-lit1-15",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T6",
+      "standards": ["RL.8.5", "RL.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-lit1",
+      "stem": "A student turned paragraphs 5 through 7 into a scene from a play. Read the scene.\n\n*(The music room. LENA sits wrapped in a hoodie. MS. WHITFIELD turns to PRIYA.)*\n\n**MS. WHITFIELD:** Are you ready?\n\n*(PRIYA looks at LENA. A long pause.)*\n\n**PRIYA:** I'm ready.\n\nWhich part of the story would be **hardest** to show using only the structure of this scene, with dialogue and stage directions?",
+      "choices": [
+        {"id": "a", "text": "Priya's guilty memory of her secret wish and her feeling that she had been waiting for this"},
+        {"id": "b", "text": "Lena wearing a hoodie in the music room"},
+        {"id": "c", "text": "Ms. Whitfield asking Priya if she is ready"},
+        {"id": "d", "text": "Priya pausing before she answers"}
+      ],
+      "answer": "a",
+      "explanation": "The story's narrator tells Priya's private thoughts in paragraph 6. A scene with only dialogue and stage directions can show actions and words, but not those hidden thoughts unless a character says them aloud."
+    },
+    {
+      "id": "e8-lit1-16",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T4",
+      "standards": ["RL.8.9", "RL.8.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-lit1",
+      "stem": "Read this summary of an ancient Greek myth.\n\nKing Midas wished that everything he touched would turn to gold. The wish was granted, and at first he was delighted. Then he touched his food, and it turned to gold. When he hugged his daughter, she turned to gold too. Midas begged to have the wish taken back.\n\nAnswer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does \"Understudy\" draw on the pattern of the Midas myth and make it new?",
+          "choices": [
+            {"id": "a", "text": "A character's wish seems to come true, but instead of magic causing it, the story shows a girl feeling guilty about a secret wish and then making things right."},
+            {"id": "b", "text": "A character wishes for gold and becomes rich."},
+            {"id": "c", "text": "A character is punished by the gods for being greedy."},
+            {"id": "d", "text": "A character's wish never comes true, so she gives up."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from \"Understudy\" best shows how the story makes the pattern new?",
+          "choices": [
+            {"id": "a", "text": "\"She had not caused this, she knew. Colds did not come from wishes.\""},
+            {"id": "b", "text": "\"Priya was the understudy.\""},
+            {"id": "c", "text": "\"The first act went by in a blur of lights.\""},
+            {"id": "d", "text": "\"Priya bowed once.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "Like Midas, Priya gets what she wished for and does not enjoy it. The story makes the pattern realistic: a cold, not magic, causes it, and Priya's guilt leads her to share the stage."
+    },
+    {
+      "id": "e8-lit1-17",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T4",
+      "standards": ["RL.8.9", "RL.8.1", "RL.8.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-lit1",
+      "stem": "Many traditional stories, such as \"Cinderella,\" include a helper character who makes it possible for the main character to shine, like a fairy godmother who prepares Cinderella for the ball. Explain how Lena fills this traditional role in \"Understudy\" and how the story makes the role new. Use details from the story.",
+      "answer": null,
+      "rubric": "2 points: Explains how Lena acts as a helper (for example, she fastens Priya's clasp, writes \"YOU KNOW THIS BETTER THAN I DO,\" and gives advice in the wings) AND how the role is made new (for example, the helper is the friend who lost the role, the help is notes in a notebook instead of magic, and Priya pulls the helper into the light at curtain call), with details from the story. 1 point: Explains only the helper role or only what is new, OR gives both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Lena helps Priya succeed the way a fairy godmother does, but she is a friend giving up her own role, and Priya shares the moment with her."
+    },
+    {
       "id": "e8-inf1-01",
       "subject": "ela",
       "grade": 8,
       "claim": "e-c1",
       "target": "E.G8.C1.T10",
-      "standards": ["L.8.4.a", "RI.8.4"],
+      "standards": ["L.8.4.a", "RI.8.4", "L.8.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e8-inf1",
@@ -229,7 +419,7 @@
         {"id": "a", "text": "Black Sunday was the worst dust storm of the 1930s."},
         {"id": "b", "text": "The Dust Bowl was caused by drought striking land stripped of its natural protection, and recovery required new ways of farming."},
         {"id": "c", "text": "Many families from the Great Plains moved to California during the 1930s."},
-        {"id": "d", "text": "The government planted more than 200 million trees across the Great Plains."}
+        {"id": "d", "text": "The government planted nearly 200 million trees across the Great Plains."}
       ],
       "answer": "b",
       "explanation": "The article argues that human changes to the land turned a drought into a disaster and describes how conservation helped. The other choices are details."
@@ -347,6 +537,252 @@
       "rubric": "2 points: Explains a connected sequence: plowing removed the grasses whose roots held the soil; when drought came, crops died and the loose, bare soil blew away in dust storms; crops failed year after year and families lost their land, so many left, often for California. Uses details from the article. 1 point: Describes some events but leaves out a key link or does not explain how one event caused the next, OR gives no details from the article. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e8-inf1-09",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.b", "RI.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"Many developed a serious lung illness known as dust **pneumonia**.\"\n\nThe word **pneumonia** comes from the Greek root *pneum*, which means \"lung\" or \"breath.\" Which word most likely shares this root?",
+      "choices": [
+        {"id": "a", "text": "penumbra, a partial shadow"},
+        {"id": "b", "text": "pneumonic, related to the lungs"},
+        {"id": "c", "text": "phonics, related to sounds"},
+        {"id": "d", "text": "panorama, a wide view"}
+      ],
+      "answer": "b",
+      "explanation": "Pneumonic means related to the lungs, which matches the root pneum. Penumbra, phonics and panorama look similar at the start but come from different roots."
+    },
+    {
+      "id": "e8-inf1-10",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.c", "RI.8.4", "L.8.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "Read the sentence from paragraph 4.\n\n\"But when the drought arrived, the crops withered, and the bare, loosened soil had nothing to **anchor** it.\"\n\nRead the dictionary entry for **anchor**.\n\n**anchor** (ANG-ker)\n*noun* 1. a heavy object dropped from a ship to keep it in one place\n*noun* 2. a person who presents the news on television\n*verb* 3. to hold something firmly in place\n\nWhich meaning and part of speech of **anchor** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, a noun"},
+        {"id": "b", "text": "meaning 2, a noun"},
+        {"id": "c", "text": "meaning 3, a verb"},
+        {"id": "d", "text": "meaning 1, a verb"}
+      ],
+      "answer": "c",
+      "explanation": "Anchor is an action here: nothing held the soil in place once the grass roots were gone."
+    },
+    {
+      "id": "e8-inf1-11",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.d", "RI.8.4", "L.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"It **seeped** through cracks around doors and windows, coating food, furniture, and bedding.\"\n\nA student guesses that **seeped** means \"passed slowly through small openings.\" Which sentence from paragraph 5 best confirms this guess?",
+      "choices": [
+        {"id": "a", "text": "\"People hung wet sheets over their windows and still woke with grit in their teeth.\""},
+        {"id": "b", "text": "\"Dust drifted against fences and buried farm equipment.\""},
+        {"id": "c", "text": "\"As crops failed year after year, many farm families lost their land.\""},
+        {"id": "d", "text": "\"For the families who lived through it, the Dust Bowl was exhausting and frightening.\""}
+      ],
+      "answer": "a",
+      "explanation": "Even with wet sheets over the windows, dust still got inside through small gaps, which confirms that seeped means passed slowly through small openings."
+    },
+    {
+      "id": "e8-inf1-12",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.5.b", "RI.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "In paragraph 4, the author explains that when the drought arrived, \"the crops withered.\" Which pair of words has the **same relationship** as *drought* and *withered*?",
+      "choices": [
+        {"id": "a", "text": "germ : illness"},
+        {"id": "b", "text": "wheat : crop"},
+        {"id": "c", "text": "tractor : farmer"},
+        {"id": "d", "text": "wet : dry"}
+      ],
+      "answer": "a",
+      "explanation": "Drought causes crops to wither, just as a germ causes illness. The relationship is cause to effect."
+    },
+    {
+      "id": "e8-inf1-13",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.5.c", "RI.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"Because many farmers were **doubtful** about the new methods, the government sometimes paid them to try these practices on their own land.\"\n\nWhich word has a similar meaning to **doubtful** but would make the farmers seem **more negative**?",
+      "choices": [
+        {"id": "a", "text": "unsure"},
+        {"id": "b", "text": "cautious"},
+        {"id": "c", "text": "suspicious"},
+        {"id": "d", "text": "uncertain"}
+      ],
+      "answer": "c",
+      "explanation": "Suspicious also means not believing something, but it suggests the farmers thought they were being tricked. Unsure, cautious and uncertain describe the farmers more neutrally."
+    },
+    {
+      "id": "e8-inf1-14",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.6", "RI.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "In paragraph 6, the Soil Conservation Service encouraged farmers \"to plant **cover crops** that would protect the ground between harvests.\" Based on the article, what are **cover crops**?",
+      "choices": [
+        {"id": "a", "text": "crops that are sold to cover a farm's costs"},
+        {"id": "b", "text": "plants grown to keep soil protected when the main crop is not growing"},
+        {"id": "c", "text": "sheets hung over fields to stop the wind"},
+        {"id": "d", "text": "rows of trees planted along the edges of farms"}
+      ],
+      "answer": "b",
+      "explanation": "The sentence says cover crops protect the ground between harvests, when the field would otherwise be bare."
+    },
+    {
+      "id": "e8-inf1-15",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T12",
+      "standards": ["RI.8.6", "RI.8.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the author respond to the viewpoint that the Dust Bowl was a natural disaster?",
+          "choices": [
+            {"id": "a", "text": "The author agrees that drought played a role but argues that the way people had changed the land was what made the 1930s different."},
+            {"id": "b", "text": "The author ignores the drought and blames only the wind."},
+            {"id": "c", "text": "The author fully agrees that the Dust Bowl was caused only by nature."},
+            {"id": "d", "text": "The author argues that the drought never happened."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from paragraph 2 best shows how the author acknowledges the other viewpoint before responding to it?",
+          "choices": [
+            {"id": "a", "text": "\"Drought certainly played a role.\""},
+            {"id": "b", "text": "\"What made the 1930s different was what people had done to the land in the decades before.\""},
+            {"id": "c", "text": "\"Beginning in the early 1930s, the region received far less rain than usual, year after year.\""},
+            {"id": "d", "text": "\"The Dust Bowl is often described as a natural disaster, but that description is incomplete.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The author grants the other side a point (\"Drought certainly played a role\") and then explains why it is not the whole story."
+    },
+    {
+      "id": "e8-inf1-16",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.6", "RI.8.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e8-inf1",
+      "stem": "The author's position is that the Dust Bowl was not caused by drought alone. Select **two** sentences in which the author **acknowledges** the role of weather before responding to it.",
+      "selectable": [
+        {"id": "s1", "text": "Drought certainly played a role."},
+        {"id": "s2", "text": "For thousands of years, the southern plains had been covered by grasses whose roots reached deep into the ground and held the soil together like a net."},
+        {"id": "s3", "text": "By the end of the 1930s, the rains returned, and the worst of the storms ended."},
+        {"id": "s4", "text": "Dust drifted against fences and buried farm equipment."},
+        {"id": "s5", "text": "The federal government responded in several ways."}
+      ],
+      "answer": ["s1", "s3"],
+      "explanation": "In each sentence the author admits that weather mattered, then follows it with \"however\" or \"Yet\" to show that human actions mattered too."
+    },
+    {
+      "id": "e8-inf1-17",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T13",
+      "standards": ["RI.8.7", "RI.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-inf1",
+      "stem": "A student can learn about the dust storms from this article or from a documentary that includes film of a dust storm rolling over a town and interviews with people who lived through the storms. What is one **advantage** of the article compared with the documentary?",
+      "choices": [
+        {"id": "a", "text": "The article explains step by step how plowing and drought together caused the storms, which the reader can reread and study."},
+        {"id": "b", "text": "The article shows how dark the sky became during a storm."},
+        {"id": "c", "text": "The article lets the reader hear the voices of people who lived through the storms."},
+        {"id": "d", "text": "The article shows the movement of the dust as it rolled across the plains."}
+      ],
+      "answer": "a",
+      "explanation": "Film and interviews show what the storms looked and felt like, but a written explanation lays out causes and effects in an order the reader can return to."
+    },
+    {
+      "id": "e8-inf1-18",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.7", "RI.8.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-inf1",
+      "stem": "A website about the Dust Bowl includes an animated map. As the animation plays, a brown cloud spreads from the southern plains eastward until it reaches the East Coast.\n\nEvaluate one **advantage** and one **disadvantage** of using the animated map instead of paragraph 4 of the article to learn how far the dust traveled. Use details from paragraph 4.",
+      "answer": null,
+      "rubric": "2 points: Gives an advantage of the map (for example, it shows the distance and direction of the dust at a glance) AND a disadvantage (for example, it does not explain why the soil was loose, that drought withered the crops, or that wind lifted the topsoil, or it does not name the cities), with at least one detail from paragraph 4. 1 point: Gives only an advantage or only a disadvantage, OR gives both without a detail from the article. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The map shows distance visually, but the paragraph explains the causes and names the places the dust reached."
+    },
+    {
+      "id": "e8-inf1-19",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.9", "RI.8.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-inf1",
+      "stem": "Read this excerpt from another text about the Dust Bowl. It was written for this test.\n\nThe Dust Bowl was caused by the worst drought the plains had ever seen. Farmers did nothing wrong. They plowed the land the same way farmers always had. Nature simply turned against them, and no one could have prevented what happened.\n\nAnswer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** On which point do the excerpt and the article **disagree**?",
+          "choices": [
+            {"id": "a", "text": "what caused the Dust Bowl"},
+            {"id": "b", "text": "which states had dust storms"},
+            {"id": "c", "text": "whether there was a drought in the 1930s"},
+            {"id": "d", "text": "whether families left the region"}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article most directly conflicts with the excerpt?",
+          "choices": [
+            {"id": "a", "text": "\"It was caused by drought striking land that had been stripped of its protection.\""},
+            {"id": "b", "text": "\"Beginning in the early 1930s, the region received far less rain than usual, year after year.\""},
+            {"id": "c", "text": "\"Dust drifted against fences and buried farm equipment.\""},
+            {"id": "d", "text": "\"By the end of the 1930s, the rains returned, and the worst of the storms ended.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "Both texts agree there was a drought, but the excerpt blames nature alone while the article argues that plowing away the grass left the soil unprotected."
+    },
+    {
       "id": "e8-w-01",
       "subject": "ela",
       "grade": 8,
@@ -437,6 +873,102 @@
       "rubric": "4 points: Organization: clear claim, logical progression of reasons, an opposing claim acknowledged and answered, varied transitions, and a conclusion that follows from the argument. Elaboration: reasons are well supported with relevant evidence and examples; formal style and precise language. Conventions: grammar, usage, punctuation, and spelling are almost always correct. 3 points: Organization: clear claim with a mostly logical order; an opposing claim is mentioned; adequate conclusion. Elaboration: adequate support for most reasons. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: claim is unclear or reasons are loosely organized; opposing claim may be missing. Elaboration: support is general or uneven. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little support. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e8-w-06",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student wants to quote part of this sentence from a source in a report.\n\nThe shelterbelts, which stretched for many miles across several states, slowed the wind before it reached the fields.\n\nThe student wants to leave out the words in the middle. Which choice uses an ellipsis correctly to show the omission?",
+      "choices": [
+        {"id": "a", "text": "\"The shelterbelts ... slowed the wind before it reached the fields.\""},
+        {"id": "b", "text": "\"The shelterbelts, slowed the wind before it reached the fields.\""},
+        {"id": "c", "text": "\"The shelterbelts ... which stretched ... the fields ...\""},
+        {"id": "d", "text": "\"... The shelterbelts slowed ... the wind.\""}
+      ],
+      "answer": "a",
+      "explanation": "An ellipsis replaces the words that were left out, and the rest of the quotation still makes sense and keeps the original meaning."
+    },
+    {
+      "id": "e8-w-07",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. The student wants a character's words to trail off to show that the character is unsure. Which sentence uses punctuation correctly to show this pause?",
+      "choices": [
+        {"id": "a", "text": "\"I think the trail goes left... or maybe right.\""},
+        {"id": "b", "text": "\"I think the trail goes left, or, maybe, right.\""},
+        {"id": "c", "text": "\"I think the trail goes left or maybe right!\""},
+        {"id": "d", "text": "\"I think; the trail goes left or maybe right.\""}
+      ],
+      "answer": "a",
+      "explanation": "An ellipsis shows a pause or a trailing off in speech, which fits a character who is unsure."
+    },
+    {
+      "id": "e8-w-08",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T9",
+      "standards": ["L.8.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph for a science report. One sentence has a misspelled word. Select the sentence that has the mistake.",
+      "selectable": [
+        {"id": "s1", "text": "The experiment tested whether light affects how fast seeds sprout."},
+        {"id": "s2", "text": "We planted twenty seeds in identical cups of soil."},
+        {"id": "s3", "text": "Half of the cups were placed in a sunny window, and half were kept in a dark closet."},
+        {"id": "s4", "text": "We recieved permission to check the seeds every morning before class."},
+        {"id": "s5", "text": "After one week, the seeds in the window had grown taller."}
+      ],
+      "answer": ["s4"],
+      "explanation": "Received is spelled with e before i after c: received."
+    },
+    {
+      "id": "e8-w-09",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T8",
+      "standards": ["L.8.6", "W.8.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a history report. Read the sentence.\n\nAfter years of drought, many families had no choice but to _______ to other states in search of work.\n\nWhich word is the most precise for the blank?",
+      "choices": [
+        {"id": "a", "text": "migrate"},
+        {"id": "b", "text": "wander"},
+        {"id": "c", "text": "travel"},
+        {"id": "d", "text": "visit"}
+      ],
+      "answer": "a",
+      "explanation": "Migrate means to move from one region to another to live or work, which is what the families did."
+    },
+    {
+      "id": "e8-w-10",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c2",
+      "target": "E.G8.C2.T8",
+      "standards": ["L.8.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument. Read the sentences.\n\nThe new bus schedule saves students twenty minutes each morning. _______, the district should keep it next year.\n\nWhich transition word best shows the relationship between the two sentences?",
+      "choices": [
+        {"id": "a", "text": "Consequently"},
+        {"id": "b", "text": "Nevertheless"},
+        {"id": "c", "text": "Meanwhile"},
+        {"id": "d", "text": "Similarly"}
+      ],
+      "answer": "a",
+      "explanation": "Consequently shows that the second sentence is a result of the first."
+    },
+    {
       "id": "e8-r-01",
       "subject": "ela",
       "grade": 8,
@@ -493,6 +1025,277 @@
       ],
       "answer": "b",
       "explanation": "The question asks about today. Source 1 is accurate for its time but out of date, and Source 3 is fiction."
+    },
+    {
+      "id": "e8-r-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c4",
+      "target": "E.G8.C4.T2",
+      "standards": ["RI.8.6", "W.8.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching whether schools should replace grass fields with artificial turf. Read the source.\n\n**Source (an opinion article):** Supporters of artificial turf point out that it saves water, and in a dry state that matters. But on a sunny afternoon, turf can become far hotter than grass, hot enough to burn skin. A field that saves water but cannot be used safely in the afternoon is not a good trade.\n\nHow does the author handle the viewpoint that conflicts with the article's position?",
+      "choices": [
+        {"id": "a", "text": "The author admits that turf saves water, then argues that the heat problem outweighs that benefit."},
+        {"id": "b", "text": "The author ignores the opposing viewpoint completely."},
+        {"id": "c", "text": "The author agrees that artificial turf is the best choice."},
+        {"id": "d", "text": "The author says that supporters of turf have made up their facts."}
+      ],
+      "answer": "a",
+      "explanation": "The author grants the point about saving water, then responds with \"But\" and explains why the heat matters more."
+    },
+    {
+      "id": "e8-r-05",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c4",
+      "target": "E.G8.C4.T2",
+      "standards": ["RI.8.9", "W.8.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching the history of a town library. Read the two sources.\n\n**Source 1 (the library's website):** The library opened in 1912 in a small room above the post office. It was started by a group of volunteers who donated their own books. It became the heart of the town.\n\n**Source 2 (a local history book):** The library opened in 1915 in a room above the post office. Most of its first books were bought with money from a wealthy family. For years, only a small number of residents used it.\n\nWhich **two** statements correctly describe where the sources disagree? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "They disagree on a matter of fact: the year the library opened."},
+        {"id": "b", "text": "They disagree on a matter of fact: where the first books came from."},
+        {"id": "c", "text": "They disagree on a matter of fact: where the library was first located."},
+        {"id": "d", "text": "They agree that the library was used by only a few residents."},
+        {"id": "e", "text": "They agree that volunteers donated the first books."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The sources give different years and different sources for the books. Both say the library was above the post office."
+    },
+    {
+      "id": "e8-inf2-01",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T8",
+      "standards": ["RI.8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "According to the article, why can an alert sometimes reach people before strong shaking does?",
+      "choices": [
+        {"id": "a", "text": "Scientists know when an earthquake will happen before it starts."},
+        {"id": "b", "text": "Radio and cell phone signals travel faster than earthquake waves."},
+        {"id": "c", "text": "S-waves travel faster than P-waves."},
+        {"id": "d", "text": "Sensors are placed far away from where earthquakes happen."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 4 says alerts travel as radio and cell phone signals, which are far faster than any earthquake wave."
+    },
+    {
+      "id": "e8-inf2-02",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T10",
+      "standards": ["L.8.4.b", "RI.8.4", "L.8.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "In paragraph 7, the article says early warning \"is not earthquake **prediction**.\" The Latin root *dict* means \"to say,\" and the prefix *pre-* means \"before.\" What does **prediction** mean?",
+      "choices": [
+        {"id": "a", "text": "a report written after an event"},
+        {"id": "b", "text": "a statement about something before it happens"},
+        {"id": "c", "text": "a measurement taken by a sensor"},
+        {"id": "d", "text": "a warning sent by radio"}
+      ],
+      "answer": "b",
+      "explanation": "Pre- plus dict means saying something before it happens, which is what early warning cannot do."
+    },
+    {
+      "id": "e8-inf2-03",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T9",
+      "standards": ["RI.8.2", "RI.8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Which statement best expresses the central idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Earthquake early warning uses the difference in wave speeds to give people a few seconds to protect themselves, though the system has limits."},
+        {"id": "b", "text": "Scientists can now predict earthquakes days before they happen."},
+        {"id": "c", "text": "The MyShake app is the best way to receive earthquake alerts."},
+        {"id": "d", "text": "P-waves cause more damage than any other kind of earthquake wave."}
+      ],
+      "answer": "a",
+      "explanation": "The article explains how the system works, how warnings are used, and what the system cannot do. Choices b and d are false, and c is a detail."
+    },
+    {
+      "id": "e8-inf2-04",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T8",
+      "standards": ["RI.8.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e8-inf2",
+      "stem": "Which **three** automatic actions does the article say an alert can trigger? Select **three** answers.",
+      "choices": [
+        {"id": "a", "text": "slowing a train"},
+        {"id": "b", "text": "closing valves"},
+        {"id": "c", "text": "stopping the earthquake waves"},
+        {"id": "d", "text": "playing a public announcement"},
+        {"id": "e", "text": "predicting the next earthquake"},
+        {"id": "f", "text": "adding new sensors to the network"}
+      ],
+      "answer": ["a", "b", "d"],
+      "explanation": "Paragraph 5 lists slowing a train, closing valves and playing a public announcement."
+    },
+    {
+      "id": "e8-inf2-05",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T9",
+      "standards": ["RI.8.2", "RI.8.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e8-inf2",
+      "stem": "Select **two** sentences that best explain how the system decides whether to send an alert.",
+      "selectable": [
+        {"id": "s1", "text": "That difference in speed is the key to earthquake early warning."},
+        {"id": "s2", "text": "There, computers estimate where the earthquake started, how large it is, and how strong the shaking will be in different places."},
+        {"id": "s3", "text": "If the expected shaking is strong enough, an alert is sent out."},
+        {"id": "s4", "text": "Machines can respond even faster than people."},
+        {"id": "s5", "text": "The system is also still growing."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Paragraph 3 explains that computers estimate the shaking and an alert goes out only if it is expected to be strong enough."
+    },
+    {
+      "id": "e8-inf2-06",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.3", "RI.8.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e8-inf2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does the author begin the article by describing lightning and thunder?",
+          "choices": [
+            {"id": "a", "text": "to show that earthquakes and thunderstorms often happen together"},
+            {"id": "b", "text": "to compare a familiar event with the way fast and slow earthquake waves arrive at different times"},
+            {"id": "c", "text": "to explain that earthquake alerts travel as sound"},
+            {"id": "d", "text": "to warn readers to stay indoors during storms"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Earthquakes have a similar gap between a fast signal and a slower one.\""},
+            {"id": "b", "text": "\"P-waves generally do not cause strong shaking.\""},
+            {"id": "c", "text": "\"People in these states can receive alerts in several ways.\""},
+            {"id": "d", "text": "\"The system is also still growing.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The author uses the flash and the boom of a storm to help readers understand the gap between P-waves and slower waves."
+    },
+    {
+      "id": "e8-inf2-07",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.3", "RI.8.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e8-inf2",
+      "stem": "The article gives an example of a place about 37 miles from where an earthquake begins. Explain what the example shows about warning time, and why the actual warning is shorter than the example suggests. Use details from the article.",
+      "answer": null,
+      "rubric": "2 points: Explains that P-waves arrive about 10 seconds after the quake starts and the damaging waves about 15 seconds after, so there is a gap of about 5 seconds, AND explains that some of that time is used while the system detects the earthquake and sends the alert, so the warning is shorter. 1 point: Explains only one of these with support, or both without details. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e8-inf2-08",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T12",
+      "standards": ["RI.8.6", "RI.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "In paragraph 7, the author explains what earthquake early warning cannot do. Why does the author include this paragraph?",
+      "choices": [
+        {"id": "a", "text": "to argue that the system is not worth building"},
+        {"id": "b", "text": "to give readers a balanced view so they understand what to expect from an alert"},
+        {"id": "c", "text": "to prove that scientists can predict earthquakes after all"},
+        {"id": "d", "text": "to persuade readers to download one particular app"}
+      ],
+      "answer": "b",
+      "explanation": "The author supports early warning but also explains its limits, so readers know an alert may come late or, rarely, by mistake."
+    },
+    {
+      "id": "e8-inf2-09",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T11",
+      "standards": ["RI.8.9", "RI.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "Read this paragraph from a different article.\n\n*With earthquake alerts on their phones, everyone in the state will now get a full minute of warning before any earthquake, so no one will ever be caught by surprise again.*\n\nHow does this paragraph conflict with \"A Head Start on Shaking\"?",
+      "choices": [
+        {"id": "a", "text": "It says alerts come through phones, but the article says alerts come only through the radio."},
+        {"id": "b", "text": "It promises every person a long warning, but the article says warnings are often a few seconds and people close to the start may get none before shaking."},
+        {"id": "c", "text": "It says earthquakes happen in California, but the article says they happen only in Oregon and Washington."},
+        {"id": "d", "text": "It agrees with the article completely, so there is no conflict."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraphs 4 and 7 say warning time depends on distance and can be none at all near the start, which contradicts \"a full minute\" for everyone."
+    },
+    {
+      "id": "e8-inf2-10",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T13",
+      "standards": ["RI.8.7", "RI.8.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "A science museum wants to teach visitors the idea in paragraph 2, that P-waves travel faster than S-waves and surface waves. Which would be the main advantage of showing a short animation instead of only displaying the paragraph as text?",
+      "choices": [
+        {"id": "a", "text": "The animation could show both kinds of waves moving outward at different speeds, so visitors see the gap grow with distance."},
+        {"id": "b", "text": "The animation could give more exact speeds than the text gives."},
+        {"id": "c", "text": "The animation would not need any facts from scientists."},
+        {"id": "d", "text": "The animation could explain why alerts are sometimes sent by mistake."}
+      ],
+      "answer": "a",
+      "explanation": "Moving images show changes over time and distance, which text can only describe."
+    },
+    {
+      "id": "e8-inf2-11",
+      "subject": "ela",
+      "grade": 8,
+      "claim": "e-c1",
+      "target": "E.G8.C1.T13",
+      "standards": ["RI.8.5", "RI.8.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e8-inf2",
+      "stem": "How does paragraph 7 develop the ideas in the article?",
+      "choices": [
+        {"id": "a", "text": "It lists three limits of early warning, which balances the benefits described in paragraphs 4 and 5."},
+        {"id": "b", "text": "It gives the speeds of P-waves and S-waves for the first time."},
+        {"id": "c", "text": "It tells the history of how the first sensors were built."},
+        {"id": "d", "text": "It describes the steps a person takes to Drop, Cover, and Hold On."}
+      ],
+      "answer": "a",
+      "explanation": "The paragraph is organized with \"First,\" \"Second\" and \"Third\" to explain limits after the article describes how warnings help."
     }
   ]
 }

@@ -12,7 +12,7 @@
         "Amira Haddad drew the design for the mural eleven times before she was satisfied: a huge, curling ocean wave in deep blues and greens, with a single small surfer balanced at its crest. When Ms. Fontaine announced that the student council would choose one design to paint on the long wall beside the cafeteria, Amira submitted hers within an hour. A week later, it won.",
         "Her excitement lasted exactly one meeting. Jaylen Brooks, the student council president, spread her drawing across the table and began reading from a list. \"People want the falcon in it, since it's our mascot,\" he said. \"The sixth graders asked for something about the science fair. And a few teachers said the wave is kind of... dark?\" He looked up. \"Can you make it brighter? Maybe add some kids?\"",
         "Amira felt her face go stiff. She said she would think about it, which was what she always said when she meant no.",
-        "That afternoon, she sat on the bench outside the cafeteria and glared at the blank wall. It was the color of old oatmeal, scuffed with sneaker marks along the bottom. Mr. Ortega, the custodian, was sweeping the walkway nearby. He had worked at Valley View Middle School for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.",
+        "That afternoon, she sat on the bench outside the cafeteria and glared at the blank wall. It was the color of old oatmeal, scuffed with sneaker marks along the bottom. Mr. Ortega, the custodian, was sweeping the walkway nearby. He had worked at the school for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.",
         "\"Big plans for that wall, I hear,\" he said, leaning on his broom.",
         "\"Not anymore,\" Amira said. \"They want me to stick a mascot and a bunch of smiling kids on it. It's going to look like an ad for school supplies.\"",
         "Mr. Ortega laughed, but not unkindly. He pointed his broom handle toward the parking lot. \"You know what used to be there before they built this school? Apricot trees. Rows and rows of them, all through this valley. My father picked fruit in these orchards when he was young. Every spring the whole place turned white and pink with blossoms, and people drove out from the city just to look.\" He paused. \"Nobody here remembers that anymore. Most of the kids don't even know.\"",
@@ -41,6 +41,41 @@
         "Some of the oldest trees on Earth grow in California. High in the White Mountains, near the Nevada border, Great Basin bristlecone pines cling to rocky slopes where little else can survive. Some of these twisted, slow-growing trees are more than 4,000 years old. Because their wood resists decay, even bristlecones that died long ago can still be sampled. Together, living and dead bristlecones have allowed scientists to build a tree-ring record that reaches back more than 8,000 years.",
         "Today, tree-ring records also help scientists understand drought. California's history, as written in its trees, includes dry periods that lasted far longer than any drought in modern memory. Knowing that such long droughts have happened before helps communities plan how to manage water in the future.",
         "The next time you pass a stump, take a closer look. Each ring is a year the tree lived through, and together the rings form a record that people are still learning to read."
+      ]
+    },
+    {
+      "id": "e7-lit2",
+      "grade": 7,
+      "kind": "literary",
+      "form": "drama",
+      "title": "Closing Day: A Play in One Scene",
+      "author": "Free the Learn",
+      "license": "CC BY 4.0",
+      "paragraphs": [
+        "*Characters:* GRANDFATHER, the owner of a small shoe repair shop. GRANDDAUGHTER, age thirteen. A CUSTOMER, who has come for one last pair of boots.",
+        "*Setting:* A narrow shop on a busy street, late on a Saturday afternoon. Shelves of shoes line the walls, each pair tied with a paper tag. Cardboard boxes cover the floor. A handwritten sign in the window reads CLOSING AFTER 41 YEARS. THANK YOU.",
+        "*(GRANDDAUGHTER drops a pile of old shoe brushes into a box labeled TRASH. GRANDFATHER, sitting at his workbench, reaches in and takes one back out.)*",
+        "**GRANDDAUGHTER:** Grandpa, the truck comes in three hours. You can't keep every brush you ever owned.",
+        "**GRANDFATHER:** This one I can. It belonged to the man who taught me. *(He sets it gently on the bench.)* He used it for fifty years before I used it for forty.",
+        "**GRANDDAUGHTER:** *(sighing)* It's missing half its bristles.",
+        "**GRANDFATHER:** So am I. *(She laughs in spite of herself.)*",
+        "**GRANDDAUGHTER:** *(pointing at the shelves)* And what about all of these? Nobody has picked them up in years. Look, this tag says 2009.",
+        "**GRANDFATHER:** Read me the rest of the tag.",
+        "**GRANDDAUGHTER:** *(reading)* \"Brown work boots. New soles. Customer will return after the harvest.\" *(She looks up.)* Which harvest?",
+        "**GRANDFATHER:** Every year I wondered the same thing. Some people move away. Some people forget. Some people never get the chance to come back. I keep the shoes because a promise was made, and I am the one who made it.",
+        "*(The bell over the door rings. The CUSTOMER hurries in, out of breath.)*",
+        "**CUSTOMER:** I saw the sign in the window. Please tell me I'm not too late. I left my mother's boots here last month. She wore them every day of her life, and the heel came loose.",
+        "**GRANDFATHER:** You are not too late. *(He searches a shelf, finds the boots, and frowns.)* But I never finished them. My hands have been slow lately.",
+        "*(A pause. GRANDFATHER looks down at his hands, then at GRANDDAUGHTER.)*",
+        "**GRANDFATHER:** You have watched me fix a heel a hundred times.",
+        "**GRANDDAUGHTER:** Watching isn't doing.",
+        "**GRANDFATHER:** Then today it will be doing. *(He holds out a small hammer.)*",
+        "*(GRANDDAUGHTER sits at the workbench. GRANDFATHER stands behind her, speaking too quietly for the audience to hear. She works slowly. She scrapes away the old glue, lines up the heel, and taps in each nail. The CUSTOMER watches without a word. At last, GRANDDAUGHTER holds up the boot.)*",
+        "**CUSTOMER:** *(taking the boots and holding them close)* They're perfect. She would have liked knowing that a young person fixed them.",
+        "*(The CUSTOMER leaves. The bell rings softly. GRANDDAUGHTER looks around at the shelves of tagged shoes for a long moment.)*",
+        "**GRANDDAUGHTER:** Grandpa, the truck can wait a little. Let's write down every tag before we pack these. If anyone comes looking, we'll know where their shoes went.",
+        "**GRANDFATHER:** *(smiling, handing her the old brush)* Then you had better keep this, too.",
+        "*(Lights fade.)*"
       ]
     }
   ]

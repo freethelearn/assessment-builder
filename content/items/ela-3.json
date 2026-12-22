@@ -28,7 +28,7 @@
       "grade": 3,
       "claim": "e-c1",
       "target": "E.G3.C1.T3",
-      "standards": ["L.3.4.a", "RL.3.4"],
+      "standards": ["L.3.4.a", "RL.3.4", "L.3.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e3-lit1",
@@ -89,7 +89,7 @@
       "grade": 3,
       "claim": "e-c1",
       "target": "E.G3.C1.T7",
-      "standards": ["L.3.5.a", "RL.3.4"],
+      "standards": ["L.3.5.a", "RL.3.4", "L.3.5"],
       "dok": 2,
       "type": "multiple-choice",
       "passage": "e3-lit1",
@@ -175,6 +175,368 @@
       "rubric": "2 points: Explains that \"slow eyes\" means staying still and looking patiently, AND connects it to Sofia's lesson with at least one detail from the story (for example, the animals hide when something loud comes near and come back when you stay still; Sofia counts to one hundred at each pool and finds hermit crabs, a fish and a crab). 1 point: Gives a reasonable meaning or lesson but with no detail from the story, OR gives details without explaining the connection. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e3-lit1-09",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.b", "RL.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Remember,\" said Ms. Okafor when the class climbed off the bus, \"walk **carefully** on the rocks, and look with your eyes before you touch with your hands.\"\n\nThe word **carefully** is made of the base word *care* and the suffixes *-ful* and *-ly*. What does **carefully** mean?",
+      "choices": [
+        {"id": "a", "text": "without any care"},
+        {"id": "b", "text": "in a way that is full of care"},
+        {"id": "c", "text": "before someone cares"},
+        {"id": "d", "text": "one more time with care"}
+      ],
+      "answer": "b",
+      "explanation": "The suffix -ful means full of, and -ly means in a way, so carefully means in a way that is full of care."
+    },
+    {
+      "id": "e3-lit1-10",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.c", "RL.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Read the sentence from paragraph 11.\n\n\"On the bus ride home, Ms. Okafor asked everyone to share a favorite **discovery**.\"\n\nThe root word of **discovery** is *discover*, which means \"to find something for the first time.\" What does **discovery** mean?",
+      "choices": [
+        {"id": "a", "text": "a trip to a new place"},
+        {"id": "b", "text": "something a person finds for the first time"},
+        {"id": "c", "text": "a person who looks for animals"},
+        {"id": "d", "text": "a story told on a bus"}
+      ],
+      "answer": "b",
+      "explanation": "A discovery is the thing you discover, or find for the first time, such as the hermit crabs Sofia found."
+    },
+    {
+      "id": "e3-lit1-11",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.d", "RL.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"Her class rode a yellow bus to the beach, and the whole way there she **pressed** her nose to the window.\"\n\nRead the dictionary entry for **press**.\n\n**press** (verb)\n1. to push firmly against something\n2. to make clothes smooth and flat with a hot iron\n3. to ask someone again and again to do something\n\nWhich meaning of **press** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "a",
+      "explanation": "Sofia pushed her nose firmly against the bus window, so meaning 1 fits."
+    },
+    {
+      "id": "e3-lit1-12",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.5.c", "RL.3.1", "RL.3.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "In paragraph 3, Sofia says, \"There's nothing here,\" and rushes on. Which sentence uses the word that best tells how sure Sofia was at that moment?",
+      "choices": [
+        {"id": "a", "text": "Sofia wondered if the pools were empty."},
+        {"id": "b", "text": "Sofia hoped the pools were empty."},
+        {"id": "c", "text": "Sofia believed the pools were empty."},
+        {"id": "d", "text": "Sofia doubted that the pools were empty."}
+      ],
+      "answer": "c",
+      "explanation": "Sofia says plainly that there is nothing there, so she believed it. Wondered and doubted show she was unsure, and she did not want the pools to be empty."
+    },
+    {
+      "id": "e3-lit1-13",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.5.c", "RL.3.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Next to it, a green anemone that Sofia had **thought** was a rock slowly opened its soft arms like a flower.\"\n\nWhich word could replace **thought** and keep the same meaning?",
+      "choices": [
+        {"id": "a", "text": "knew"},
+        {"id": "b", "text": "proved"},
+        {"id": "c", "text": "believed"},
+        {"id": "d", "text": "wondered"}
+      ],
+      "answer": "c",
+      "explanation": "Sofia believed the anemone was a rock, but she was wrong. Knew and proved would mean she was certain and correct, and wondered would mean she was not sure."
+    },
+    {
+      "id": "e3-lit1-14",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T7",
+      "standards": ["L.3.5.b", "RL.3.4", "L.3.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "Tomás is **patient** in the story. He stays beside one small pool for a long time until the animals come out. Which action would also show that a person is **patient**?",
+      "choices": [
+        {"id": "a", "text": "pushing to the front of the lunch line"},
+        {"id": "b", "text": "waiting quietly for a turn on the swings"},
+        {"id": "c", "text": "running to be the first one at the door"},
+        {"id": "d", "text": "giving up on a puzzle after one try"}
+      ],
+      "answer": "b",
+      "explanation": "Being patient means waiting calmly without hurrying, like Tomás waiting at the pool."
+    },
+    {
+      "id": "e3-lit1-15",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T7",
+      "standards": ["L.3.5.b", "RL.3.4", "L.3.5"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-lit1",
+      "stem": "In paragraph 2, Ms. Okafor tells the class to \"walk carefully on the rocks.\" Which **two** actions are examples of doing something **carefully**? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "carrying a full cup of water slowly with both hands"},
+        {"id": "b", "text": "running down the stairs two steps at a time"},
+        {"id": "c", "text": "checking each answer on a test before turning it in"},
+        {"id": "d", "text": "throwing a backpack onto the floor"},
+        {"id": "e", "text": "skipping the directions to start a game sooner"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Moving slowly with a full cup and checking each answer both show paying close attention so nothing goes wrong."
+    },
+    {
+      "id": "e3-lit1-16",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.5", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "How does paragraph 10 build on what happens in paragraphs 7 through 9?",
+      "choices": [
+        {"id": "a", "text": "It shows Sofia using what Tomás taught her at every pool she visits."},
+        {"id": "b", "text": "It explains why Sofia wanted to find an octopus so badly."},
+        {"id": "c", "text": "It describes the bus ride to the beach before the trip begins."},
+        {"id": "d", "text": "It tells what Ms. Okafor said to the class before they got off the bus."}
+      ],
+      "answer": "a",
+      "explanation": "In paragraphs 7 to 9 Sofia learns to use slow eyes. In paragraph 10 she sits and counts at each pool, so she is using that lesson."
+    },
+    {
+      "id": "e3-lit1-17",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.5", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "A student turned the story into a play. Read this scene from the play.\n\n**Scene 2**\n\n*(TOMÁS crouches beside a small pool. SOFIA stands with her arms crossed.)*\n\n**SOFIA:** It's just a puddle.\n\n**TOMÁS:** Wait. Keep watching.\n\n*(SOFIA kneels down slowly.)*\n\nWhich part of the story does this scene come from?",
+      "choices": [
+        {"id": "a", "text": "paragraphs 1 and 2"},
+        {"id": "b", "text": "paragraphs 4 through 7"},
+        {"id": "c", "text": "paragraph 10"},
+        {"id": "d", "text": "paragraph 11"}
+      ],
+      "answer": "b",
+      "explanation": "In paragraphs 4 to 7 Tomás calls Sofia over, she calls the pool a puddle, he says to keep watching, and she kneels down."
+    },
+    {
+      "id": "e3-lit1-18",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "A student wrote a poem about the story. Read the poem.\n\n*Stanza 1*\nI ran from pool to pool,\nI looked, then hurried past.\nThe water seemed so empty,\nI moved along too fast.\n\n*Stanza 2*\nI sat and counted slowly,\nI let the water rest.\nA crab came out, then two, then three.\nThe waiting was the best.\n\nHow does stanza 2 build on stanza 1?",
+      "choices": [
+        {"id": "a", "text": "It tells the same events again using different rhyming words."},
+        {"id": "b", "text": "It shows the speaker slowing down and finding animals after rushing in stanza 1."},
+        {"id": "c", "text": "It describes the bus ride home after the trip in stanza 1."},
+        {"id": "d", "text": "It explains why the speaker wanted to find an octopus."}
+      ],
+      "answer": "b",
+      "explanation": "Stanza 1 tells about rushing and seeing nothing. Stanza 2 tells about slowing down and finding crabs, just like Sofia does in the story."
+    },
+    {
+      "id": "e3-lit1-19",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.7", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "An illustration for paragraph 7 shows Sofia kneeling beside the pool with her eyes wide open and her hand over her mouth. In the water, a hermit crab walks across the sand and a green anemone opens its arms.\n\nWhat does the illustration help the reader understand about Sofia?",
+      "choices": [
+        {"id": "a", "text": "She is bored and wants to leave."},
+        {"id": "b", "text": "She is amazed by what she sees."},
+        {"id": "c", "text": "She is afraid of the hermit crab."},
+        {"id": "d", "text": "She is upset that Tomás found the animals first."}
+      ],
+      "answer": "b",
+      "explanation": "Her wide eyes and hand over her mouth match paragraph 8, where she whispers, \"How did I miss all of this?\""
+    },
+    {
+      "id": "e3-lit1-20",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.7", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit1",
+      "stem": "An artist is making an illustration for paragraph 1. Which illustration would best show how Sofia feels at the beginning of the story?",
+      "choices": [
+        {"id": "a", "text": "Sofia sitting still beside a pool, counting quietly"},
+        {"id": "b", "text": "Sofia smiling with her nose pressed to the bus window"},
+        {"id": "c", "text": "Sofia frowning as she walks back to Tomás"},
+        {"id": "d", "text": "Sofia sharing her favorite discovery with the class"}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 1 says Sofia had been waiting all week and pressed her nose to the window, so she is excited."
+    },
+    {
+      "id": "e3-lit1-21",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.7", "RL.3.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-lit1",
+      "stem": "An illustration for paragraph 3 shows Sofia leaping from one rock to another, far ahead of her class. Beside her is a pool with only water, seaweed and gray rocks in it.\n\nWhich **two** ideas from the story does this illustration help show? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Sofia is in a hurry."},
+        {"id": "b", "text": "Sofia is following Ms. Okafor's directions."},
+        {"id": "c", "text": "The pools look empty when Sofia rushes past them."},
+        {"id": "d", "text": "Sofia has found a hermit crab."},
+        {"id": "e", "text": "Sofia is riding the bus home."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Leaping far ahead shows Sofia is hurrying, and the pool with only water and rocks shows why she thinks there is nothing there."
+    },
+    {
+      "id": "e3-lit1-22",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T5",
+      "standards": ["RL.3.6", "RL.3.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 5, Sofia says the pool is \"just a puddle.\" How is Tomás's point of view about the pool different from Sofia's?",
+          "choices": [
+            {"id": "a", "text": "Tomás thinks the pool is too small to be worth looking at."},
+            {"id": "b", "text": "Tomás thinks there are animals in the pool if you wait."},
+            {"id": "c", "text": "Tomás thinks they should go find the rest of the class."},
+            {"id": "d", "text": "Tomás thinks Sofia should look for an octopus somewhere else."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"He had not moved for a long time.\""},
+            {"id": "b", "text": "\"Sofia sighed and walked back.\""},
+            {"id": "c", "text": "\"They come back out when you stay still.\""},
+            {"id": "d", "text": "\"She never did find an octopus.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "Sofia thinks the pool is empty, but Tomás knows the animals come back out when you stay still."
+    },
+    {
+      "id": "e3-lit1-23",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.6", "RL.3.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-lit1",
+      "stem": "At the end of the story, Sofia says, \"I found out that the pools aren't empty,\" and \"You just have to give them time.\" Explain how Sofia's point of view about the tide pools changes from the beginning of the story to the end. Then tell whether you agree with her point of view at the end and why. Use details from the story.",
+      "answer": null,
+      "rubric": "2 points: Explains that at first Sofia thinks the pools are empty (for example, \"There's nothing here\" or \"It's just a puddle\") and at the end she knows animals are there if you wait, AND gives the student's own point of view (agree or disagree) with a reason. 1 point: Explains the change with no detail from the story, OR gives only the student's own point of view, OR describes only one part of the change. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Sofia moves from rushing and seeing nothing to waiting and finding many animals; the student then states and supports a separate opinion."
+    },
+    {
+      "id": "e3-lit1-24",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.9", "RL.3.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-lit1",
+      "stem": "Read this part of another story from the same series about Sofia and Tomás. Then answer Part A and Part B.\n\nSofia wanted to build the tallest sand castle on the beach. She piled up dry sand as fast as she could, but every tower slid down into a heap. Tomás knelt beside her and scooped wet sand from near the water. \"Slow hands,\" he said with a grin. He patted each layer flat before he added the next one. When Sofia slowed down and built her castle one layer at a time, it grew taller than her knees.",
+      "parts": [
+        {
+          "stem": "**Part A:** How is the lesson of this part of the story **similar** to the lesson of \"Slow Eyes\"?",
+          "choices": [
+            {"id": "a", "text": "Both show that it is important to win a contest."},
+            {"id": "b", "text": "Both show that slowing down can help you do better."},
+            {"id": "c", "text": "Both show that the beach is a dangerous place."},
+            {"id": "d", "text": "Both show that friends should work alone."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the other story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Sofia wanted to build the tallest sand castle on the beach.\""},
+            {"id": "b", "text": "\"Tomás knelt beside her and scooped wet sand from near the water.\""},
+            {"id": "c", "text": "\"When Sofia slowed down and built her castle one layer at a time, it grew taller than her knees.\""},
+            {"id": "d", "text": "\"He patted each layer flat before he added the next one.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "In both stories Sofia rushes at first, then does better when she slows down the way Tomás shows her."
+    },
+    {
+      "id": "e3-lit1-25",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.9", "RL.3.1", "RL.3.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-lit1",
+      "stem": "Read this part of another story from the same series about Sofia and Tomás.\n\nOn a rainy afternoon, Sofia and Tomás visited the library. Sofia grabbed the first book about octopuses she saw and flipped through the pictures in a minute. \"Done,\" she said. Tomás was still on the first page of his book about crabs. \"I like to read every word,\" he said. \"That's where the surprises are.\"\n\nCompare the **setting** and the **characters** in this part of the story with \"Slow Eyes.\" Tell one way they are different and one way they are alike. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Gives one difference (for example, the library on a rainy day instead of the tide pools at the beach) AND one way they are alike (for example, Sofia rushes in both while Tomás takes his time; Sofia is interested in octopuses in both), with a detail from each text. 1 point: Gives only a difference or only a similarity, OR gives both with no details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The setting changes from the beach to a library, but the characters act the same way: Sofia hurries and Tomás goes slowly."
+    },
+    {
       "id": "e3-inf1-01",
       "subject": "ela",
       "grade": 3,
@@ -200,7 +562,7 @@
       "grade": 3,
       "claim": "e-c1",
       "target": "E.G3.C1.T10",
-      "standards": ["L.3.4.a", "RI.3.4"],
+      "standards": ["L.3.4.a", "RI.3.4", "L.3.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e3-inf1",
@@ -347,6 +709,259 @@
       "rubric": "2 points: Explains that sea urchins would increase and eat the kelp, so the forest could become an urchin barren and the animals that live there would lose their home, AND uses at least one detail from the article (for example, otters eat urchins and keep their number low; urchins chew through the bottoms of the stalks and the kelp floats away). 1 point: Gives a reasonable effect with no supporting detail, OR lists details without explaining the cause and effect. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e3-inf1-09",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.b", "RI.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"**Unlike** whales and seals, they do not have a thick layer of fat, called blubber, to keep them warm.\"\n\nThe word **unlike** has the prefix *un-*. What does **unlike** mean?",
+      "choices": [
+        {"id": "a", "text": "the same as"},
+        {"id": "b", "text": "not the same as"},
+        {"id": "c", "text": "bigger than"},
+        {"id": "d", "text": "living with"}
+      ],
+      "answer": "b",
+      "explanation": "The prefix un- means not, so unlike means not like. Otters are not like whales and seals because they have no blubber."
+    },
+    {
+      "id": "e3-inf1-10",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.b", "RI.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Paragraph 5 describes a \"bare, rocky sea floor.\" The word **rocky** is made of the base word *rock* and the suffix *-y*. What does **rocky** mean?",
+      "choices": [
+        {"id": "a", "text": "without rocks"},
+        {"id": "b", "text": "full of rocks"},
+        {"id": "c", "text": "one small rock"},
+        {"id": "d", "text": "able to move rocks"}
+      ],
+      "answer": "b",
+      "explanation": "The suffix -y means full of or covered with, so a rocky sea floor is covered with rocks."
+    },
+    {
+      "id": "e3-inf1-11",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.c", "RI.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"**Scientists** call an animal like the sea otter a keystone species.\"\n\nThe root word of **scientists** is *science*. Who are **scientists**?",
+      "choices": [
+        {"id": "a", "text": "people who hunt animals for fur"},
+        {"id": "b", "text": "people who study the natural world"},
+        {"id": "c", "text": "people who build stone arches"},
+        {"id": "d", "text": "people who make laws"}
+      ],
+      "answer": "b",
+      "explanation": "Science is the study of the natural world, and the ending -ist names a person who does something, so scientists are people who study science."
+    },
+    {
+      "id": "e3-inf1-12",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.d", "RI.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Fish hide among the long, flat **blades**.\"\n\nRead the dictionary entry for **blade**.\n\n**blade** (noun)\n1. the sharp, cutting edge of a knife\n2. a long, flat leaf of a plant, such as grass or seaweed\n3. the wide, flat end of an oar or paddle\n\nWhich meaning of **blade** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "b",
+      "explanation": "The article is about kelp, a giant seaweed, so the blades are its long, flat leaves."
+    },
+    {
+      "id": "e3-inf1-13",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T10",
+      "standards": ["L.3.4.d", "RI.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Then, in 1938, a small group was **spotted** near Big Sur.\"\n\nRead the dictionary entry for **spot**.\n\n**spot** (verb)\n1. to see or notice something\n2. to mark with small, round dots\n3. to give someone a small head start in a game\n\nWhich meaning of **spot** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "a",
+      "explanation": "People thought the otters were gone, then a group was seen near Big Sur, so spotted means seen or noticed."
+    },
+    {
+      "id": "e3-inf1-14",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T14",
+      "standards": ["L.3.5.b", "RI.3.1", "L.3.5"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-inf1",
+      "stem": "Paragraph 4 says that staying warm \"takes a lot of energy.\" Which **two** activities would also take a lot of energy for a person? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "running a long race"},
+        {"id": "b", "text": "sleeping in a warm bed"},
+        {"id": "c", "text": "shoveling snow off a sidewalk"},
+        {"id": "d", "text": "sitting on a bench to rest"},
+        {"id": "e", "text": "watching a movie"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Running and shoveling snow both make the body work hard. The other choices are restful."
+    },
+    {
+      "id": "e3-inf1-15",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T13",
+      "standards": ["RI.3.7", "RI.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "A diagram goes with paragraph 5. It shows one tall kelp plant with these labels:\n\n| Label | Where it points |\n|---|---|\n| Blades | the long, flat leaves near the top |\n| Stalk | the long stem in the middle |\n| Bottom of stalk | where the kelp is attached to the rocks |\n| Sea urchins | a group of urchins chewing at the bottom of the stalk |\n\nHow does the diagram help the reader understand paragraph 5?",
+      "choices": [
+        {"id": "a", "text": "It shows that kelp grows two feet in one day."},
+        {"id": "b", "text": "It shows where the urchins chew, which helps explain why the kelp floats away."},
+        {"id": "c", "text": "It shows how otters use a rock to crack open shells."},
+        {"id": "d", "text": "It shows that urchins are bigger than kelp."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 5 says urchins chew through the bottoms of the stalks. Seeing that spot helps the reader understand why the whole plant floats away."
+    },
+    {
+      "id": "e3-inf1-16",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T8",
+      "standards": ["RI.3.7", "RI.3.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e3-inf1",
+      "stem": "A photograph with the article shows a sea otter floating on its back in the water. It is holding a rock and has a clam resting on its belly. Select **two** sentences from paragraph 4 that the photograph helps explain.",
+      "selectable": [
+        {"id": "s1", "text": "Staying warm takes a lot of energy, so sea otters must eat a lot of food."},
+        {"id": "s2", "text": "An otter eats about one fourth of its body weight every day."},
+        {"id": "s3", "text": "It dives to the sea floor to catch crabs, clams, and sea urchins."},
+        {"id": "s4", "text": "Then it floats on its back and uses its belly as a table."},
+        {"id": "s5", "text": "Sometimes an otter uses a rock as a tool to crack open a hard shell."}
+      ],
+      "answer": ["s4", "s5"],
+      "explanation": "The photo shows the otter on its back with food on its belly and a rock in its paws, which matches these two sentences."
+    },
+    {
+      "id": "e3-inf1-17",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T12",
+      "standards": ["RI.3.6", "RI.3.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e3-inf1",
+      "stem": "Which sentence best describes the author's point of view about sea otters?",
+      "choices": [
+        {"id": "a", "text": "Sea otters are cute animals that are fun to watch."},
+        {"id": "b", "text": "Sea otters are important because they help keep kelp forests healthy."},
+        {"id": "c", "text": "Sea otters eat too much and should be moved away from the kelp."},
+        {"id": "d", "text": "Sea otters are less important than whales and seals."}
+      ],
+      "answer": "b",
+      "explanation": "The author explains how otters protect the kelp forest and calls them a keystone species that helps hold the forest together."
+    },
+    {
+      "id": "e3-inf1-18",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.6", "RI.3.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-inf1",
+      "stem": "The author compares the sea otter to the keystone of an arch. Explain the author's point of view about sea otters. Then tell your own point of view: do you think protecting sea otters is important? Use at least one detail from the article.",
+      "answer": null,
+      "rubric": "2 points: States the author's point of view (sea otters are important because they keep the kelp forest healthy) with a detail from the article (for example, otters eat urchins so the kelp keeps growing), AND gives the student's own point of view with a reason. 1 point: States the author's point of view or the student's own point of view, but not both, OR gives both with no detail from the article. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The answer separates what the author thinks from what the student thinks and supports the author's view with a detail."
+    },
+    {
+      "id": "e3-inf1-19",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.8", "RI.3.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e3-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How is paragraph 6 connected to paragraph 5?",
+          "choices": [
+            {"id": "a", "text": "Paragraph 6 describes what sea urchins look like."},
+            {"id": "b", "text": "Paragraph 5 describes a problem, and paragraph 6 explains how sea otters help with it."},
+            {"id": "c", "text": "Paragraph 6 tells what happened to sea otters long ago."},
+            {"id": "d", "text": "Paragraph 5 and paragraph 6 tell the same facts in different words."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from paragraph 6 best shows this connection?",
+          "choices": [
+            {"id": "a", "text": "\"This is where sea otters help.\""},
+            {"id": "b", "text": "\"The forest stays healthy, and the fish, crabs, and other animals that live there keep their home.\""},
+            {"id": "c", "text": "\"With fewer urchins, the kelp can keep growing.\""},
+            {"id": "d", "text": "\"Because otters eat sea urchins, they keep the number of urchins low.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "Paragraph 5 explains how urchins destroy kelp, and paragraph 6 begins \"This is where sea otters help,\" linking the problem to the solution."
+    },
+    {
+      "id": "e3-inf1-20",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T11",
+      "standards": ["RI.3.8", "RI.3.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e3-inf1",
+      "stem": "The author explains causes and effects in paragraphs 3 and 4. Select the sentence that tells **why** sea otters must eat so much food.",
+      "selectable": [
+        {"id": "s1", "text": "Sea otters spend almost their whole lives in the water."},
+        {"id": "s2", "text": "A sea otter's fur is thicker than the fur of any other animal."},
+        {"id": "s3", "text": "Staying warm takes a lot of energy, so sea otters must eat a lot of food."},
+        {"id": "s4", "text": "It dives to the sea floor to catch crabs, clams, and sea urchins."},
+        {"id": "s5", "text": "Sometimes an otter uses a rock as a tool to crack open a hard shell."}
+      ],
+      "answer": ["s3"],
+      "explanation": "The word so links the cause, staying warm takes energy, to the effect, otters must eat a lot."
+    },
+    {
       "id": "e3-w-01",
       "subject": "ela",
       "grade": 3,
@@ -437,6 +1052,121 @@
       "rubric": "4 points: Organization: introduces the characters and setting, tells events in a clear order with time words, and ends in a way that finishes the story. Elaboration: dialogue and descriptions of actions, thoughts, and feelings bring the events to life. Conventions: capital letters, end punctuation, and spelling are almost always correct. 3 points: Organization: events are mostly in order with a simple ending. Elaboration: some dialogue or description. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: some events are out of order or the story stops without an ending. Elaboration: events are listed with little detail. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little sense of a beginning, middle, and end. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e3-w-06",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student wrote this sentence for a report.\n\nThe birds in the big oak tree _______ loudly every morning.\n\nWhich word correctly completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "sings"},
+        {"id": "b", "text": "sing"},
+        {"id": "c", "text": "singing"},
+        {"id": "d", "text": "to sing"}
+      ],
+      "answer": "b",
+      "explanation": "The subject, birds, is plural, so the verb is sing."
+    },
+    {
+      "id": "e3-w-07",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.1"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about a trip to the library. One sentence uses the wrong form of a verb. Select the sentence that has the mistake.",
+      "selectable": [
+        {"id": "s1", "text": "Last Saturday my family walked to the library."},
+        {"id": "s2", "text": "I found a book about volcanoes on the top shelf."},
+        {"id": "s3", "text": "My little brother choosed a book about trucks."},
+        {"id": "s4", "text": "We read our books on a soft bench by the window."},
+        {"id": "s5", "text": "Then we checked them out and went home."}
+      ],
+      "answer": ["s3"],
+      "explanation": "The past tense of choose is chose, not choosed."
+    },
+    {
+      "id": "e3-w-08",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T9",
+      "standards": ["L.3.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student wrote this sentence about a dog show.\n\nOf all the dogs at the show, the brown one was the _______.\n\nWhich word correctly completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "bigger"},
+        {"id": "b", "text": "more big"},
+        {"id": "c", "text": "biggest"},
+        {"id": "d", "text": "most biggest"}
+      ],
+      "answer": "c",
+      "explanation": "When one thing is compared with a whole group, use the -est form, biggest."
+    },
+    {
+      "id": "e3-w-09",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the sentences.\n\nWe raced around the park all morning. _______ we ate lunch under the oak tree, we played one more game of tag.\n\nWhich word best fills the blank to show **when** the game of tag happened?",
+      "choices": [
+        {"id": "a", "text": "Because"},
+        {"id": "b", "text": "After"},
+        {"id": "c", "text": "Under"},
+        {"id": "d", "text": "Unless"}
+      ],
+      "answer": "b",
+      "explanation": "After tells the order of events: first lunch, then tag."
+    },
+    {
+      "id": "e3-w-10",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing about a pet cat. Read the sentence.\n\nThe cat hid _______ the couch, so only the tip of its tail stuck out.\n\nWhich word best fills the blank to show **where** the cat hid?",
+      "choices": [
+        {"id": "a", "text": "beneath"},
+        {"id": "b", "text": "during"},
+        {"id": "c", "text": "until"},
+        {"id": "d", "text": "before"}
+      ],
+      "answer": "a",
+      "explanation": "Beneath tells where, under the couch. The other words tell when."
+    },
+    {
+      "id": "e3-w-11",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c2",
+      "target": "E.G3.C2.T8",
+      "standards": ["L.3.6"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a science report about plants. Read the sentence.\n\nPlants take in water from the soil through their _______.\n\nWhich word is the most exact science word for the blank?",
+      "choices": [
+        {"id": "a", "text": "stuff"},
+        {"id": "b", "text": "roots"},
+        {"id": "c", "text": "bottoms"},
+        {"id": "d", "text": "parts"}
+      ],
+      "answer": "b",
+      "explanation": "Roots is the science word for the part of a plant that takes in water from the soil."
+    },
+    {
       "id": "e3-r-01",
       "subject": "ela",
       "grade": 3,
@@ -493,6 +1223,309 @@
       ],
       "answer": "c",
       "explanation": "Sources 1 and 2 explain ways worms help soil and plants. Source 3 is about birds, not gardens."
+    },
+    {
+      "id": "e3-r-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T4",
+      "standards": ["RI.3.6", "W.3.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching school gardens. Read the source.\n\n**Source:** Many schools have gardens where students grow vegetables. Students plant seeds in the spring and pick the vegetables in the fall. In my view, every school should have a garden, because nothing teaches children about food better than growing it.\n\nWhich sentence tells the **author's** point of view?",
+      "choices": [
+        {"id": "a", "text": "Many schools have gardens where students grow vegetables."},
+        {"id": "b", "text": "Students plant seeds in the spring."},
+        {"id": "c", "text": "Students pick the vegetables in the fall."},
+        {"id": "d", "text": "In my view, every school should have a garden, because nothing teaches children about food better than growing it."}
+      ],
+      "answer": "d",
+      "explanation": "The words \"In my view\" and \"should\" show the author's own opinion. The other sentences are facts."
+    },
+    {
+      "id": "e3-r-05",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T3",
+      "standards": ["RI.3.7", "W.3.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching animals that live in ponds. Read the two sources.\n\n**Source 1:** Frogs lay their eggs in the water. The eggs hatch into tadpoles. Tadpoles live underwater until they grow legs.\n\n**Source 2:** A chart\n\n| Pond animal | What it eats |\n|---|---|\n| Tadpole | tiny plants |\n| Adult frog | insects |\n| Duck | plants, seeds and insects |\n| Turtle | plants, insects and small fish |\n\nWhich question can the student answer using the chart in Source 2 but **not** Source 1?",
+      "choices": [
+        {"id": "a", "text": "Where do frogs lay their eggs?"},
+        {"id": "b", "text": "What do adult frogs eat?"},
+        {"id": "c", "text": "What do frog eggs hatch into?"},
+        {"id": "d", "text": "Where do tadpoles live?"}
+      ],
+      "answer": "b",
+      "explanation": "Only the chart tells that adult frogs eat insects. Source 1 answers the other questions."
+    },
+    {
+      "id": "e3-r-06",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c4",
+      "target": "E.G3.C4.T2",
+      "standards": ["RI.3.7", "W.3.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is writing a report about the weather in their town. Read the source.\n\n**Source:** A chart of rainy days\n\n| Month | Rainy days |\n|---|---|\n| January | 10 |\n| April | 6 |\n| July | 0 |\n| October | 3 |\n\nWhich **two** sentences can the student write using the chart? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "January had more rainy days than any other month on the chart."},
+        {"id": "b", "text": "It did not rain on any day in July."},
+        {"id": "c", "text": "The rain in April was very heavy."},
+        {"id": "d", "text": "October was the coldest month."},
+        {"id": "e", "text": "Most people like rainy days."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The chart shows January with 10 rainy days, the most, and July with 0. It does not tell how heavy the rain was, the temperature, or what people like."
+    },
+    {
+      "id": "e3-lit2-01",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T1",
+      "standards": ["RL.3.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "What is the rule for borrowing seeds from the library?",
+      "choices": [
+        {"id": "a", "text": "Plant the seeds the same day you borrow them."},
+        {"id": "b", "text": "Grow the seeds, then bring some new seeds back."},
+        {"id": "c", "text": "Borrow only one envelope each spring."},
+        {"id": "d", "text": "Return the envelope before the seeds sprout."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 1 says the rule on the card is \"Grow them, then bring some back.\""
+    },
+    {
+      "id": "e3-lit2-02",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T3",
+      "standards": ["L.3.4.a", "RL.3.4", "L.3.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "Read the sentence from paragraph 5.\n\n\"Hummingbirds **zipped** in and out of them all afternoon.\"\n\nWhat does the word **zipped** mean in this sentence?",
+      "choices": [
+        {"id": "a", "text": "closed tightly"},
+        {"id": "b", "text": "sang loudly"},
+        {"id": "c", "text": "moved very fast"},
+        {"id": "d", "text": "rested quietly"}
+      ],
+      "answer": "c",
+      "explanation": "Hummingbirds are fast, and \"in and out\" tells the reader they moved quickly from flower to flower."
+    },
+    {
+      "id": "e3-lit2-03",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T7",
+      "standards": ["L.3.5.a", "RL.3.4", "L.3.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "In paragraph 2, the narrator says the seeds looked \"like tiny dinosaur eggs.\" What does this tell the reader about the seeds?",
+      "choices": [
+        {"id": "a", "text": "The seeds had a hard shell that cracked open."},
+        {"id": "b", "text": "The seeds were big, round and spotted."},
+        {"id": "c", "text": "The seeds came from a very old plant."},
+        {"id": "d", "text": "The seeds were too heavy to plant."}
+      ],
+      "answer": "b",
+      "explanation": "The seeds are not eggs. The comparison helps the reader picture fat, purple seeds with spots."
+    },
+    {
+      "id": "e3-lit2-04",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.2"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "Which sentence best states the central message of the story?",
+      "choices": [
+        {"id": "a", "text": "Growing something takes patience, and sharing what you grow helps others."},
+        {"id": "b", "text": "Hummingbirds are the most important visitors to a garden."},
+        {"id": "c", "text": "Libraries should lend books instead of seeds."},
+        {"id": "d", "text": "It is better to buy seeds than to borrow them."}
+      ],
+      "answer": "a",
+      "explanation": "The narrator learns to wait for the seeds to grow and then returns seeds so another child can grow them."
+    },
+    {
+      "id": "e3-lit2-05",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T1",
+      "standards": ["RL.3.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e3-lit2",
+      "stem": "Which **two** things happened after the flowers turned into pods? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The narrator and Grandpa ate some of the beans for dinner."},
+        {"id": "b", "text": "Grandpa pushed each seed into the dirt with his thumb."},
+        {"id": "c", "text": "The narrator counted eighty-three seeds on the kitchen table."},
+        {"id": "d", "text": "The narrator wanted to dig up a seed."},
+        {"id": "e", "text": "A green loop poked out of the ground."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraphs 6 and 7 tell about eating beans and counting the new seeds. The other events happened before the pods grew."
+    },
+    {
+      "id": "e3-lit2-06",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T2",
+      "standards": ["RL.3.2", "RL.3.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e3-lit2",
+      "stem": "Select **two** sentences that show how the narrator feels about returning the seeds to the library.",
+      "selectable": [
+        {"id": "s1", "text": "Waiting was the hardest part."},
+        {"id": "s2", "text": "I lined them up on the kitchen table and counted."},
+        {"id": "s3", "text": "When we slid the envelope into a drawer, I felt proud and a little sad, like I was giving away a friend."},
+        {"id": "s4", "text": "Hummingbirds zipped in and out of them all afternoon."},
+        {"id": "s5", "text": "I smiled the whole way home."}
+      ],
+      "answer": ["s3", "s5"],
+      "explanation": "Paragraph 9 says the narrator felt proud and a little sad, then smiled when thinking about another child getting the seeds."
+    },
+    {
+      "id": "e3-lit2-07",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.3", "RL.3.1"],
+      "dok": 2,
+      "type": "ebsr",
+      "passage": "e3-lit2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why does Grandpa tell the narrator not to dig up a seed?",
+          "choices": [
+            {"id": "a", "text": "He wants to keep the seeds for next year."},
+            {"id": "b", "text": "He knows the seeds are growing underground even though nothing shows yet."},
+            {"id": "c", "text": "He thinks the hummingbirds will eat the seeds."},
+            {"id": "d", "text": "He is worried the narrator will be late for school."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Now we wait,\" he said."},
+            {"id": "b", "text": "\"Seeds work in the dark,\" he said. \"Give them time.\""},
+            {"id": "c", "text": "Every morning before school, I checked the dirt."},
+            {"id": "d", "text": "We planted them along the fence in our backyard."}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Grandpa explains that the seeds are working under the dirt and need time."
+    },
+    {
+      "id": "e3-lit2-08",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.3", "RL.3.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-lit2",
+      "stem": "Grandpa says that filling a new envelope is \"the most important part.\" Explain why returning seeds is important in this story. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that returning seeds lets another person grow the beans (or keeps the seed library going, or follows the library's rule), AND supports this with at least one detail from the story (for example, the rule \"Grow them, then bring some back\"; the narrator thinks about another kid opening the drawer next spring; the six seeds became eighty-three). 1 point: Gives a reasonable explanation with no detail, OR gives a detail without explaining why returning seeds matters. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e3-lit2-09",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.5", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "How does paragraph 1 help the reader understand the end of the story?",
+      "choices": [
+        {"id": "a", "text": "It describes the hummingbirds that visit the garden in summer."},
+        {"id": "b", "text": "It explains the library's rule, which the narrator and Grandpa follow at the end."},
+        {"id": "c", "text": "It shows how the narrator learned to be patient."},
+        {"id": "d", "text": "It tells how many seeds the narrator counted in the fall."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 1 gives the rule \"Grow them, then bring some back.\" The story ends with the narrator bringing seeds back, so the beginning sets up the ending."
+    },
+    {
+      "id": "e3-lit2-10",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T6",
+      "standards": ["RL.3.7", "RL.3.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "Suppose the story had an illustration for paragraph 5. It shows vines taller than Grandpa, covered with red flowers, with two hummingbirds flying around them. Which idea from the story does this illustration help the reader understand best?",
+      "choices": [
+        {"id": "a", "text": "Waiting for the seeds to sprout was hard for the narrator."},
+        {"id": "b", "text": "Six small seeds grew into large plants by summer."},
+        {"id": "c", "text": "The library keeps its seeds in a cabinet with tiny drawers."},
+        {"id": "d", "text": "The dry pods turned brown and crackly in the fall."}
+      ],
+      "answer": "b",
+      "explanation": "An illustration of tall, flowering vines shows how much the plants grew, which paragraph 5 describes."
+    },
+    {
+      "id": "e3-lit2-11",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T5",
+      "standards": ["RL.3.6", "RL.3.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e3-lit2",
+      "stem": "The narrator thinks that waiting for the seeds is boring and hard. How is Grandpa's point of view about waiting different?",
+      "choices": [
+        {"id": "a", "text": "Grandpa thinks the seeds will never grow."},
+        {"id": "b", "text": "Grandpa thinks they should plant new seeds instead."},
+        {"id": "c", "text": "Grandpa thinks the seeds are busy growing even when nothing can be seen."},
+        {"id": "d", "text": "Grandpa thinks waiting is the hardest part, too."}
+      ],
+      "answer": "c",
+      "explanation": "Grandpa says \"Seeds work in the dark,\" which shows he believes the seeds are growing under the ground."
+    },
+    {
+      "id": "e3-lit2-12",
+      "subject": "ela",
+      "grade": 3,
+      "claim": "e-c1",
+      "target": "E.G3.C1.T4",
+      "standards": ["RL.3.9", "RL.3.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e3-lit2",
+      "stem": "Read this part of a different story.\n\n*The boy planted sunflower seeds in a pot on the porch. He watered them every day. On the fourth day, he still saw only dirt. \"Gardens are boring,\" he said, and he dumped the pot into the trash.*\n\nHow is the boy in this story different from the narrator of \"The Seed Library\"? Use details from both stories in your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains a clear difference (for example, the boy gives up when nothing grows, but the narrator keeps waiting and the seeds grow), AND uses a detail from each story (the boy dumps the pot on the fourth day; the narrator listens to Grandpa, waits, and sees a green loop on the tenth day). 1 point: Names a difference with details from only one story, or with no details. 0 points: Incorrect, off topic, or no response."
     }
   ]
 }

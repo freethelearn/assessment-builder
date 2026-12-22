@@ -118,7 +118,7 @@ function ElaScope({ passages, bank, scope, setScope }) {
     ...passages.map((p) => ({
       k: p.id,
       title: p.title,
-      kind: p.kind === 'literary' ? 'Story' : 'Article',
+      kind: p.form === 'drama' ? 'Play' : p.kind === 'literary' ? 'Story' : 'Article',
       hint: `${p.kind === 'literary' ? 'Literary' : 'Informational'} passage, ${p.paragraphs.join(' ').split(/\s+/).length} words`,
       n: count((it) => it.passage === p.id),
     })),

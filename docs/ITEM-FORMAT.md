@@ -66,4 +66,6 @@ Passage files hold a list: `{"grade": 6, "passages": [ ... ]}`. One passage:
 }
 ```
 
+Optional fields: `"form": "drama"` labels a literary passage as a play (students see "Read the play"); `"sources"` is a list of where the facts in an informational passage were checked. Paragraphs may use `**bold**` and `*italic*`, for example for speaker names and stage directions.
+
 Passages are written for this project and released under CC BY 4.0. A district that adds a published passage must have the right to use it.

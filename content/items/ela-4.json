@@ -28,7 +28,7 @@
       "grade": 4,
       "claim": "e-c1",
       "target": "E.G4.C1.T3",
-      "standards": ["L.4.4.a", "RL.4.4"],
+      "standards": ["L.4.4.a", "RL.4.4", "L.4.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e4-lit1",
@@ -175,6 +175,332 @@
       "rubric": "2 points: Explains that Lucía first cared about being fast and doing it alone, and later valued a boat that was steady and built with help, AND supports this with at least one detail from the story (for example, the narrow racing shape of The Swift; refusing Mateo's help; rebuilding the bottom wider with Mateo; The Steady never tipped; her plan to build together next year). 1 point: Explains a change in the boat or in Lucía but does not connect them, OR gives a connection with no details from the story. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e4-lit1-09",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T3",
+      "standards": ["L.4.4.c", "RL.4.4", "L.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"With a splash, she **tumbled** into the pool, and water rushed through the folds of the boat.\"\n\nRead the dictionary entry for **tumble**.\n\n**tumble** (TUM-buhl) *verb*\n1. to fall suddenly and roll over\n2. to do flips and rolls as a sport\n3. to drop quickly in amount or price\n\nWhich meaning of **tumble** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "a",
+      "explanation": "Lucía falls suddenly out of the tipping boat into the water, so meaning 1 fits."
+    },
+    {
+      "id": "e4-lit1-10",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T3",
+      "standards": ["L.4.4.c", "RL.4.4", "L.4.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"Lucía sat on the edge of the pool, dripping, and stared at the **soggy** cardboard.\"\n\nA student looks up **wet** in a thesaurus and finds these words.\n\n**wet**: *damp* (a little wet), *moist* (slightly wet, often in a pleasant way), *soggy* (so wet that it is soft and heavy), *dewy* (wet with drops of morning water)\n\nWhy is **soggy** the most precise word for the cardboard?",
+      "choices": [
+        {"id": "a", "text": "The cardboard was only a little wet."},
+        {"id": "b", "text": "The cardboard was wet with drops of morning water."},
+        {"id": "c", "text": "The cardboard was so full of water that it was soft and heavy."},
+        {"id": "d", "text": "The cardboard was pleasantly cool."}
+      ],
+      "answer": "c",
+      "explanation": "Water rushed through the folds of the boat, so the cardboard was soaked through, which is what soggy means."
+    },
+    {
+      "id": "e4-lit1-11",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T3",
+      "standards": ["L.4.5.c", "RL.4.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "In paragraph 2, Lucía folds the cardboard \"into a **narrow** shape.\" Which word from paragraph 10 is an **antonym** of **narrow**?",
+      "choices": [
+        {"id": "a", "text": "steady"},
+        {"id": "b", "text": "wide"},
+        {"id": "c", "text": "sleek"},
+        {"id": "d", "text": "floating"}
+      ],
+      "answer": "b",
+      "explanation": "Narrow means thin from side to side, and wide means the opposite. In paragraph 10 they make the bottom twice as wide."
+    },
+    {
+      "id": "e4-lit1-12",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T3",
+      "standards": ["L.4.5.c", "RL.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"Her little brother, Mateo, kept **wandering** into the garage.\"\n\nWhich word is a **synonym** for **wandering** as it is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "racing"},
+        {"id": "b", "text": "drifting"},
+        {"id": "c", "text": "hiding"},
+        {"id": "d", "text": "marching"}
+      ],
+      "answer": "b",
+      "explanation": "Wandering means moving in without a plan, and drifting has the same meaning."
+    },
+    {
+      "id": "e4-lit1-13",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T7",
+      "standards": ["L.4.5.a", "RL.4.4", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read the sentence from paragraph 10.\n\n\"It looked a little like a floating bathtub.\"\n\nWhat does this simile tell the reader about the new boat?",
+      "choices": [
+        {"id": "a", "text": "It was full of water."},
+        {"id": "b", "text": "It was wide and boxy instead of thin and pointed."},
+        {"id": "c", "text": "It was painted white and shiny."},
+        {"id": "d", "text": "It was the fastest boat in the race."}
+      ],
+      "answer": "b",
+      "explanation": "A bathtub is wide with a flat bottom. The same paragraph says the new boat was not as sleek as The Swift."
+    },
+    {
+      "id": "e4-lit1-14",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T7",
+      "standards": ["L.4.5.a", "RL.4.4", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "A student wrote this sentence about the story.\n\nOn the water, The Swift was a pencil standing on its edge.\n\nWhat does this metaphor suggest about The Swift?",
+      "choices": [
+        {"id": "a", "text": "It was long, thin and easy to tip over."},
+        {"id": "b", "text": "It was made of wood instead of cardboard."},
+        {"id": "c", "text": "It had words written on the side."},
+        {"id": "d", "text": "It was heavy and sank right away."}
+      ],
+      "answer": "a",
+      "explanation": "A pencil is long and thin and falls over easily, just as The Swift tipped when Lucía leaned."
+    },
+    {
+      "id": "e4-lit1-15",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T7",
+      "standards": ["L.4.5.b", "RL.4.4", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Which saying best fits what happens in the story?",
+      "choices": [
+        {"id": "a", "text": "\"Two heads are better than one.\""},
+        {"id": "b", "text": "\"The early bird catches the worm.\""},
+        {"id": "c", "text": "\"Don't count your chickens before they hatch.\""},
+        {"id": "d", "text": "\"Actions speak louder than words.\""}
+      ],
+      "answer": "a",
+      "explanation": "Lucía cannot fix the boat alone, but with Mateo's ideas the two of them build a boat that never tips."
+    },
+    {
+      "id": "e4-lit1-16",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T7",
+      "standards": ["L.4.5.b", "RL.4.1", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "In paragraph 4, Lucía answers Mateo by saying, \"I've got it.\" What does Lucía mean?",
+      "choices": [
+        {"id": "a", "text": "She has found the tape."},
+        {"id": "b", "text": "She can do the job by herself."},
+        {"id": "c", "text": "She has finished building the boat."},
+        {"id": "d", "text": "She understands what Mateo said."}
+      ],
+      "answer": "b",
+      "explanation": "Lucía had decided to build the boat all by herself, so \"I've got it\" means she does not need help."
+    },
+    {
+      "id": "e4-lit1-17",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T6",
+      "standards": ["RL.4.5", "RL.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "A student is turning paragraphs 3 and 4 into a play. Which line would work best as a **stage direction** at the start of the scene?",
+      "choices": [
+        {"id": "a", "text": "LUCÍA: No, thanks. I've got it."},
+        {"id": "b", "text": "(LUCÍA kneels in the garage, cutting cardboard. MATEO walks in.)"},
+        {"id": "c", "text": "MATEO: Can I help? I could hold the tape."},
+        {"id": "d", "text": "The Cardboard Regatta, by Free the Learn"}
+      ],
+      "answer": "b",
+      "explanation": "Stage directions are written in parentheses and tell the actors where they are and what they do. The other lines are dialogue or a title."
+    },
+    {
+      "id": "e4-lit1-18",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T6",
+      "standards": ["RL.4.5"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e4-lit1",
+      "stem": "A student wrote a poem about the story. Read the poem.\n\nThe Swift was thin, the Swift was fast,\nThe Swift was never meant to last.\nShe leaned to left, it rolled to right,\nAnd sank before the end of night.\n\nThe Steady's wide, the Steady's slow,\nIt floats wherever paddles go.\nNo winner's cup, no shiny prize,\nBut dry and proud, it crossed. Surprise!\n\nWhich **two** features does the poem have that the story does **not** have? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "stanzas instead of paragraphs"},
+        {"id": "b", "text": "characters who talk to each other in dialogue"},
+        {"id": "c", "text": "lines that rhyme in pairs and follow a beat"},
+        {"id": "d", "text": "a problem that the characters solve"},
+        {"id": "e", "text": "a setting at a swimming pool"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "The poem is written in stanzas with rhyming lines and a steady rhythm. The story uses paragraphs, dialogue and a full plot."
+    },
+    {
+      "id": "e4-lit1-19",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T6",
+      "standards": ["RL.4.5", "RL.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "A student is turning paragraphs 5 through 9 into a play. Which sentence from these paragraphs would most likely become a **stage direction** instead of a line of dialogue?",
+      "choices": [
+        {"id": "a", "text": "\"Lucía leaned the other way, and it tipped even farther.\""},
+        {"id": "b", "text": "\"Do you want to help me fix it?\""},
+        {"id": "c", "text": "\"I watched the whole time.\""},
+        {"id": "d", "text": "\"Maybe you could put tape on the inside and the outside.\""}
+      ],
+      "answer": "a",
+      "explanation": "A stage direction tells what a character does on stage. Leaning and tipping are actions, not spoken words."
+    },
+    {
+      "id": "e4-lit1-20",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T5",
+      "standards": ["RL.4.6", "RL.4.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** From what point of view is the story told?",
+          "choices": [
+            {"id": "a", "text": "first person, by Lucía"},
+            {"id": "b", "text": "first person, by Mateo"},
+            {"id": "c", "text": "third person, by a narrator who tells Lucía's thoughts and feelings"},
+            {"id": "d", "text": "third person, by a narrator who tells only what Mrs. Abbott sees"}
+          ],
+          "answer": "c"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Every spring, the Riverside Community Pool held a cardboard boat race.\""},
+            {"id": "b", "text": "\"Mateo had seen two problems that she had not noticed at all.\""},
+            {"id": "c", "text": "\"Can I help?\" he asked almost every day."},
+            {"id": "d", "text": "\"Mateo painted a new name on the side: The Steady.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The narrator uses she and her, not I, and tells what Lucía has not noticed, which shows her thoughts."
+    },
+    {
+      "id": "e4-lit1-21",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T5",
+      "standards": ["RL.4.6", "RL.4.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e4-lit1",
+      "stem": "Read this retelling of the backyard test, told by Mateo.\n\nI had wanted to help for two whole weeks. When the boat started to tip, my stomach dropped. I could see right away that the bottom was too skinny, but I was afraid my sister would just say \"I've got it\" again. So I waited until she was sitting on the edge of the pool before I said anything.\n\nHow is this retelling different from the way the story is told?",
+      "choices": [
+        {"id": "a", "text": "It is told in first person by Mateo, so the reader learns his feelings and why he waited to speak."},
+        {"id": "b", "text": "It is told in third person, so the reader learns what every character is thinking."},
+        {"id": "c", "text": "It is told by Lucía, so the reader learns how she felt when she fell in."},
+        {"id": "d", "text": "It is told in first person by Mrs. Abbott, so the reader learns about her pool."}
+      ],
+      "answer": "a",
+      "explanation": "The retelling uses I and tells Mateo's feelings and reasons. The story is told in third person and mostly follows Lucía."
+    },
+    {
+      "id": "e4-lit1-22",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T4",
+      "standards": ["RL.4.9", "RL.4.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-lit1",
+      "stem": "Read this summary of a fable that has been told in many countries for hundreds of years. Then answer Part A and Part B.\n\n**The Bundle of Sticks**\n\nA father had sons who argued all the time. One day he handed each son a bundle of sticks tied together and asked him to break it. None of them could. Then the father untied the bundle and gave each son one stick, and each one snapped easily. \"Alone, you are like one stick,\" the father said. \"Together, no one can break you.\"",
+      "parts": [
+        {
+          "stem": "**Part A:** How is the theme of the fable **similar** to a theme of \"The Cardboard Regatta\"?",
+          "choices": [
+            {"id": "a", "text": "Both show that people are stronger when they work together."},
+            {"id": "b", "text": "Both show that the youngest person should always be in charge."},
+            {"id": "c", "text": "Both show that it is important to win every contest."},
+            {"id": "d", "text": "Both show that arguing helps people solve problems."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from \"The Cardboard Regatta\" best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"For two weeks, she worked in the garage after school.\""},
+            {"id": "b", "text": "\"That week, the two of them rebuilt the boat together.\""},
+            {"id": "c", "text": "\"A team of sixth graders in a long, pointed boat crossed the finish line ahead of her.\""},
+            {"id": "d", "text": "\"She painted the sides blue and wrote The Swift across the front in silver letters.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The sons are strong together like the bundle, and Lucía's boat only works once she and Mateo rebuild it together."
+    },
+    {
+      "id": "e4-lit1-23",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T4",
+      "standards": ["RL.4.9", "RL.4.1", "RL.4.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-lit1",
+      "stem": "Read this summary of \"The Lion and the Mouse,\" a fable that is retold in many cultures.\n\nA lion caught a tiny mouse and was about to eat it. The mouse begged to be let go and promised to help the lion one day. The lion laughed, because how could a mouse help a lion? But he let the mouse go. Later, the lion was caught in a hunter's net. The mouse heard him roar, ran to the net and chewed through the ropes until the lion was free.\n\nExplain how the **pattern of events** in the fable is similar to the pattern of events in \"The Cardboard Regatta.\" Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Explains the shared pattern (a bigger or older character does not think the smaller one can help, then the smaller one solves the problem) with a detail from each text (for example, the lion laughs at the mouse and Lucía keeps saying \"I've got it\"; the mouse chews the ropes and Mateo sees the two problems with the boat). 1 point: Explains the pattern with a detail from only one text, OR gives details from both without explaining the pattern. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "In both texts a larger character turns down a smaller one, and then the smaller one turns out to be the one who helps."
+    },
+    {
       "id": "e4-inf1-01",
       "subject": "ela",
       "grade": 4,
@@ -200,7 +526,7 @@
       "grade": 4,
       "claim": "e-c1",
       "target": "E.G4.C1.T10",
-      "standards": ["L.4.4.a", "RI.4.4"],
+      "standards": ["L.4.4.a", "RI.4.4", "L.4.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e4-inf1",
@@ -346,6 +672,277 @@
       "rubric": "2 points: Explains two changes caused by the Gold Rush, each supported by a detail from the article (for example, people came from around the world; San Francisco grew into a city; new roads, shops, and newspapers; California became a state in 1850; Native peoples lost their lands, homes, and lives). 1 point: Explains one change with support, OR names two changes with no supporting details. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e4-inf1-09",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.b", "RI.4.4", "L.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"Today, **visitors** can walk through Marshall Gold Discovery State Historic Park in Coloma and see a copy of Sutter's sawmill.\"\n\nThe word **visitors** comes from the Latin root *vis*, which means \"to see.\" What are **visitors**?",
+      "choices": [
+        {"id": "a", "text": "people who live in a place all year"},
+        {"id": "b", "text": "people who come to a place to see it"},
+        {"id": "c", "text": "people who build copies of old buildings"},
+        {"id": "d", "text": "people who look for gold to sell"}
+      ],
+      "answer": "b",
+      "explanation": "The root vis means to see, and the sentence says visitors come to see a copy of the sawmill."
+    },
+    {
+      "id": "e4-inf1-10",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.b", "RI.4.4", "L.4.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"California's **Native** peoples had lived on the land for thousands of years, and for them the Gold Rush brought terrible harm.\"\n\nThe word **Native** comes from the Latin root *nat*, which means \"born.\" Which other word shares this root and a related meaning?",
+      "choices": [
+        {"id": "a", "text": "nation, a group of people born into the same land and history"},
+        {"id": "b", "text": "navy, a group of ships"},
+        {"id": "c", "text": "narrow, thin from side to side"},
+        {"id": "d", "text": "notice, to see or pay attention to something"}
+      ],
+      "answer": "a",
+      "explanation": "Nation also comes from nat and is about people born to the same land. The other words do not come from the root nat."
+    },
+    {
+      "id": "e4-inf1-11",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.c", "RI.4.4", "L.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"On a cold morning in January 1848, a carpenter named James Marshall was checking the water **channel** at a sawmill he was building on the American River.\"\n\nRead the dictionary entry for **channel**.\n\n**channel** (CHAN-l) *noun*\n1. a station on a television or radio\n2. a narrow passage dug so that water can flow through it\n3. a way of sending messages from one person to another\n\nWhich meaning of **channel** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "b",
+      "explanation": "The sentence is about water at a sawmill on a river, so channel means a passage for water to flow through."
+    },
+    {
+      "id": "e4-inf1-12",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.5.c", "RI.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"They were the **merchants** who sold shovels, pans, clothing, and food to the miners.\"\n\nWhich word is a **synonym** for **merchants**?",
+      "choices": [
+        {"id": "a", "text": "shopkeepers"},
+        {"id": "b", "text": "carpenters"},
+        {"id": "c", "text": "travelers"},
+        {"id": "d", "text": "miners"}
+      ],
+      "answer": "a",
+      "explanation": "Merchants are people who sell things, and shopkeepers do the same job."
+    },
+    {
+      "id": "e4-inf1-13",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.5.c", "RI.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "In paragraph 4, a miner scoops sand and gravel \"into a **shallow** metal pan.\" Which word is an **antonym** of **shallow**?",
+      "choices": [
+        {"id": "a", "text": "flat"},
+        {"id": "b", "text": "deep"},
+        {"id": "c", "text": "heavy"},
+        {"id": "d", "text": "round"}
+      ],
+      "answer": "b",
+      "explanation": "Shallow means not deep, so deep is its opposite."
+    },
+    {
+      "id": "e4-inf1-14",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T14",
+      "standards": ["L.4.5.b", "RI.4.1", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read the sentences from paragraph 1.\n\n\"Something shiny **caught his eye**. He picked up a small flake and tested it.\"\n\nWhat does the phrase **caught his eye** mean?",
+      "choices": [
+        {"id": "a", "text": "hurt his eye"},
+        {"id": "b", "text": "got his attention"},
+        {"id": "c", "text": "made him close his eyes"},
+        {"id": "d", "text": "blocked his view"}
+      ],
+      "answer": "b",
+      "explanation": "The shiny flake got Marshall's attention, so he picked it up and tested it."
+    },
+    {
+      "id": "e4-inf1-15",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T14",
+      "standards": ["L.4.5.a", "RI.4.1", "L.4.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "A student wrote this sentence in a summary of paragraph 2.\n\nThe news of gold spread like wildfire.\n\nWhat does the simile **spread like wildfire** mean?",
+      "choices": [
+        {"id": "a", "text": "The news caused fires in the hills."},
+        {"id": "b", "text": "The news traveled very quickly to many places."},
+        {"id": "c", "text": "The news was kept a secret."},
+        {"id": "d", "text": "The news made people angry."}
+      ],
+      "answer": "b",
+      "explanation": "A wildfire spreads fast. Paragraph 2 says the news reached the whole state, then the eastern United States and other countries, within a year."
+    },
+    {
+      "id": "e4-inf1-16",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T13",
+      "standards": ["RI.4.7", "RI.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "A timeline goes with the article.\n\n| Date | Event |\n|---|---|\n| January 1848 | Marshall finds gold at Sutter's Mill. |\n| Summer 1848 | People from all over California rush to the hills. |\n| 1849 | Tens of thousands of forty-niners arrive. |\n| 1850 | California becomes the thirty-first state. |\n\nWhat does the timeline help the reader understand most clearly?",
+      "choices": [
+        {"id": "a", "text": "why gold sinks to the bottom of a pan"},
+        {"id": "b", "text": "how quickly California changed after gold was found"},
+        {"id": "c", "text": "which merchants made the most money"},
+        {"id": "d", "text": "how the Native peoples of California were harmed"}
+      ],
+      "answer": "b",
+      "explanation": "Seeing all four events in order shows that California went from the first gold flake to statehood in about two years."
+    },
+    {
+      "id": "e4-inf1-17",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T8",
+      "standards": ["RI.4.7", "RI.4.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e4-inf1",
+      "stem": "A diagram with paragraph 4 shows a miner's pan from the side. Small pieces of gold rest on the bottom of the pan. Sand and small rocks are washing over the edge with the water. Select the sentence from paragraph 4 that the diagram helps explain.",
+      "selectable": [
+        {"id": "s1", "text": "The simplest way was panning."},
+        {"id": "s2", "text": "A miner scooped sand and gravel from a stream into a shallow metal pan, added water, and swirled the pan in circles."},
+        {"id": "s3", "text": "Gold is much heavier than sand and small rocks, so it sank to the bottom of the pan while the lighter material washed over the edge."},
+        {"id": "s4", "text": "Later, miners built long wooden troughs called sluices."}
+      ],
+      "answer": ["s3"],
+      "explanation": "The diagram shows the heavy gold at the bottom and the lighter material washing over the edge, which is what this sentence explains."
+    },
+    {
+      "id": "e4-inf1-18",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T12",
+      "standards": ["RI.4.6", "RI.4.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e4-inf1",
+      "stem": "Read this letter. It was written for this test to show what a forty-niner might have written home.\n\nDear Mother,\nMy back aches from bending over the river all day. Yesterday I found three flakes of gold, but a pound of flour here costs more than I earned. Some nights I wonder why I left home. Still, every morning I tell myself that today will be the lucky day.\n\nHow is the focus of the letter **different** from the focus of the article?",
+      "choices": [
+        {"id": "a", "text": "The letter tells one miner's own experience and feelings, while the article tells about the Gold Rush and its effects on all of California."},
+        {"id": "b", "text": "The letter tells about the whole history of the Gold Rush, while the article tells about one miner."},
+        {"id": "c", "text": "The letter explains how a sluice works, while the article explains panning."},
+        {"id": "d", "text": "The letter and the article both focus mostly on how California became a state."}
+      ],
+      "answer": "a",
+      "explanation": "A firsthand account like the letter shows one person's life and feelings. The article is a secondhand account that gives a wide view of many people and changes."
+    },
+    {
+      "id": "e4-inf1-19",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.6", "RI.4.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-inf1",
+      "stem": "Read this journal entry. It was written for this test to show what a forty-niner might have written.\n\nJune 3. Our wagon crossed the river today. Two oxen nearly drowned, and we lost a barrel of flour. I am so tired I can barely hold this pencil. Sixty more days to California, the guide says.\n\nThe journal entry is a **firsthand** account, and the article is a **secondhand** account. Explain one kind of information the journal gives that the article does not, and one kind of information the article gives that the journal does not. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Names information only the journal gives (for example, one traveler's feelings or a specific day's events such as losing flour or the oxen nearly drowning) AND information only the article gives (for example, that tens of thousands came in 1849, the different routes, or how the Gold Rush changed California), with a detail from each. 1 point: Explains only one side of the comparison, OR both sides with no details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The firsthand account gives personal details from one trip; the secondhand article gives a wide view of many travelers and what followed."
+    },
+    {
+      "id": "e4-inf1-20",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.8", "RI.4.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e4-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 5, the author makes the point that most forty-niners did not get rich. Which reason does the author give to support this point?",
+          "choices": [
+            {"id": "a", "text": "Most miners did not know how to pan for gold."},
+            {"id": "b", "text": "Prices in the mining camps were so high that miners spent much of what they found."},
+            {"id": "c", "text": "The gold in the rivers was all found in the first month."},
+            {"id": "d", "text": "Miners had to give their gold to the owner of the sawmill."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article gives evidence for the reason in Part A?",
+          "choices": [
+            {"id": "a", "text": "\"A miner might spend much of what he found just on food and tools.\""},
+            {"id": "b", "text": "\"Later, miners built long wooden troughs called sluices.\""},
+            {"id": "c", "text": "\"Some traveled for months in covered wagons across plains, deserts, and mountains.\""},
+            {"id": "d", "text": "\"Some even try panning for gold in the river.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The author explains that high prices ate up miners' gold, and gives the evidence that a miner might spend much of what he found on food and tools."
+    },
+    {
+      "id": "e4-inf1-21",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.8", "RI.4.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e4-inf1",
+      "stem": "In paragraph 2, the author makes the point that the news of gold \"did not stay a secret for long.\" Select **two** sentences from the article that give evidence for this point.",
+      "selectable": [
+        {"id": "s1", "text": "At first, Marshall and the mill's owner, John Sutter, tried to keep the news quiet."},
+        {"id": "s2", "text": "By the summer of 1848, people from all over California had rushed to the hills to look for gold."},
+        {"id": "s3", "text": "By the end of the year, the news had reached the eastern United States and other countries around the world."},
+        {"id": "s4", "text": "How did miners find gold?"},
+        {"id": "s5", "text": "Mining was hard, muddy work, and most forty-niners did not get rich."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Both sentences show how fast the news spread: across California by summer and around the world by the end of the year."
+    },
+    {
       "id": "e4-w-01",
       "subject": "ela",
       "grade": 4,
@@ -435,6 +1032,159 @@
       "rubric": "4 points: Organization: clear introduction, related information grouped in paragraphs, linking words connect ideas, and a conclusion that wraps up the essay. Elaboration: specific facts, details, and examples about the place; precise words. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: has an introduction and conclusion; most ideas are grouped. Elaboration: some specific details and examples. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: ideas are loosely grouped or the introduction or conclusion is missing. Elaboration: details are general or listed without explanation. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very few details. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e4-w-06",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Which sentence uses commas and quotation marks correctly?",
+      "choices": [
+        {"id": "a", "text": "\"Can we plant the seeds today? asked my sister.\""},
+        {"id": "b", "text": "\"Can we plant the seeds today?\" asked my sister."},
+        {"id": "c", "text": "Can we plant the seeds today, \"asked my sister.\""},
+        {"id": "d", "text": "\"Can we plant the seeds today\" asked my sister?"}
+      ],
+      "answer": "b",
+      "explanation": "The quotation marks go around only the words that are spoken, and the question mark stays inside the quotation marks."
+    },
+    {
+      "id": "e4-w-07",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this paragraph about a soccer game. One sentence is a compound sentence that is missing a comma. Select the sentence that has the mistake.",
+      "selectable": [
+        {"id": "s1", "text": "Our team played its last game of the season on Saturday."},
+        {"id": "s2", "text": "The other team scored first, and our coach called a time-out."},
+        {"id": "s3", "text": "We tried hard in the second half but the ball kept missing the goal."},
+        {"id": "s4", "text": "In the last minute, my friend kicked the ball into the net."},
+        {"id": "s5", "text": "The game ended in a tie, so both teams shook hands."}
+      ],
+      "answer": ["s3"],
+      "explanation": "A comma belongs before but when it joins two complete sentences: \"We tried hard in the second half, but the ball kept missing the goal.\""
+    },
+    {
+      "id": "e4-w-08",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student wrote this sentence in a report.\n\nThe library will be closed _______ the holiday weekend.\n\nWhich word is spelled correctly and completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "durring"},
+        {"id": "b", "text": "during"},
+        {"id": "c", "text": "doring"},
+        {"id": "d", "text": "duering"}
+      ],
+      "answer": "b",
+      "explanation": "The correct spelling is during."
+    },
+    {
+      "id": "e4-w-09",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the sentences.\n\nThe old door creaked open. Something moved in the dark hallway\n\nThe student wants to end the second sentence in a way that builds suspense. Which punctuation should the student use?",
+      "choices": [
+        {"id": "a", "text": "a period: hallway."},
+        {"id": "b", "text": "three dots: hallway..."},
+        {"id": "c", "text": "a comma: hallway,"},
+        {"id": "d", "text": "a question mark: hallway?"}
+      ],
+      "answer": "b",
+      "explanation": "The three dots make the sentence trail off, which leaves the reader waiting to find out what moved."
+    },
+    {
+      "id": "e4-w-10",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T9",
+      "standards": ["L.4.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story about a surprise party. The student wants to show that a character is very excited. Which sentence uses punctuation to show the most excitement?",
+      "choices": [
+        {"id": "a", "text": "\"You planned all of this for me.\""},
+        {"id": "b", "text": "\"You planned all of this for me?\""},
+        {"id": "c", "text": "\"You planned all of this for me!\""},
+        {"id": "d", "text": "\"You planned all of this, for me.\""}
+      ],
+      "answer": "c",
+      "explanation": "An exclamation point shows strong feeling, such as excitement."
+    },
+    {
+      "id": "e4-w-11",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.6", "W.4.3.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the sentence.\n\n\"I... I d-don't know where the key is,\" the boy _______ nervously.\n\nWhich word best shows how the boy spoke?",
+      "choices": [
+        {"id": "a", "text": "shouted"},
+        {"id": "b", "text": "stammered"},
+        {"id": "c", "text": "whispered"},
+        {"id": "d", "text": "laughed"}
+      ],
+      "answer": "b",
+      "explanation": "Stammered means spoke with stops and repeated sounds, which matches the way his words are written."
+    },
+    {
+      "id": "e4-w-12",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.6", "W.4.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about animals in danger. Read the sentence.\n\nThe California condor is _______, which means there are so few left that it could disappear forever.\n\nWhich word best completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "endangered"},
+        {"id": "b", "text": "enormous"},
+        {"id": "c", "text": "nocturnal"},
+        {"id": "d", "text": "domestic"}
+      ],
+      "answer": "a",
+      "explanation": "Endangered describes an animal that is at risk of dying out, which is what the rest of the sentence explains."
+    },
+    {
+      "id": "e4-w-13",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c2",
+      "target": "E.G4.C2.T8",
+      "standards": ["L.4.6", "W.4.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about protecting wildlife. Read the paragraph.\n\nPeople can help wild animals in many ways. One way is to protect the places where animals live. This work of saving land, water and animals is called _______.\n\nWhich word best completes the paragraph?",
+      "choices": [
+        {"id": "a", "text": "construction"},
+        {"id": "b", "text": "conservation"},
+        {"id": "c", "text": "transportation"},
+        {"id": "d", "text": "decoration"}
+      ],
+      "answer": "b",
+      "explanation": "Conservation is the word for protecting natural places and the animals that live in them."
+    },
+    {
       "id": "e4-r-01",
       "subject": "ela",
       "grade": 4,
@@ -491,6 +1241,277 @@
       ],
       "answer": "a",
       "explanation": "Source 1 comes from an expert group and gives measured information. Source 2 is one person's guess."
+    },
+    {
+      "id": "e4-r-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c4",
+      "target": "E.G4.C4.T2",
+      "standards": ["RI.4.6", "W.4.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching a big storm that hit a town. Read the two sources.\n\n**Source 1 (a student's diary):** The wind woke me at midnight. I heard a crack and our big pine tree fell across the driveway. My little sister cried, so we all slept in the hallway with flashlights.\n\n**Source 2 (a news article):** The storm brought winds of up to 60 miles per hour. More than 200 trees fell across the town, and 3,000 homes lost power. Crews worked for two days to clear the roads.\n\nWhich **two** kinds of information appear **only** in the firsthand account, Source 1? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "how one family felt and what they did during the storm"},
+        {"id": "b", "text": "how many homes lost power"},
+        {"id": "c", "text": "what the writer heard when the tree fell"},
+        {"id": "d", "text": "how fast the wind blew"},
+        {"id": "e", "text": "how long it took crews to clear the roads"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "The diary tells one person's feelings and what the writer heard. The news article gives numbers about the whole town."
+    },
+    {
+      "id": "e4-r-05",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c4",
+      "target": "E.G4.C4.T3",
+      "standards": ["RI.4.7", "W.4.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about how students get to school. The student found this chart from a class survey.\n\n| How students get to school | Number of students |\n|---|---|\n| Walk | 9 |\n| Bus | 12 |\n| Car | 6 |\n| Bike | 3 |\n\nWhich sentence should the student add to the report, based on the chart?",
+      "choices": [
+        {"id": "a", "text": "More students ride the bus than use any other way to get to school."},
+        {"id": "b", "text": "Most students live far away from school."},
+        {"id": "c", "text": "Biking is the safest way to get to school."},
+        {"id": "d", "text": "Students who walk get to school the earliest."}
+      ],
+      "answer": "a",
+      "explanation": "The chart shows 12 students ride the bus, the largest number. It does not tell distance, safety or arrival times."
+    },
+    {
+      "id": "e4-inf2-01",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T8",
+      "standards": ["RI.4.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "According to the article, what do condors eat?",
+      "choices": [
+        {"id": "a", "text": "small animals they catch while flying"},
+        {"id": "b", "text": "fish from rivers and lakes"},
+        {"id": "c", "text": "the bodies of large animals that have already died"},
+        {"id": "d", "text": "seeds and berries that grow in canyons"}
+      ],
+      "answer": "c",
+      "explanation": "Paragraph 2 says condors are scavengers that eat the bodies of large animals that have already died."
+    },
+    {
+      "id": "e4-inf2-02",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T10",
+      "standards": ["L.4.4.a", "RI.4.4", "L.4.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Condors are **scavengers**. They do not hunt.\"\n\nWhat does the word **scavengers** mean?",
+      "choices": [
+        {"id": "a", "text": "animals that eat food they find instead of hunting it"},
+        {"id": "b", "text": "animals that fly long distances each year"},
+        {"id": "c", "text": "animals that live only in zoos"},
+        {"id": "d", "text": "animals that hunt in large groups"}
+      ],
+      "answer": "a",
+      "explanation": "The next sentences say condors do not hunt and eat animals that have already died."
+    },
+    {
+      "id": "e4-inf2-03",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T9",
+      "standards": ["RI.4.2", "RI.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "Which sentence best states the main idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Condors have wider wings than any other bird in the world."},
+        {"id": "b", "text": "California condors almost disappeared, but people's hard work has helped them return to the wild."},
+        {"id": "c", "text": "Zoos are the best place for all birds to live."},
+        {"id": "d", "text": "Hunters in California must use bullets made without lead."}
+      ],
+      "answer": "b",
+      "explanation": "The article tells how condors nearly died out and how breeding, releases and new rules brought them back. The other choices are details or are not stated."
+    },
+    {
+      "id": "e4-inf2-04",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T8",
+      "standards": ["RI.4.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e4-inf2",
+      "stem": "Which **two** reasons from the article explain why the number of condors dropped? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "A female lays only one egg at a time."},
+        {"id": "b", "text": "Condors could not find enough fish to eat."},
+        {"id": "c", "text": "Condors swallowed lead from bullet pieces in meat."},
+        {"id": "d", "text": "Condors flew away to live in other countries."},
+        {"id": "e", "text": "Condors flapped their wings too much and grew tired."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraph 3 explains that condors raise young slowly, and paragraph 4 explains lead poisoning."
+    },
+    {
+      "id": "e4-inf2-05",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T9",
+      "standards": ["RI.4.2", "RI.4.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e4-inf2",
+      "stem": "Select **two** sentences that best show that people are still working to protect condors.",
+      "selectable": [
+        {"id": "s1", "text": "Condors are scavengers."},
+        {"id": "s2", "text": "By 1982, only 22 condors were left in the wild."},
+        {"id": "s3", "text": "Teams still catch wild condors to test their blood for lead and to treat birds that are sick."},
+        {"id": "s4", "text": "Since 2019, California law has required hunters to use bullets made without lead."},
+        {"id": "s5", "text": "In the 1980s, people had to make a hard choice."}
+      ],
+      "answer": ["s3", "s4"],
+      "explanation": "Paragraph 8 describes blood tests and the law about lead-free bullets, two ways people protect condors now."
+    },
+    {
+      "id": "e4-inf2-06",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.3", "RI.4.1"],
+      "dok": 2,
+      "type": "ebsr",
+      "passage": "e4-inf2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Why did keepers feed some chicks with puppets?",
+          "choices": [
+            {"id": "a", "text": "The puppets helped the chicks learn to fly."},
+            {"id": "b", "text": "The chicks would not eat unless they saw a puppet."},
+            {"id": "c", "text": "The keepers wanted the chicks to stay away from people after they were set free."},
+            {"id": "d", "text": "The puppets kept the chicks from eating lead."}
+          ],
+          "answer": "c"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"That way, the young birds did not get used to people, which would put them in danger once they were set free.\""},
+            {"id": "b", "text": "\"Zoos in California, including the Los Angeles Zoo and the San Diego Zoo Safari Park, began breeding the birds.\""},
+            {"id": "c", "text": "\"In 1992, the first condors raised in this program were released back into the wild.\""},
+            {"id": "d", "text": "\"Instead of flapping, a condor often soars on rising air, circling slowly over hills and canyons.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "Paragraph 6 says the puppets kept chicks from getting used to people, which would be dangerous in the wild."
+    },
+    {
+      "id": "e4-inf2-07",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.3", "RI.4.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e4-inf2",
+      "stem": "Explain how capturing all of the wild condors in the 1980s helped the species survive. Use details from the article to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that capturing the condors kept them safe from dangers such as lead and let them raise chicks in zoos, which led to more condors that could be released, AND supports this with at least one detail (for example, only 22 were left in the wild in 1982; zoos bred the birds; the first releases were in 1992; there were 566 condors at the end of 2024). 1 point: Gives a reasonable explanation with no detail, OR lists details without explaining how capture helped. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e4-inf2-08",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T13",
+      "standards": ["RI.4.7", "RI.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "A student made this timeline from the article.\n\n| Year | Event |\n|---|---|\n| 1982 | Only 22 condors are left in the wild. |\n| 1987 | ? |\n| 1992 | The first condors raised in the program are released. |\n| 2019 | California requires bullets made without lead. |\n\nWhich event belongs in the empty box?",
+      "choices": [
+        {"id": "a", "text": "There are 566 condors in the world."},
+        {"id": "b", "text": "All of the remaining wild condors have been captured."},
+        {"id": "c", "text": "Scientists find out that lead is dangerous to condors."},
+        {"id": "d", "text": "Condors begin flying near the Grand Canyon."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 5 says that by 1987 all of the remaining wild condors had been captured."
+    },
+    {
+      "id": "e4-inf2-09",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T11",
+      "standards": ["RI.4.8", "RI.4.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e4-inf2",
+      "stem": "The author says, \"Lead poisoning is still the biggest threat to condors today.\" Select **two** sentences the author uses to explain how lead reaches a condor.",
+      "selectable": [
+        {"id": "s1", "text": "Scientists studied the birds and found a serious danger: lead."},
+        {"id": "s2", "text": "When an animal is shot with a lead bullet and part of it is left behind, tiny pieces of the bullet stay in the meat."},
+        {"id": "s3", "text": "A condor that eats that meat swallows the lead, which is a poison."},
+        {"id": "s4", "text": "A female lays just one egg at a time, so the population cannot grow back quickly when birds die."},
+        {"id": "s5", "text": "By cleaning up dead animals, condors do an important job in nature."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Paragraph 4 explains that bullet pieces stay in meat and condors swallow them when they eat."
+    },
+    {
+      "id": "e4-inf2-10",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T12",
+      "standards": ["RI.4.6", "RI.4.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "Imagine a volunteer wrote this journal entry after watching a condor release.\n\n*The crate door opened, and for a long minute nothing happened. Then the young condor stepped out, stretched its huge black wings, and hopped onto a rock. When it finally lifted into the wind, I forgot to breathe. Everyone around me was quiet.*\n\nHow is the journal entry different from the article?",
+      "choices": [
+        {"id": "a", "text": "The journal entry gives more facts and numbers about how many condors are alive."},
+        {"id": "b", "text": "The journal entry tells how one person felt while watching, and the article gives facts about the whole history of condors."},
+        {"id": "c", "text": "The journal entry explains why lead is dangerous, and the article does not."},
+        {"id": "d", "text": "The journal entry and the article both tell about the condor program from far away, with no feelings."}
+      ],
+      "answer": "b",
+      "explanation": "A firsthand account shares what the writer saw and felt at one event. The article is a secondhand account with facts about many years."
+    },
+    {
+      "id": "e4-inf2-11",
+      "subject": "ela",
+      "grade": 4,
+      "claim": "e-c1",
+      "target": "E.G4.C1.T13",
+      "standards": ["RI.4.5", "RI.4.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e4-inf2",
+      "stem": "How does the author organize paragraphs 3 through 7?",
+      "choices": [
+        {"id": "a", "text": "by comparing condors with other large birds"},
+        {"id": "b", "text": "by describing events in time order, from when condors were disappearing to today"},
+        {"id": "c", "text": "by listing the steps for raising a chick in a zoo"},
+        {"id": "d", "text": "by giving different opinions about where condors should live"}
+      ],
+      "answer": "b",
+      "explanation": "The paragraphs move from 1982 to 1987 to 1992 to 2024, telling what happened in order."
     }
   ]
 }

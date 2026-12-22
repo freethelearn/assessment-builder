@@ -8,7 +8,7 @@
       "grade": 7,
       "claim": "e-c1",
       "target": "E.G7.C1.T3",
-      "standards": ["L.7.4.a", "RL.7.4"],
+      "standards": ["L.7.4.a", "RL.7.4", "L.7.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e7-lit1",
@@ -89,7 +89,7 @@
       "grade": 7,
       "claim": "e-c1",
       "target": "E.G7.C1.T7",
-      "standards": ["L.7.5.a", "RL.7.4"],
+      "standards": ["L.7.5.a", "RL.7.4", "L.7.5"],
       "dok": 3,
       "type": "multiple-choice",
       "passage": "e7-lit1",
@@ -150,7 +150,7 @@
         {
           "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
           "choices": [
-            {"id": "a", "text": "\"He had worked at Valley View Middle School for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.\""},
+            {"id": "a", "text": "\"He had worked at the school for thirty-one years, longer than any teacher, and he seemed to know the history of every crack in the concrete.\""},
             {"id": "b", "text": "\"The wave was still there, curling across the left side of the wall, but now it broke into a shower of blossoms that drifted to the right and became the branches of an apricot orchard.\""},
             {"id": "c", "text": "\"Amira felt her face go stiff.\""},
             {"id": "d", "text": "\"It took Amira and a crew of twelve volunteers most of May to paint it.\""}
@@ -175,12 +175,232 @@
       "rubric": "2 points: Explains that Amira now sees the mural as belonging to the school community rather than only to herself, AND supports this with at least one detail from the story (for example, she designed the wave for herself; she reacted stiffly to the council's requests; she realized she never thought about future students; she included the orchard, the falcon, and the beaker; Mr. Ortega's reaction to the man on the ladder). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the word shows. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e7-lit1-09",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.4.c", "RL.7.4", "L.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"Amira Haddad drew the design for the mural eleven times before she was satisfied: a huge, curling ocean wave in deep blues and greens, with a single small surfer balanced at its **crest**.\"\n\nRead the dictionary entry for **crest**.\n\n**crest** (krest) *noun*\n1. a tuft of feathers on the top of a bird's head\n2. the highest point of a wave or a hill\n3. a design used as the symbol of a family or a group\n\nWhich meaning of **crest** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "b",
+      "explanation": "The surfer is balanced at the top of the wave, so crest means the highest point of a wave."
+    },
+    {
+      "id": "e7-lit1-10",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.4.d", "RL.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Mr. Ortega laughed, but **not unkindly**.\"\n\nA student first guesses that **not unkindly** means \"in a mean way.\" Which detail from paragraph 7 shows that this guess is **wrong**?",
+      "choices": [
+        {"id": "a", "text": "Mr. Ortega goes on to share a memory about his father and the apricot orchards with Amira."},
+        {"id": "b", "text": "Mr. Ortega points his broom handle toward the parking lot."},
+        {"id": "c", "text": "Mr. Ortega says the place turned white and pink every spring."},
+        {"id": "d", "text": "Mr. Ortega pauses before he finishes speaking."}
+      ],
+      "answer": "a",
+      "explanation": "Not unkindly means in a friendly way. Mr. Ortega does not mock Amira; he shares a personal memory that helps her."
+    },
+    {
+      "id": "e7-lit1-11",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.5.b", "RL.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "In paragraph 4, Mr. Ortega, the custodian, \"was sweeping the walkway nearby.\" Which pair of words has the **same relationship** as *custodian* and *sweeping*?",
+      "choices": [
+        {"id": "a", "text": "chef : cooking"},
+        {"id": "b", "text": "broom : dust"},
+        {"id": "c", "text": "school : student"},
+        {"id": "d", "text": "quiet : loud"}
+      ],
+      "answer": "a",
+      "explanation": "Sweeping is a task a custodian does, just as cooking is a task a chef does. The relationship is worker to task."
+    },
+    {
+      "id": "e7-lit1-12",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.5.c", "RL.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "Read the sentence from paragraph 10.\n\n\"Jaylen **studied** it for a long time.\"\n\nWhy does the author use **studied** instead of a word such as **glanced at**?",
+      "choices": [
+        {"id": "a", "text": "Studied suggests that Jaylen was confused by the sketch."},
+        {"id": "b", "text": "Studied suggests that Jaylen looked carefully and took the new design seriously."},
+        {"id": "c", "text": "Studied suggests that Jaylen was about to reject the design."},
+        {"id": "d", "text": "Studied suggests that Jaylen was bored at the meeting."}
+      ],
+      "answer": "b",
+      "explanation": "Both words describe looking, but studied suggests close attention, which fits Jaylen's respectful reaction, \"It's still yours, though. I can tell.\""
+    },
+    {
+      "id": "e7-lit1-13",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T6",
+      "standards": ["RL.7.5", "RL.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "A student turned paragraph 3 of the story into a scene from a play. Read the scene.\n\n*(The meeting ends. JAYLEN and the council members leave. AMIRA stays behind, alone, holding her drawing.)*\n\n**AMIRA:** \"Make it brighter.\" \"Add some kids.\" I drew this wave eleven times. Eleven! And now it belongs to a list. I told them I would think about it. I always say that when I mean no.\n\nThis speech is a **soliloquy**, a speech a character gives alone on stage. What does the soliloquy do that the narration in the story does differently?",
+      "choices": [
+        {"id": "a", "text": "It lets the audience hear Amira's private feelings in her own words, while the story uses a narrator to tell them."},
+        {"id": "b", "text": "It shows what Jaylen is thinking after he leaves the meeting."},
+        {"id": "c", "text": "It explains the history of the apricot orchards."},
+        {"id": "d", "text": "It lets Amira tell the council members that she will change the design."}
+      ],
+      "answer": "a",
+      "explanation": "In the story, the narrator says Amira's face went stiff and that she said she would think about it when she meant no. In the play, she speaks those thoughts aloud to the audience."
+    },
+    {
+      "id": "e7-lit1-14",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T6",
+      "standards": ["RL.7.5", "RL.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit1",
+      "stem": "A student wrote a poem about the story. Read the poem.\n\nI drew a wave that rose for me alone,\na single surfer riding at its height.\nI guarded every line I called my own,\nand any change felt wrong, and nothing right.\n\nThen someone spoke of blossoms on the trees,\nof hands that picked the fruit before my time.\nThe wave broke open, scattering like these.\n\n*Now every hand that passes adds a line.*\n\nThe poem ends with one line set apart in its own stanza. How does this structure add to the poem's meaning?",
+      "choices": [
+        {"id": "a", "text": "It sets apart the speaker's new idea that the mural belongs to everyone, just as Amira paints \"Ours\" at the end of the story."},
+        {"id": "b", "text": "It shows that the speaker has run out of things to say."},
+        {"id": "c", "text": "It repeats the first line of the poem to show that nothing has changed."},
+        {"id": "d", "text": "It introduces a new character who has not appeared in the poem."}
+      ],
+      "answer": "a",
+      "explanation": "Setting the last line apart gives weight to the speaker's change, from a wave \"for me alone\" to a mural shared by everyone who passes."
+    },
+    {
+      "id": "e7-lit1-15",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T5",
+      "standards": ["RL.7.6", "RL.7.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraphs 2 and 3, how does the author contrast Jaylen's point of view about the mural with Amira's?",
+          "choices": [
+            {"id": "a", "text": "Jaylen sees the mural as something that should please the whole school, while Amira sees it as her own artwork."},
+            {"id": "b", "text": "Jaylen thinks the mural should be painted by professionals, while Amira wants students to paint it."},
+            {"id": "c", "text": "Jaylen thinks the wave is perfect as it is, while Amira wants to add the falcon."},
+            {"id": "d", "text": "Jaylen and Amira both want the mural to show the science fair."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Her excitement lasted exactly one meeting.\""},
+            {"id": "b", "text": "\"People want the falcon in it, since it's our mascot,\" he said."},
+            {"id": "c", "text": "\"It was the color of old oatmeal, scuffed with sneaker marks along the bottom.\""},
+            {"id": "d", "text": "\"It took Amira and a crew of twelve volunteers most of May to paint it.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Jaylen reads a list of what students and teachers want, while the narrator shows that Amira feels her design is being taken from her."
+    },
+    {
+      "id": "e7-lit1-16",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.6", "RL.7.1", "RL.7.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-lit1",
+      "stem": "Amira and Mr. Ortega look at the same blank wall in paragraphs 4 through 7. Explain how the author develops and contrasts their points of view about the wall and the place where the school stands. Use details from the story.",
+      "answer": null,
+      "rubric": "2 points: Explains the contrast (Amira sees the wall as a place for her own design and is upset that others want changes; Mr. Ortega sees the place as part of a longer history, remembering the apricot orchards his father worked in) AND supports it with details (for example, Amira \"glared at the blank wall\" and says the mural will \"look like an ad for school supplies\"; Mr. Ortega says, \"Nobody here remembers that anymore.\"). 1 point: Describes only one point of view, OR describes both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Amira thinks about her own design, while Mr. Ortega thinks about the history of the land, and his view changes hers."
+    },
+    {
+      "id": "e7-lit1-17",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.9", "RL.7.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-lit1",
+      "stem": "Read this short historical account. It was written for this test.\n\nIn the early 1900s, many of California's valleys were covered with fruit orchards. Apricots, prunes and cherries were grown, dried and shipped across the country. In the decades after World War II, the population grew quickly. Many orchards were cleared to make room for houses, highways, shopping centers and schools.\n\nAnswer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How is the story's portrayal of the orchards **different** from the historical account's?",
+          "choices": [
+            {"id": "a", "text": "The story shows the orchards through one person's memory of his father, while the account gives general facts about many valleys and what replaced the orchards."},
+            {"id": "b", "text": "The story says the orchards grew prunes and cherries, while the account mentions only apricots."},
+            {"id": "c", "text": "The story explains why the population grew, while the account describes a mural."},
+            {"id": "d", "text": "The story says the orchards are still there today, while the account says they were cleared."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"My father picked fruit in these orchards when he was young.\""},
+            {"id": "b", "text": "\"Amira looked at the wall again.\""},
+            {"id": "c", "text": "\"Jaylen studied it for a long time.\""},
+            {"id": "d", "text": "\"Amira did not sign her name in the corner, where artists usually do.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "Mr. Ortega remembers the orchards through his father's work, which makes the history personal. The account gives a wide view with no single person in it."
+    },
+    {
+      "id": "e7-lit1-18",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.9", "RL.7.1", "RL.7.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-lit1",
+      "stem": "Read this short historical account. It was written for this test.\n\nIn the early 1900s, many of California's valleys were covered with fruit orchards. Each spring, visitors drove out to see the blossoms. In the decades after World War II, many orchards were cleared to make room for houses, highways and schools, and few traces of them remain today.\n\nExplain how the story uses the historical facts in this account and what the story adds that a historical account does not. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Explains that the story uses the same history (orchards once covered the land, visitors came to see the blossoms, a school now stands where trees grew) AND explains what the story adds (a character's memory of his father picking fruit, the feeling that \"nobody here remembers,\" and Amira turning the history into a mural), with details from both texts. 1 point: Explains only how the story uses the history or only what it adds, OR gives both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The story keeps the facts of the account but adds a personal memory and shows how one student responds to that history."
+    },
+    {
       "id": "e7-inf1-01",
       "subject": "ela",
       "grade": 7,
       "claim": "e-c1",
       "target": "E.G7.C1.T10",
-      "standards": ["L.7.4.b", "RI.7.4"],
+      "standards": ["L.7.4.b", "RI.7.4", "L.7.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e7-inf1",
@@ -348,6 +568,288 @@
       "rubric": "2 points: Explains that scientists overlap (cross-date) matching ring patterns from living trees, dead trees, and old wood to extend the record backward, AND connects this to bristlecone pines, whose decay-resistant wood lets scientists sample trees that died long ago. 1 point: Explains cross-dating OR the role of bristlecones, but does not connect them, OR gives a general answer with no details from the article. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e7-inf1-09",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.c", "RI.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"A series of rings therefore works like a **record** of the weather, written in wood.\"\n\nRead the dictionary entry for **record**.\n\n**record**\n*noun* (REK-erd) 1. a written or saved account of facts or events\n*verb* (rih-KORD) 2. to write down or save information so it can be used later\n\nHow is **record** pronounced in the sentence, and what part of speech is it?",
+      "choices": [
+        {"id": "a", "text": "REK-erd, a noun"},
+        {"id": "b", "text": "rih-KORD, a verb"},
+        {"id": "c", "text": "REK-erd, a verb"},
+        {"id": "d", "text": "rih-KORD, a noun"}
+      ],
+      "answer": "a",
+      "explanation": "In the sentence, record names a thing, an account of the weather, so it is a noun pronounced REK-erd."
+    },
+    {
+      "id": "e7-inf1-10",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.c", "RI.7.4", "L.7.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"When it is pulled out, it holds a thin **core** of wood that shows the rings from the bark toward the center.\"\n\nRead the dictionary entry for **core**.\n\n**core** (kor) *noun*\n1. the hard center of some fruits, such as an apple, that holds the seeds\n2. a long, narrow sample cut out of something with a hollow tool\n3. the most important part of something\n\nWhich meaning of **core** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "b",
+      "explanation": "The increment borer is a hollow tube that pulls out a thin piece of wood, which matches meaning 2."
+    },
+    {
+      "id": "e7-inf1-11",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.4.d", "RI.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"When a low fire burns through a forest, it may **scorch** one side of a tree without killing it.\"\n\nA student guesses that **scorch** means \"to burn the surface of something.\" Which sentence from the article best helps the student confirm this guess?",
+      "choices": [
+        {"id": "a", "text": "\"The tree heals over the wound, leaving a scar buried in its rings.\""},
+        {"id": "b", "text": "\"Trees also preserve evidence of past fires.\""},
+        {"id": "c", "text": "\"Researchers do not need to cut down a tree to read its rings.\""},
+        {"id": "d", "text": "\"Just beneath the bark is a thin layer of living cells that divide to produce new wood.\""}
+      ],
+      "answer": "a",
+      "explanation": "A wound that the tree can heal over shows that the fire burned only the outside of the tree, which fits the guess."
+    },
+    {
+      "id": "e7-inf1-12",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.5.b", "RI.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "In paragraph 3, the author explains that in a good year a tree adds a **wide** ring. Which word from paragraph 3 is an **antonym** of **wide** as it is used there?",
+      "choices": [
+        {"id": "a", "text": "thin"},
+        {"id": "b", "text": "drought"},
+        {"id": "c", "text": "pattern"},
+        {"id": "d", "text": "record"}
+      ],
+      "answer": "a",
+      "explanation": "In a dry or cold year, the tree adds \"only a thin one.\" Thin is the opposite of wide."
+    },
+    {
+      "id": "e7-inf1-13",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.5.c", "RI.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"High in the White Mountains, near the Nevada border, Great Basin bristlecone pines **cling** to rocky slopes where little else can survive.\"\n\nWhy does the author use **cling** instead of a word such as **grow**?",
+      "choices": [
+        {"id": "a", "text": "Cling suggests that the trees hold on tightly in a harsh place where it is hard to survive."},
+        {"id": "b", "text": "Cling suggests that the trees grow very fast."},
+        {"id": "c", "text": "Cling suggests that the trees are about to fall over."},
+        {"id": "d", "text": "Cling suggests that the trees were planted by people."}
+      ],
+      "answer": "a",
+      "explanation": "Cling means hold on tightly, which matches the rest of the sentence: the slopes are rocky and little else can survive there."
+    },
+    {
+      "id": "e7-inf1-14",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T10",
+      "standards": ["L.7.6", "RI.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"**Archaeologists** still use tree-ring dating today, because a well-preserved beam can show the exact year its tree was cut.\"\n\nBased on paragraph 6, what do **archaeologists** study?",
+      "choices": [
+        {"id": "a", "text": "how stars and the sun affect Earth"},
+        {"id": "b", "text": "how people lived in the past, using buildings and objects they left behind"},
+        {"id": "c", "text": "how trees grow new cells under the bark"},
+        {"id": "d", "text": "how fires spread through forests"}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 6 connects tree-ring dating to beams in ancient buildings. Archaeologists study the past by examining what people built and left behind."
+    },
+    {
+      "id": "e7-inf1-15",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T12",
+      "standards": ["RI.7.6", "RI.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "What is the author's main purpose in paragraph 10?",
+      "choices": [
+        {"id": "a", "text": "to encourage readers to look closely at tree rings and see them as a record still being studied"},
+        {"id": "b", "text": "to warn readers not to cut down trees"},
+        {"id": "c", "text": "to explain how an increment borer works"},
+        {"id": "d", "text": "to argue that tree-ring science is no longer useful"}
+      ],
+      "answer": "a",
+      "explanation": "The author speaks directly to the reader (\"take a closer look\") and calls the rings a record that people are still learning to read."
+    },
+    {
+      "id": "e7-inf1-16",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.6", "RI.7.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** Which statement best describes the author's point of view about tree rings?",
+          "choices": [
+            {"id": "a", "text": "Tree rings are a surprisingly rich source of information about the past."},
+            {"id": "b", "text": "Tree rings are interesting but too hard for scientists to use."},
+            {"id": "c", "text": "Tree rings matter only for finding out how old a tree is."},
+            {"id": "d", "text": "Tree rings should be studied only in living trees."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which **two** phrases from the article best show the author's point of view? Select **two** answers.",
+          "choices": [
+            {"id": "a", "text": "\"they hold a surprising amount of information\""},
+            {"id": "b", "text": "\"Just beneath the bark is a thin layer of living cells\""},
+            {"id": "c", "text": "\"that is where things get interesting\""},
+            {"id": "d", "text": "\"a hollow metal tube that is twisted into the trunk by hand\""},
+            {"id": "e", "text": "\"Later in the season, growth slows\""}
+          ],
+          "answer": ["a", "c"]
+        }
+      ],
+      "explanation": "Words such as \"surprising\" and \"interesting\" show that the author wants readers to see tree rings as full of information."
+    },
+    {
+      "id": "e7-inf1-17",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T13",
+      "standards": ["RI.7.7", "RI.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-inf1",
+      "stem": "A short video shows a scientist twisting a long metal tool into the trunk of a pine tree. After a minute, the scientist pulls the tool out and slides a pencil-thin stick of wood onto a tray. The camera zooms in on the stick, where the light and dark bands are easy to see.\n\nWhich information does paragraph 5 include that the video does **not** show?",
+      "choices": [
+        {"id": "a", "text": "that the small hole usually does not seriously harm the tree"},
+        {"id": "b", "text": "that the tool is twisted into the trunk by hand"},
+        {"id": "c", "text": "that the sample is a thin piece of wood"},
+        {"id": "d", "text": "that the sample shows light and dark bands"}
+      ],
+      "answer": "a",
+      "explanation": "The video shows how the tool is used and what the core looks like, but only the article explains that the hole usually does not seriously harm the tree."
+    },
+    {
+      "id": "e7-inf1-18",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.7", "RI.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-inf1",
+      "stem": "An animated video explains paragraph 4. It shows two strips of wood side by side. One strip slides along the other until their wide and narrow bands line up, and then dates appear above each band.\n\nExplain what the animation shows more clearly than the written paragraph, and what the written paragraph explains that the animation alone does not. Use details from paragraph 4.",
+      "answer": null,
+      "rubric": "2 points: Explains what the animation shows more clearly (for example, how the matching patterns of wide and narrow rings line up and how the dates move from one sample to the other) AND what the paragraph explains that the animation does not (for example, that the living tree's outer ring formed this year so its rings can be counted backward, that the samples can come from living trees, dead trees and old timber, or that overlapping many samples builds records thousands of years long). 1 point: Explains only one side, OR gives both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The animation makes the matching easy to see; the text explains why the matching works and how records are built from many overlapping samples."
+    },
+    {
+      "id": "e7-inf1-19",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.8", "RI.7.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e7-inf1",
+      "stem": "In paragraph 3, the author claims that \"a series of rings therefore works like a record of the weather, written in wood.\" Select **two** sentences from the article that give the most relevant evidence for this claim.",
+      "selectable": [
+        {"id": "s1", "text": "In a year with plenty of water and good growing conditions, a tree adds a wide ring."},
+        {"id": "s2", "text": "In a year of drought or unusual cold, the tree adds only a thin one."},
+        {"id": "s3", "text": "Researchers do not need to cut down a tree to read its rings."},
+        {"id": "s4", "text": "The small hole usually does not seriously harm the tree."},
+        {"id": "s5", "text": "The next time you pass a stump, take a closer look."}
+      ],
+      "answer": ["s1", "s2"],
+      "explanation": "These sentences show how good and bad weather years leave different ring widths, which is why the rings act as a weather record."
+    },
+    {
+      "id": "e7-inf1-20",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.8", "RI.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-inf1",
+      "stem": "In paragraph 5, the author claims that the hole made by an increment borer \"usually does not seriously harm the tree.\" Evaluate this claim. Does the author give enough evidence to support it? Explain your answer using details from the article.",
+      "answer": null,
+      "rubric": "2 points: Recognizes that the author states the claim without supporting evidence (no study, data, or example of trees that survived after being sampled) AND explains what kind of evidence would make the claim stronger or why the reader cannot fully judge it, with reference to paragraph 5. 1 point: Says the evidence is or is not enough but gives a weak or general reason. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "The claim is reasonable, but paragraph 5 offers no evidence for it, so a careful reader would want more support."
+    },
+    {
+      "id": "e7-inf1-21",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T11",
+      "standards": ["RI.7.9", "RI.7.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-inf1",
+      "stem": "Read this excerpt from another article about tree rings. It was written for this test.\n\nTree rings may be the best warning we have about water. Each thin ring is a dry year, and long runs of thin rings show droughts that lasted decades. Water planners who ignore this record are betting that the future will look like the last hundred years. The trees say otherwise.\n\nAnswer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the author of the excerpt shape the topic differently from the author of \"Reading the Rings\"?",
+          "choices": [
+            {"id": "a", "text": "The excerpt focuses on drought and argues that planners should act on tree-ring evidence, while \"Reading the Rings\" presents drought as one of many things tree rings reveal."},
+            {"id": "b", "text": "The excerpt explains how to use an increment borer, while \"Reading the Rings\" focuses only on drought."},
+            {"id": "c", "text": "The excerpt says tree rings cannot show past droughts, while \"Reading the Rings\" says they can."},
+            {"id": "d", "text": "The excerpt and \"Reading the Rings\" both focus mainly on fire scars."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from \"Reading the Rings\" shows how that article presents drought?",
+          "choices": [
+            {"id": "a", "text": "\"Today, tree-ring records also help scientists understand drought.\""},
+            {"id": "b", "text": "\"Tree rings have helped answer questions in many fields.\""},
+            {"id": "c", "text": "\"Scientists use this fact in a method called cross-dating.\""},
+            {"id": "d", "text": "\"Then growth stops until the next year.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The word \"also\" shows that \"Reading the Rings\" treats drought as one more use of tree rings, while the excerpt makes drought its whole argument."
+    },
+    {
       "id": "e7-w-01",
       "subject": "ela",
       "grade": 7,
@@ -438,6 +940,44 @@
       "rubric": "4 points: Organization: clear introduction that previews the topic, ideas grouped logically, varied transitions, and a conclusion that follows from the explanation. Elaboration: relevant facts, definitions, details, and examples fully develop the topic; precise language and formal style. Conventions: grammar, usage, punctuation, and spelling are almost always correct. 3 points: Organization: adequate introduction, mostly logical grouping, some transitions, and a conclusion. Elaboration: adequate details and examples. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: uneven grouping or a weak introduction or conclusion. Elaboration: details are general or only partly explained. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e7-w-06",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T8",
+      "standards": ["L.7.6", "W.7.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a science report. Read the sentence.\n\nThe scientists looked at the data from all four years to _______ whether the new fertilizer helped the plants grow.\n\nWhich word is the most precise academic word for the blank?",
+      "choices": [
+        {"id": "a", "text": "determine"},
+        {"id": "b", "text": "guess"},
+        {"id": "c", "text": "like"},
+        {"id": "d", "text": "hope"}
+      ],
+      "answer": "a",
+      "explanation": "Determine means to find out by studying evidence, which is what scientists do with data."
+    },
+    {
+      "id": "e7-w-07",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c2",
+      "target": "E.G7.C2.T8",
+      "standards": ["L.7.6", "W.7.2.d"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about ecosystems. Read the sentences.\n\nWolves hunt elk in the park. Because wolves eat elk, wolves are the _______, and elk are the prey.\n\nWhich word correctly completes the sentence?",
+      "choices": [
+        {"id": "a", "text": "predators"},
+        {"id": "b", "text": "producers"},
+        {"id": "c", "text": "decomposers"},
+        {"id": "d", "text": "habitats"}
+      ],
+      "answer": "a",
+      "explanation": "A predator is an animal that hunts and eats other animals, which are called prey."
+    },
+    {
       "id": "e7-r-01",
       "subject": "ela",
       "grade": 7,
@@ -494,6 +1034,309 @@
       ],
       "answer": "b",
       "explanation": "Choice B restates the ideas in new words and names the source. Choice A copies the source word for word, C leaves out causes, and D comes from Source 1."
+    },
+    {
+      "id": "e7-r-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T2",
+      "standards": ["RI.7.6", "W.7.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching whether cell phones should be allowed in middle school classrooms. Read the source.\n\n**Source (an opinion column):** Some people argue that phones are useful tools for looking things up in class. That may be true for high school students. But in middle school, the constant buzz of notifications pulls attention away from learning. Phones should stay in lockers until the final bell.\n\nHow does the author distinguish the column's position from the position of others?",
+      "choices": [
+        {"id": "a", "text": "The author describes what some people argue, partly agrees, and then explains why middle school is different."},
+        {"id": "b", "text": "The author lists facts without giving an opinion."},
+        {"id": "c", "text": "The author agrees completely with people who want phones in class."},
+        {"id": "d", "text": "The author quotes a scientist who disagrees with the column."}
+      ],
+      "answer": "a",
+      "explanation": "The author presents the other side (\"Some people argue\"), grants a point (\"That may be true\"), then states a different position with \"But.\""
+    },
+    {
+      "id": "e7-r-05",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T2",
+      "standards": ["RI.7.8", "W.7.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is evaluating this claim from a website: **\"Eating breakfast helps students do better in school.\"** Read the evidence the website gives.\n\n1. A study of 2,000 students found that those who ate breakfast scored higher on morning math tests.\n2. Teachers in the study said students who ate breakfast were more focused before lunch.\n3. Breakfast cereal comes in many flavors that children enjoy.\n4. Students who skipped breakfast visited the school nurse more often with headaches.\n\nWhich piece of evidence is **not relevant** to the claim?",
+      "choices": [
+        {"id": "a", "text": "evidence 1"},
+        {"id": "b", "text": "evidence 2"},
+        {"id": "c", "text": "evidence 3"},
+        {"id": "d", "text": "evidence 4"}
+      ],
+      "answer": "c",
+      "explanation": "The flavors of cereal have nothing to do with how students do in school. The other pieces relate to test scores, focus or health at school."
+    },
+    {
+      "id": "e7-r-06",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c4",
+      "target": "E.G7.C4.T2",
+      "standards": ["RI.7.9", "W.7.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching a town's decision to build a skate park. Read the two sources.\n\n**Source 1 (a city newsletter):** The new skate park will give teens a safe place to gather. Police reports show that skateboard complaints downtown dropped after a similar park opened in a nearby town.\n\n**Source 2 (a neighborhood blog):** The skate park will take up half of the only field in our neighborhood. Families who used the field for picnics and soccer were not asked before the plan was approved.\n\nWhich **two** statements correctly explain how the authors shape their presentations differently? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Source 1 emphasizes safety and uses police reports as evidence."},
+        {"id": "b", "text": "Source 2 emphasizes what neighbors will lose and how they were left out of the decision."},
+        {"id": "c", "text": "Both sources use police reports as their main evidence."},
+        {"id": "d", "text": "Source 2 argues that the skate park should be larger."},
+        {"id": "e", "text": "Source 1 says families were not asked about the plan."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The newsletter emphasizes safety with police data, while the blog emphasizes the loss of the field and the lack of input from families."
+    },
+    {
+      "id": "e7-lit2-01",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T1",
+      "standards": ["RL.7.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Why does Grandfather keep shoes that have not been picked up in years?",
+      "choices": [
+        {"id": "a", "text": "He plans to sell them when the shop closes."},
+        {"id": "b", "text": "He promised the customers he would have their shoes ready when they came back."},
+        {"id": "c", "text": "He wants to use their parts to repair other shoes."},
+        {"id": "d", "text": "He has not had time to throw them away."}
+      ],
+      "answer": "b",
+      "explanation": "In paragraph 11 he says he keeps the shoes \"because a promise was made, and I am the one who made it.\""
+    },
+    {
+      "id": "e7-lit2-02",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T3",
+      "standards": ["L.7.4.a", "RL.7.4", "L.7.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Read the stage direction from paragraph 7.\n\n\"*(She laughs in spite of herself.)*\"\n\nWhat does the phrase **in spite of herself** suggest about Granddaughter?",
+      "choices": [
+        {"id": "a", "text": "She laughs even though she was trying to stay annoyed."},
+        {"id": "b", "text": "She laughs at her grandfather to hurt his feelings."},
+        {"id": "c", "text": "She laughs because she did not hear what he said."},
+        {"id": "d", "text": "She laughs to cover up how tired she is."}
+      ],
+      "answer": "a",
+      "explanation": "She was impatient a moment earlier, so laughing \"in spite of herself\" means she could not help finding the joke funny."
+    },
+    {
+      "id": "e7-lit2-03",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T7",
+      "standards": ["L.7.5.a", "RL.7.4", "L.7.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Granddaughter says the old brush is \"missing half its bristles,\" and Grandfather answers, \"So am I.\" What does Grandfather mean?",
+      "choices": [
+        {"id": "a", "text": "He is joking that, like the brush, he is old and worn, but still worth keeping."},
+        {"id": "b", "text": "He has lost his own brush and wants a new one."},
+        {"id": "c", "text": "He agrees that the brush should go in the trash."},
+        {"id": "d", "text": "He is upset that Granddaughter does not respect him."}
+      ],
+      "answer": "a",
+      "explanation": "He compares himself to the brush. The joke makes her laugh and hints that old things, and old people, still have value."
+    },
+    {
+      "id": "e7-lit2-04",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T2",
+      "standards": ["RL.7.2", "RL.7.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Which statement best expresses a theme of the play?",
+      "choices": [
+        {"id": "a", "text": "Old objects should be thrown away so people can move on."},
+        {"id": "b", "text": "Skills and promises can be passed from one generation to the next."},
+        {"id": "c", "text": "Running a small business is too hard for one person."},
+        {"id": "d", "text": "Customers should always pick up their shoes on time."}
+      ],
+      "answer": "b",
+      "explanation": "Grandfather learned from an older shoemaker, and by the end Granddaughter fixes a boot, keeps the old brush and takes on his promise to the customers."
+    },
+    {
+      "id": "e7-lit2-05",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T1",
+      "standards": ["RL.7.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e7-lit2",
+      "stem": "Which **two** details show that Granddaughter's attitude toward the shop has changed by the end of the play? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "She suggests writing down every tag before they pack."},
+        {"id": "b", "text": "She drops a pile of old brushes into the trash box."},
+        {"id": "c", "text": "She says the truck can wait a little."},
+        {"id": "d", "text": "She points out that a tag says 2009."},
+        {"id": "e", "text": "She says, \"Watching isn't doing.\""}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "At the start she wants to clear things out before the truck comes. At the end she slows down to protect the customers' shoes."
+    },
+    {
+      "id": "e7-lit2-06",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T2",
+      "standards": ["RL.7.2", "RL.7.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e7-lit2",
+      "stem": "Select the **one** sentence that best shows why the tagged shoes matter to Grandfather.",
+      "selectable": [
+        {"id": "s1", "text": "Nobody has picked them up in years."},
+        {"id": "s2", "text": "Every year I wondered the same thing."},
+        {"id": "s3", "text": "Some people move away."},
+        {"id": "s4", "text": "I keep the shoes because a promise was made, and I am the one who made it."},
+        {"id": "s5", "text": "My hands have been slow lately."}
+      ],
+      "answer": ["s4"],
+      "explanation": "Grandfather says the shoes stand for promises he made to his customers."
+    },
+    {
+      "id": "e7-lit2-07",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.3", "RL.7.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e7-lit2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the Customer's arrival change what happens in the play?",
+          "choices": [
+            {"id": "a", "text": "It convinces Grandfather to keep the shop open."},
+            {"id": "b", "text": "It gives Granddaughter the chance to do a repair herself for the first time."},
+            {"id": "c", "text": "It makes Grandfather angry that the boots were left so long."},
+            {"id": "d", "text": "It causes the truck to arrive early."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which line from the play best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Please tell me I'm not too late.\""},
+            {"id": "b", "text": "\"Then today it will be doing.\""},
+            {"id": "c", "text": "\"Read me the rest of the tag.\""},
+            {"id": "d", "text": "\"Then you had better keep this, too.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "Grandfather's hands are slow, so he hands Granddaughter the hammer and tells her that today she will do the work."
+    },
+    {
+      "id": "e7-lit2-08",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.3", "RL.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-lit2",
+      "stem": "At the end of the play, Grandfather gives Granddaughter the old brush. Explain why this gift is important. Use details from the play to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the brush stands for the skill being passed down (it belonged to the man who taught Grandfather, and now Granddaughter has done her first repair and taken on his promise), AND supports this with at least one detail (it was used for fifty years and then forty; she wanted to throw it away at first; she fixed the heel; she wants to record every tag). 1 point: Gives a reasonable explanation with no detail, OR gives details without explaining the importance. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e7-lit2-09",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T6",
+      "standards": ["RL.7.5", "RL.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Paragraph 19 is a stage direction with no spoken lines. How does this part of the play's form contribute to its meaning?",
+      "choices": [
+        {"id": "a", "text": "It lets the audience watch Granddaughter's careful work in silence, which shows how serious the moment is."},
+        {"id": "b", "text": "It tells the audience exactly what Grandfather whispers to Granddaughter."},
+        {"id": "c", "text": "It shows that the Customer is angry and refuses to speak."},
+        {"id": "d", "text": "It skips ahead to the next day, after the shop has closed."}
+      ],
+      "answer": "a",
+      "explanation": "In a play, actions in stage directions are seen, not heard. The silent, slow repair and the watching Customer make the moment feel important."
+    },
+    {
+      "id": "e7-lit2-10",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T6",
+      "standards": ["RL.7.5", "RL.7.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "Why does the play begin with a list of characters and a description of the setting?",
+      "choices": [
+        {"id": "a", "text": "to tell the audience how the play will end"},
+        {"id": "b", "text": "to show who is on stage and to set up the situation, a shop that is closing after many years"},
+        {"id": "c", "text": "to explain how to repair a shoe"},
+        {"id": "d", "text": "to give the Customer's reason for coming to the shop"}
+      ],
+      "answer": "b",
+      "explanation": "The cast list and setting, including the CLOSING AFTER 41 YEARS sign, tell readers and actors what they need before the dialogue starts."
+    },
+    {
+      "id": "e7-lit2-11",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T5",
+      "standards": ["RL.7.6", "RL.7.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e7-lit2",
+      "stem": "How do Granddaughter's and Grandfather's points of view about the tagged shoes differ at the beginning of the play?",
+      "choices": [
+        {"id": "a", "text": "Granddaughter sees them as clutter to clear out, while Grandfather sees them as promises he still has to keep."},
+        {"id": "b", "text": "Granddaughter wants to sell them, while Grandfather wants to give them away."},
+        {"id": "c", "text": "Both of them think the shoes should be thrown away before the truck comes."},
+        {"id": "d", "text": "Granddaughter thinks the customers will return, while Grandfather is sure they will not."}
+      ],
+      "answer": "a",
+      "explanation": "She says nobody has picked them up in years; he says he keeps them because a promise was made."
+    },
+    {
+      "id": "e7-lit2-12",
+      "subject": "ela",
+      "grade": 7,
+      "claim": "e-c1",
+      "target": "E.G7.C1.T4",
+      "standards": ["RL.7.9", "RL.7.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e7-lit2",
+      "stem": "Read this paragraph from an informational article about trades.\n\n*For hundreds of years, many people learned a trade such as shoemaking by working beside someone more experienced. A beginner started with simple tasks, watched closely, and slowly took on harder work until they could do the job alone.*\n\nHow does the play show this way of learning? How does the play make it feel different from the article? Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Explains that the play shows learning by watching and then doing (Granddaughter watched a hundred times, then fixes the heel while Grandfather guides her; Grandfather learned from the man who owned the brush), AND explains that the play adds feeling and personal meaning that the article does not (the silent moment, the Customer's mother's boots, the gift of the brush). 1 point: Explains only the similarity or only the difference, or gives little support. 0 points: Incorrect, off topic, or no response."
     }
   ]
 }

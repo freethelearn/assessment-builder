@@ -28,7 +28,7 @@
       "grade": 5,
       "claim": "e-c1",
       "target": "E.G5.C1.T3",
-      "standards": ["L.5.4.a", "RL.5.4"],
+      "standards": ["L.5.4.a", "RL.5.4", "L.5.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e5-lit1",
@@ -176,6 +176,196 @@
       "rubric": "2 points: Explains that the narrator now values his uncle and wants to hear his stories, AND contrasts this with at least one detail from earlier in the story (for example, he thought his uncle's life was only three things; his uncle hardly talked at dinner; he put off the interview; he filled six pages of notes). 1 point: States a reasonable change with no supporting detail, OR gives details without explaining what the ending shows. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e5-lit1-09",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.4.b", "RL.5.4", "L.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"When Ms. Patel announced our oral history project, everyone in Room 14 started talking at once.\"\n\nThe word **oral** comes from the Latin root *or*, which means \"mouth.\" What is an **oral history** project?",
+      "choices": [
+        {"id": "a", "text": "a project about the history of reading"},
+        {"id": "b", "text": "a project in which people tell about the past by speaking"},
+        {"id": "c", "text": "a project that uses old maps and drawings"},
+        {"id": "d", "text": "a project about the history of medicine"}
+      ],
+      "answer": "b",
+      "explanation": "Oral means spoken, from the root for mouth. The students learn history by interviewing and listening to adults."
+    },
+    {
+      "id": "e5-lit1-10",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.4.c", "RL.5.4", "L.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Inside was a stack of small notebooks, their covers soft and **faded**.\"\n\nRead the dictionary entry for **fade**.\n\n**fade** (fayd) *verb*\n1. to lose color or brightness over time\n2. to become quieter until it cannot be heard\n3. to lose strength or energy near the end of a race\n\nWhich meaning of **fade** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "a",
+      "explanation": "The notebooks are old, so their covers have lost their color over time."
+    },
+    {
+      "id": "e5-lit1-11",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.5.c", "RL.5.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "In paragraph 2, the narrator says Uncle Ernesto \"hardly ever talked at dinner.\" Which phrase from paragraph 12 means the **opposite**?",
+      "choices": [
+        {"id": "a", "text": "\"sat next to Uncle Ernesto\""},
+        {"id": "b", "text": "\"put down his fork\""},
+        {"id": "c", "text": "\"talked through the whole meal\""},
+        {"id": "d", "text": "\"for the first time I could remember\""}
+      ],
+      "answer": "c",
+      "explanation": "Hardly ever talking and talking through the whole meal are opposites, which shows how much has changed."
+    },
+    {
+      "id": "e5-lit1-12",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.5.c", "RL.5.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Read the sentence from paragraph 11.\n\n\"When I **presented** my report the next week, I held up one of the notebooks so the class could see it.\"\n\nThe word *present* can be said two ways and has different meanings. In which sentence does *present* have the same meaning as **presented** in paragraph 11?",
+      "choices": [
+        {"id": "a", "text": "Each student will present a poem to the class on Friday."},
+        {"id": "b", "text": "Everyone in the room was present for the test."},
+        {"id": "c", "text": "I wrapped a present for my cousin's birthday."},
+        {"id": "d", "text": "Think about the present, not the past."}
+      ],
+      "answer": "a",
+      "explanation": "In paragraph 11, presented means showed or gave a talk to an audience, the same meaning as present a poem to the class."
+    },
+    {
+      "id": "e5-lit1-13",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T7",
+      "standards": ["L.5.5.a", "RL.5.4", "L.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "In paragraph 9, Uncle Ernesto says, \"The notebook was my school.\" What does this metaphor mean?",
+      "choices": [
+        {"id": "a", "text": "He kept his notebooks inside a school building."},
+        {"id": "b", "text": "He learned on his own from the notebook when he could not attend school."},
+        {"id": "c", "text": "He wrote the name of his school on every notebook."},
+        {"id": "d", "text": "He gave his notebooks to a teacher."}
+      ],
+      "answer": "b",
+      "explanation": "Uncle Ernesto could not go to school often, so he taught himself ten new words every night in his notebooks."
+    },
+    {
+      "id": "e5-lit1-14",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T7",
+      "standards": ["L.5.5.b", "RL.5.4", "L.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "In paragraph 1, the narrator says, \"My stomach sank.\" What does this expression show?",
+      "choices": [
+        {"id": "a", "text": "The narrator felt sick from eating lunch too fast."},
+        {"id": "b", "text": "The narrator felt disappointed and worried."},
+        {"id": "c", "text": "The narrator felt excited to start the project."},
+        {"id": "d", "text": "The narrator felt hungry."}
+      ],
+      "answer": "b",
+      "explanation": "Other students had exciting people to interview, and the narrator could only think of Uncle Ernesto, so the narrator felt let down and worried."
+    },
+    {
+      "id": "e5-lit1-15",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T7",
+      "standards": ["L.5.5.b", "L.5.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-lit1",
+      "stem": "Which saying best fits what the narrator learns in the story?",
+      "choices": [
+        {"id": "a", "text": "\"Don't judge a book by its cover.\""},
+        {"id": "b", "text": "\"Practice makes perfect.\""},
+        {"id": "c", "text": "\"The squeaky wheel gets the grease.\""},
+        {"id": "d", "text": "\"Better late than never.\""}
+      ],
+      "answer": "a",
+      "explanation": "The narrator thinks Uncle Ernesto's life is boring, but learns that he has a rich story. Judging him from the outside was a mistake."
+    },
+    {
+      "id": "e5-lit1-16",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.9", "RL.5.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-lit1",
+      "stem": "Read this part of another realistic story. Then answer Part A and Part B.\n\nEvery Saturday, Grandma asked me to help her sort old photos, and every Saturday I said I was busy. One afternoon my game froze, so I finally sat down beside her. She pointed to a picture of a girl my age holding a trophy. \"State spelling champion,\" she said. I stared at it. I had never known that Grandma won anything. After that, I asked about every photo in the box.",
+      "parts": [
+        {
+          "stem": "**Part A:** Both stories are about a young person who learns something surprising about an older relative. How is the **way** the narrator learns different in the two stories?",
+          "choices": [
+            {"id": "a", "text": "In \"Uncle Ernesto's Notebooks,\" a school assignment leads the narrator to ask questions; in the other story, the narrator learns by chance when a game stops working."},
+            {"id": "b", "text": "In both stories, the narrator learns only by reading a book."},
+            {"id": "c", "text": "In \"Uncle Ernesto's Notebooks,\" the narrator learns from a photo; in the other story, the narrator learns from a notebook."},
+            {"id": "d", "text": "In the other story, the narrator learns about a relative from a teacher."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the other story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Every Saturday, Grandma asked me to help her sort old photos, and every Saturday I said I was busy.\""},
+            {"id": "b", "text": "\"One afternoon my game froze, so I finally sat down beside her.\""},
+            {"id": "c", "text": "\"I had never known that Grandma won anything.\""},
+            {"id": "d", "text": "\"After that, I asked about every photo in the box.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "The narrator in \"Uncle Ernesto's Notebooks\" asks questions for a school project, while the other narrator sits down only because the game froze."
+    },
+    {
+      "id": "e5-lit1-17",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.9", "RL.5.1", "RL.5.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-lit1",
+      "stem": "Read this part of another realistic story.\n\nMy neighbor, Mr. Lin, was the quiet man who swept his sidewalk every morning. When our class needed someone to judge the science fair, my teacher said she had invited a retired engineer from the neighborhood. In walked Mr. Lin. He asked every student hard, kind questions, and he stayed an extra hour to help us fix a broken circuit.\n\nBoth \"Uncle Ernesto's Notebooks\" and this story share a theme about older people having hidden talents or histories. Explain one way the two stories approach this theme in a **similar** way and one way they approach it **differently**. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Gives one similarity (for example, in both stories a quiet older man turns out to have skills or a past the narrator did not know about; Uncle Ernesto was a mechanic and Mr. Lin was an engineer) AND one difference (for example, the narrator interviews Uncle Ernesto at home, while Mr. Lin shows his skill at school in front of the class; the narrator learns about Uncle Ernesto's past, while Mr. Lin shows his skill in the present), with details from both texts. 1 point: Gives only a similarity or only a difference, OR gives both with no details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Both stories show a quiet older man with a hidden history or talent, but the narrators discover it in different ways and places."
+    },
+    {
       "id": "e5-inf1-01",
       "subject": "ela",
       "grade": 5,
@@ -201,7 +391,7 @@
       "grade": 5,
       "claim": "e-c1",
       "target": "E.G5.C1.T10",
-      "standards": ["L.5.4.a", "RI.5.4"],
+      "standards": ["L.5.4.a", "RI.5.4", "L.5.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e5-inf1",
@@ -348,6 +538,278 @@
       "rubric": "2 points: Explains that the deck's weight pulls on the suspenders and main cables, putting the cables in tension, and that the cables pass over the towers and press them down, putting the towers in compression; uses both terms correctly with details from the article. 1 point: Explains part of the relationship (for example, only the cables or only the towers), OR uses one term incorrectly or not at all. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e5-inf1-09",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.4.b", "RI.5.4", "L.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"Third are the hundreds of thinner cables, called **suspenders**, that hang straight down from the main cables.\"\n\nThe word **suspenders** comes from the Latin root *pend*, which means \"to hang.\" Which other word from the article shares this root?",
+      "choices": [
+        {"id": "a", "text": "suspension"},
+        {"id": "b", "text": "compression"},
+        {"id": "c", "text": "foundation"},
+        {"id": "d", "text": "temperature"}
+      ],
+      "answer": "a",
+      "explanation": "Suspension also comes from pend. A suspension bridge is a bridge whose road hangs from cables."
+    },
+    {
+      "id": "e5-inf1-10",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.4.b", "RI.5.4", "L.5.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read the sentence from paragraph 6.\n\n\"Bundling many small wires makes the cable both strong and **flexible**.\"\n\nThe word **flexible** has the Latin root *flex*, which means \"bend,\" and the suffix *-ible*, which means \"able to be.\" What does **flexible** mean?",
+      "choices": [
+        {"id": "a", "text": "able to be bent without breaking"},
+        {"id": "b", "text": "too heavy to be lifted"},
+        {"id": "c", "text": "made of many pieces"},
+        {"id": "d", "text": "unable to move at all"}
+      ],
+      "answer": "a",
+      "explanation": "Flex means bend and -ible means able to be, so flexible means able to bend. Paragraph 7 explains that the bridge is designed to bend and sway."
+    },
+    {
+      "id": "e5-inf1-11",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.4.c", "RI.5.4", "L.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read the sentence from paragraph 4.\n\n\"Here is how the parts share the **load**.\"\n\nRead the dictionary entry for **load**.\n\n**load** (lohd) *noun*\n1. something that is carried, such as a pile of wood in a truck\n2. the weight or force that a structure must hold up\n3. a large amount of something, as in \"a load of homework\"\n\nWhich meaning of **load** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1"},
+        {"id": "b", "text": "meaning 2"},
+        {"id": "c", "text": "meaning 3"},
+        {"id": "d", "text": "none of the meanings"}
+      ],
+      "answer": "b",
+      "explanation": "The paragraph explains how the weight of the deck and the cars is held up by the parts of the bridge."
+    },
+    {
+      "id": "e5-inf1-12",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.4.c", "L.5.5.c", "RI.5.4", "L.5.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Paragraph 1 calls the Golden Gate a \"narrow **strait**.\" Read the glossary entry.\n\n**strait** (strayt) *noun*: a narrow channel of water that connects two larger bodies of water\n\nThe pronunciation shows that **strait** sounds the same as another word in the article. In which sentence from paragraph 3 does that other word appear?",
+      "choices": [
+        {"id": "a", "text": "\"Third are the hundreds of thinner cables, called suspenders, that hang straight down from the main cables.\""},
+        {"id": "b", "text": "\"The Golden Gate Bridge has four main parts that work together.\""},
+        {"id": "c", "text": "\"Finally, there is the deck, the road that cars drive across, which is attached to the bottoms of the suspenders.\""},
+        {"id": "d", "text": "\"Second are the two main cables, which drape over the tops of the towers and stretch from one end of the bridge to the other.\""}
+      ],
+      "answer": "a",
+      "explanation": "Straight, meaning not bent, sounds like strait but has a different meaning and spelling."
+    },
+    {
+      "id": "e5-inf1-13",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T10",
+      "standards": ["L.5.5.c", "RI.5.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read the sentence from paragraph 7.\n\n\"On a stormy day, the deck can sway sideways and rise and fall a little as the **wind** pushes it and the temperature changes.\"\n\nThe word *wind* is a homograph. In which sentence does *wind* have the same meaning as in paragraph 7?",
+      "choices": [
+        {"id": "a", "text": "Remember to wind the old clock every night."},
+        {"id": "b", "text": "The trail will wind up the side of the hill."},
+        {"id": "c", "text": "A cold wind blew the leaves off the trees."},
+        {"id": "d", "text": "Wind the string around your finger."}
+      ],
+      "answer": "c",
+      "explanation": "In paragraph 7, wind means moving air, the same as the cold wind that blew the leaves. The other sentences use wind meaning to turn or twist."
+    },
+    {
+      "id": "e5-inf1-14",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T14",
+      "standards": ["L.5.5.a", "RI.5.1", "L.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"The anchorages hold the cables in place the way your hands hold the ends of a jump rope.\"\n\nWhat does this simile help the reader understand?",
+      "choices": [
+        {"id": "a", "text": "The cables are made of rope instead of steel."},
+        {"id": "b", "text": "The anchorages grip the ends of the cables and keep them from slipping."},
+        {"id": "c", "text": "The cables swing back and forth all day."},
+        {"id": "d", "text": "The anchorages are shaped like hands."}
+      ],
+      "answer": "b",
+      "explanation": "Hands hold a jump rope tight at each end, just as the anchorages keep the cable ends from sliding toward the middle."
+    },
+    {
+      "id": "e5-inf1-15",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T14",
+      "standards": ["L.5.5.b", "RI.5.1", "L.5.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Which saying best fits the information in paragraph 6 about the main cables?",
+      "choices": [
+        {"id": "a", "text": "\"Many hands make light work.\""},
+        {"id": "b", "text": "\"Look before you leap.\""},
+        {"id": "c", "text": "\"Every cloud has a silver lining.\""},
+        {"id": "d", "text": "\"Slow and steady wins the race.\""}
+      ],
+      "answer": "a",
+      "explanation": "Thousands of wires share the load, so no single wire has to do all the work, just as many people sharing a job makes it easier."
+    },
+    {
+      "id": "e5-inf1-16",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T13",
+      "standards": ["RI.5.7", "RI.5.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "A student wants to answer this question: **Why doesn't the Golden Gate Bridge crack in strong wind?** The student has the article and these other sources.\n\n- **Source A:** a video of the bridge deck moving up and down during a storm\n- **Source B:** a map of the streets of San Francisco\n- **Source C:** a list of the bridge's toll prices\n- **Source D:** a photograph of the bridge at sunset\n\nWhich paragraph of the article and which source together would help the student answer the question most quickly?",
+      "choices": [
+        {"id": "a", "text": "paragraph 7 and Source A"},
+        {"id": "b", "text": "paragraph 1 and Source B"},
+        {"id": "c", "text": "paragraph 9 and Source C"},
+        {"id": "d", "text": "paragraph 8 and Source D"}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 7 explains that the bridge is designed to bend and move, and the video shows the deck moving in a storm."
+    },
+    {
+      "id": "e5-inf1-17",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T8",
+      "standards": ["RI.5.7", "RI.5.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-inf1",
+      "stem": "A student found this table on a website about bridges.\n\n| Part of the bridge | Force it mainly handles |\n|---|---|\n| Main cables | tension (pulling) |\n| Towers | compression (pushing) |\n| Anchorages | hold the cable ends in place |\n\nUsing the table **and** the article, which **two** statements are correct? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The towers handle a pushing force because the cables press them down into their foundations."},
+        {"id": "b", "text": "The main cables handle a pulling force because the weight of the deck pulls down on them through the suspenders."},
+        {"id": "c", "text": "The anchorages handle compression because they are on top of the towers."},
+        {"id": "d", "text": "The towers hold the ends of the cables to keep them from sliding."},
+        {"id": "e", "text": "The main cables handle compression because they are made of solid steel."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The table names each force, and paragraph 4 explains why: the deck pulls on the cables, and the cables press the towers down."
+    },
+    {
+      "id": "e5-inf1-18",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T12",
+      "standards": ["RI.5.6", "RI.5.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-inf1",
+      "stem": "Read this account. It was written for this test in the voice of a ship captain.\n\nI have sailed under the Golden Gate Bridge hundreds of times. On foggy mornings I cannot see the hills or the water ahead of me, but I can almost always spot that orange paint. When I see it, I know exactly where I am. To me, the color is the most important thing about the bridge.\n\nHow is the captain's point of view about the bridge **different** from the article's?",
+      "choices": [
+        {"id": "a", "text": "The captain cares most about how the color helps the captain steer safely, while the article mainly explains how all the parts hold the bridge up."},
+        {"id": "b", "text": "The captain explains how tension and compression work, while the article talks only about the color."},
+        {"id": "c", "text": "The captain thinks the bridge should be painted a different color, while the article says the color is perfect."},
+        {"id": "d", "text": "The captain and the article both focus mainly on how the cables are made."}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 8 mentions that the color helps ships, but most of the article explains how the bridge stays up. The captain sees the bridge mainly as a guide through fog."
+    },
+    {
+      "id": "e5-inf1-19",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.6", "RI.5.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-inf1",
+      "stem": "Read this account. It was written for this test in the voice of a person who drives across the bridge to work.\n\nEvery morning I drive across the bridge in heavy traffic. On windy days I can feel the road move a little under my car, and it makes me nervous. I know engineers say it is safe, but I still hold the steering wheel tighter until I reach the other side.\n\nExplain one way the driver's point of view about the bridge moving is **similar** to the article's and one way it is **different**. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Gives a similarity (both say the bridge moves in the wind; paragraph 7 says the deck can sway and rise and fall) AND a difference (the driver feels nervous about the movement, while the article explains that the movement is planned and keeps the bridge from cracking), with details from both texts. 1 point: Gives only a similarity or only a difference, OR gives both with no details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Both accounts describe the bridge moving, but the article presents movement as a safety feature while the driver experiences it as worrying."
+    },
+    {
+      "id": "e5-inf1-20",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.8", "RI.5.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** In paragraph 1, the author says that \"many people said a bridge could never be built across the Golden Gate.\" What reason does the author give for why people thought this?",
+          "choices": [
+            {"id": "a", "text": "The bay was too far from the city."},
+            {"id": "b", "text": "The conditions in the strait were dangerous and hard to build in."},
+            {"id": "c", "text": "Nobody knew how to make steel wire."},
+            {"id": "d", "text": "The hills on each side were too steep for roads."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from paragraph 1 gives the evidence for the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"The water there is deep, the currents are strong, and thick fog and powerful winds sweep through often.\""},
+            {"id": "b", "text": "\"For years, many people said a bridge could never be built across the Golden Gate, the narrow strait where San Francisco Bay meets the Pacific Ocean.\""},
+            {"id": "c", "text": "\"Yet in 1937, after more than four years of construction, the Golden Gate Bridge opened to the public.\""},
+            {"id": "d", "text": "\"What makes a suspension bridge different from other bridges?\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The author supports the point by listing the deep water, strong currents, fog and wind that made building there so hard."
+    },
+    {
+      "id": "e5-inf1-21",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T11",
+      "standards": ["RI.5.8", "RI.5.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e5-inf1",
+      "stem": "In paragraph 7, the author makes the point that \"Flexibility matters on a windy strait.\" Select the sentence that gives the best reason for this point.",
+      "selectable": [
+        {"id": "s1", "text": "Each main cable is not one solid piece of steel."},
+        {"id": "s2", "text": "A suspension bridge is designed to move."},
+        {"id": "s3", "text": "A bridge that could not bend at all might crack instead."},
+        {"id": "s4", "text": "It is called International Orange."},
+        {"id": "s5", "text": "Today, tens of thousands of vehicles cross the Golden Gate Bridge every day."}
+      ],
+      "answer": ["s3"],
+      "explanation": "This sentence explains why flexibility matters: a bridge that could not bend might crack in the wind."
+    },
+    {
       "id": "e5-w-01",
       "subject": "ela",
       "grade": 5,
@@ -438,6 +900,120 @@
       "rubric": "4 points: Organization: clearly states an opinion, reasons are in a logical order, linking words connect opinion and reasons, and the conclusion follows from the opinion. Elaboration: each reason is supported with specific facts, details, or examples; precise words. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: opinion is clear with a mostly logical order and a conclusion. Elaboration: reasons have some support. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: opinion is unclear or reasons are loosely ordered; conclusion may be missing. Elaboration: reasons are listed with little support. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little support. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e5-w-06",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Which sentence uses commas correctly?",
+      "choices": [
+        {"id": "a", "text": "After the game ended we walked home in the rain."},
+        {"id": "b", "text": "After the game ended, we walked home in the rain."},
+        {"id": "c", "text": "After the game, ended we walked home in the rain."},
+        {"id": "d", "text": "After, the game ended we walked home, in the rain."}
+      ],
+      "answer": "b",
+      "explanation": "A comma goes after an introductory part of a sentence, such as \"After the game ended.\""
+    },
+    {
+      "id": "e5-w-07",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.2"],
+      "dok": 1,
+      "type": "hot-text",
+      "stem": "A student wrote this dialogue for a story. One sentence is missing a comma that sets off a tag question or the name of the person being spoken to. Select the sentence that has the mistake.",
+      "selectable": [
+        {"id": "s1", "text": "\"Yes, I finished my science project last night.\""},
+        {"id": "s2", "text": "\"Mom, can you help me carry it to the car?\""},
+        {"id": "s3", "text": "\"It is heavier than it looks isn't it?\""},
+        {"id": "s4", "text": "\"Well, at least the paint is dry now.\""}
+      ],
+      "answer": ["s3"],
+      "explanation": "A tag question is set off with a comma: \"It is heavier than it looks, isn't it?\""
+    },
+    {
+      "id": "e5-w-08",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T9",
+      "standards": ["L.5.2"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "stem": "A student is writing a book review. Which sentence shows the titles correctly?",
+      "choices": [
+        {"id": "a", "text": "My favorite chapter in the novel *Island Summer* is called \"The Storm.\""},
+        {"id": "b", "text": "My favorite chapter in the novel \"Island Summer\" is called *The Storm*."},
+        {"id": "c", "text": "My favorite chapter in the novel \"island summer\" is called the storm."},
+        {"id": "d", "text": "My favorite chapter in the novel Island Summer is called The Storm."}
+      ],
+      "answer": "a",
+      "explanation": "The title of a whole book is in italics, and the title of a chapter goes in quotation marks. Important words in titles are capitalized."
+    },
+    {
+      "id": "e5-w-09",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T3b",
+      "standards": ["L.5.3.a", "W.5.2.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about honeybees. Read the sentences.\n\nHoneybees live in hives. The hives can hold thousands of bees. Each hive has one queen.\n\nWhich revision best combines the sentences without changing their meaning?",
+      "choices": [
+        {"id": "a", "text": "Honeybees live in hives that can hold thousands of bees, and each hive has one queen."},
+        {"id": "b", "text": "Honeybees live in hives, but each hive has thousands of queens."},
+        {"id": "c", "text": "Each queen lives in a hive because honeybees hold thousands."},
+        {"id": "d", "text": "Honeybees live in hives, the hives hold thousands, each one has a queen."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A joins the ideas smoothly and keeps the facts correct. Choice D is a run-on, and B and C change the meaning."
+    },
+    {
+      "id": "e5-w-10",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T1b",
+      "standards": ["L.5.3.a", "W.5.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the sentence.\n\nThe dog ran.\n\nThe student wants to expand the sentence to make it more interesting for the reader. Which revision does this best?",
+      "choices": [
+        {"id": "a", "text": "The dog ran and ran."},
+        {"id": "b", "text": "The muddy little dog raced across the yard to greet us at the gate."},
+        {"id": "c", "text": "The dog ran because it was a dog."},
+        {"id": "d", "text": "The dog ran, it was fast."}
+      ],
+      "answer": "b",
+      "explanation": "Choice B adds details about the dog, how it moved, where it went and why, which helps the reader picture the scene."
+    },
+    {
+      "id": "e5-w-11",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c2",
+      "target": "E.G5.C2.T6b",
+      "standards": ["L.5.3.a", "W.5.1.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an opinion paragraph. Read the sentence.\n\nIn my opinion, I think that I believe our school should have a longer recess because recess is the time when we get to go outside to play at recess.\n\nWhich revision says the same thing in fewer, clearer words?",
+      "choices": [
+        {"id": "a", "text": "I believe our school should have a longer recess so we have more time to play outside."},
+        {"id": "b", "text": "Recess."},
+        {"id": "c", "text": "In my opinion I think I believe recess."},
+        {"id": "d", "text": "Our school should have recess because recess is recess."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A removes the repeated words but keeps the opinion and the reason."
+    },
+    {
       "id": "e5-r-01",
       "subject": "ela",
       "grade": 5,
@@ -494,6 +1070,289 @@
       ],
       "answer": "a",
       "explanation": "Source 1 is from a health organization and cites experts. Source 2 is trying to sell something, and Source 3 is one person's experience."
+    },
+    {
+      "id": "e5-r-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T2",
+      "standards": ["RI.5.6", "W.5.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching a new park that opened in a town. Read the two accounts.\n\n**Account 1 (a city report):** The new park cost the city two million dollars. It has a playground, a walking path and 40 new trees. The city expects about 500 visitors each weekend.\n\n**Account 2 (a neighbor's letter to the newspaper):** Before the park, my kids played in a parking lot. Now they ride bikes on the path every evening. I just wish the city had added a water fountain, because the summer afternoons are hot.\n\nWhich **two** statements correctly describe how the points of view in the accounts are different? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "The city report focuses on costs and numbers, while the neighbor focuses on how the park changed the neighbor's family."},
+        {"id": "b", "text": "The neighbor points out something the park is missing, while the city report does not mention any problems."},
+        {"id": "c", "text": "The city report says the park is too expensive, while the neighbor says it was cheap."},
+        {"id": "d", "text": "Both accounts say the park needs more trees."},
+        {"id": "e", "text": "The neighbor gives the number of weekend visitors, while the city report does not."}
+      ],
+      "answer": ["a", "b"],
+      "explanation": "The city report gives facts and numbers, while the neighbor tells a personal story and mentions a missing water fountain."
+    },
+    {
+      "id": "e5-r-05",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T3",
+      "standards": ["RI.5.7", "W.5.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about volcanoes and needs to find out quickly what the word *magma* means. The student has a library book about volcanoes. Which part of the book would help the student find the meaning most quickly?",
+      "choices": [
+        {"id": "a", "text": "the glossary at the back of the book"},
+        {"id": "b", "text": "the photograph on the front cover"},
+        {"id": "c", "text": "the first page of chapter 1"},
+        {"id": "d", "text": "the list of other books by the same author"}
+      ],
+      "answer": "a",
+      "explanation": "A glossary lists important words from the book in alphabetical order with their meanings."
+    },
+    {
+      "id": "e5-r-06",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c4",
+      "target": "E.G5.C4.T4",
+      "standards": ["RI.5.7", "W.5.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report claiming that the school should start a recycling club. Read the sources.\n\n**Source 1 (a chart from the school office):**\n\n| Week | Bags of trash thrown away |\n|---|---|\n| 1 | 42 |\n| 2 | 45 |\n| 3 | 44 |\n\n**Source 2 (a website):** About half of what schools throw away is paper that could be recycled.\n\nWhich sentence best uses **both** sources to support the claim?",
+      "choices": [
+        {"id": "a", "text": "Our school throws away more than 40 bags of trash each week, and about half of school trash is paper that could be recycled."},
+        {"id": "b", "text": "Recycling is good for the planet."},
+        {"id": "c", "text": "In week 2, the school threw away 45 bags of trash."},
+        {"id": "d", "text": "Some websites talk about paper."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A combines the numbers from the chart with the fact from the website to show why a recycling club would help."
+    },
+    {
+      "id": "e5-lit2-01",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T1",
+      "standards": ["RL.5.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "What was the narrator's job at the food truck?",
+      "choices": [
+        {"id": "a", "text": "cooking the noodles and dumplings"},
+        {"id": "b", "text": "taking orders and writing them on tickets"},
+        {"id": "c", "text": "collecting money from the soccer players"},
+        {"id": "d", "text": "cleaning up the trash cans near the fields"}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 2 says the narrator would take orders, write them on tickets and clip them to a wire."
+    },
+    {
+      "id": "e5-lit2-02",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T7",
+      "standards": ["L.5.5.a", "RL.5.4", "L.5.5"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "In paragraph 5, the narrator says, \"I felt my face burn.\" What does this phrase show?",
+      "choices": [
+        {"id": "a", "text": "The narrator was standing too close to the stove."},
+        {"id": "b", "text": "The narrator felt embarrassed about the mistake."},
+        {"id": "c", "text": "The narrator was angry at the customer."},
+        {"id": "d", "text": "The narrator had a fever and needed to go home."}
+      ],
+      "answer": "b",
+      "explanation": "The narrator's face is not on fire. The phrase describes the hot feeling of being embarrassed after mixing up the orders."
+    },
+    {
+      "id": "e5-lit2-03",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.2", "RL.5.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "Which statement best expresses a theme of the story?",
+      "choices": [
+        {"id": "a", "text": "Working at a food truck is too hard for most people."},
+        {"id": "b", "text": "Customers should always be patient with workers."},
+        {"id": "c", "text": "Everyone makes mistakes when they begin, and careful habits help a person improve."},
+        {"id": "d", "text": "It is best to work fast, even if some orders are wrong."}
+      ],
+      "answer": "c",
+      "explanation": "The aunt shares her own first mistakes and teaches the narrator a slower, careful method that works."
+    },
+    {
+      "id": "e5-lit2-04",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T1",
+      "standards": ["RL.5.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e5-lit2",
+      "stem": "Which **two** things did the aunt teach the narrator to do with each order? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Draw a box for each part of the order."},
+        {"id": "b", "text": "Write the order as fast as possible."},
+        {"id": "c", "text": "Read the order back to the customer."},
+        {"id": "d", "text": "Ask the customer to write the order."},
+        {"id": "e", "text": "Cook the order before writing it down."}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraph 9 describes drawing boxes for the dish, size and changes, and reading each order back."
+    },
+    {
+      "id": "e5-lit2-05",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T2",
+      "standards": ["RL.5.2", "RL.5.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e5-lit2",
+      "stem": "Select the **one** sentence that best shows why the aunt kept her first menu.",
+      "selectable": [
+        {"id": "s1", "text": "She opened a drawer and took out a wrinkled paper covered with crossed-out words and coffee stains."},
+        {"id": "s2", "text": "I spelled dumplings wrong."},
+        {"id": "s3", "text": "She smoothed the paper on her knee."},
+        {"id": "s4", "text": "\"I keep it so I remember that everybody starts somewhere.\""},
+        {"id": "s5", "text": "\"Mistakes are what take time.\""}
+      ],
+      "answer": ["s4"],
+      "explanation": "The aunt says directly that she keeps the menu to remember that everybody starts somewhere."
+    },
+    {
+      "id": "e5-lit2-06",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.3", "RL.5.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e5-lit2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the narrator change after the break?",
+          "choices": [
+            {"id": "a", "text": "The narrator decides to quit and lets someone else take orders."},
+            {"id": "b", "text": "The narrator starts working carefully and gets the orders right."},
+            {"id": "c", "text": "The narrator starts cooking instead of taking orders."},
+            {"id": "d", "text": "The narrator becomes angry at the customers who change their orders."}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the story best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"I'm terrible at this,\" I said."},
+            {"id": "b", "text": "My handwriting got messier and messier."},
+            {"id": "c", "text": "It felt slow at first, but no one got the wrong bowl."},
+            {"id": "d", "text": "A father with three kids changed his order twice."}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "In the second rush the narrator uses the boxes and reads orders back, and no one gets the wrong bowl."
+    },
+    {
+      "id": "e5-lit2-07",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.3", "RL.5.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-lit2",
+      "stem": "At the end of the story, the narrator keeps the messy ticket. Explain why the narrator keeps it. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the narrator keeps the ticket for the same reason the aunt keeps her first menu, to remember a first mistake and how far they have come (or that everybody starts somewhere), AND supports this with at least one detail (the aunt's wrinkled first menu; \"I keep it so I remember that everybody starts somewhere\"; the ticket with the number nobody could read; the narrator puts it on top of the drawer). 1 point: Gives a reasonable reason with no detail, OR gives details without explaining the reason. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e5-lit2-08",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T6",
+      "standards": ["RL.5.5", "RL.5.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "How does paragraph 7, where the aunt shows her first menu, fit into the overall structure of the story?",
+      "choices": [
+        {"id": "a", "text": "It is the turning point that changes how the narrator feels and leads to the better second rush."},
+        {"id": "b", "text": "It introduces the setting of the soccer fields for the first time."},
+        {"id": "c", "text": "It describes the biggest mistake the narrator makes during the day."},
+        {"id": "d", "text": "It ends the story by telling what the narrator does that night."}
+      ],
+      "answer": "a",
+      "explanation": "Before paragraph 7 the narrator wants to quit; after it the narrator laughs, learns the trick and does well."
+    },
+    {
+      "id": "e5-lit2-09",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T5",
+      "standards": ["RL.5.6", "RL.5.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "The story is told by the narrator. How does this point of view affect the way the lunch rush is described in paragraphs 4 and 5?",
+      "choices": [
+        {"id": "a", "text": "The reader learns what every customer was thinking."},
+        {"id": "b", "text": "The reader sees the rush through the narrator's worry and embarrassment."},
+        {"id": "c", "text": "The reader learns how the aunt felt about each order."},
+        {"id": "d", "text": "The reader gets only facts, with no feelings at all."}
+      ],
+      "answer": "b",
+      "explanation": "Details like \"faster than I could write\" and wanting to crawl under the counter show the rush as the narrator felt it."
+    },
+    {
+      "id": "e5-lit2-10",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T4",
+      "standards": ["RL.5.9", "RL.5.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e5-lit2",
+      "stem": "Read this part of a different story.\n\n*The first time the girl played the trumpet in front of the band, every note came out as a squeak. The older players smiled. After practice, one of them handed her an old recording. \"That's me, three years ago,\" he said. It was full of squeaks.*\n\nHow is the way the girl's problem is handled similar to the way the narrator's problem is handled in \"Slow Is Fast\"? Use details from both stories.",
+      "answer": null,
+      "rubric": "2 points: Explains that in both stories an experienced person helps a beginner by sharing proof of their own early mistakes, showing that everybody starts somewhere, AND uses a detail from each story (the older player's squeaky recording; the aunt's first menu with the misspelled word, burned noodles or the wrong price). 1 point: Names the similarity with details from only one story, or with no details. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e5-lit2-11",
+      "subject": "ela",
+      "grade": 5,
+      "claim": "e-c1",
+      "target": "E.G5.C1.T3",
+      "standards": ["L.5.4.a", "RL.5.4", "L.5.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e5-lit2",
+      "stem": "Read the sentence from paragraph 5.\n\n\"She was **polite** about it, but I felt my face burn.\"\n\nWhat does the word **polite** mean?",
+      "choices": [
+        {"id": "a", "text": "loud and upset"},
+        {"id": "b", "text": "kind and respectful"},
+        {"id": "c", "text": "quick and impatient"},
+        {"id": "d", "text": "confused and quiet"}
+      ],
+      "answer": "b",
+      "explanation": "The word \"but\" shows a contrast: the customer was kind about the mistake, yet the narrator still felt embarrassed."
     }
   ]
 }

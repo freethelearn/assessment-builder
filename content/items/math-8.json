@@ -79,6 +79,44 @@
       "explanation": "$\\sqrt[3]{125} = 5$ and $\\sqrt[3]{8} = 2$, so $x = \\frac{5}{2}$. Check: $\\left(\\frac{5}{2}\\right)^3 = \\frac{125}{8}$."
     },
     {
+      "id": "m8-c1-tb-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.3"], "dok": 1, "type": "numeric",
+      "stem": "A city has about $4 \\times 10^5$ people. A country has about $8 \\times 10^7$ people. About how many times as many people live in the country as in the city?",
+      "answer": ["200"],
+      "explanation": "$\\frac{8 \\times 10^7}{4 \\times 10^5} = 2 \\times 10^2 = 200$."
+    },
+    {
+      "id": "m8-c1-tb-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.3"], "dok": 1, "type": "multiple-choice",
+      "stem": "The width of a small fiber is 0.00000392 meter. Which is the best estimate of this width written as a single digit times a power of 10?",
+      "choices": [
+        {"id": "a", "text": "$4 \\times 10^{6}$ meters"},
+        {"id": "b", "text": "$4 \\times 10^{-5}$ meter"},
+        {"id": "c", "text": "$4 \\times 10^{-6}$ meter"},
+        {"id": "d", "text": "$4 \\times 10^{-7}$ meter"}
+      ],
+      "answer": "c",
+      "explanation": "0.00000392 is 3.92 millionths, which rounds to 4 millionths, or $4 \\times 10^{-6}$. A small width needs a negative exponent."
+    },
+    {
+      "id": "m8-c1-tb-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TB",
+      "standards": ["8.EE.A.3"], "dok": 1, "type": "multi-select",
+      "stem": "An ant has a mass of about $3 \\times 10^{-3}$ gram. An elephant has a mass of about $6 \\times 10^{6}$ grams. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "The elephant has about 2 billion times the mass of the ant."},
+        {"id": "b", "text": "The ant has a mass of more than 1 gram."},
+        {"id": "c", "text": "The elephant has about $2 \\times 10^{3}$ times the mass of the ant."},
+        {"id": "d", "text": "The elephant has a mass of about 6 thousand grams."},
+        {"id": "e", "text": "The ant has a mass of about 0.003 gram."},
+        {"id": "f", "text": "The elephant has about $2 \\times 10^{9}$ times the mass of the ant."}
+      ],
+      "answer": ["a", "e", "f"],
+      "explanation": "$\\frac{6 \\times 10^6}{3 \\times 10^{-3}} = 2 \\times 10^{6 - (-3)} = 2 \\times 10^9$, which is 2 billion. $3 \\times 10^{-3} = 0.003$, and $6 \\times 10^6$ is 6 million."
+    },
+    {
       "id": "m8-c1-tc-01",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TC",
       "standards": ["8.EE.B.5"], "dok": 2, "type": "multiple-choice",
@@ -117,7 +155,7 @@
     {
       "id": "m8-c1-td-01",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
-      "standards": ["8.EE.C.7b"], "dok": 1, "type": "numeric",
+      "standards": ["8.EE.C.7b", "8.EE.C.7"], "dok": 1, "type": "numeric",
       "stem": "Solve for $x$.\n\n$4(x - 2) + 3 = 2x + 11$",
       "answer": ["8"],
       "explanation": "$4x - 8 + 3 = 2x + 11$, so $4x - 5 = 2x + 11$, $2x = 16$ and $x = 8$."
@@ -125,7 +163,7 @@
     {
       "id": "m8-c1-td-02",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
-      "standards": ["8.EE.C.7a"], "dok": 2, "type": "matching-table",
+      "standards": ["8.EE.C.7a", "8.EE.C.7"], "dok": 2, "type": "matching-table",
       "stem": "How many solutions does each equation have?",
       "rows": [
         {"id": "r1", "text": "$3(x + 2) = 3x + 6$"},
@@ -140,10 +178,85 @@
     {
       "id": "m8-c1-td-03",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
-      "standards": ["8.EE.C.8b"], "dok": 2, "type": "numeric",
+      "standards": ["8.EE.C.8b", "8.EE.C.8"], "dok": 2, "type": "numeric",
       "stem": "Solve the system of equations. What is the value of $y$?\n\n$y = 3x - 4$\n\n$x + y = 8$",
       "answer": ["5"],
       "explanation": "Substitute: $x + 3x - 4 = 8$, so $4x = 12$ and $x = 3$. Then $y = 3(3) - 4 = 5$."
+    },
+    {
+      "id": "m8-c1-td-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8a", "8.EE.C.8"], "dok": 1, "type": "multiple-choice",
+      "stem": "The graphs of $y = 2x + 1$ and $y = -x + 7$ intersect at the point $(2, 5)$. What does this point tell you?",
+      "choices": [
+        {"id": "a", "text": "$x = 2$ and $y = 5$ make both equations true."},
+        {"id": "b", "text": "The solution of the system is $x = 5$ and $y = 2$."},
+        {"id": "c", "text": "The system of equations has no solution."},
+        {"id": "d", "text": "$x = 2$ and $y = 5$ make only the first equation true."}
+      ],
+      "answer": "a",
+      "explanation": "A point of intersection is on both lines, so it satisfies both equations: $2(2) + 1 = 5$ and $-2 + 7 = 5$. It is the solution of the system."
+    },
+    {
+      "id": "m8-c1-td-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8a", "8.EE.C.8"], "dok": 2, "type": "multi-select",
+      "stem": "A system of equations is $y = x + 3$ and $y = 3x - 1$. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "The point $(1, 2)$ is the solution of the system."},
+        {"id": "b", "text": "The point $(2, 5)$ is the solution of the system."},
+        {"id": "c", "text": "The point $(2, 5)$ is on both lines."},
+        {"id": "d", "text": "The graphs of the two lines intersect at exactly one point."},
+        {"id": "e", "text": "The point $(0, 3)$ is on both lines."}
+      ],
+      "answer": ["b", "c", "d"],
+      "explanation": "$(2, 5)$ satisfies $5 = 2 + 3$ and $5 = 3(2) - 1$, so it is the one intersection point and the solution. $(0, 3)$ is only on the first line and $(1, 2)$ is only on the second."
+    },
+    {
+      "id": "m8-c1-td-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8a", "8.EE.C.8"], "dok": 2, "type": "matching-table",
+      "stem": "Line 1 is the graph of $y = 2x - 4$. Line 2 is the graph of $x + y = 5$. Is each point on Line 1 only, on Line 2 only, or on both lines?",
+      "rows": [
+        {"id": "r1", "text": "$(1, -2)$"},
+        {"id": "r2", "text": "$(0, -4)$"},
+        {"id": "r3", "text": "$(5, 0)$"},
+        {"id": "r4", "text": "$(3, 2)$"},
+        {"id": "r5", "text": "$(2, 3)$"}
+      ],
+      "columns": ["Line 1 only", "Line 2 only", "Both lines"],
+      "answer": {"r1": "Line 1 only", "r2": "Line 1 only", "r3": "Line 2 only", "r4": "Both lines", "r5": "Line 2 only"},
+      "explanation": "Test each point in both equations. Only $(3, 2)$ works in both: $2 = 2(3) - 4$ and $3 + 2 = 5$. It is the intersection point and the solution of the system."
+    },
+    {
+      "id": "m8-c1-td-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8c", "8.EE.C.8"], "dok": 2, "type": "numeric",
+      "stem": "Adult tickets to a play cost 8 dollars and student tickets cost 5 dollars. A total of 120 tickets were sold for 750 dollars. How many adult tickets were sold?",
+      "answer": ["50"],
+      "explanation": "Let $a$ be adult tickets and $s$ student tickets: $a + s = 120$ and $8a + 5s = 750$. Substituting $s = 120 - a$ gives $3a + 600 = 750$, so $a = 50$."
+    },
+    {
+      "id": "m8-c1-td-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8c", "8.EE.C.8"], "dok": 2, "type": "multiple-choice",
+      "stem": "One line passes through $(0, 1)$ and $(2, 5)$. Another line passes through $(0, 4)$ and $(3, 10)$. Do the two lines intersect?",
+      "choices": [
+        {"id": "a", "text": "No, because the lines have the same slope and different y-intercepts."},
+        {"id": "b", "text": "They are the same line, so they intersect at every point."},
+        {"id": "c", "text": "Yes, at exactly one point, because the lines have different slopes."},
+        {"id": "d", "text": "Yes, at the point $(0, 1)$."}
+      ],
+      "answer": "a",
+      "explanation": "The first slope is $\\frac{5 - 1}{2 - 0} = 2$ and the second is $\\frac{10 - 4}{3 - 0} = 2$. The y-intercepts are 1 and 4, so the lines are parallel and never meet."
+    },
+    {
+      "id": "m8-c1-td-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TD",
+      "standards": ["8.EE.C.8c", "8.EE.C.8"], "dok": 2, "type": "numeric",
+      "stem": "Gym A charges a 30-dollar fee plus 10 dollars per month. Gym B charges a 60-dollar fee plus 5 dollars per month. After how many months will the total cost be the same at both gyms?",
+      "answer": ["6"],
+      "explanation": "Set the costs equal: $30 + 10m = 60 + 5m$, so $5m = 30$ and $m = 6$. Both gyms cost 90 dollars after 6 months."
     },
     {
       "id": "m8-c1-te-01",
@@ -259,6 +372,120 @@
       "explanation": "The angles of a triangle add to 180 degrees: $2x + 3x + 10 + 50 = 180$, so $5x = 120$ and $x = 24$."
     },
     {
+      "id": "m8-c1-tg-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1a", "8.G.A.1"], "dok": 1, "type": "numeric",
+      "stem": "Segment AB has endpoints $A(1, 2)$ and $B(1, 7)$. It is translated 4 units right and 3 units down to make segment A'B'. What is the length of A'B', in units?",
+      "answer": ["5"],
+      "explanation": "AB is $7 - 2 = 5$ units long. A translation takes a segment to a segment of the same length, so A'B' is 5 units long."
+    },
+    {
+      "id": "m8-c1-tg-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1a", "8.G.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "A segment has endpoints $(2, 1)$ and $(2, 5)$. It is reflected across the x-axis. Is each statement about the image true or false?",
+      "rows": [
+        {"id": "r1", "text": "The endpoints of the image are $(2, -1)$ and $(2, -5)$."},
+        {"id": "r2", "text": "The image is 4 units long."},
+        {"id": "r3", "text": "The image is 6 units long."},
+        {"id": "r4", "text": "The endpoints of the image are $(-2, 1)$ and $(-2, 5)$."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "False"},
+      "explanation": "Reflecting across the x-axis changes the sign of each y-coordinate, giving $(2, -1)$ and $(2, -5)$. The image is $-1 - (-5) = 4$ units long, the same as the original."
+    },
+    {
+      "id": "m8-c1-tg-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1a", "8.G.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "Rectangle ABCD has $AB = 7$ units and $BC = 3$ units. It is reflected across the y-axis to make rectangle A'B'C'D'. Select **all** the true statements.",
+      "choices": [
+        {"id": "a", "text": "$A'B' = 7$ units"},
+        {"id": "b", "text": "$B'C' = 3$ units"},
+        {"id": "c", "text": "The area of A'B'C'D' is greater than the area of ABCD."},
+        {"id": "d", "text": "$A'B' = 3$ units"},
+        {"id": "e", "text": "The perimeter of A'B'C'D' is 20 units."}
+      ],
+      "answer": ["a", "b", "e"],
+      "explanation": "A reflection takes each segment to a segment of the same length, so $A'B' = 7$ and $B'C' = 3$. The perimeter stays $2(7 + 3) = 20$ units and the area stays the same."
+    },
+    {
+      "id": "m8-c1-tg-07",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1b", "8.G.A.1"], "dok": 1, "type": "numeric",
+      "stem": "In triangle ABC, angle A measures 48 degrees. The triangle is rotated 180 degrees about the origin to make triangle A'B'C'. What is the measure of angle A', in degrees?",
+      "answer": ["48"],
+      "explanation": "A rotation takes angles to angles of the same measure, so angle A' is 48 degrees."
+    },
+    {
+      "id": "m8-c1-tg-08",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1b", "8.G.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "In triangle JKL, angle J is 35 degrees, angle K is 90 degrees and angle L is 55 degrees. The triangle is reflected across a line to make triangle J'K'L'. Is each statement true or false?",
+      "rows": [
+        {"id": "r1", "text": "Angle L' measures 35 degrees."},
+        {"id": "r2", "text": "Angle K' measures 90 degrees."},
+        {"id": "r3", "text": "Angle L' measures 125 degrees."},
+        {"id": "r4", "text": "Angle J' measures 35 degrees."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "False", "r2": "True", "r3": "False", "r4": "True"},
+      "explanation": "A reflection keeps every angle measure, so J' is 35, K' is 90 and L' is 55 degrees."
+    },
+    {
+      "id": "m8-c1-tg-09",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1b", "8.G.A.1"], "dok": 2, "type": "multi-select",
+      "stem": "An angle has its vertex at $(0, 0)$. One ray passes through $(3, 0)$ and the other ray passes through $(0, 3)$, so the angle measures 90 degrees. The angle is translated 2 units left and 5 units up. Select **all** the true statements about the image.",
+      "choices": [
+        {"id": "a", "text": "One ray of the image passes through $(1, 5)$."},
+        {"id": "b", "text": "The vertex of the image is at $(-2, 5)$."},
+        {"id": "c", "text": "The image angle measures 90 degrees."},
+        {"id": "d", "text": "The image angle measures 180 degrees."},
+        {"id": "e", "text": "The vertex of the image is at $(2, -5)$."}
+      ],
+      "answer": ["a", "b", "c"],
+      "explanation": "Subtract 2 from each x-coordinate and add 5 to each y-coordinate: $(0, 0)$ goes to $(-2, 5)$ and $(3, 0)$ goes to $(1, 5)$. A translation keeps the angle at 90 degrees."
+    },
+    {
+      "id": "m8-c1-tg-10",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1c", "8.G.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "Lines m and n are parallel. Both lines are rotated 90 degrees about the origin to make lines m' and n'. Is each statement true or false?",
+      "rows": [
+        {"id": "r1", "text": "Line m' is parallel to line n'."},
+        {"id": "r2", "text": "Line m' is perpendicular to line n'."},
+        {"id": "r3", "text": "Lines m' and n' meet at exactly one point."},
+        {"id": "r4", "text": "Line m' is perpendicular to line m."}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "True", "r2": "False", "r3": "False", "r4": "True"},
+      "explanation": "A rotation takes parallel lines to parallel lines, so m' and n' never meet. Turning a line 90 degrees makes it perpendicular to where it started."
+    },
+    {
+      "id": "m8-c1-tg-11",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1c", "8.G.A.1"], "dok": 2, "type": "numeric",
+      "stem": "Line 1 passes through $(0, 0)$ and $(1, 2)$. Line 2 passes through $(0, 3)$ and $(1, 5)$. Both lines are reflected across the y-axis. The image of Line 2 passes through $(0, 3)$ and $(-1, 5)$. What is the slope of the image of Line 2?",
+      "answer": ["-2"],
+      "explanation": "The slope is $\\frac{5 - 3}{-1 - 0} = -2$. The image of Line 1 passes through $(0, 0)$ and $(-1, 2)$ and also has slope $-2$, so the images are parallel, just like the original lines."
+    },
+    {
+      "id": "m8-c1-tg-12",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TG",
+      "standards": ["8.G.A.1c", "8.G.A.1"], "dok": 1, "type": "multi-select",
+      "stem": "In parallelogram ABCD, side AB is parallel to side DC and side AD is parallel to side BC. The parallelogram is translated to make A'B'C'D'. Select **all** the statements that must be true.",
+      "choices": [
+        {"id": "a", "text": "Side A'B' is parallel to side A'D'."},
+        {"id": "b", "text": "Side A'B' is parallel to side D'C'."},
+        {"id": "c", "text": "A'B'C'D' is a parallelogram."},
+        {"id": "d", "text": "Side A'B' is perpendicular to side AB."},
+        {"id": "e", "text": "Side A'D' is parallel to side B'C'."}
+      ],
+      "answer": ["b", "c", "e"],
+      "explanation": "A translation takes parallel lines to parallel lines, so both pairs of opposite sides stay parallel and the image is a parallelogram. A translation does not turn a side, so A'B' is parallel to AB."
+    },
+    {
       "id": "m8-c1-th-01",
       "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TH",
       "standards": ["8.G.B.7"], "dok": 2, "type": "numeric",
@@ -361,6 +588,50 @@
       "columns": ["True", "False"],
       "answer": {"r1": "True", "r2": "True", "r3": "False", "r4": "True"},
       "explanation": "$\\frac{60}{100} = 60\\%$ play a sport. $\\frac{36}{60} = 60\\%$ of sport players have a pet, but only $\\frac{16}{40} = 40\\%$ of the others do, which suggests an association."
+    },
+    {
+      "id": "m8-c1-tj-04",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "The table shows the data in a scatter plot.\n\n| x | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| y | 3 | 5 | 6 | 9 | 10 | 13 |\n\nWhich line is the best model for the data?",
+      "choices": [
+        {"id": "a", "text": "$y = -2x + 13$"},
+        {"id": "b", "text": "$y = 2x + 1$"},
+        {"id": "c", "text": "$y = 2x + 6$"},
+        {"id": "d", "text": "$y = x + 4$"}
+      ],
+      "answer": "b",
+      "explanation": "$y = 2x + 1$ gives 3, 5, 7, 9, 11, 13, each within 1 of the data. $y = -2x + 13$ goes down while the data go up, $y = x + 4$ is too flat, and $y = 2x + 6$ is above every point."
+    },
+    {
+      "id": "m8-c1-tj-05",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.2"], "dok": 2, "type": "matching-table",
+      "stem": "A student fits the line $y = 0.5x + 2$ to a scatter plot. Call a point close to the line if it is within 1 unit of the line, measured up or down. Is each point close to the line or far from it?",
+      "rows": [
+        {"id": "r1", "text": "$(2, 3.2)$"},
+        {"id": "r2", "text": "$(10, 6.8)$"},
+        {"id": "r3", "text": "$(4, 8)$"},
+        {"id": "r4", "text": "$(8, 2)$"},
+        {"id": "r5", "text": "$(6, 5.4)$"}
+      ],
+      "columns": ["Close", "Far"],
+      "answer": {"r1": "Close", "r2": "Close", "r3": "Far", "r4": "Far", "r5": "Close"},
+      "explanation": "At $x = 2, 6, 4, 10$ and $8$ the line gives $y = 3, 5, 4, 7$ and $6$.$(4, 8)$ is 4 units above the line and $(8, 2)$ is 4 units below it. The others are within 1 unit."
+    },
+    {
+      "id": "m8-c1-tj-06",
+      "subject": "math", "grade": 8, "claim": "m-c1", "target": "M.G8.C1.TJ",
+      "standards": ["8.SP.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "Two students draw lines on the same scatter plot of 12 points. Line A has 6 points above it and 6 points below it, and all the points are close to the line. Line B has all 12 points above it. Which statement is best?",
+      "choices": [
+        {"id": "a", "text": "Both lines fit equally well, because both are drawn on the scatter plot."},
+        {"id": "b", "text": "Line A fits better, because the points are close to it and fall on both sides."},
+        {"id": "c", "text": "Neither line can be a model, because no points lie exactly on either line."},
+        {"id": "d", "text": "Line B fits better, because all the points are on the same side of it."}
+      ],
+      "answer": "b",
+      "explanation": "A good line of fit passes close to the points with about as many above as below. A line with every point on one side is too low. A line of fit does not need to pass through any point."
     },
     {
       "id": "m8-c2-ta-01",

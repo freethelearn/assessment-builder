@@ -8,7 +8,7 @@
       "grade": 6,
       "claim": "e-c1",
       "target": "E.G6.C1.T3",
-      "standards": ["L.6.4.a", "RL.6.4"],
+      "standards": ["L.6.4.a", "RL.6.4", "L.6.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e6-lit1",
@@ -175,12 +175,332 @@
       "rubric": "2 points: Explains that the first list shows Naomi's pride in winning and that the second shows she now values learning from others and from losses, AND supports the explanation with at least one detail from the story (for example, the list spilling onto a second sheet; underestimating Benny; wanting to quit; Mr. Delgado's comment; asking Benny to show his opening). 1 point: Describes a change with no supporting detail, OR describes the lists without explaining what they show about Naomi. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e6-lit1-09",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.4.b", "RL.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 4.\n\n\"Benny had opened with a pawn move she didn't **recognize**, sliding his pieces into strange positions that looked careless.\"\n\nThe word **recognize** has the Latin prefix *re-*, meaning \"again,\" and the root *cogn*, meaning \"know.\" What does it mean that Naomi didn't **recognize** the move?",
+      "choices": [
+        {"id": "a", "text": "She did not know it from having seen it before."},
+        {"id": "b", "text": "She did not like the way it looked."},
+        {"id": "c", "text": "She did not have time to answer it."},
+        {"id": "d", "text": "She did not think it followed the rules."}
+      ],
+      "answer": "a",
+      "explanation": "To recognize something is to know it again. Naomi had never seen this opening, so she could not tell what Benny's moves were for."
+    },
+    {
+      "id": "e6-lit1-10",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.4.b", "RL.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Her **opponents** made small mistakes, and she pounced on each one, trading pieces until their kings stood alone and helpless.\"\n\nThe word **opponents** comes from the Latin prefix *op-*, meaning \"against,\" and the root *pon*, meaning \"to place.\" What are **opponents**?",
+      "choices": [
+        {"id": "a", "text": "people who teach a game"},
+        {"id": "b", "text": "people who play against someone"},
+        {"id": "c", "text": "people who watch a game"},
+        {"id": "d", "text": "people who keep score"}
+      ],
+      "answer": "b",
+      "explanation": "Opponents are people placed against each other, so they are the players Naomi faced."
+    },
+    {
+      "id": "e6-lit1-11",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.4.c", "RL.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Her opponents made small mistakes, and she **pounced** on each one, trading pieces until their kings stood alone and helpless.\"\n\nRead the dictionary entry for **pounce**.\n\n**pounce** (pouns) *verb*\n1. to jump suddenly on something in order to catch it, as a cat does\n2. to act quickly to take advantage of someone's mistake or a chance\n*noun*\n3. a sudden jump to catch something\n\nWhich meaning and part of speech of **pounce** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, a verb"},
+        {"id": "b", "text": "meaning 2, a verb"},
+        {"id": "c", "text": "meaning 3, a noun"},
+        {"id": "d", "text": "meaning 1, a noun"}
+      ],
+      "answer": "b",
+      "explanation": "Pounced is an action word here, and Naomi is quickly taking advantage of her opponents' mistakes, not jumping on anything."
+    },
+    {
+      "id": "e6-lit1-12",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.4.d", "RL.6.4", "L.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 5.\n\n\"Benny said \"Good game\" in a voice so cheerful that it **stung** worse than bragging would have.\"\n\nA student guesses that **stung** means \"hurt someone's feelings.\" Read the dictionary entry for **sting**.\n\n**sting** (verb)\n1. to wound with a sharp point, as a bee does\n2. to cause a sharp, burning feeling on the skin\n3. to cause someone to feel upset or emotional pain\n\nWhich meaning confirms the student's guess?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, because Benny hurt Naomi on purpose"},
+        {"id": "b", "text": "meaning 2, because Naomi's neck went hot"},
+        {"id": "c", "text": "meaning 3, because Benny's cheerful words made Naomi feel worse about losing"},
+        {"id": "d", "text": "none of the meanings, because stung can only describe insects"}
+      ],
+      "answer": "c",
+      "explanation": "Meaning 3 matches the guess. Nothing touched Naomi; Benny's friendly words made the loss hurt more."
+    },
+    {
+      "id": "e6-lit1-13",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.5.b", "RL.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "In paragraph 4, Benny's knight \"attacked her queen and her rook at the same time.\" How are the words *knight*, *queen* and *rook* related to the word *pieces*, which the author also uses in paragraph 4?",
+      "choices": [
+        {"id": "a", "text": "They are opposites of pieces."},
+        {"id": "b", "text": "They are kinds of pieces, so they belong to the category pieces."},
+        {"id": "c", "text": "They are causes, and pieces is the effect."},
+        {"id": "d", "text": "They mean exactly the same thing as pieces."}
+      ],
+      "answer": "b",
+      "explanation": "A knight, a queen and a rook are each one kind of chess piece. Pieces names the whole category."
+    },
+    {
+      "id": "e6-lit1-14",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.5.c", "RL.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "In paragraph 2, Naomi \"pounced\" on each of her opponents' mistakes. Why did the author choose **pounced** instead of a word such as **responded**?",
+      "choices": [
+        {"id": "a", "text": "Pounced shows that Naomi moved slowly and carefully."},
+        {"id": "b", "text": "Pounced suggests a hunter attacking quickly, which shows how confident and aggressive Naomi was."},
+        {"id": "c", "text": "Pounced suggests that Naomi felt sorry for her opponents."},
+        {"id": "d", "text": "Pounced shows that Naomi made the same mistakes as her opponents."}
+      ],
+      "answer": "b",
+      "explanation": "Both words describe answering a move, but pounced brings to mind a cat or hunter leaping on prey, which fits Naomi's confidence."
+    },
+    {
+      "id": "e6-lit1-15",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T3",
+      "standards": ["L.6.5.c", "RL.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "In paragraph 7, \"Naomi muttered.\" Which word has a similar meaning to **muttered** but would give the reader a **different** feeling about Naomi's mood?",
+      "choices": [
+        {"id": "a", "text": "mumbled"},
+        {"id": "b", "text": "grumbled"},
+        {"id": "c", "text": "chirped"},
+        {"id": "d", "text": "murmured"}
+      ],
+      "answer": "c",
+      "explanation": "Chirped also describes speaking, but it suggests a bright, happy voice. Muttered, mumbled, grumbled and murmured all suggest a low voice that fits Naomi's unhappy mood."
+    },
+    {
+      "id": "e6-lit1-16",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T7",
+      "standards": ["L.6.5.a", "RL.6.4", "L.6.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"Her opponents made small mistakes, and she pounced on each one, trading pieces until their kings stood alone and **helpless**.\"\n\nThe author describes the kings as if they were people. What does this personification show?",
+      "choices": [
+        {"id": "a", "text": "The kings were the most powerful pieces on the board."},
+        {"id": "b", "text": "Naomi's opponents had nothing left to protect them and could not win."},
+        {"id": "c", "text": "Naomi felt sorry for the pieces she captured."},
+        {"id": "d", "text": "The chess pieces were too small to move easily."}
+      ],
+      "answer": "b",
+      "explanation": "A king standing alone and helpless has no defenders left, which shows how completely Naomi beat her first two opponents."
+    },
+    {
+      "id": "e6-lit1-17",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T7",
+      "standards": ["L.6.5", "RL.6.4"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 2.\n\n\"By lunch, she was eating her sandwich with the calm of someone who already knew how the movie ended.\"\n\nWhat does the comparison suggest about Naomi?",
+      "choices": [
+        {"id": "a", "text": "She planned to watch a movie after the tournament."},
+        {"id": "b", "text": "She was sure she would win the rest of the tournament."},
+        {"id": "c", "text": "She was tired and wanted the day to end."},
+        {"id": "d", "text": "She was nervous about her next opponent."}
+      ],
+      "answer": "b",
+      "explanation": "Someone who knows how a movie ends has no surprises left. Naomi feels just as certain about how the tournament will go."
+    },
+    {
+      "id": "e6-lit1-18",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T7",
+      "standards": ["L.6.5.a", "RL.6.4", "L.6.5"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "Read the sentence from paragraph 1.\n\n\"She kept a list of her wins taped inside her locker, and by the morning of the regional youth tournament, the list had **spilled onto** a second sheet of paper.\"\n\nWhat does the phrase **spilled onto** suggest?",
+      "choices": [
+        {"id": "a", "text": "Naomi had so many wins that one page could not hold them all."},
+        {"id": "b", "text": "Naomi had dropped water on her list."},
+        {"id": "c", "text": "Naomi had torn the list into two pieces."},
+        {"id": "d", "text": "Naomi had started to forget some of her wins."}
+      ],
+      "answer": "a",
+      "explanation": "Like a liquid that overflows its cup, the list was too long for one sheet, which shows how many games Naomi had won."
+    },
+    {
+      "id": "e6-lit1-19",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T5",
+      "standards": ["RL.6.6", "RL.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-lit1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How does the author develop Naomi's point of view during the game in paragraph 4?",
+          "choices": [
+            {"id": "a", "text": "by showing Benny's thoughts as he plans each move"},
+            {"id": "b", "text": "by describing Naomi's body and thoughts as she realizes she is in trouble"},
+            {"id": "c", "text": "by having Mr. Delgado explain the game to the reader"},
+            {"id": "d", "text": "by listing the moves of the game in order"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from paragraph 4 best supports the answer to Part A?",
+          "choices": [
+            {"id": "a", "text": "\"She stopped feeling sorry by the ninth move.\""},
+            {"id": "b", "text": "\"He wore a dinosaur T-shirt and hummed quietly while he set up his pieces.\""},
+            {"id": "c", "text": "\"Her neck went hot. Whichever piece she saved, she would lose the other.\""},
+            {"id": "d", "text": "\"Benny tilted his head, hummed a little louder, and slid his knight onto a square.\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The narrator stays close to Naomi, showing her neck going hot and her thinking through the choice she cannot win."
+    },
+    {
+      "id": "e6-lit1-20",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T5",
+      "standards": ["RL.6.6", "RL.6.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-lit1",
+      "stem": "In paragraph 3, the narrator describes Benny's dinosaur T-shirt, his humming, and how he \"had to kneel on his chair to reach the far side of the board.\" How do these details develop Naomi's point of view?",
+      "choices": [
+        {"id": "a", "text": "They show that Naomi sees Benny as a little kid who is no threat to her."},
+        {"id": "b", "text": "They show that Naomi is afraid of Benny from the start."},
+        {"id": "c", "text": "They show that Naomi thinks Benny is the best player at the tournament."},
+        {"id": "d", "text": "They show that Naomi wants Benny to be her friend."}
+      ],
+      "answer": "a",
+      "explanation": "The narrator lists the details Naomi notices, and the paragraph ends with her almost feeling sorry for him, so she does not take him seriously."
+    },
+    {
+      "id": "e6-lit1-21",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.6", "RL.6.1", "RL.6.3"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-lit1",
+      "stem": "The story is told by a third-person narrator who stays close to Naomi's thoughts and feelings. Explain how the story would be different if it were told from Benny's point of view. Use details from the story to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains a clear difference in what the reader would know or feel (for example, the reader would know Benny's opening was planned from the start, so his moves would not seem strange or careless; Benny's \"Good game\" would sound friendly rather than stinging; the reader might not know how upset Naomi was in the parking lot) AND supports it with at least one detail from the story. 1 point: Gives a reasonable difference without a detail from the story, OR gives details without explaining a difference. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Because the narrator follows Naomi, Benny's plans are hidden from the reader just as they are hidden from her."
+    },
+    {
+      "id": "e6-lit1-22",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.9", "RL.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-lit1",
+      "stem": "Read the poem. Then answer Part A and Part B.\n\n**The Fall**\n\nThe first time that I tried the bike,\nI hit the curb and fell.\nMy knee was scraped, my pride was too,\nand no one had to tell\nme what I'd done: I'd looked ahead\nand never at my feet.\nThe ground had taught me in one fall\nwhat ten rides could not repeat.",
+      "parts": [
+        {
+          "stem": "**Part A:** Both the poem and \"Things I Didn't Know Yet\" share the idea that failure can teach a lesson. How is the poem's **approach** to this idea different from the story's?",
+          "choices": [
+            {"id": "a", "text": "The poem shows the lesson in a few rhyming lines about one moment, while the story shows a character slowly learning the lesson through events and dialogue."},
+            {"id": "b", "text": "The poem is about chess, while the story is about riding a bike."},
+            {"id": "c", "text": "The poem says failure teaches nothing, while the story says failure teaches a lesson."},
+            {"id": "d", "text": "The poem uses many characters, while the story uses only one."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which lines from the poem best show the lesson the speaker learns?",
+          "choices": [
+            {"id": "a", "text": "\"The first time that I tried the bike, / I hit the curb and fell.\""},
+            {"id": "b", "text": "\"My knee was scraped, my pride was too,\""},
+            {"id": "c", "text": "\"The ground had taught me in one fall / what ten rides could not repeat.\""},
+            {"id": "d", "text": "\"and no one had to tell\""}
+          ],
+          "answer": "c"
+        }
+      ],
+      "explanation": "The poem packs the lesson into its last two lines, while the story needs Mr. Delgado's advice and Naomi's conversation with Benny to show it."
+    },
+    {
+      "id": "e6-lit1-23",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T4",
+      "standards": ["RL.6.9", "RL.6.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-lit1",
+      "stem": "Read this part of a fantasy story.\n\nThe young wizard had never failed a spell. So when her apprentice, a boy half her age, turned her flame spell into a shower of harmless sparks, she stormed out of the tower. That night, the old owl who lived in the rafters asked her a single question: \"How did he do it?\" She did not know. At sunrise she went to find the boy.\n\nThe fantasy story and \"Things I Didn't Know Yet\" are different genres but have a similar theme. Explain how the two texts approach this theme in a **similar** way and in a **different** way. Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Gives a similarity (for example, in both a skilled young person who never loses is beaten by someone younger, storms off, is asked by a wise figure how the younger person did it, and goes to learn from them) AND a difference (for example, the fantasy uses magic, a tower and a talking owl, while the realistic story uses a chess tournament and a coach; the wise figure is an owl instead of a coach), with details from both texts. 1 point: Gives only a similarity or only a difference, OR both without details. 0 points: Incorrect, off topic, or no response.",
+      "explanation": "Both texts follow the same pattern of a loss leading to learning, but the fantasy tells it with magic and a talking owl while the story uses an everyday setting."
+    },
+    {
       "id": "e6-inf1-01",
       "subject": "ela",
       "grade": 6,
       "claim": "e-c1",
       "target": "E.G6.C1.T10",
-      "standards": ["L.6.4.a", "RI.6.4"],
+      "standards": ["L.6.4.a", "RI.6.4", "L.6.4"],
       "dok": 1,
       "type": "multiple-choice",
       "passage": "e6-inf1",
@@ -347,6 +667,312 @@
       "rubric": "2 points: Explains how the article supports the claim with two relevant details, one about planning or measurement and one about science or results (for example, using gravity instead of pumps; keeping a slope of a foot or two per mile; the chorobates; tunnels and bridges; concrete that sets underwater; the Pont du Gard still standing; the Aqua Virgo still supplying the Trevi Fountain). 1 point: Gives one relevant detail with explanation, OR lists two details without explaining how they support the claim. 0 points: Incorrect, off topic, or no response."
     },
     {
+      "id": "e6-inf1-09",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.b", "RI.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "Read the sentence from paragraph 8.\n\n\"A team of workers led by an official called the curator aquarum was responsible for **inspecting** and repairing the system.\"\n\nThe word **inspecting** has the Latin prefix *in-*, meaning \"into,\" and the root *spect*, meaning \"look.\" What were the workers doing when they were **inspecting** the system?",
+      "choices": [
+        {"id": "a", "text": "building new channels"},
+        {"id": "b", "text": "looking closely at it to find problems"},
+        {"id": "c", "text": "paying for the water they used"},
+        {"id": "d", "text": "teaching others how to build aqueducts"}
+      ],
+      "answer": "b",
+      "explanation": "To inspect is to look into something carefully. The same paragraph says minerals built up inside the channels and had to be scraped clean."
+    },
+    {
+      "id": "e6-inf1-10",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.c", "RI.6.4", "L.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "Read the sentence from paragraph 9.\n\n\"Its three **levels** of arches rise about 160 feet above the river below.\"\n\nRead the dictionary entry for **level**.\n\n**level** (LEV-uhl)\n*adjective* 1. flat and even, with no part higher than another\n*noun* 2. one of the floors or layers of something that has several, one above another\n*verb* 3. to make something flat and even\n\nWhich meaning and part of speech of **levels** is used in the sentence?",
+      "choices": [
+        {"id": "a", "text": "meaning 1, an adjective"},
+        {"id": "b", "text": "meaning 2, a noun"},
+        {"id": "c", "text": "meaning 3, a verb"},
+        {"id": "d", "text": "meaning 1, a noun"}
+      ],
+      "answer": "b",
+      "explanation": "In paragraph 9, levels names the rows of arches stacked one above another, so it is a noun with meaning 2. Paragraph 4 uses level as an adjective with meaning 1."
+    },
+    {
+      "id": "e6-inf1-11",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.d", "RI.6.4", "L.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "Read the sentence from paragraph 10.\n\n\"Some of their work has even **outlasted** the empire that built it.\"\n\nA student guesses that **outlasted** means \"lasted longer than.\" Which sentence from the article best confirms this guess?",
+      "choices": [
+        {"id": "a", "text": "\"One of Rome's ancient aqueducts, the Aqua Virgo, still supplies water to fountains in the city today, including the famous Trevi Fountain.\""},
+        {"id": "b", "text": "\"The aqueducts needed constant care.\""},
+        {"id": "c", "text": "\"The Romans had a powerful material for these projects: concrete.\""},
+        {"id": "d", "text": "\"Two thousand years ago, Rome was one of the largest cities in the world, home to perhaps a million people.\""}
+      ],
+      "answer": "a",
+      "explanation": "The ancient empire is gone, but the Aqua Virgo still supplies water today, so it has lasted longer than the empire."
+    },
+    {
+      "id": "e6-inf1-12",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.d", "RI.6.4", "L.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "Read the sentence from paragraph 3.\n\n\"Some aqueducts dropped only a foot or two over the length of a mile, a slope so **slight** that a person walking beside the channel would never notice it.\"\n\nA student thinks **slight** means \"very steep.\" How can the student check this guess using the sentence?",
+      "choices": [
+        {"id": "a", "text": "The guess is right, because the water had to run downhill."},
+        {"id": "b", "text": "The guess is wrong, because a drop of only a foot or two in a mile is very small and hard to notice."},
+        {"id": "c", "text": "The guess is right, because the channel was a mile long."},
+        {"id": "d", "text": "The guess is wrong, because the aqueducts did not slope at all."}
+      ],
+      "answer": "b",
+      "explanation": "The sentence says the drop was tiny and that a person would never notice it, so slight means small, not steep."
+    },
+    {
+      "id": "e6-inf1-13",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.5.b", "RI.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "In paragraph 4, \"Surveyors used tools such as the chorobates.\" Which pair of words has the **same relationship** as *chorobates* and *tools*?",
+      "choices": [
+        {"id": "a", "text": "oak : trees"},
+        {"id": "b", "text": "wheel : car"},
+        {"id": "c", "text": "rain : flood"},
+        {"id": "d", "text": "hot : cold"}
+      ],
+      "answer": "a",
+      "explanation": "A chorobates is one kind of tool, just as an oak is one kind of tree. The relationship is item to category."
+    },
+    {
+      "id": "e6-inf1-14",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.5.b", "RI.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "In paragraph 5, the author describes aqueduct bridges \"with their rows of stone arches.\" Which pair of words has the **same relationship** as *arch* and *bridge*?",
+      "choices": [
+        {"id": "a", "text": "page : book"},
+        {"id": "b", "text": "teacher : student"},
+        {"id": "c", "text": "tired : sleep"},
+        {"id": "d", "text": "river : stream"}
+      ],
+      "answer": "a",
+      "explanation": "An arch is one part of a bridge, just as a page is one part of a book. The relationship is part to whole."
+    },
+    {
+      "id": "e6-inf1-15",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.5.c", "RI.6.4"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "In paragraph 7, the author writes about \"the city's **famous** public baths.\" Which word has a similar meaning to **famous** but would give the baths a **negative** feeling?",
+      "choices": [
+        {"id": "a", "text": "well-known"},
+        {"id": "b", "text": "celebrated"},
+        {"id": "c", "text": "notorious"},
+        {"id": "d", "text": "popular"}
+      ],
+      "answer": "c",
+      "explanation": "Notorious means well known for something bad. The other words have a positive or neutral feeling."
+    },
+    {
+      "id": "e6-inf1-16",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T14",
+      "standards": ["L.6.5", "RI.6.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "The title of the article is \"Rivers Made by Hand.\" What does the title suggest about the aqueducts?",
+      "choices": [
+        {"id": "a", "text": "The aqueducts were natural rivers that the Romans found."},
+        {"id": "b", "text": "The aqueducts carried flowing water like rivers, but people built them."},
+        {"id": "c", "text": "The Romans carried water from the rivers in their hands."},
+        {"id": "d", "text": "The aqueducts were made of soft clay shaped by hand."}
+      ],
+      "answer": "b",
+      "explanation": "The title compares the aqueducts to rivers because water flowed through them, and \"made by hand\" shows that people built them."
+    },
+    {
+      "id": "e6-inf1-17",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T12",
+      "standards": ["RI.6.6", "RI.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf1",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** What is the author's point of view about the Roman aqueducts?",
+          "choices": [
+            {"id": "a", "text": "The author admires the aqueducts as a great achievement of planning and science."},
+            {"id": "b", "text": "The author thinks the aqueducts wasted too much water."},
+            {"id": "c", "text": "The author believes the aqueducts were less important than the public baths."},
+            {"id": "d", "text": "The author thinks the aqueducts were too hard to take care of to be worth building."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best shows the author's point of view?",
+          "choices": [
+            {"id": "a", "text": "\"The Tiber River ran through the city, but its water was often muddy and unsafe.\""},
+            {"id": "b", "text": "\"The Roman aqueducts show what careful planning and simple science can accomplish.\""},
+            {"id": "c", "text": "\"Minerals in the water built up inside the channels, slowly narrowing them, so workers had to scrape the walls clean.\""},
+            {"id": "d", "text": "\"Wealthy families could pay to have water piped directly into their homes.\""}
+          ],
+          "answer": "b"
+        }
+      ],
+      "explanation": "In the last paragraph, the author praises what Roman engineers accomplished with gravity, measurement and stone."
+    },
+    {
+      "id": "e6-inf1-18",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.6", "RI.6.1"],
+      "dok": 3,
+      "type": "hot-text",
+      "passage": "e6-inf1",
+      "stem": "The author's purpose is to inform readers about how the aqueducts worked, but the author also shows admiration for Roman engineers. Select **two** sentences in which the author's word choice shows this admiration.",
+      "selectable": [
+        {"id": "s1", "text": "The aqueducts worked without pumps or engines."},
+        {"id": "s2", "text": "The Romans had a powerful material for these projects: concrete."},
+        {"id": "s3", "text": "When the water finally reached Rome, it flowed into large distribution tanks."},
+        {"id": "s4", "text": "With gravity, measurement, and stone, Roman engineers moved water across dozens of miles."},
+        {"id": "s5", "text": "Some of their work has even outlasted the empire that built it."}
+      ],
+      "answer": ["s2", "s5"],
+      "explanation": "Words such as \"powerful\" and \"even outlasted\" show the author is impressed. The other sentences state facts without that kind of judgment."
+    },
+    {
+      "id": "e6-inf1-19",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T13",
+      "standards": ["RI.6.7", "RI.6.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf1",
+      "stem": "A map with the article shows the route of one aqueduct from a spring in the hills to the city. Most of the route is drawn as a dashed line labeled \"underground channel.\" Only two short sections are drawn as solid lines labeled \"bridge.\"\n\nWhich idea from the article does the map help the reader understand?",
+      "choices": [
+        {"id": "a", "text": "The bridges made up only a small part of the aqueduct system."},
+        {"id": "b", "text": "Roman concrete could set underwater."},
+        {"id": "c", "text": "Wealthy families paid to have water piped into their homes."},
+        {"id": "d", "text": "Minerals built up inside the channels over time."}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 5 says the bridges were only a small part of the system. The map shows this by making most of the route underground."
+    },
+    {
+      "id": "e6-inf1-20",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.7", "RI.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf1",
+      "stem": "A short video about Roman surveyors shows a worker pouring water into the groove on top of a long wooden table. When one end of the table sits higher than the other, the water runs toward the low end. The worker moves the table until the water lies still and even along the groove. Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** What does the video help the reader understand that the article explains only briefly?",
+          "choices": [
+            {"id": "a", "text": "how the water in a chorobates showed whether the ground was level"},
+            {"id": "b", "text": "why the Romans built tunnels through hills"},
+            {"id": "c", "text": "how lead pipes carried water to fountains"},
+            {"id": "d", "text": "why volcanic ash made concrete strong"}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article does the video help explain?",
+          "choices": [
+            {"id": "a", "text": "\"Surveyors used tools such as the chorobates, a long wooden table with a groove of water along its top, to check whether the ground was level.\""},
+            {"id": "b", "text": "\"When a hill stood in the way, workers dug a tunnel through it.\""},
+            {"id": "c", "text": "\"The mixture hardened into a strong, stone-like material that could even set underwater.\""},
+            {"id": "d", "text": "\"Water that overflowed from the fountains was not wasted, because it helped flush the city's sewers.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The article names the chorobates and its groove of water; the video shows how the water moving or lying still tells a worker whether the ground is level."
+    },
+    {
+      "id": "e6-inf1-21",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.9", "RI.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf1",
+      "stem": "Read this excerpt from a travel guide. It was written for this test.\n\nNo trip to southern France is complete without a visit to the Pont du Gard. Arrive early, before the tour buses, and walk along the riverbank to see the arches glow in the morning light. Bring a picnic and a swimsuit: on warm days, visitors wade in the river right below the bridge.\n\nAnswer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** How is the travel guide's presentation of the Pont du Gard **different** from the article's?",
+          "choices": [
+            {"id": "a", "text": "The travel guide focuses on enjoying a visit today, while the article presents the Pont du Gard as an example of Roman engineering across the empire."},
+            {"id": "b", "text": "The travel guide explains how the aqueduct carried water, while the article tells readers where to have a picnic."},
+            {"id": "c", "text": "The travel guide and the article both focus on the materials used to build the bridge."},
+            {"id": "d", "text": "The travel guide says the Pont du Gard is in Rome, while the article says it is in France."}
+          ],
+          "answer": "a"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article shows how the article presents the Pont du Gard?",
+          "choices": [
+            {"id": "a", "text": "\"The Romans built aqueducts across their empire, from Spain to North Africa to the Middle East.\""},
+            {"id": "b", "text": "\"Most of the channels ran underground or along the surface, where the water was protected from dirt, animals, and the heat of the sun.\""},
+            {"id": "c", "text": "\"Engineers often lined the water channels with a waterproof plaster so that little water leaked out along the way.\""},
+            {"id": "d", "text": "\"The aqueducts needed constant care.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "The article mentions the Pont du Gard as proof that the Romans built aqueducts across their empire. The travel guide tells visitors what to do there."
+    },
+    {
       "id": "e6-w-01",
       "subject": "ela",
       "grade": 6,
@@ -437,6 +1063,63 @@
       "rubric": "4 points: Organization: establishes the situation and characters, events unfold in a logical sequence with clear transitions, and the conclusion follows from the events. Elaboration: dialogue, pacing, and description develop characters and events; precise words and sensory details. Conventions: grammar, capitalization, punctuation, and spelling are almost always correct. 3 points: Organization: mostly logical sequence with some transitions and an adequate ending. Elaboration: some dialogue or description. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: sequence is uneven or the ending is abrupt. Elaboration: events are mostly summarized with little description. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little sense of sequence. Elaboration: very little development. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
     },
     {
+      "id": "e6-w-06",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T1b",
+      "standards": ["L.6.3.a", "W.6.3.b"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a story. Read the paragraph.\n\nI walked into the gym. I saw the crowd. I felt nervous. I picked up the ball. I took a deep breath.\n\nThe student wants to vary the sentence patterns to make the paragraph more interesting to read. Which revision does this best?",
+      "choices": [
+        {"id": "a", "text": "When I walked into the gym, the crowd was already roaring. My stomach flipped. Picking up the ball, I took a deep breath."},
+        {"id": "b", "text": "I walked into the gym and I saw the crowd and I felt nervous and I picked up the ball and I took a deep breath."},
+        {"id": "c", "text": "I walked. I saw. I felt. I picked. I breathed."},
+        {"id": "d", "text": "I walked into the gym. I saw the big crowd. I felt very nervous. I picked up the ball. I took a breath."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A mixes long and short sentences and begins them in different ways. The other choices repeat the same pattern."
+    },
+    {
+      "id": "e6-w-07",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T3b",
+      "standards": ["L.6.3.a", "W.6.2.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing a report about volcanoes. Read the paragraph.\n\nVolcanoes form where magma rises to the surface. Volcanoes can be found on land and under the ocean. Volcanoes can be quiet for hundreds of years. Volcanoes can then erupt with little warning.\n\nWhich revision best varies the sentence beginnings while keeping the meaning?",
+      "choices": [
+        {"id": "a", "text": "Volcanoes form where magma rises to the surface, both on land and under the ocean. Some stay quiet for hundreds of years. Then, with little warning, they can erupt."},
+        {"id": "b", "text": "Volcanoes form. Volcanoes are on land. Volcanoes are under the ocean. Volcanoes erupt."},
+        {"id": "c", "text": "Magma rises, and volcanoes form, and they are on land, and they are under the ocean, and they erupt."},
+        {"id": "d", "text": "Volcanoes can erupt with little warning, so they are never quiet."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A combines related ideas and starts sentences in different ways without changing the facts. Choice D changes the meaning."
+    },
+    {
+      "id": "e6-w-08",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c2",
+      "target": "E.G6.C2.T6b",
+      "standards": ["L.6.3.a", "W.6.1.c"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is writing an argument that the school should add a garden. Read the draft.\n\nA school garden would help students learn science. A school garden would give students fresh vegetables. A school garden would make the campus look nicer.\n\nWhich revision best varies the sentence patterns while keeping all three reasons?",
+      "choices": [
+        {"id": "a", "text": "A school garden would help students learn science. It would also give them fresh vegetables, and, as a bonus, it would make the campus look nicer."},
+        {"id": "b", "text": "A school garden would help students learn science, give fresh vegetables, make the campus nicer."},
+        {"id": "c", "text": "A school garden. Science. Vegetables. A nicer campus."},
+        {"id": "d", "text": "A school garden would make the campus look nicer."}
+      ],
+      "answer": "a",
+      "explanation": "Choice A uses a short sentence and then a longer one with linking words, and it keeps all three reasons. Choice D drops two reasons."
+    },
+    {
       "id": "e6-r-01",
       "subject": "ela",
       "grade": 6,
@@ -493,6 +1176,270 @@
       ],
       "answer": "c",
       "explanation": "Source A comes from an expert organization and gives specific information. Source B is selling tours, and Source C is one person's impression."
+    },
+    {
+      "id": "e6-r-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c4",
+      "target": "E.G6.C4.T2",
+      "standards": ["RI.6.6", "W.6.8"],
+      "dok": 2,
+      "type": "multi-select",
+      "stem": "A student is researching whether students should have homework on weekends. Read the three sources.\n\n**Source 1 (a parent group's flyer):** Weekends belong to families! Weekend homework steals time that children need for rest, play and family dinners. Tell your school board to end it now.\n\n**Source 2 (a school district report):** In a survey, 58 percent of students said they spend less than one hour on weekend homework. Teachers said weekend assignments are mostly reading.\n\n**Source 3 (a teacher's blog):** I give a short reading assignment every weekend. In my experience, students who read on weekends come back on Monday ready to discuss. Weekend reading is worth keeping.\n\nWhich **two** sources are written mainly to **persuade** the reader? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "Source 1, because it uses strong words such as \"steals\" and tells readers what to do"},
+        {"id": "b", "text": "Source 2, because it gives survey numbers"},
+        {"id": "c", "text": "Source 3, because the writer argues that weekend reading is worth keeping"},
+        {"id": "d", "text": "Source 2, because it tells what teachers said"},
+        {"id": "e", "text": "Source 1, because it gives the results of a survey"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Source 1 and Source 3 each argue for a side. Source 2 reports survey results without arguing for either side."
+    },
+    {
+      "id": "e6-r-05",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c4",
+      "target": "E.G6.C4.T4",
+      "standards": ["RI.6.9", "W.6.8"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "stem": "A student is researching a school robotics competition. Read the two sources.\n\n**Source 1 (a memoir by a team member):** Our robot's arm snapped ten minutes before the final round. I wanted to cry. Instead, my teammate pulled a roll of tape out of her backpack, and we fixed it with our hands shaking. We came in second, but I will never forget those ten minutes.\n\n**Source 2 (a newspaper article):** Twelve teams competed in Saturday's regional robotics competition. The winning team's robot stacked 40 blocks in two minutes. The second-place team overcame a last-minute repair.\n\nHow does Source 1 present the event differently from Source 2?",
+      "choices": [
+        {"id": "a", "text": "Source 1 tells one person's feelings and focuses on the repair, while Source 2 gives facts about the whole competition."},
+        {"id": "b", "text": "Source 1 gives the number of teams, while Source 2 tells how a team member felt."},
+        {"id": "c", "text": "Source 1 and Source 2 both focus on the winning team's robot."},
+        {"id": "d", "text": "Source 1 says the team won first place, while Source 2 says they came in second."}
+      ],
+      "answer": "a",
+      "explanation": "The memoir is personal and centers on the ten minutes of the repair. The article reports facts about all twelve teams and mentions the repair in one sentence."
+    },
+    {
+      "id": "e6-inf2-01",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T8",
+      "standards": ["RI.6.1"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "According to the article, what does a round dance tell other bees?",
+      "choices": [
+        {"id": "a", "text": "Food is close to the hive."},
+        {"id": "b", "text": "Food is in the same direction as the sun."},
+        {"id": "c", "text": "Food is more than two kilometers away."},
+        {"id": "d", "text": "The colony is about to swarm."}
+      ],
+      "answer": "a",
+      "explanation": "Paragraph 3 says the round dance tells bees food is close by but does not give a direction."
+    },
+    {
+      "id": "e6-inf2-02",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T10",
+      "standards": ["L.6.4.a", "RI.6.4", "L.6.4"],
+      "dok": 1,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "Read the sentence from paragraph 7.\n\n\"Other bees, called **recruits**, follow close behind the dancer.\"\n\nBased on the article, what are **recruits**?",
+      "choices": [
+        {"id": "a", "text": "bees that guard the door of the hive"},
+        {"id": "b", "text": "bees that are being brought in to help gather the food"},
+        {"id": "c", "text": "bees that build the wax comb"},
+        {"id": "d", "text": "bees that leave the hive to start a new colony"}
+      ],
+      "answer": "b",
+      "explanation": "The recruits follow the dancer and then fly to the flowers, so they are bees the dancer gets to join the work."
+    },
+    {
+      "id": "e6-inf2-03",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T9",
+      "standards": ["RI.6.2", "RI.6.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "Which statement best expresses the central idea of the article?",
+      "choices": [
+        {"id": "a", "text": "Honeybees use dances to tell other bees how far away and in what direction food or a new home can be found."},
+        {"id": "b", "text": "Honeybees can find flowers only by smell."},
+        {"id": "c", "text": "A scientist from Austria won a Nobel Prize in 1973."},
+        {"id": "d", "text": "Honeybee colonies swarm when they grow too large."}
+      ],
+      "answer": "a",
+      "explanation": "Most of the article explains how the dances share distance and direction. The other choices are details or are not supported."
+    },
+    {
+      "id": "e6-inf2-04",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T8",
+      "standards": ["RI.6.1"],
+      "dok": 2,
+      "type": "multi-select",
+      "passage": "e6-inf2",
+      "stem": "Which **two** pieces of information does the waggle run give to other bees? Select **two** answers.",
+      "choices": [
+        {"id": "a", "text": "the direction of the food compared with the sun"},
+        {"id": "b", "text": "the color of the flowers"},
+        {"id": "c", "text": "how far away the food is"},
+        {"id": "d", "text": "how many bees should leave the hive"},
+        {"id": "e", "text": "what time of day the flowers open"}
+      ],
+      "answer": ["a", "c"],
+      "explanation": "Paragraphs 5 and 6 say the waggle run carries two messages: direction and distance."
+    },
+    {
+      "id": "e6-inf2-05",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T9",
+      "standards": ["RI.6.2", "RI.6.1"],
+      "dok": 2,
+      "type": "hot-text",
+      "passage": "e6-inf2",
+      "stem": "Select **two** sentences that best explain how the waggle run shows distance.",
+      "selectable": [
+        {"id": "s1", "text": "The first is direction."},
+        {"id": "s2", "text": "The longer the waggle run lasts, the farther away the food is."},
+        {"id": "s3", "text": "One that lasts about two and a half seconds means the food is more than two kilometers away."},
+        {"id": "s4", "text": "They also pick up the smell of the flowers on her body."},
+        {"id": "s5", "text": "From above, her path looks a little like the number 8 with a line through the middle."}
+      ],
+      "answer": ["s2", "s3"],
+      "explanation": "Paragraph 6 links the length of the waggle run to distance and gives an example."
+    },
+    {
+      "id": "e6-inf2-06",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.3", "RI.6.1"],
+      "dok": 3,
+      "type": "ebsr",
+      "passage": "e6-inf2",
+      "stem": "Answer Part A and Part B.",
+      "parts": [
+        {
+          "stem": "**Part A:** A forager waggles straight **down** the comb. Based on the article, where is the food?",
+          "choices": [
+            {"id": "a", "text": "in the same direction as the sun"},
+            {"id": "b", "text": "in the direction opposite the sun"},
+            {"id": "c", "text": "directly under the hive"},
+            {"id": "d", "text": "very close to the hive"}
+          ],
+          "answer": "b"
+        },
+        {
+          "stem": "**Part B:** Which sentence from the article best helps the reader answer Part A?",
+          "choices": [
+            {"id": "a", "text": "\"Bees dance on the comb, an upright wall of wax, so the dancer uses \"straight up\" to stand for the direction of the sun.\""},
+            {"id": "b", "text": "\"When food is very close to the hive, less than about 50 meters away, a forager performs a round dance.\""},
+            {"id": "c", "text": "\"Then she circles back to where she started and runs the straight line again, circling to the left one time and to the right the next.\""},
+            {"id": "d", "text": "\"Scout bees search for a new home, such as a hollow tree, and dance to recruit other scouts to the places they have found.\""}
+          ],
+          "answer": "a"
+        }
+      ],
+      "explanation": "If straight up stands for the sun, straight down is the opposite direction from the sun."
+    },
+    {
+      "id": "e6-inf2-07",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.3", "RI.6.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-inf2",
+      "stem": "Explain why a bee that dances for a long time changes the angle of her waggle run. Use details from the article to support your answer.",
+      "answer": null,
+      "rubric": "2 points: Explains that the sun moves across the sky during the day, and because the dance gives direction compared with the sun, the angle must change to keep pointing to the same food, AND supports this with details (straight up stands for the sun; 40 degrees right of straight up means 40 degrees right of the sun; paragraph 8 says she changes the angle so the directions stay correct). 1 point: Gives part of the explanation (for example, only that the sun moves) with little support. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e6-inf2-08",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T13",
+      "standards": ["RI.6.7", "RI.6.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "A student made this table from the article.\n\n| Waggle run lasts | Food is about |\n|---|---|\n| less than 1 second | fairly close |\n| about 2.5 seconds | more than 2 kilometers away |\n\nWhat does the table help show that the article explains in words?",
+      "choices": [
+        {"id": "a", "text": "Longer waggle runs mean the food is farther away."},
+        {"id": "b", "text": "Round dances are used for food less than 50 meters away."},
+        {"id": "c", "text": "Bees use the smell of flowers to find the exact patch."},
+        {"id": "d", "text": "Bees change their dance as the sun moves."}
+      ],
+      "answer": "a",
+      "explanation": "The table lines up the length of the waggle run with distance, the idea in paragraph 6."
+    },
+    {
+      "id": "e6-inf2-09",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T12",
+      "standards": ["RI.6.6", "RI.6.1"],
+      "dok": 3,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "What is the author's main purpose in the last paragraph?",
+      "choices": [
+        {"id": "a", "text": "to warn readers to stay away from bees on flowers"},
+        {"id": "b", "text": "to persuade readers to keep bees at home"},
+        {"id": "c", "text": "to leave readers with a sense of wonder about what bees can do"},
+        {"id": "d", "text": "to explain how scientists measure a bee's dance"}
+      ],
+      "answer": "c",
+      "explanation": "The author points out that tiny bees share directions and invites readers to think about this the next time they see a bee."
+    },
+    {
+      "id": "e6-inf2-10",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T11",
+      "standards": ["RI.6.9", "RI.6.1"],
+      "dok": 3,
+      "type": "short-text",
+      "passage": "e6-inf2",
+      "stem": "Read this paragraph from a different article about honeybees.\n\n*Inside a hive, tens of thousands of bees divide the work. Young bees clean cells and feed larvae. Older bees build comb and guard the entrance. The oldest bees fly out to gather nectar and pollen, and some of them share what they find through dances.*\n\nHow does this paragraph present information about honeybees differently from \"Directions in a Dance\"? Use details from both texts.",
+      "answer": null,
+      "rubric": "2 points: Explains that the other paragraph gives a broad overview of the many jobs bees do and mentions dancing only briefly, while \"Directions in a Dance\" focuses closely on the dances and explains how they show direction and distance, AND uses a detail from each text (for example, young bees clean cells and older bees guard the entrance; the waggle run angle compared with the sun; the length of the waggle run). 1 point: Names a difference with details from only one text, or with no details. 0 points: Incorrect, off topic, or no response."
+    },
+    {
+      "id": "e6-inf2-11",
+      "subject": "ela",
+      "grade": 6,
+      "claim": "e-c1",
+      "target": "E.G6.C1.T13",
+      "standards": ["RI.6.5", "RI.6.1"],
+      "dok": 2,
+      "type": "multiple-choice",
+      "passage": "e6-inf2",
+      "stem": "How does paragraph 1 contribute to the article?",
+      "choices": [
+        {"id": "a", "text": "It explains how the waggle dance shows direction."},
+        {"id": "b", "text": "It presents a problem and a question that the rest of the article answers."},
+        {"id": "c", "text": "It describes how scouts find a new home during swarming."},
+        {"id": "d", "text": "It compares honeybees with other insects."}
+      ],
+      "answer": "b",
+      "explanation": "Paragraph 1 asks how other bees know where to go, and the rest of the article explains the dances."
     }
   ]
 }

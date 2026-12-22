@@ -26,7 +26,7 @@ Then upload the `dist/` folder to your host.
 
 - **Name, logo, colors, grades:** edit `site.config.json`. See [docs/CUSTOMIZING.md](docs/CUSTOMIZING.md).
 - **Questions:** plain JSON files in `content/items/`, one per subject and grade. Edit ours, add your own, delete what you don't use. The format is in [docs/ITEM-FORMAT.md](docs/ITEM-FORMAT.md). Run `npm run check` after any change.
-- **Passages:** `content/passages/`.
+- **Passages:** `content/passages/`. Sources for the facts in the informational passages are in `content/SOURCES.md`.
 - **Collecting answers:** the student view is a practice screen by design. To collect responses, connect it to storage your district already controls. See the last section of [docs/HOSTING.md](docs/HOSTING.md).
 
 Because `site.config.json` and `content/` are read when the page loads, you can change them on your server without rebuilding.
@@ -44,6 +44,8 @@ Because `site.config.json` and `content/` are read when the page loads, you can 
 | `content/passages/` | Reading passages |
 | `site.config.json` | Your district's settings |
 | `scripts/check-items.mjs` | Checks every question file |
+| `scripts/coverage.mjs` | Lists every standard with how many questions it has (`npm run coverage`) |
+| `content/SOURCES.md` | Where the facts in the informational passages were checked |
 | `test/` | Automated tests (`npm test`) |
 
 ## Development
@@ -53,6 +55,7 @@ npm install
 npm run dev        # local site at http://localhost:5173
 npm test           # question selection and scoring
 npm run check      # the question bank
+npm run coverage   # questions per standard; add --gaps for the thin ones
 ```
 
 ## Roadmap

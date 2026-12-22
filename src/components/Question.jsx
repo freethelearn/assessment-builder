@@ -216,7 +216,7 @@ export function Passage({ passage, compact = false }) {
   if (!passage) return null;
   return (
     <article className={compact ? '' : 'passage'}>
-      <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">{passage.kind === 'literary' ? 'Read the story' : 'Read the article'}</div>
+      <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">{passage.form === 'drama' ? 'Read the play' : passage.kind === 'literary' ? 'Read the story' : 'Read the article'}</div>
       <h3 className="mt-1 font-display text-2xl font-bold">{passage.title}</h3>
       <div className="mt-3 space-y-3 leading-7">
         {passage.paragraphs.map((p, i) => (

@@ -33,6 +33,30 @@
       "explanation": "$36 \\div 4 = 9$ because $4 \\times 9 = 36$."
     },
     {
+      "id": "m3-c1-ta-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "The expression $7 \\times 4$ can show the total number of objects in 7 equal groups. How many objects are in each group?",
+      "answer": ["4"],
+      "explanation": "$7 \\times 4$ means 7 groups of 4 objects each, so each group has 4 objects."
+    },
+    {
+      "id": "m3-c1-ta-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A baker puts muffins on 6 trays. Each tray holds 5 muffins. The baker writes $6 \\times ?$ to show the total number of muffins. What number belongs in place of the question mark?",
+      "answer": ["5"],
+      "explanation": "There are 6 groups (trays) with 5 muffins in each group, so the expression is $6 \\times 5$."
+    },
+    {
+      "id": "m3-c1-ta-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TA",
+      "standards": ["3.OA.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A class stands in 3 rows with 9 students in each row. The total number of students can be written as $3 \\times 9$. How many students are in the class?",
+      "answer": ["27"],
+      "explanation": "$3 \\times 9$ is 3 groups of 9: $9 + 9 + 9 = 27$ students."
+    },
+    {
       "id": "m3-c1-tb-01",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TB",
       "standards": ["3.OA.B.5"], "dok": 2, "type": "matching-table",
@@ -179,7 +203,7 @@
     {
       "id": "m3-c1-tf-01",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
-      "standards": ["3.NF.A.2b"], "dok": 1, "type": "numeric",
+      "standards": ["3.NF.A.2b", "3.NF.A.2"], "dok": 1, "type": "numeric",
       "stem": "A number line goes from 0 to 1. The space between 0 and 1 is split into 6 equal parts. Pablo starts at 0 and jumps forward 4 of those parts. What fraction names the point where he lands?",
       "answer": ["4/6", "2/3"],
       "explanation": "Each part is $\\frac{1}{6}$. Four parts from 0 is $\\frac{4}{6}$."
@@ -187,7 +211,7 @@
     {
       "id": "m3-c1-tf-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
-      "standards": ["3.NF.A.3d"], "dok": 2, "type": "multiple-choice",
+      "standards": ["3.NF.A.3d", "3.NF.A.3"], "dok": 2, "type": "multiple-choice",
       "stem": "Jada and Omar each have a granola bar of the same size. Jada ate $\\frac{3}{8}$ of her bar. Omar ate $\\frac{3}{4}$ of his bar. Which statement is true?",
       "choices": [
         {"id": "a", "text": "Omar ate more, because fourths are bigger pieces than eighths."},
@@ -201,7 +225,7 @@
     {
       "id": "m3-c1-tf-03",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
-      "standards": ["3.NF.A.3b"], "dok": 2, "type": "multi-select",
+      "standards": ["3.NF.A.3b", "3.NF.A.3"], "dok": 2, "type": "multi-select",
       "stem": "Select **all** the fractions that are equivalent to $\\frac{1}{2}$.",
       "choices": [
         {"id": "a", "text": "$\\frac{2}{4}$"},
@@ -213,6 +237,150 @@
       ],
       "answer": ["a", "b", "c"],
       "explanation": "In $\\frac{2}{4}$, $\\frac{3}{6}$ and $\\frac{4}{8}$ the numerator is half the denominator, so each names the same point as $\\frac{1}{2}$."
+    },
+    {
+      "id": "m3-c1-tf-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.1"], "dok": 1, "type": "multiple-choice",
+      "stem": "A sandwich is cut into 6 equal pieces. A student eats 1 piece. What fraction of the sandwich did the student eat?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{1}{6}$"},
+        {"id": "b", "text": "$\\frac{6}{1}$"},
+        {"id": "c", "text": "$\\frac{1}{5}$"},
+        {"id": "d", "text": "$\\frac{5}{6}$"}
+      ],
+      "answer": "a",
+      "explanation": "The whole is cut into 6 equal parts, so 1 part is $\\frac{1}{6}$ of the sandwich. $\\frac{5}{6}$ is the part that is left."
+    },
+    {
+      "id": "m3-c1-tf-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.1"], "dok": 1, "type": "numeric",
+      "stem": "A ribbon is cut into 8 equal parts. A student uses 3 of the parts for a project. What fraction of the ribbon did the student use?",
+      "answer": ["3/8"],
+      "explanation": "Each part is $\\frac{1}{8}$ of the ribbon. 3 parts of size $\\frac{1}{8}$ make $\\frac{3}{8}$."
+    },
+    {
+      "id": "m3-c1-tf-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.1"], "dok": 2, "type": "matching-table",
+      "stem": "A pizza is cut into 4 equal slices. Does each amount equal $\\frac{3}{4}$ of the pizza? Choose Yes or No for each amount.",
+      "rows": [
+        {"id": "r1", "text": "3 parts that are each $\\frac{1}{4}$ of the pizza"},
+        {"id": "r2", "text": "All 4 of the equal slices"},
+        {"id": "r3", "text": "1 of the 4 equal slices"},
+        {"id": "r4", "text": "3 of the 4 equal slices"}
+      ],
+      "columns": ["Yes", "No"],
+      "answer": {"r1": "Yes", "r2": "No", "r3": "No", "r4": "Yes"},
+      "explanation": "$\\frac{3}{4}$ is 3 parts of size $\\frac{1}{4}$. One slice is $\\frac{1}{4}$, and all 4 slices make the whole pizza."
+    },
+    {
+      "id": "m3-c1-tf-07",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2a", "3.NF.A.2"], "dok": 1, "type": "numeric",
+      "stem": "On a number line, the space from 0 to 1 is split into 5 equal parts. A point is at the end of the first part, starting from 0. What fraction names the point?",
+      "answer": ["1/5"],
+      "explanation": "The whole from 0 to 1 has 5 equal parts, so each part is $\\frac{1}{5}$. The end of the first part from 0 is at $\\frac{1}{5}$."
+    },
+    {
+      "id": "m3-c1-tf-08",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2a", "3.NF.A.2"], "dok": 2, "type": "multiple-choice",
+      "stem": "A student wants to show $\\frac{1}{3}$ on a number line. Which plan works?",
+      "choices": [
+        {"id": "a", "text": "Split the space from 0 to 1 into 3 equal parts. Mark the end of the first part from 0."},
+        {"id": "b", "text": "Split the space from 0 to 3 into 3 equal parts. Mark the end of the first part from 0."},
+        {"id": "c", "text": "Split the space from 0 to 1 into 3 equal parts. Mark the end of the third part from 0."},
+        {"id": "d", "text": "Split the space from 0 to 1 into 3 parts of any size. Mark the end of the first part from 0."}
+      ],
+      "answer": "a",
+      "explanation": "The whole is 0 to 1, and it must be split into 3 equal parts. The end of the first part is $\\frac{1}{3}$. The end of the third part is 1, and 0 to 3 is not one whole."
+    },
+    {
+      "id": "m3-c1-tf-09",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.2a", "3.NF.A.2"], "dok": 2, "type": "numeric",
+      "stem": "A number line from 0 to 1 is split into equal parts. The first tick mark after 0 is labeled $\\frac{1}{6}$. How many equal parts are between 0 and 1?",
+      "answer": ["6"],
+      "explanation": "The first tick mark after 0 is the size of one part. If one part is $\\frac{1}{6}$, the whole from 0 to 1 has 6 equal parts."
+    },
+    {
+      "id": "m3-c1-tf-10",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3a", "3.NF.A.3"], "dok": 1, "type": "multiple-choice",
+      "stem": "A point on a number line from 0 to 1 is at $\\frac{2}{4}$. Which fraction is at the same point?",
+      "choices": [
+        {"id": "a", "text": "$\\frac{1}{4}$"},
+        {"id": "b", "text": "$\\frac{2}{8}$"},
+        {"id": "c", "text": "$\\frac{4}{2}$"},
+        {"id": "d", "text": "$\\frac{1}{2}$"}
+      ],
+      "answer": "d",
+      "explanation": "$\\frac{2}{4}$ is halfway between 0 and 1, the same point as $\\frac{1}{2}$, so the two fractions are equivalent."
+    },
+    {
+      "id": "m3-c1-tf-11",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3a", "3.NF.A.3"], "dok": 2, "type": "matching-table",
+      "stem": "Two paper strips are the same length. One strip is cut into 3 equal parts. The other is cut into 6 equal parts. Are the two amounts in each row the same size? Choose Same size or Not the same size.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{1}{3}$ and $\\frac{1}{6}$"},
+        {"id": "r2", "text": "$\\frac{1}{3}$ and $\\frac{2}{6}$"},
+        {"id": "r3", "text": "$\\frac{2}{3}$ and $\\frac{3}{6}$"},
+        {"id": "r4", "text": "$\\frac{2}{3}$ and $\\frac{4}{6}$"}
+      ],
+      "columns": ["Same size", "Not the same size"],
+      "answer": {"r1": "Not the same size", "r2": "Same size", "r3": "Not the same size", "r4": "Same size"},
+      "explanation": "Each third of a strip is the same length as two sixths, so $\\frac{1}{3} = \\frac{2}{6}$ and $\\frac{2}{3} = \\frac{4}{6}$. $\\frac{3}{6}$ is a half, which is less than $\\frac{2}{3}$."
+    },
+    {
+      "id": "m3-c1-tf-12",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3a", "3.NF.A.3"], "dok": 2, "type": "numeric",
+      "stem": "Two number lines from 0 to 1 are the same length. One is split into fourths and the other is split into eighths. A point at $\\frac{6}{8}$ on the eighths line lines up with a point on the fourths line. How many fourths from 0 is that point?",
+      "answer": ["3"],
+      "explanation": "Two eighths make one fourth, so 6 eighths make 3 fourths. The point is at $\\frac{3}{4}$, the same point as $\\frac{6}{8}$."
+    },
+    {
+      "id": "m3-c1-tf-13",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3c", "3.NF.A.3"], "dok": 1, "type": "multi-select",
+      "stem": "Select **all** the fractions that are equal to 1.",
+      "choices": [
+        {"id": "a", "text": "$\\frac{4}{4}$"},
+        {"id": "b", "text": "$\\frac{3}{1}$"},
+        {"id": "c", "text": "$\\frac{8}{8}$"},
+        {"id": "d", "text": "$\\frac{6}{6}$"},
+        {"id": "e", "text": "$\\frac{1}{4}$"},
+        {"id": "f", "text": "$\\frac{2}{1}$"}
+      ],
+      "answer": ["a", "c", "d"],
+      "explanation": "A fraction equals 1 when the number of parts taken is the same as the number of equal parts in the whole. $\\frac{3}{1} = 3$ and $\\frac{2}{1} = 2$."
+    },
+    {
+      "id": "m3-c1-tf-14",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3c", "3.NF.A.3"], "dok": 2, "type": "numeric",
+      "stem": "A number line goes from 0 to 3. Each whole, 0 to 1, 1 to 2 and 2 to 3, is split into 4 equal parts. A point is at $\\frac{8}{4}$. What whole number is at the same point?",
+      "answer": ["2"],
+      "explanation": "Each whole has 4 fourths. 8 fourths is 2 wholes, so $\\frac{8}{4}$ is at the same point as 2."
+    },
+    {
+      "id": "m3-c1-tf-15",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TF",
+      "standards": ["3.NF.A.3c", "3.NF.A.3"], "dok": 1, "type": "matching-table",
+      "stem": "Is each equation true or false? Choose True or False for each equation.",
+      "rows": [
+        {"id": "r1", "text": "$\\frac{1}{6} = 6$"},
+        {"id": "r2", "text": "$4 = \\frac{4}{4}$"},
+        {"id": "r3", "text": "$\\frac{6}{1} = 6$"},
+        {"id": "r4", "text": "$\\frac{3}{3} = 1$"},
+        {"id": "r5", "text": "$5 = \\frac{5}{1}$"}
+      ],
+      "columns": ["True", "False"],
+      "answer": {"r1": "False", "r2": "False", "r3": "True", "r4": "True", "r5": "True"},
+      "explanation": "6 wholes is $\\frac{6}{1}$ and 5 wholes is $\\frac{5}{1}$. $\\frac{4}{4}$ is 1 whole, not 4, and $\\frac{1}{6}$ is less than 1."
     },
     {
       "id": "m3-c1-tg-01",
@@ -271,7 +439,7 @@
     {
       "id": "m3-c1-ti-01",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
-      "standards": ["3.MD.C.7b"], "dok": 1, "type": "numeric",
+      "standards": ["3.MD.C.7b", "3.MD.C.7"], "dok": 1, "type": "numeric",
       "stem": "A rectangular rug is 6 feet long and 4 feet wide. What is the area of the rug in square feet?",
       "answer": ["24"],
       "explanation": "$6 \\times 4 = 24$ square feet."
@@ -279,7 +447,7 @@
     {
       "id": "m3-c1-ti-02",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
-      "standards": ["3.MD.C.7d"], "dok": 2, "type": "numeric",
+      "standards": ["3.MD.C.7d", "3.MD.C.7"], "dok": 2, "type": "numeric",
       "stem": "A garden is made of two rectangles that touch but do not overlap. One rectangle is 5 meters long and 3 meters wide. The other rectangle is 4 meters long and 2 meters wide. What is the total area of the garden in square meters?",
       "answer": ["23"],
       "explanation": "$5 \\times 3 = 15$ and $4 \\times 2 = 8$. $15 + 8 = 23$ square meters."
@@ -287,7 +455,7 @@
     {
       "id": "m3-c1-ti-03",
       "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
-      "standards": ["3.MD.C.7c"], "dok": 2, "type": "multiple-choice",
+      "standards": ["3.MD.C.7c", "3.MD.C.7"], "dok": 2, "type": "multiple-choice",
       "stem": "A rectangle is 7 units wide and 8 units long. Mia splits it into two smaller rectangles to find the area. Which expression could she use?",
       "choices": [
         {"id": "a", "text": "$(7 \\times 5) + (7 \\times 3)$"},
@@ -297,6 +465,138 @@
       ],
       "answer": "a",
       "explanation": "Splitting the side of 8 into 5 and 3 makes a 7 by 5 rectangle and a 7 by 3 rectangle. Choice d splits 8 into 4 and 3, which only makes 7."
+    },
+    {
+      "id": "m3-c1-ti-04",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5a", "3.MD.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "Which shape has an area of exactly 1 square unit?",
+      "choices": [
+        {"id": "a", "text": "A line segment that is 1 unit long"},
+        {"id": "b", "text": "A square with sides that are each 2 units long"},
+        {"id": "c", "text": "A square with sides that are each 1 unit long"},
+        {"id": "d", "text": "A rectangle that is 1 unit long and 2 units wide"}
+      ],
+      "answer": "c",
+      "explanation": "A unit square has sides 1 unit long, and its area is 1 square unit. A line segment has length but no area. The rectangle has an area of 2 square units and the larger square has an area of 4."
+    },
+    {
+      "id": "m3-c1-ti-05",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5a", "3.MD.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "A student measures the area of a rug with square tiles. Each tile has sides that are 1 foot long. How much area does one tile cover?",
+      "choices": [
+        {"id": "a", "text": "4 feet"},
+        {"id": "b", "text": "4 square feet"},
+        {"id": "c", "text": "1 foot"},
+        {"id": "d", "text": "1 square foot"}
+      ],
+      "answer": "d",
+      "explanation": "A square with 1-foot sides is a unit square, so it covers 1 square foot. 4 feet is the distance around the tile, not its area."
+    },
+    {
+      "id": "m3-c1-ti-06",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5a", "3.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A unit square has sides 1 unit long. How many unit squares fit inside a square with sides 2 units long, with no gaps and no overlaps?",
+      "answer": ["4"],
+      "explanation": "A square with 2-unit sides holds 2 rows of 2 unit squares, so it holds 4 unit squares and has an area of 4 square units."
+    },
+    {
+      "id": "m3-c1-ti-07",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5b", "3.MD.C.5"], "dok": 2, "type": "numeric",
+      "stem": "A shape is covered with unit squares, with no gaps or overlaps. The table shows how many unit squares are in each row of the shape.\n\n| Row | Unit squares |\n|---|---|\n| Top | 4 |\n| Middle | 4 |\n| Bottom | 2 |\n\nWhat is the area of the shape, in square units?",
+      "answer": ["10"],
+      "explanation": "The shape is covered by $4 + 4 + 2 = 10$ unit squares with no gaps or overlaps, so its area is 10 square units."
+    },
+    {
+      "id": "m3-c1-ti-08",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5b", "3.MD.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "A student is finding the area of a shape by covering it with unit squares. The student places 12 unit squares with no overlaps, but one gap is left that is the exact size of one unit square. What is the area of the shape?",
+      "choices": [
+        {"id": "a", "text": "13 square units"},
+        {"id": "b", "text": "12 square units"},
+        {"id": "c", "text": "24 square units"},
+        {"id": "d", "text": "11 square units"}
+      ],
+      "answer": "a",
+      "explanation": "The shape would be covered with no gaps by $12 + 1 = 13$ unit squares, so the area is 13 square units."
+    },
+    {
+      "id": "m3-c1-ti-09",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.5b", "3.MD.C.5"], "dok": 2, "type": "multiple-choice",
+      "stem": "Two students cover the same shape with unit squares. One student uses 9 unit squares with no gaps or overlaps. The other student uses 11 unit squares, and some of them overlap. Which statement is correct?",
+      "choices": [
+        {"id": "a", "text": "The area is 9 square units, because area is measured with no gaps or overlaps."},
+        {"id": "b", "text": "The area is 10 square units, because 10 is between 9 and 11."},
+        {"id": "c", "text": "The area is 20 square units, because $9 + 11 = 20$."},
+        {"id": "d", "text": "The area is 11 square units, because more squares were used."}
+      ],
+      "answer": "a",
+      "explanation": "A shape covered by n unit squares with no gaps or overlaps has an area of n square units. Overlapping squares count some of the area twice."
+    },
+    {
+      "id": "m3-c1-ti-10",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.6"], "dok": 2, "type": "numeric",
+      "stem": "A floor is covered with square tiles. Each tile is 1 foot on each side. The table shows how many tiles are in each row.\n\n| Row | Tiles |\n|---|---|\n| 1 | 6 |\n| 2 | 6 |\n| 3 | 6 |\n| 4 | 3 |\n\nWhat is the area of the floor, in square feet?",
+      "answer": ["21"],
+      "explanation": "Each tile is 1 square foot. Counting the tiles gives $6 + 6 + 6 + 3 = 21$ square feet."
+    },
+    {
+      "id": "m3-c1-ti-11",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.6"], "dok": 2, "type": "numeric",
+      "stem": "A student measures the top of a table by covering it with index cards that are all the same size, with no gaps or overlaps. The cards fit in 4 rows with 5 cards in each row. What is the area of the tabletop, in index cards?",
+      "answer": ["20"],
+      "explanation": "The index card is the unit. Counting 4 rows of 5 cards gives 20 cards, so the area is 20 index cards."
+    },
+    {
+      "id": "m3-c1-ti-12",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.6"], "dok": 2, "type": "multiple-choice",
+      "stem": "A map of a park is drawn on a grid. Each small square on the grid stands for 1 square meter. The garden on the map covers 7 whole small squares. What is the area of the garden?",
+      "choices": [
+        {"id": "a", "text": "7 square centimeters"},
+        {"id": "b", "text": "14 meters"},
+        {"id": "c", "text": "7 square meters"},
+        {"id": "d", "text": "7 meters"}
+      ],
+      "answer": "c",
+      "explanation": "The garden covers 7 squares that are each 1 square meter, so its area is 7 square meters. Meters measure length, not area."
+    },
+    {
+      "id": "m3-c1-ti-13",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7a", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A rectangle is 4 units wide and 7 units long. It is tiled with unit squares in 4 rows, with 7 squares in each row. What is the area of the rectangle, in square units?",
+      "answer": ["28"],
+      "explanation": "Counting the tiles gives 4 rows of 7, which is the same as multiplying the side lengths: $4 \\times 7 = 28$ square units."
+    },
+    {
+      "id": "m3-c1-ti-14",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7a", "3.MD.C.7"], "dok": 2, "type": "multiple-choice",
+      "stem": "A rectangle is 3 centimeters wide and 8 centimeters long. It is tiled with squares that are each 1 square centimeter. Which shows the area of the rectangle?",
+      "choices": [
+        {"id": "a", "text": "3 rows of 8 squares, so $3 + 8 = 11$ square centimeters"},
+        {"id": "b", "text": "8 rows of 8 squares, so $8 \\times 8 = 64$ square centimeters"},
+        {"id": "c", "text": "The distance around, $3 + 8 + 3 + 8 = 22$ square centimeters"},
+        {"id": "d", "text": "3 rows of 8 squares, so $3 \\times 8 = 24$ square centimeters"}
+      ],
+      "answer": "d",
+      "explanation": "The tiles make 3 rows of 8, and $3 \\times 8 = 24$ square centimeters, the same as multiplying the side lengths. 22 is the perimeter in centimeters."
+    },
+    {
+      "id": "m3-c1-ti-15",
+      "subject": "math", "grade": 3, "claim": "m-c1", "target": "M.G3.C1.TI",
+      "standards": ["3.MD.C.7a", "3.MD.C.7"], "dok": 2, "type": "numeric",
+      "stem": "A student tiles a rectangle with 1-inch square tiles, with no gaps or overlaps. The bottom row has 9 tiles. The column on the left side has 5 tiles. How many tiles cover the whole rectangle?",
+      "answer": ["45"],
+      "explanation": "The rectangle has 5 rows of 9 tiles. $5 \\times 9 = 45$ tiles, so the area is 45 square inches."
     },
     {
       "id": "m3-c1-tj-01",
