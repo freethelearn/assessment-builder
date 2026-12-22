@@ -1,5 +1,5 @@
-// Lists every standard the builder offers, grades 3 to 8, with the number of
-// questions in the bank for each.
+// Lists every standard the builder offers, kindergarten to grade 8 and grade
+// 11, with the number of questions in the bank for each.
 //
 // Math: the standards a teacher can pick in step 1 (the Concepts and
 // Procedures targets in content/blueprints/math-<grade>.json). The count is
@@ -12,6 +12,8 @@
 // cross-subject literacy standards (RH, RST, WHST), writing (W) and
 // listening (SL) are left out of this list.
 //
+// Kindergarten is K: node scripts/coverage.mjs math K
+//
 // Usage: node scripts/coverage.mjs              (everything)
 //        node scripts/coverage.mjs --gaps        (only standards under the goal)
 //        node scripts/coverage.mjs --goal 3      (goal per standard, default 3)
@@ -21,6 +23,7 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ALL_GRADES, normGrade } from '../src/lib/grades.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -29,8 +32,8 @@ const goalAt = args.indexOf('--goal');
 const goal = goalAt >= 0 ? Number(args[goalAt + 1]) : 3;
 const plain = args.filter((a, i) => !a.startsWith('--') && args[i - 1] !== '--goal');
 const subjects = plain.find((a) => a === 'math' || a === 'ela') ? [plain.find((a) => a === 'math' || a === 'ela')] : ['math', 'ela'];
-const gradeArg = plain.find((a) => /^[3-8]$/.test(a));
-const grades = gradeArg ? [Number(gradeArg)] : [3, 4, 5, 6, 7, 8];
+const gradeArg = plain.map(normGrade).find((g) => g != null);
+const grades = gradeArg != null ? [gradeArg] : ALL_GRADES;
 const load = (p) => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const natural = (a, b) => String(a).localeCompare(String(b), 'en', { numeric: true });
 const isElaCode = (c) => /^(RL|RI|L)\./.test(c);

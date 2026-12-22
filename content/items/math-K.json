@@ -1,0 +1,2633 @@
+{
+ "subject": "math",
+ "grade": "K",
+ "items": [
+  {
+   "id": "mk-k-cc-a-1-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Count by tens.\n\n10, 20, 30, 40, ___\n\nWhat number comes next?",
+   "answer": [
+    "50"
+   ]
+  },
+  {
+   "id": "mk-k-cc-a-1-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Count by ones.\n\n27, 28, 29, ___\n\nWhat number comes next?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "20"
+    },
+    {
+     "id": "b",
+     "text": "30"
+    },
+    {
+     "id": "c",
+     "text": "39"
+    },
+    {
+     "id": "d",
+     "text": "40"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-a-1-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the numbers in order. Count by tens.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "90"
+    },
+    {
+     "id": "t2",
+     "text": "80"
+    },
+    {
+     "id": "t3",
+     "text": "70"
+    },
+    {
+     "id": "t4",
+     "text": "60"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t3",
+    "t2",
+    "t1"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "mk-k-cc-a-1-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shows counting by tens?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "10, 20, 30, 40"
+    },
+    {
+     "id": "b",
+     "text": "10, 20, 40, 30"
+    },
+    {
+     "id": "c",
+     "text": "10, 11, 12, 13"
+    },
+    {
+     "id": "d",
+     "text": "1, 2, 3, 4"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-a-2-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Start at 6. Count on.\n\n6, 7, 8, ___\n\nWhat number comes next?",
+   "answer": [
+    "9"
+   ]
+  },
+  {
+   "id": "mk-k-cc-a-2-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Start at 14 and count on. Which number comes right after 14?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "13"
+    },
+    {
+     "id": "b",
+     "text": "15"
+    },
+    {
+     "id": "c",
+     "text": "16"
+    },
+    {
+     "id": "d",
+     "text": "41"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-a-2-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.2"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Start at 11 and count on. Put the numbers in order.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "14"
+    },
+    {
+     "id": "t2",
+     "text": "13"
+    },
+    {
+     "id": "t3",
+     "text": "12"
+    },
+    {
+     "id": "t4",
+     "text": "11"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t3",
+    "t2",
+    "t1"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "mk-k-cc-a-3-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many stars? Write the number.\n\n[[star:8]]",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "mk-k-cc-a-3-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many fish? Write the number.\n\n[[fish:12]]",
+   "answer": [
+    "12"
+   ]
+  },
+  {
+   "id": "mk-k-cc-a-3-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "There are no cookies on the plate. Which number means none?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "0"
+    },
+    {
+     "id": "b",
+     "text": "1"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "10"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-b-4-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Kai points to each duck one time as he counts. How many ducks are there?\n\n[[duck:6]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "5"
+    },
+    {
+     "id": "b",
+     "text": "6"
+    },
+    {
+     "id": "c",
+     "text": "7"
+    },
+    {
+     "id": "d",
+     "text": "8"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-b-4-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4a"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Each child counts a group of apples. Did the child count the right way?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Ana touches each apple one time as she counts."
+    },
+    {
+     "id": "r2",
+     "text": "Ben counts one apple two times."
+    },
+    {
+     "id": "r3",
+     "text": "Cam skips one apple."
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "No"
+   }
+  },
+  {
+   "id": "mk-k-cc-b-4-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4a"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Touch each ball as you count. How many balls?\n\n[[ball:9]]",
+   "answer": [
+    "9"
+   ]
+  },
+  {
+   "id": "mk-k-cc-b-4-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Mia counts the cars: 1, 2, 3, 4, 5. How many cars are there?\n\n[[car:5]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "1"
+    },
+    {
+     "id": "b",
+     "text": "4"
+    },
+    {
+     "id": "c",
+     "text": "5"
+    },
+    {
+     "id": "d",
+     "text": "6"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-cc-b-4-05",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Leo counts his blocks. The last number he says is 7. How many blocks does Leo have?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "1"
+    },
+    {
+     "id": "b",
+     "text": "6"
+    },
+    {
+     "id": "c",
+     "text": "7"
+    },
+    {
+     "id": "d",
+     "text": "8"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-cc-b-4-06",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Sam counts 4 cats. Then Sam counts them again, starting with a different cat. What number will Sam get this time?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "3"
+    },
+    {
+     "id": "b",
+     "text": "4"
+    },
+    {
+     "id": "c",
+     "text": "5"
+    },
+    {
+     "id": "d",
+     "text": "8"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-b-4-07",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "There are 5 frogs. One more frog hops in. How many frogs are there now?\n\n[[frog:5]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "4"
+    },
+    {
+     "id": "b",
+     "text": "5"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "7"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-cc-b-4-08",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4c"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Look at the ten frame. If you add one more dot, how many dots will there be?\n\n[[tenframe:7]]",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "mk-k-cc-b-4-09",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.4",
+    "K.CC.B.4c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number is one more than 3?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "3"
+    },
+    {
+     "id": "c",
+     "text": "4"
+    },
+    {
+     "id": "d",
+     "text": "5"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-cc-b-5-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many apples? Write the number.\n\n[[apple:15]]",
+   "answer": [
+    "15"
+   ]
+  },
+  {
+   "id": "mk-k-cc-b-5-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which group has 10 bees?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[bee:8]]"
+    },
+    {
+     "id": "b",
+     "text": "[[bee:10]]"
+    },
+    {
+     "id": "c",
+     "text": "[[bee:12]]"
+    },
+    {
+     "id": "d",
+     "text": "[[bee:9]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-b-5-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TB",
+   "standards": [
+    "K.CC.B.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many dots are in the ten frames?\n\n[[tenframe:13]]",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "mk-k-cc-c-6-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which group has the most fish?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[fish:7]]"
+    },
+    {
+     "id": "b",
+     "text": "[[fish:5]]"
+    },
+    {
+     "id": "c",
+     "text": "[[fish:3]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-c-6-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Here are 5 stars: [[star:5]]\n\nWhich group has fewer stars than that?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[star:3]]"
+    },
+    {
+     "id": "b",
+     "text": "[[star:6]]"
+    },
+    {
+     "id": "c",
+     "text": "[[star:8]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-c-6-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Count the ducks and the frogs.\n\n[[duck:4]]\n\n[[frog:4]]\n\nWhich is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There are more ducks."
+    },
+    {
+     "id": "b",
+     "text": "There are more frogs."
+    },
+    {
+     "id": "c",
+     "text": "There are the same number of ducks and frogs."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-cc-c-6-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.6"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the groups. Does each group have more than 5 apples or fewer than 5 apples?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[apple:7]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[apple:9]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[apple:3]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[apple:2]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "More than 5"
+    },
+    {
+     "id": "b2",
+     "label": "Fewer than 5"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b1",
+    "t3": "b2",
+    "t4": "b2"
+   }
+  },
+  {
+   "id": "mk-k-cc-c-7-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number is greater, 6 or 9?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "6"
+    },
+    {
+     "id": "b",
+     "text": "9"
+    },
+    {
+     "id": "c",
+     "text": "They are equal."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-cc-c-7-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number is less than 4?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "5"
+    },
+    {
+     "id": "c",
+     "text": "8"
+    },
+    {
+     "id": "d",
+     "text": "10"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-c-7-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TC",
+   "standards": [
+    "K.CC.C.7"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the first number greater than the second number?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "8 and 3"
+    },
+    {
+     "id": "r2",
+     "text": "2 and 7"
+    },
+    {
+     "id": "r3",
+     "text": "10 and 9"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes"
+   }
+  },
+  {
+   "id": "mk-k-oa-a-1-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "There are 2 birds. 3 more birds come.\n\n[[bird:2]]\n\n[[bird:3]]\n\nWhich number sentence matches?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$2 + 2 = 4$"
+    },
+    {
+     "id": "b",
+     "text": "$2 + 3 = 5$"
+    },
+    {
+     "id": "c",
+     "text": "$5 - 3 = 2$"
+    },
+    {
+     "id": "d",
+     "text": "$3 + 3 = 6$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-oa-a-1-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "There were 5 balloons. 2 floated away.\n\n[[balloon:5]]\n\nWhich number sentence matches?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$5 + 2 = 7$"
+    },
+    {
+     "id": "b",
+     "text": "$5 - 3 = 2$"
+    },
+    {
+     "id": "c",
+     "text": "$3 - 2 = 1$"
+    },
+    {
+     "id": "d",
+     "text": "$5 - 2 = 3$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-oa-a-1-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "There are 4 cats. 1 more cat comes. Build the number sentence.\n\n[[cat:4]] [[cat:1]]",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "4"
+    },
+    {
+     "id": "t2",
+     "text": "="
+    },
+    {
+     "id": "t3",
+     "text": "+"
+    },
+    {
+     "id": "t4",
+     "text": "5"
+    },
+    {
+     "id": "t5",
+     "text": "1"
+    }
+   ],
+   "answer": [
+    "t1",
+    "t3",
+    "t5",
+    "t2",
+    "t4"
+   ],
+   "layout": "row",
+   "alsoAccept": [
+    [
+     "t5",
+     "t3",
+     "t1",
+     "t2",
+     "t4"
+    ]
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-2-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "There are 4 ducks in the pond. 3 more ducks come. How many ducks are in the pond now?\n\n[[duck:4]]",
+   "answer": [
+    "7"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-2-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Nia has 9 strawberries. She eats 4 of them. How many strawberries are left?\n\n[[strawberry:9]]",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-2-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "6 bees are on a flower. 2 bees fly away. How many bees are on the flower now?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "4"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "8"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-oa-a-2-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Pat has 5 red blocks and 5 blue blocks. How many blocks does Pat have in all?",
+   "answer": [
+    "10"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-3-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.3"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which show a way to make 5? Select **two** answers.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "3 and 3"
+    },
+    {
+     "id": "b",
+     "text": "4 and 1"
+    },
+    {
+     "id": "c",
+     "text": "5 and 1"
+    },
+    {
+     "id": "d",
+     "text": "2 and 2"
+    },
+    {
+     "id": "e",
+     "text": "3 and 2"
+    }
+   ],
+   "answer": [
+    "b",
+    "e"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-3-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Do the two numbers make 7?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "4 and 3"
+    },
+    {
+     "id": "r2",
+     "text": "5 and 1"
+    },
+    {
+     "id": "r3",
+     "text": "6 and 1"
+    },
+    {
+     "id": "r4",
+     "text": "2 and 4"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "mk-k-oa-a-3-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.3"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the number pairs. Which pairs make 6 and which pairs make 8?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "4 and 4"
+    },
+    {
+     "id": "t2",
+     "text": "4 and 2"
+    },
+    {
+     "id": "t3",
+     "text": "5 and 3"
+    },
+    {
+     "id": "t4",
+     "text": "3 and 3"
+    },
+    {
+     "id": "t5",
+     "text": "1 and 5"
+    },
+    {
+     "id": "t6",
+     "text": "6 and 2"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Makes 6"
+    },
+    {
+     "id": "b2",
+     "label": "Makes 8"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b1",
+    "t3": "b2",
+    "t4": "b1",
+    "t5": "b1",
+    "t6": "b2"
+   }
+  },
+  {
+   "id": "mk-k-oa-a-4-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many more dots will fill the ten frame and make 10?\n\n[[tenframe:6]]",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-4-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number goes with 3 to make 10?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "3"
+    },
+    {
+     "id": "b",
+     "text": "5"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "7"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-oa-a-4-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number makes this true?\n\n$8 + ? = 10$",
+   "answer": [
+    "2"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-5-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $2 + 3$?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-5-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $5 - 1$?",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-5-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.5"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the number sentence true?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$1 + 1 = 2$"
+    },
+    {
+     "id": "r2",
+     "text": "$4 - 2 = 3$"
+    },
+    {
+     "id": "r3",
+     "text": "$3 + 2 = 5$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes"
+   }
+  },
+  {
+   "id": "mk-k-oa-a-5-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TD",
+   "standards": [
+    "K.OA.A.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $3 + 1$?",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-nbt-a-1-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TE",
+   "standards": [
+    "K.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Look at the ten frames.\n\n[[tenframe:14]]\n\nWhich tells about the dots?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "10 ones and 5 more ones"
+    },
+    {
+     "id": "b",
+     "text": "10 ones and 4 more ones"
+    },
+    {
+     "id": "c",
+     "text": "4 ones and 1 more one"
+    },
+    {
+     "id": "d",
+     "text": "10 ones and 3 more ones"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-nbt-a-1-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TE",
+   "standards": [
+    "K.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Ten ones and 6 more ones make what number?\n\n$10 + 6 = ?$",
+   "answer": [
+    "16"
+   ]
+  },
+  {
+   "id": "mk-k-nbt-a-1-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TE",
+   "standards": [
+    "K.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shows 18?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$10 + 8$"
+    },
+    {
+     "id": "b",
+     "text": "$8 + 8$"
+    },
+    {
+     "id": "c",
+     "text": "$1 + 8$"
+    },
+    {
+     "id": "d",
+     "text": "$10 + 9$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-nbt-a-1-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TE",
+   "standards": [
+    "K.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Match each picture to its number. Sort the ten frames.",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "$10 + 3$"
+    },
+    {
+     "id": "t2",
+     "text": "[[tenframe:17]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[tenframe:13]]"
+    },
+    {
+     "id": "t4",
+     "text": "$10 + 7$"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "13"
+    },
+    {
+     "id": "b2",
+     "label": "17"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b2"
+   }
+  },
+  {
+   "id": "mk-k-md-a-1-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word tells how long something is?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "soft"
+    },
+    {
+     "id": "b",
+     "text": "red"
+    },
+    {
+     "id": "c",
+     "text": "round"
+    },
+    {
+     "id": "d",
+     "text": "long"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-md-a-1-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A rock is heavy. What does *heavy* tell about the rock?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "what color it is"
+    },
+    {
+     "id": "b",
+     "text": "what shape it is"
+    },
+    {
+     "id": "c",
+     "text": "how long it is"
+    },
+    {
+     "id": "d",
+     "text": "how much it weighs"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-md-a-1-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which words tell how big or how heavy something is? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "tall"
+    },
+    {
+     "id": "b",
+     "text": "heavy"
+    },
+    {
+     "id": "c",
+     "text": "short"
+    },
+    {
+     "id": "d",
+     "text": "blue"
+    },
+    {
+     "id": "e",
+     "text": "happy"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "mk-k-md-a-2-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which bar is longer?\n\n[[bar:4:A]]\n\n[[bar:7:B]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Bar A"
+    },
+    {
+     "id": "b",
+     "text": "Bar B"
+    },
+    {
+     "id": "c",
+     "text": "They are the same length."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-md-a-2-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which bar is shorter?\n\n[[bar:6:A]]\n\n[[bar:3:B]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Bar A"
+    },
+    {
+     "id": "b",
+     "text": "Bar B"
+    },
+    {
+     "id": "c",
+     "text": "They are the same length."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-md-a-2-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A cat stands next to a horse. Which is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The horse is taller."
+    },
+    {
+     "id": "b",
+     "text": "The cat is taller."
+    },
+    {
+     "id": "c",
+     "text": "They are the same height."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-md-a-2-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TF",
+   "standards": [
+    "K.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Compare each thing to a pencil. Is it longer than a pencil?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "a school bus"
+    },
+    {
+     "id": "r2",
+     "text": "a paper clip"
+    },
+    {
+     "id": "r3",
+     "text": "a jump rope"
+    },
+    {
+     "id": "r4",
+     "text": "a button"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "mk-k-md-b-3-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TG",
+   "standards": [
+    "K.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the pictures into animals and food.",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[frog]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[carrot]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[cat]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[apple]]"
+    },
+    {
+     "id": "t5",
+     "text": "[[dog]]"
+    },
+    {
+     "id": "t6",
+     "text": "[[cookie]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Animals"
+    },
+    {
+     "id": "b2",
+     "label": "Food"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b2",
+    "t5": "b1",
+    "t6": "b2"
+   }
+  },
+  {
+   "id": "mk-k-md-b-3-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TG",
+   "standards": [
+    "K.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Look at the pictures. How many of them can fly?\n\n[[bird]] [[cat]] [[bee]] [[dog]] [[butterfly]]",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "mk-k-md-b-3-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TG",
+   "standards": [
+    "K.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Here are the toys in a bin.\n\n[[ball:4]]\n\n[[car:2]]\n\n[[kite:6]]\n\nWhich kind of toy is there the most of?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "balls"
+    },
+    {
+     "id": "b",
+     "text": "kites"
+    },
+    {
+     "id": "c",
+     "text": "cars"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-md-b-3-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TG",
+   "standards": [
+    "K.MD.B.3"
+   ],
+   "dok": 2,
+   "type": "graphing",
+   "stem": "Count each kind of fruit. Make each bar show how many.\n\n[[apple:3]]\n\n[[pear:5]]\n\n[[banana:2]]",
+   "graph": {
+    "kind": "bars",
+    "categories": [
+     "Apples",
+     "Pears",
+     "Bananas"
+    ],
+    "y": {
+     "min": 0,
+     "max": 6,
+     "step": 1,
+     "label": "How many"
+    }
+   },
+   "answer": [
+    3,
+    5,
+    2
+   ]
+  },
+  {
+   "id": "mk-k-g-a-1-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A clock on the wall is round. Which shape is it most like?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:square]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-g-a-1-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shape is a door most like?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:hexagon]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:rectangle]]"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-g-a-1-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"The sun is above the tree.\" Which word tells where the sun is?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "below"
+    },
+    {
+     "id": "b",
+     "text": "behind"
+    },
+    {
+     "id": "c",
+     "text": "next to"
+    },
+    {
+     "id": "d",
+     "text": "above"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-g-a-2-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shape is a triangle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:triangle:180]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:rectangle]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-g-a-2-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is the name of this shape?\n\n[[shape:square:45]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "square"
+    },
+    {
+     "id": "b",
+     "text": "triangle"
+    },
+    {
+     "id": "c",
+     "text": "hexagon"
+    },
+    {
+     "id": "d",
+     "text": "circle"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-g-a-2-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Select **all** the triangles.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:triangle:90]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:hexagon]]"
+    },
+    {
+     "id": "e",
+     "text": "[[shape:triangle]]"
+    }
+   ],
+   "answer": [
+    "a",
+    "e"
+   ]
+  },
+  {
+   "id": "mk-k-g-a-2-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is the name of this shape?\n\n[[shape:hexagon]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "triangle"
+    },
+    {
+     "id": "b",
+     "text": "hexagon"
+    },
+    {
+     "id": "c",
+     "text": "circle"
+    },
+    {
+     "id": "d",
+     "text": "square"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-g-a-3-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.3"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the shapes. Is each shape flat or solid?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[shape:sphere]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[shape:cube]]"
+    },
+    {
+     "id": "t5",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "t6",
+     "text": "[[shape:cone]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Flat"
+    },
+    {
+     "id": "b2",
+     "label": "Solid"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b1",
+    "t3": "b1",
+    "t4": "b2",
+    "t5": "b1",
+    "t6": "b2"
+   }
+  },
+  {
+   "id": "mk-k-g-a-3-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shape is solid?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:rectangle]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:cylinder]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:circle]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-g-a-3-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TH",
+   "standards": [
+    "K.G.A.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is it flat or solid?",
+   "columns": [
+    "Flat",
+    "Solid"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "a ball"
+    },
+    {
+     "id": "r2",
+     "text": "a circle drawn on paper"
+    },
+    {
+     "id": "r3",
+     "text": "a box"
+    }
+   ],
+   "answer": {
+    "r1": "Solid",
+    "r2": "Flat",
+    "r3": "Solid"
+   }
+  },
+  {
+   "id": "mk-k-g-b-4-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many sides does this shape have?\n\n[[shape:triangle]]",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "mk-k-g-b-4-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many corners does this shape have?\n\n[[shape:square]]",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-g-b-4-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How are a square and a rectangle alike?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both have 4 sides."
+    },
+    {
+     "id": "b",
+     "text": "Both have 3 corners."
+    },
+    {
+     "id": "c",
+     "text": "Both are solid."
+    },
+    {
+     "id": "d",
+     "text": "Both are round."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-g-b-4-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.4"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which shapes have 4 sides? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:hexagon]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:rectangle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "e",
+     "text": "[[shape:square]]"
+    }
+   ],
+   "answer": [
+    "b",
+    "e"
+   ]
+  },
+  {
+   "id": "mk-k-g-b-5-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Juan makes a triangle with sticks. Each stick is one side. How many sticks does he use?",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "mk-k-g-b-5-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Rosa builds a square with straws. Each straw is one side. How many straws does she use?",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-g-b-5-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Lin uses 6 sticks to make a shape. Each stick is one side. Which shape could she make?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:hexagon]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:triangle]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-g-b-6-01",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Put two squares side by side.\n\n[[shape:square]][[shape:square]]\n\nWhat shape do they make together?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:hexagon]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:rectangle]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:circle]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "mk-k-g-b-6-02",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Put two half circles together.\n\n[[shape:halfcircle]] [[shape:halfcircle:180]]\n\nWhat shape do they make?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:rectangle]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:circle]]"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "mk-k-g-b-6-03",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TI",
+   "standards": [
+    "K.G.B.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "This rectangle is made of two smaller shapes that are the same.\n\n[[grid:1:2]]\n\nWhat are the two smaller shapes?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "two circles"
+    },
+    {
+     "id": "b",
+     "text": "two squares"
+    },
+    {
+     "id": "c",
+     "text": "two hexagons"
+    },
+    {
+     "id": "d",
+     "text": "a circle and a triangle"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-oa-a-2-05",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c2",
+   "target": "M.GK-2.C2.TA",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A bowl has 3 apples. Dad puts in 4 more apples. Then Kim takes 2 apples. How many apples are in the bowl now?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-2-06",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c2",
+   "target": "M.GK-2.C2.TA",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "There are 8 children and 6 chairs. How many more chairs are needed so each child has a chair?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "6"
+    },
+    {
+     "id": "c",
+     "text": "8"
+    },
+    {
+     "id": "d",
+     "text": "14"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-c-7-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c3",
+   "target": "M.GK-2.C3.TE",
+   "standards": [
+    "K.CC.C.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Zoe says 4 is greater than 6. Is Zoe right?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "No. 6 is greater than 4."
+    },
+    {
+     "id": "b",
+     "text": "Yes. 4 is greater than 6."
+    },
+    {
+     "id": "c",
+     "text": "Yes. 4 and 6 are equal."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-cc-b-5-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c3",
+   "target": "M.GK-2.C3.TF",
+   "standards": [
+    "K.CC.B.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Max says this ten frame shows 7.\n\n[[tenframe:7]]\n\nWhich is the best reason Max is right?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There are 2 rows."
+    },
+    {
+     "id": "b",
+     "text": "There are 7 dots."
+    },
+    {
+     "id": "c",
+     "text": "There are 3 empty boxes."
+    },
+    {
+     "id": "d",
+     "text": "There are 10 boxes."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "mk-k-oa-a-4-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c4",
+   "target": "M.GK-2.C4.TA",
+   "standards": [
+    "K.OA.A.4"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "The class needs 10 cups for snack. They have these cups. How many more cups do they need?\n\n[[cup:6]]",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "mk-k-oa-a-2-07",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c4",
+   "target": "M.GK-2.C4.TD",
+   "standards": [
+    "K.OA.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Ana has 5 stickers. She wants to give 1 sticker to each of her 6 friends. Does she have enough stickers?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "No. She needs 1 more sticker."
+    },
+    {
+     "id": "b",
+     "text": "Yes. She has 1 extra sticker."
+    },
+    {
+     "id": "c",
+     "text": "Yes. She has just enough."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "mk-k-md-b-3-05",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TG",
+   "standards": [
+    "K.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Count the fruit. Make each bar show how many.\n\n[[apple:3]]\n\n[[banana:5]]",
+   "graph": {
+    "kind": "bars",
+    "y": {
+     "min": 0,
+     "max": 6,
+     "step": 1
+    },
+    "categories": [
+     "Apples",
+     "Bananas"
+    ]
+   },
+   "answer": [
+    3,
+    5
+   ]
+  },
+  {
+   "id": "mk-k-cc-a-2-04",
+   "subject": "math",
+   "grade": "K",
+   "claim": "m-c1",
+   "target": "M.GK.C1.TA",
+   "standards": [
+    "K.CC.A.2"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Start at 6. Put a mark on the number that comes next.",
+   "graph": {
+    "kind": "numberline",
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1
+    },
+    "maxPoints": 1
+   },
+   "answer": [
+    7
+   ]
+  }
+ ]
+}

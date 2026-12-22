@@ -5,21 +5,28 @@
 import { Markup, InlineMarkup } from '../lib/markup.jsx';
 import DragDrop from './DragDrop.jsx';
 import Graph from './Graph.jsx';
+import { ReadAloud } from './Listen.jsx';
+import { TOKEN } from '../lib/pictures.js';
 
 const LETTER = (i) => 'ABCDEF'[i];
+
+// A choice that is only a picture: the choices sit side by side as cards.
+const ONE_TOKEN = /\[\[[a-z]+(?::[^\]]*)?\]\]/;
+const pictureOnly = (text) => ONE_TOKEN.test(String(text || '')) && String(text).replace(TOKEN, '').trim() === '';
 
 function Choices({ choices, answer, multi, mode, value, onChange, name }) {
   const correct = new Set(Array.isArray(answer) ? answer : [answer]);
   const selected = new Set(multi ? value || [] : value != null ? [value] : []);
+  const cards = choices.every((c) => pictureOnly(c.text));
   return (
-    <ul className="mt-3 space-y-2">
+    <ul className={cards ? 'mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2' : 'mt-3 space-y-2'}>
       {choices.map((c, i) => {
         const isKey = mode === 'key' && correct.has(c.id);
         if (mode === 'take') {
           const on = selected.has(c.id);
           return (
             <li key={c.id}>
-              <label className={`flex cursor-pointer items-start gap-3 rounded-xl border-2 px-4 py-3 transition ${on ? 'border-ink bg-brand/25' : 'border-ink/15 bg-white hover:border-ink/40'}`}>
+              <label className={`flex h-full cursor-pointer items-start gap-3 rounded-xl border-2 px-4 py-3 transition ${on ? 'border-ink bg-brand/25' : 'border-ink/15 bg-white hover:border-ink/40'}`}>
                 <input
                   type={multi ? 'checkbox' : 'radio'}
                   name={name}
@@ -141,13 +148,39 @@ export function typeHint(item) {
   }
 }
 
-export default function Question({ item, number, mode = 'paper', value, onChange = () => {} }) {
+// What "Read to me" says: the question, then its choices or rows.
+function readParts(item) {
+  const list = (cs) => (cs || []).map((c, i) => `${LETTER(i)}. ${c.text}`);
+  const out = [item.stem];
+  if (item.choices) out.push(...list(item.choices));
+  if (item.rows) out.push(...item.rows.map((r) => r.text), `Choose ${item.columns.join(' or ')} for each one.`);
+  if (item.parts) for (const p of item.parts) out.push(p.stem, ...list(p.choices));
+  if (item.selectable) out.push(...item.selectable.map((x) => x.text));
+  if (item.type === 'drag-drop') out.push(item.mode === 'sort' ? `Put each tile in a group: ${(item.bins || []).map((b) => b.label).join(', ')}.` : 'Put the tiles in order.');
+  return out;
+}
+
+// A number pad for young students: big keys, no keyboard needed.
+function Keypad({ value = '', onChange }) {
+  const press = (k) => onChange(k === 'del' ? value.slice(0, -1) : (value + k).slice(0, 6));
+  return (
+    <div className="mt-3 grid w-full max-w-[16rem] grid-cols-3 gap-2" role="group" aria-label="Number keys">
+      {['1', '2', '3', '4', '5', '6', '7', '8', '9'].map((k) => <button key={k} type="button" className="h-14 rounded-xl border-2 border-ink/20 bg-white font-display text-2xl font-bold hover:border-ink active:bg-brand/40" onClick={() => press(k)}>{k}</button>)}
+      <button type="button" className="h-14 rounded-xl border-2 border-ink/20 bg-white text-base font-semibold hover:border-ink" onClick={() => onChange('')} aria-label="Clear">Clear</button>
+      <button type="button" className="h-14 rounded-xl border-2 border-ink/20 bg-white font-display text-2xl font-bold hover:border-ink active:bg-brand/40" onClick={() => press('0')}>0</button>
+      <button type="button" className="h-14 rounded-xl border-2 border-ink/20 bg-white text-xl font-bold hover:border-ink" onClick={() => press('del')} aria-label="Delete">⌫</button>
+    </div>
+  );
+}
+
+export default function Question({ item, number, mode = 'paper', value, onChange = () => {}, young = false }) {
   const showHint = mode !== 'take' && item.type !== 'drag-drop' && typeHint(item) && !/select|choose|circle/i.test(item.stem);
   return (
     <div className="question">
       <div className="flex gap-3">
-        {number != null && <div className="font-display text-lg font-bold">{number}.</div>}
+        {number != null && <div className="qnum font-display text-lg font-bold">{number}.</div>}
         <div className="min-w-0 flex-1">
+          {young && mode === 'take' && <ReadAloud key={`read-${item.id}`} parts={readParts(item)} />}
           <Markup text={item.stem} />
           {showHint && <p className="mt-1 text-sm italic text-ink/70">{typeHint(item)}</p>}
 
@@ -177,15 +210,18 @@ export default function Question({ item, number, mode = 'paper', value, onChange
           })}
 
           {item.type === 'numeric' && (mode === 'take' ? (
-            <input
-              type="text"
-              inputMode="decimal"
-              aria-label="Your answer"
-              value={value || ''}
-              onChange={(e) => onChange(e.target.value)}
-              placeholder="Type your answer"
-              className="mt-3 w-full max-w-xs rounded-xl border-2 border-ink/20 bg-white px-4 py-3 text-lg focus:border-ink focus:outline-none"
-            />
+            <>
+              <input
+                type="text"
+                inputMode={young ? 'numeric' : 'decimal'}
+                aria-label="Your answer"
+                value={value || ''}
+                onChange={(e) => onChange(e.target.value)}
+                placeholder={young ? 'Your number' : 'Type your answer'}
+                className={`mt-3 w-full rounded-xl border-2 border-ink/20 bg-white px-4 py-3 focus:border-ink focus:outline-none ${young ? 'max-w-[16rem] text-center font-display text-3xl font-bold' : 'max-w-xs text-lg'}`}
+              />
+              {young && <Keypad value={value || ''} onChange={onChange} />}
+            </>
           ) : mode === 'key' ? (
             <p className="mt-3"><span className="font-semibold">Answer: </span>{item.answer.map((a, i) => <span key={i}>{i > 0 && ' or '}<InlineMarkup text={/[\\^]/.test(a) ? `$${a}$` : a} /></span>)}</p>
           ) : (
@@ -218,7 +254,7 @@ export default function Question({ item, number, mode = 'paper', value, onChange
   );
 }
 
-export function Passage({ passage, compact = false }) {
+export function Passage({ passage, compact = false, young = false }) {
   if (!passage) return null;
   if (passage.kind === 'listening') {
     return (
@@ -234,13 +270,13 @@ export function Passage({ passage, compact = false }) {
   }
   return (
     <article className={compact ? '' : 'passage'}>
-      <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">{passage.form === 'drama' ? 'Read the play' : passage.kind === 'literary' ? 'Read the story' : 'Read the article'}</div>
+      <div className="text-xs font-semibold uppercase tracking-wider text-ink/60">{passage.form === 'drama' ? 'Read the play' : passage.form === 'poem' ? 'Read the poem' : passage.kind === 'literary' ? 'Read the story' : 'Read the article'}</div>
       <h3 className="mt-1 font-display text-2xl font-bold">{passage.title}</h3>
-      <div className="mt-3 space-y-3 leading-7">
+      <div className={`mt-3 space-y-3 ${young ? 'text-xl leading-9' : 'leading-7'}`}>
         {passage.paragraphs.map((p, i) => (
           <p key={i} className="flex gap-3">
             <span className="w-6 shrink-0 text-right text-xs leading-7 text-ink/50">{i + 1}</span>
-            <span><InlineMarkup text={p} /></span>
+            <span className={passage.form === 'poem' ? 'whitespace-pre-line' : undefined}><InlineMarkup text={p} /></span>
           </p>
         ))}
       </div>

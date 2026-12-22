@@ -1,0 +1,87 @@
+{
+ "grade": "K",
+ "passages": [
+  {
+   "grade": "K",
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "ek-lit1",
+   "kind": "literary",
+   "title": "Pip and the Big Hat",
+   "paragraphs": [
+    "Pip the pig has a big red hat.",
+    "The wind comes. Up, up, up goes the hat! Pip runs after it.",
+    "The hat lands on a log. Pip runs to the log. Then the hat hops off the log and into the pond!",
+    "Pip is sad. \"I can not get it,\" says Pip. \"I can not swim.\"",
+    "Then Duck swims by. Duck gets the hat with her bill. She swims back to Pip.",
+    "\"Here is your hat,\" says Duck.",
+    "Pip puts the hat on. \"Thank you, Duck!\" says Pip.",
+    "Now Pip and Duck sit in the sun. Pip holds his hat tight. The wind can not get it now."
+   ]
+  },
+  {
+   "grade": "K",
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "ek-lit2",
+   "kind": "literary",
+   "form": "poem",
+   "title": "Rain",
+   "paragraphs": [
+    "Drip, drop, drip,\nrain on my cap.\nDrip, drop, drip,\nrain on my lap.",
+    "Splish, splash, splish,\nI jump in the mud.\nSplish, splash, splish,\nthud, thud, thud!",
+    "Drip, drop, stop.\nThe sun comes out.\nI run and I hop\nand I sing and I shout."
+   ]
+  },
+  {
+   "grade": "K",
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "ek-inf1",
+   "kind": "informational",
+   "title": "From Egg to Frog",
+   "paragraphs": [
+    "A frog starts as an egg. Frogs lay their eggs in water.",
+    "An egg hatches. Out comes a tadpole! A tadpole lives in the water. It has a tail to swim. It has gills to breathe in the water. In this way, a tadpole is a lot like a fish.",
+    "The tadpole grows. First it gets back legs. Then it gets front legs. Its tail gets smaller and smaller, until it is gone.",
+    "Now it is a frog! A frog can live on land and in water.",
+    "Frogs are good jumpers. They have long back legs. Frogs eat bugs. A frog catches a bug with its sticky tongue."
+   ],
+   "sources": [
+    "Frog, Wikipedia: frogs typically lay eggs in water; tadpoles have tails and gills; adults eat insects and catch them with a sticky tongue; most frogs have long hind legs and are good jumpers. https://en.wikipedia.org/wiki/Frog",
+    "Tadpole, Wikipedia: back legs grow first and front legs second; the tail is absorbed into the body. https://en.wikipedia.org/wiki/Tadpole"
+   ]
+  },
+  {
+   "grade": "K",
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "ek-lis1",
+   "kind": "listening",
+   "title": "Let's Plant a Bean",
+   "intro": "Listen to your teacher tell the class how to plant a bean seed.",
+   "paragraphs": [
+    "Hello, friends. Today we are going to plant a bean seed. Here is what we need. We need a cup, some soil, a bean seed, and a little water.",
+    "First, fill the cup with soil. Fill it almost to the top. Next, use your finger to make a small hole in the soil. Then drop the bean seed into the hole. Cover the seed with soil and pat it down gently.",
+    "After that, give the seed a little water. Not too much! Just enough to make the soil wet. Last, put your cup by the window. A seed needs water and light to grow.",
+    "Check your cup every day. In one or two weeks, you might see a little green sprout pop up out of the soil. When you see it, tell a friend! Each Friday, we will draw a picture of our bean plant, so we can see how much it grows."
+   ]
+  },
+  {
+   "grade": "K",
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "ek-lis2",
+   "kind": "listening",
+   "title": "The Lost Mitten",
+   "intro": "Listen to a story about a cat named Kit.",
+   "paragraphs": [
+    "It was a cold, snowy day. Kit the cat went out to play. She had two red mittens. Kit made a snowball. She made a snow cat. Then she slid down a big hill. Wheee!",
+    "Kit looked at her paws. One mitten was gone! \"Oh no,\" said Kit. \"My paw is cold.\" Kit looked by the snow cat. No mitten. She looked at the top of the hill. No mitten. Kit sat down in the snow.",
+    "Then Dog came by. \"Why are you sad?\" asked Dog. \"I lost my red mitten,\" said Kit. \"I can help,\" said Dog. \"I have a very good nose.\"",
+    "Dog sniffed and sniffed. He sniffed by the snow cat. He sniffed down the hill. At the bottom of the hill, he stopped. He dug in the snow. Up came a red mitten!",
+    "\"My mitten!\" said Kit. \"Thank you, Dog!\" Kit put on her mitten. Then Kit and Dog made a snow dog, too."
+   ]
+  }
+ ]
+}

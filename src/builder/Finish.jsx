@@ -1,6 +1,7 @@
 // Step 3: name it, then take it away. Nothing is kept here.
 import { useEffect, useState } from 'react';
 import { SUBJECT_NAME, rootUrl } from '../lib/content.js';
+import { gradeLabel } from '../lib/grades.js';
 import { encodeAssessment, studentCopy, download, slug } from '../lib/share.js';
 
 function Action({ title, hint, children }) {
@@ -30,7 +31,7 @@ export default function Finish({ config, state, set, assessment, onPrint, onBack
       <div>
         <button type="button" className="text-sm font-semibold text-ink/60 hover:text-ink" onClick={onBack}>← Back to the questions</button>
         <h1 className="mt-1 font-display text-3xl font-extrabold tracking-tight">Your assessment is ready</h1>
-        <p className="text-ink/70">{assessment.items.length} questions, grade {state.grade} {SUBJECT_NAME[state.subject].toLowerCase()}.</p>
+        <p className="text-ink/70">{assessment.items.length} questions, {gradeLabel(state.grade).toLowerCase()} {SUBJECT_NAME[state.subject].toLowerCase()}.</p>
       </div>
 
       <div className="space-y-4 rounded-2xl border border-ink/10 bg-white p-5 shadow-sm">

@@ -1,0 +1,3225 @@
+{
+ "subject": "ela",
+ "grade": 11,
+ "items": [
+  {
+   "id": "e11-rl-11-12-1-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T1",
+   "standards": [
+    "RL.11-12.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which inference about Aunt Rosa is best supported by the first two paragraphs?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She does not trust the narrator to count correctly."
+    },
+    {
+     "id": "b",
+     "text": "She is upset about the store closing and is trying to keep her feelings private."
+    },
+    {
+     "id": "c",
+     "text": "She is pleased to be retiring."
+    },
+    {
+     "id": "d",
+     "text": "She plans to keep the store open."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-rl-11-12-1-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T1",
+   "standards": [
+    "RL.11-12.1"
+   ],
+   "dok": 2,
+   "type": "ebsr",
+   "stem": "Answer both parts.",
+   "passage": "e11-lit1",
+   "parts": [
+    {
+     "stem": "What can the reader infer about why Mr. Okafor buys the second hinge?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "He wants to show that the store and its people still matter to him, even as it closes."
+      },
+      {
+       "id": "b",
+       "text": "He needs two hinges for the cabinet this year."
+      },
+      {
+       "id": "c",
+       "text": "He thinks the narrator is cheating him."
+      },
+      {
+       "id": "d",
+       "text": "He hopes to resell the hinge for a profit."
+      }
+     ],
+     "answer": "a"
+    },
+    {
+     "stem": "Which detail best supports the answer to Part A?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "\"I need a hinge,\" he said. \"Brass. Two and a half inch.\""
+      },
+      {
+       "id": "b",
+       "text": "\"He was the only customer I had ever seen who took off his hat inside.\""
+      },
+      {
+       "id": "c",
+       "text": "\"He paid in exact change, the way he always did.\""
+      },
+      {
+       "id": "d",
+       "text": "\"Then I will take it,\" he said. \"For next year.\""
+      }
+     ],
+     "answer": "d"
+    }
+   ]
+  },
+  {
+   "id": "e11-rl-11-12-1-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T1",
+   "standards": [
+    "RL.11-12.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the narrator's comment \"Facts did not shut doors\" suggest?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The narrator dislikes inventory work."
+    },
+    {
+     "id": "b",
+     "text": "The narrator thinks the store will stay open."
+    },
+    {
+     "id": "c",
+     "text": "Counting gives the narrator a kind of comfort that people do not right now."
+    },
+    {
+     "id": "d",
+     "text": "The narrator is angry at the customers."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-rl-11-12-2-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T2",
+   "standards": [
+    "RL.11-12.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which statement best expresses a theme of the story?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Small acts of care can help people face a loss without pretending it is not happening."
+    },
+    {
+     "id": "b",
+     "text": "Young people do not understand the past."
+    },
+    {
+     "id": "c",
+     "text": "Businesses fail when owners do not work hard enough."
+    },
+    {
+     "id": "d",
+     "text": "Numbers are more reliable than people."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-rl-11-12-2-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T2",
+   "standards": [
+    "RL.11-12.2"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the cabinet with one new hinge a year develop the story's central idea?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It suggests that something can change piece by piece and still remain itself, which mirrors the family facing the store's end."
+    },
+    {
+     "id": "b",
+     "text": "It explains why the store is closing."
+    },
+    {
+     "id": "c",
+     "text": "It shows that Mr. Okafor cannot afford a new cabinet."
+    },
+    {
+     "id": "d",
+     "text": "It proves that brass hinges are better than steel ones."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-rl-11-12-2-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T2",
+   "standards": [
+    "RL.11-12.2"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write a short summary of the story that includes its central idea. Do not include your opinions.",
+   "passage": "e11-lit1",
+   "answer": null,
+   "rubric": "2 points: Gives an objective summary of the key events (the closing sale, the inventory, Mr. Okafor buying both hinges, the aunt taking down the banner) and states a central idea supported by them.\n1 point: Summarizes some events but leaves out the central idea, or includes opinion.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e11-rl-11-12-3-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Why might the author have chosen to have the narrator count inventory throughout the story?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the narrator wants to become an accountant."
+    },
+    {
+     "id": "b",
+     "text": "It explains how hardware stores make money."
+    },
+    {
+     "id": "c",
+     "text": "It gives the narrator a concrete task through which loss can be measured, ending with the first zero."
+    },
+    {
+     "id": "d",
+     "text": "It slows the story so the reader loses interest."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-rl-11-12-3-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the author introduce Mr. Okafor in a way that shapes the reader's view of him?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "He is introduced only through dialogue with Aunt Rosa."
+    },
+    {
+     "id": "b",
+     "text": "He argues with the narrator about price."
+    },
+    {
+     "id": "c",
+     "text": "He is described by his job and age."
+    },
+    {
+     "id": "d",
+     "text": "He enters \"sideways, as if the store might be asleep,\" which shows his gentleness and respect for the place."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-rl-11-12-3-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The story is set on the third Saturday of a closing sale rather than on the store's last day. What is the effect of that choice?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It has no effect on the meaning."
+    },
+    {
+     "id": "b",
+     "text": "It shows the sale was a failure."
+    },
+    {
+     "id": "c",
+     "text": "It allows the store to be saved at the end."
+    },
+    {
+     "id": "d",
+     "text": "The loss is coming but not complete, so the characters' small choices still matter."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-rl-11-12-5-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T6",
+   "standards": [
+    "RL.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Why does the author include the memory of the narrator at age nine in the middle of the scene with Mr. Okafor?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It reveals that Mr. Okafor is the narrator's grandfather."
+    },
+    {
+     "id": "b",
+     "text": "It contrasts the narrator's earlier confusion with a new understanding of the hinge ritual."
+    },
+    {
+     "id": "c",
+     "text": "It interrupts the action to describe the store's history."
+    },
+    {
+     "id": "d",
+     "text": "It explains why the store is closing."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-rl-11-12-5-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T6",
+   "standards": [
+    "RL.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the ending contribute to the story's overall effect?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It leaves the main conflict unmentioned."
+    },
+    {
+     "id": "b",
+     "text": "It resolves the moment quietly, with the banner hidden but the sale still going on, so the reader feels both loss and comfort."
+    },
+    {
+     "id": "c",
+     "text": "It ends with a surprise that changes the meaning of the whole story."
+    },
+    {
+     "id": "d",
+     "text": "It solves the problem by saving the store."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-rl-11-12-5-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T6",
+   "standards": [
+    "RL.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The story begins in the middle of the closing sale instead of with the decision to close. What is the effect of this structure?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It places the reader inside the characters' grief already in progress."
+    },
+    {
+     "id": "b",
+     "text": "It makes the story a comedy."
+    },
+    {
+     "id": "c",
+     "text": "It hides the setting from the reader."
+    },
+    {
+     "id": "d",
+     "text": "It lets the author explain the store's finances first."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-rl-11-12-6-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Aunt Rosa's \"What\" in \"the voice that meant go away\" is an example of",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "an exaggeration for comic effect"
+    },
+    {
+     "id": "b",
+     "text": "a direct order to leave"
+    },
+    {
+     "id": "c",
+     "text": "the narrator reading a meaning that is not directly stated in the words"
+    },
+    {
+     "id": "d",
+     "text": "a sarcastic joke"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-rl-11-12-6-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The final sentence says that \"for the rest of that Saturday, at least, the store did not say so.\" Which best describes this line?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is an understatement that suggests a large emotional shift through a small action."
+    },
+    {
+     "id": "b",
+     "text": "It is a direct statement that the sale has ended."
+    },
+    {
+     "id": "c",
+     "text": "It is sarcasm aimed at the customers."
+    },
+    {
+     "id": "d",
+     "text": "It is a contradiction of the rest of the story."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-rl-11-12-6-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "There is irony in the banner that reads EVERYTHING MUST GO. What is it?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The banner is printed in the wrong color."
+    },
+    {
+     "id": "b",
+     "text": "Nothing in the store is for sale."
+    },
+    {
+     "id": "c",
+     "text": "The story shows that some things, like the relationships formed in the store, do not have to go."
+    },
+    {
+     "id": "d",
+     "text": "Mr. Okafor cannot read the banner."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-5-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.a"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The narrator says the shelves \"looked like a sentence with half its words missing.\" What is the effect of this figure of speech?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the store is dirty."
+    },
+    {
+     "id": "b",
+     "text": "It makes the emptying store feel incomplete, as if its meaning were being lost."
+    },
+    {
+     "id": "c",
+     "text": "It shows the narrator is joking."
+    },
+    {
+     "id": "d",
+     "text": "It suggests the narrator cannot read."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-l-11-12-5-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.b"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Mr. Okafor \"nodded as if busy was a word that could hold a great deal.\" Why does the author use **hold** instead of **mean**?",
+   "passage": "e11-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Hold is a more formal word."
+    },
+    {
+     "id": "b",
+     "text": "Hold and mean have the same connotation."
+    },
+    {
+     "id": "c",
+     "text": "Hold shows Mr. Okafor misheard."
+    },
+    {
+     "id": "d",
+     "text": "Hold suggests that the word is a container for feelings the aunt is not saying."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-rl-11-12-4-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "RL.11-12.4",
+    "L.11-12.5",
+    "L.11-12.5.a"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The poem calls the parking lot \"a lake / with no water in it.\" What is the effect of this paradox?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It makes fun of the gulls."
+    },
+    {
+     "id": "b",
+     "text": "It asks the reader to see an ordinary surface as wide, still and open, the way a lake is."
+    },
+    {
+     "id": "c",
+     "text": "It suggests the lot is dangerous."
+    },
+    {
+     "id": "d",
+     "text": "It shows the lot is flooded."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-rl-11-12-4-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "RL.11-12.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does \"metal and hurry\" in the last stanza suggest?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a storm passing over"
+    },
+    {
+     "id": "b",
+     "text": "the cars and the rushed people who will fill the lot"
+    },
+    {
+     "id": "c",
+     "text": "a race between gulls"
+    },
+    {
+     "id": "d",
+     "text": "a construction crew building something"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-rl-11-12-4-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "RL.11-12.4"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the comparison of the shopping cart to a deer affect the tone of the third stanza?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the speaker is angry."
+    },
+    {
+     "id": "b",
+     "text": "It makes the tone formal and distant."
+    },
+    {
+     "id": "c",
+     "text": "It gives the cart a shy, living quality that makes the scene feel tender."
+    },
+    {
+     "id": "d",
+     "text": "It makes the scene frightening."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-rl-11-12-5-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T6",
+   "standards": [
+    "RL.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the final stanza change the structure of the poem?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It introduces a new rhyme scheme."
+    },
+    {
+     "id": "b",
+     "text": "It repeats the first stanza word for word."
+    },
+    {
+     "id": "c",
+     "text": "It switches from present to past."
+    },
+    {
+     "id": "d",
+     "text": "It moves from describing the scene to speaking directly to the reader with a claim."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-rl-11-12-2-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T2",
+   "standards": [
+    "RL.11-12.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which statement best describes the theme of the poem?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Parking lots are bad for the environment."
+    },
+    {
+     "id": "b",
+     "text": "Cars arrive at nine every morning."
+    },
+    {
+     "id": "c",
+     "text": "Gulls are confused by cities."
+    },
+    {
+     "id": "d",
+     "text": "Beauty can be found in ordinary places if you notice them before they are busy."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-5-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.a"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The painted lines \"keep their promises / to no one.\" What does this personification suggest?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Drivers ignore the lines."
+    },
+    {
+     "id": "b",
+     "text": "The lines were painted incorrectly."
+    },
+    {
+     "id": "c",
+     "text": "The lines are faded and broken."
+    },
+    {
+     "id": "d",
+     "text": "The lines are ready to do their job, but no one is there yet for them to serve."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-5-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.b"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The cart is described as \"a little ashamed\" rather than \"a little embarrassed.\" What does **ashamed** add?",
+   "passage": "e11-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "exactly the same meaning as embarrassed"
+    },
+    {
+     "id": "b",
+     "text": "a deeper sense of having done something it should not have, like straying too far"
+    },
+    {
+     "id": "c",
+     "text": "a sense of pride"
+    },
+    {
+     "id": "d",
+     "text": "a sense of anger"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-1-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which inference is best supported by the text?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault will replace all other gene banks."
+    },
+    {
+     "id": "b",
+     "text": "The vault stores only wheat."
+    },
+    {
+     "id": "c",
+     "text": "The vault is a secret government facility."
+    },
+    {
+     "id": "d",
+     "text": "The vault depends on other gene banks to stay useful."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-1-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.1"
+   ],
+   "dok": 2,
+   "type": "multi-select",
+   "stem": "Which details from the text support the idea that the vault's location protects the seeds? Select **two**.",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It opened on February 26, 2008."
+    },
+    {
+     "id": "b",
+     "text": "It is owned by Norway."
+    },
+    {
+     "id": "c",
+     "text": "The ground is permafrost, frozen year round."
+    },
+    {
+     "id": "d",
+     "text": "The vault sits about 130 meters above sea level."
+    },
+    {
+     "id": "e",
+     "text": "The boxes remain the property of the depositors."
+    }
+   ],
+   "answer": [
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "e11-ri-11-12-1-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the ICARDA withdrawal show about the vault?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The backup system worked as intended when a collection needed rebuilding."
+    },
+    {
+     "id": "b",
+     "text": "Depositors lose ownership of their seeds."
+    },
+    {
+     "id": "c",
+     "text": "Seeds cannot be stored for long."
+    },
+    {
+     "id": "d",
+     "text": "The vault was failing."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-ri-11-12-2-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T9",
+   "standards": [
+    "RI.11-12.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which statement best expresses the central idea of the text?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Seeds last forever if they are cold."
+    },
+    {
+     "id": "b",
+     "text": "The Seed Vault is a doomsday shelter for humans."
+    },
+    {
+     "id": "c",
+     "text": "Norway is the world leader in farming."
+    },
+    {
+     "id": "d",
+     "text": "The Seed Vault is a carefully placed backup for the world's crop collections, but it works only alongside living gene banks."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-2-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T9",
+   "standards": [
+    "RI.11-12.2"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How do the sections \"Why Build It There?\" and \"Not a Fortress\" develop the central idea together?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both list the crops stored in the vault."
+    },
+    {
+     "id": "b",
+     "text": "Both describe the history of farming."
+    },
+    {
+     "id": "c",
+     "text": "Both argue the vault should be closed."
+    },
+    {
+     "id": "d",
+     "text": "One explains the vault's strengths, and the other admits its limits, together showing it is a backup and not a guarantee."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-2-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T9",
+   "standards": [
+    "RI.11-12.2"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write an objective summary of \"The Vault at the Top of the World.\"",
+   "passage": "e11-inf1",
+   "answer": null,
+   "rubric": "2 points: Accurately summarizes the vault's purpose, location choices, size and use, and limits, and states the central idea without opinion.\n1 point: Summarizes some key ideas but leaves out major points or includes opinion.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e11-ri-11-12-3-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the author connect the idea of seed traits to the need for a backup vault?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Traits are only found in wild plants."
+    },
+    {
+     "id": "b",
+     "text": "Breeders do not use stored seeds."
+    },
+    {
+     "id": "c",
+     "text": "Seeds carry traits breeders may need, and if samples are lost, those traits may be lost, so copies are stored safely."
+    },
+    {
+     "id": "d",
+     "text": "Seeds lose traits when frozen."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-ri-11-12-3-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.3"
+   ],
+   "dok": 3,
+   "type": "drag-drop",
+   "stem": "Put the events related to the vault in the order they happened.",
+   "passage": "e11-inf1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "Meltwater enters the entrance tunnel."
+    },
+    {
+     "id": "t2",
+     "text": "ICARDA makes the first withdrawal."
+    },
+    {
+     "id": "t3",
+     "text": "The vault opens."
+    },
+    {
+     "id": "t4",
+     "text": "Improvements to the tunnel are finished."
+    }
+   ],
+   "answer": [
+    "t3",
+    "t2",
+    "t1",
+    "t4"
+   ]
+  },
+  {
+   "id": "e11-ri-11-12-3-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How did the 2016 meltwater event interact with the author's larger argument?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the seeds were destroyed."
+    },
+    {
+     "id": "b",
+     "text": "It proves the permafrost is gone."
+    },
+    {
+     "id": "c",
+     "text": "It has no connection to the argument."
+    },
+    {
+     "id": "d",
+     "text": "It supports the claim that no single place can protect everything."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-4-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T10",
+   "standards": [
+    "RI.11-12.4",
+    "L.11-12.4",
+    "L.11-12.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "In the final paragraph, the author says crop diversity \"waits\" in the vault. What does this word choice suggest?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault is closed to visitors."
+    },
+    {
+     "id": "b",
+     "text": "The vault holds seeds in reserve rather than being where they are grown and used."
+    },
+    {
+     "id": "c",
+     "text": "The seeds are being sold."
+    },
+    {
+     "id": "d",
+     "text": "The seeds are dying in the vault."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-4-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T10",
+   "standards": [
+    "RI.11-12.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why does the author call the name \"doomsday vault\" **misleading**?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It suggests the vault is too small."
+    },
+    {
+     "id": "b",
+     "text": "It is the official name."
+    },
+    {
+     "id": "c",
+     "text": "It makes the vault sound modern."
+    },
+    {
+     "id": "d",
+     "text": "It suggests the vault is a sealed refuge for disaster, when it is an active backup that can be used."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-4-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T10",
+   "standards": [
+    "RI.11-12.4",
+    "L.11-12.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "As used in the text, what is a **gene bank**?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a facility that stores seeds and other plant material to preserve their traits"
+    },
+    {
+     "id": "b",
+     "text": "a laboratory that changes plant genes"
+    },
+    {
+     "id": "c",
+     "text": "a field where crops are tested"
+    },
+    {
+     "id": "d",
+     "text": "a bank that lends money to farmers"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-ri-11-12-5-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T13",
+   "standards": [
+    "RI.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the author structure the text to build toward the final point?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is a list of facts with no conclusion."
+    },
+    {
+     "id": "b",
+     "text": "It explains the problem, the vault's design, its use, and its limits, and then ends by reframing what the vault is for."
+    },
+    {
+     "id": "c",
+     "text": "It compares the vault with other vaults around the world."
+    },
+    {
+     "id": "d",
+     "text": "It is organized in time order from the first seeds ever saved."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-5-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T13",
+   "standards": [
+    "RI.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Why is the comparison to a safety deposit box effective?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the vault charges fees."
+    },
+    {
+     "id": "b",
+     "text": "It uses a familiar idea to explain that depositors keep ownership of their seeds."
+    },
+    {
+     "id": "c",
+     "text": "It suggests the seeds are worth money."
+    },
+    {
+     "id": "d",
+     "text": "It explains how cold the vault is."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-5-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T13",
+   "standards": [
+    "RI.11-12.5"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "What is the purpose of the section \"Not a Fortress\" coming after \"Size and Use\"?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It repeats the same information."
+    },
+    {
+     "id": "b",
+     "text": "It introduces the vault for the first time."
+    },
+    {
+     "id": "c",
+     "text": "It describes the location."
+    },
+    {
+     "id": "d",
+     "text": "After showing the vault succeeds, the author qualifies the success to keep the reader from overestimating it."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-6-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "What is the author's point of view about the vault?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It will protect all seeds forever."
+    },
+    {
+     "id": "b",
+     "text": "It is a valuable backup, but it should not be mistaken for the main way crop diversity is protected."
+    },
+    {
+     "id": "c",
+     "text": "It should replace living collections."
+    },
+    {
+     "id": "d",
+     "text": "It is a waste of money."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-6-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "How does the sentence \"The backup had done exactly what it was built to do\" contribute to the author's purpose?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It introduces a counterclaim."
+    },
+    {
+     "id": "b",
+     "text": "It criticizes ICARDA."
+    },
+    {
+     "id": "c",
+     "text": "It turns a single event into evidence that the vault's design works."
+    },
+    {
+     "id": "d",
+     "text": "It suggests the vault is unnecessary."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-ri-11-12-6-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.6"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Why does the author end with the contrast between where crop diversity \"lives\" and where it \"waits\"?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "To introduce a new topic."
+    },
+    {
+     "id": "b",
+     "text": "To leave the reader with a memorable statement of the vault's limited but real role."
+    },
+    {
+     "id": "c",
+     "text": "To criticize the scientists who run the vault."
+    },
+    {
+     "id": "d",
+     "text": "To show the author has changed their mind."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-7-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A diagram shows a short entrance building, a long tunnel and storage rooms deep inside the mountain. Which idea from the text does it make clearer?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "ICARDA withdrew seeds."
+    },
+    {
+     "id": "b",
+     "text": "Norway owns the vault."
+    },
+    {
+     "id": "c",
+     "text": "The vault opened in 2008."
+    },
+    {
+     "id": "d",
+     "text": "The seeds are stored far into the rock, where they are protected."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-7-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A video tour shows workers in heavy coats carrying boxes down a frosty tunnel. What does the video add that the text does not?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the date the vault opened"
+    },
+    {
+     "id": "b",
+     "text": "the reason seeds carry traits"
+    },
+    {
+     "id": "c",
+     "text": "the vault's capacity in numbers"
+    },
+    {
+     "id": "d",
+     "text": "a sense of how cold and remote the vault feels"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-7-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.7"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "A student uses three sources: the article, a map of the Arctic and a news interview with a gene bank scientist. Which source would best answer each question?",
+   "passage": "e11-inf1",
+   "columns": [
+    "Article",
+    "Map",
+    "Interview"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "How far north is Spitsbergen?"
+    },
+    {
+     "id": "r2",
+     "text": "How does the vault stay cold without power?"
+    },
+    {
+     "id": "r3",
+     "text": "Why did a gene bank decide to store copies there?"
+    }
+   ],
+   "answer": {
+    "r1": "Map",
+    "r2": "Article",
+    "r3": "Interview"
+   }
+  },
+  {
+   "id": "e11-l-11-12-4-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text uses **diversity**. Which word shares its root and means \"to make different or varied\"?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "diversify"
+    },
+    {
+     "id": "b",
+     "text": "divide"
+    },
+    {
+     "id": "c",
+     "text": "diverse"
+    },
+    {
+     "id": "d",
+     "text": "divert"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-l-11-12-4-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.d"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A student guesses that **tolerance** in \"tolerance for drought\" means \"the ability to survive something difficult.\" What is the best way to check this guess?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Ask a friend what tolerance means to them."
+    },
+    {
+     "id": "b",
+     "text": "Skip the word."
+    },
+    {
+     "id": "c",
+     "text": "Count the letters in the word."
+    },
+    {
+     "id": "d",
+     "text": "Look up tolerance in a dictionary and see which definition fits the sentence."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-5-05",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.b"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "The author calls the entrance a \"concrete wedge\" that \"juts\" out of the mountain. Why is **juts** more effective than **sits**?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It means exactly the same as sits."
+    },
+    {
+     "id": "b",
+     "text": "It sounds more formal."
+    },
+    {
+     "id": "c",
+     "text": "It suggests the entrance is hidden."
+    },
+    {
+     "id": "d",
+     "text": "It suggests something sharp and sudden, sticking out from the snow."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-8-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.8"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read the excerpt.\n\n\"We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.\" (Preamble to the U.S. Constitution, 1787)\n\nWhat is the source of the Constitution's authority, according to the Preamble?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the states acting separately"
+    },
+    {
+     "id": "b",
+     "text": "the President"
+    },
+    {
+     "id": "c",
+     "text": "the people of the United States"
+    },
+    {
+     "id": "d",
+     "text": "Congress"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-ri-11-12-8-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.8"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read the excerpt.\n\n\"Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.\" (First Amendment, 1791)\n\nHow is the reasoning of the First Amendment structured?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It lists the duties of citizens."
+    },
+    {
+     "id": "b",
+     "text": "It describes how laws are passed."
+    },
+    {
+     "id": "c",
+     "text": "It limits what the government may do, rather than listing what the people may do."
+    },
+    {
+     "id": "d",
+     "text": "It grants Congress new powers."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-ri-11-12-8-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.8"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read the excerpt.\n\n\"The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.\" (Tenth Amendment, 1791)\n\nWhich constitutional principle does this amendment express?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "federalism, dividing power between the national government and the states or the people"
+    },
+    {
+     "id": "b",
+     "text": "checks and balances among the three branches"
+    },
+    {
+     "id": "c",
+     "text": "judicial review"
+    },
+    {
+     "id": "d",
+     "text": "separation of church and state"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-ri-11-12-9-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.9"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read both excerpts.\n\n\"We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.\" (Preamble to the U.S. Constitution, 1787)\n\n\"Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.\" (Abraham Lincoln, Gettysburg Address, 1863)\n\nHow does Lincoln's opening build on the purposes in the Preamble?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both are mainly about taxes."
+    },
+    {
+     "id": "b",
+     "text": "Both describe the nation as founded on shared ideals, and Lincoln names equality as one of its founding principles."
+    },
+    {
+     "id": "c",
+     "text": "The Preamble mentions equality and Lincoln does not."
+    },
+    {
+     "id": "d",
+     "text": "Lincoln rejects the Preamble's goals."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-ri-11-12-9-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.9"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read both excerpts.\n\n\"We the People of the United States, in Order to form a more perfect Union, establish Justice, insure domestic Tranquility, provide for the common defence, promote the general Welfare, and secure the Blessings of Liberty to ourselves and our Posterity, do ordain and establish this Constitution for the United States of America.\" (Preamble to the U.S. Constitution, 1787)\n\n\"Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.\" (First Amendment, 1791)\n\nWhich goal from the Preamble is most directly supported by the First Amendment?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "provide for the common defence"
+    },
+    {
+     "id": "b",
+     "text": "form a more perfect Union"
+    },
+    {
+     "id": "c",
+     "text": "secure the Blessings of Liberty"
+    },
+    {
+     "id": "d",
+     "text": "insure domestic Tranquility"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-ri-11-12-9-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.9"
+   ],
+   "dok": 3,
+   "type": "ebsr",
+   "stem": "Answer both parts.",
+   "parts": [
+    {
+     "stem": "Read both excerpts.\n\n\"Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.\" (Abraham Lincoln, Gettysburg Address, 1863)\n\n\"The powers not delegated to the United States by the Constitution, nor prohibited by it to the States, are reserved to the States respectively, or to the people.\" (Tenth Amendment, 1791)\n\nWhat is a key difference between these two texts?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "The Tenth Amendment is a speech."
+      },
+      {
+       "id": "b",
+       "text": "Both are laws passed by Congress."
+      },
+      {
+       "id": "c",
+       "text": "The Gettysburg Address appeals to a founding ideal, while the Tenth Amendment sets a legal rule about who holds power."
+      },
+      {
+       "id": "d",
+       "text": "Both describe a battle."
+      }
+     ],
+     "answer": "c"
+    },
+    {
+     "stem": "Which phrase best supports the answer to Part A?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "\"Four score and seven years ago\""
+      },
+      {
+       "id": "b",
+       "text": "\"on this continent\""
+      },
+      {
+       "id": "c",
+       "text": "\"dedicated to the proposition that all men are created equal\""
+      },
+      {
+       "id": "d",
+       "text": "\"respectively\""
+      }
+     ],
+     "answer": "c"
+    }
+   ]
+  },
+  {
+   "id": "e11-l-11-12-4-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"The committee's report was so **equivocal** that both sides claimed it supported their position.\" What does equivocal mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "very long"
+    },
+    {
+     "id": "b",
+     "text": "clear and direct"
+    },
+    {
+     "id": "c",
+     "text": "open to more than one interpretation"
+    },
+    {
+     "id": "d",
+     "text": "angry"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-4-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"Her **laconic** reply, a single word, told us she had no interest in discussing it further.\" What does laconic mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "using very few words"
+    },
+    {
+     "id": "b",
+     "text": "confusing"
+    },
+    {
+     "id": "c",
+     "text": "polite"
+    },
+    {
+     "id": "d",
+     "text": "loud"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-l-11-12-4-05",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word shows the pattern conceive, conception, ____, meaning \"able to be imagined\"?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "conceivable"
+    },
+    {
+     "id": "b",
+     "text": "conceited"
+    },
+    {
+     "id": "c",
+     "text": "conceiving"
+    },
+    {
+     "id": "d",
+     "text": "concept"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-l-11-12-4-06",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word means \"the act of deciding\"?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "decisively"
+    },
+    {
+     "id": "b",
+     "text": "decision"
+    },
+    {
+     "id": "c",
+     "text": "decisive"
+    },
+    {
+     "id": "d",
+     "text": "decided"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-l-11-12-4-07",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A dictionary entry says: **sanguine** (from Latin *sanguis*, blood): 1. optimistic, especially in a bad situation. 2. blood-red. Which meaning fits \"Despite the delays, the director remained sanguine about opening night\"?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "blood-red"
+    },
+    {
+     "id": "b",
+     "text": "tired"
+    },
+    {
+     "id": "c",
+     "text": "optimistic"
+    },
+    {
+     "id": "d",
+     "text": "angry"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-4-08",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which resource would best tell you the part of speech and the etymology of **ephemeral**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a thesaurus only"
+    },
+    {
+     "id": "b",
+     "text": "an encyclopedia article about insects"
+    },
+    {
+     "id": "c",
+     "text": "a spell checker"
+    },
+    {
+     "id": "d",
+     "text": "a print or online dictionary"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-4-09",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A student wants to know how to pronounce **segue**. What is the best source?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a dictionary that shows pronunciation"
+    },
+    {
+     "id": "b",
+     "text": "a list of synonyms"
+    },
+    {
+     "id": "c",
+     "text": "a grammar textbook chapter on verbs"
+    },
+    {
+     "id": "d",
+     "text": "a style guide on commas"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-l-11-12-4-10",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.d"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A student guesses that **mitigate** in \"new levees will mitigate flood damage\" means \"to make less severe.\" How can the student best confirm this?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Ask whether it sounds right."
+    },
+    {
+     "id": "b",
+     "text": "Replace it with a random word."
+    },
+    {
+     "id": "c",
+     "text": "Look at the first letter."
+    },
+    {
+     "id": "d",
+     "text": "Check a dictionary and test the definition in the sentence."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-4-11",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.4",
+    "L.11-12.4.d"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A student guessed that **pragmatic** means \"practical.\" Which sentence would confirm that the meaning fits?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "\"The pragmatic sky was full of stars.\""
+    },
+    {
+     "id": "b",
+     "text": "\"The pragmatic dog barked loudly.\""
+    },
+    {
+     "id": "c",
+     "text": "\"He was pragmatic about his favorite color.\""
+    },
+    {
+     "id": "d",
+     "text": "\"Instead of arguing about the ideal plan, she took a pragmatic approach and fixed what she could.\""
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-5-06",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.a"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Read: \"I have told you a million times to close the gate.\" What is the role of the hyperbole?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It gives an exact count."
+    },
+    {
+     "id": "b",
+     "text": "It shows the speaker is calm."
+    },
+    {
+     "id": "c",
+     "text": "It stresses the speaker's frustration."
+    },
+    {
+     "id": "d",
+     "text": "It is meant literally."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-5-07",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.b"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Which word has the most negative connotation for someone who saves money carefully?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "economical"
+    },
+    {
+     "id": "b",
+     "text": "miserly"
+    },
+    {
+     "id": "c",
+     "text": "thrifty"
+    },
+    {
+     "id": "d",
+     "text": "frugal"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-l-11-12-5-08",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T7",
+   "standards": [
+    "L.11-12.5",
+    "L.11-12.5.b"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Which word best describes a plan with a positive connotation of boldness?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "careless"
+    },
+    {
+     "id": "b",
+     "text": "reckless"
+    },
+    {
+     "id": "c",
+     "text": "rash"
+    },
+    {
+     "id": "d",
+     "text": "daring"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-6-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "In a science report, which word best replaces \"stuff that is passed down\" in \"Seeds contain stuff that is passed down from parent plants\"?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "goods"
+    },
+    {
+     "id": "b",
+     "text": "things"
+    },
+    {
+     "id": "c",
+     "text": "traditions"
+    },
+    {
+     "id": "d",
+     "text": "genetic material"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-6-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T3",
+   "standards": [
+    "L.11-12.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best completes the sentence? \"The scientists conducted a controlled _____ to test the new seed variety.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "argument"
+    },
+    {
+     "id": "b",
+     "text": "experiment"
+    },
+    {
+     "id": "c",
+     "text": "review"
+    },
+    {
+     "id": "d",
+     "text": "performance"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-l-11-12-1-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence uses parallel structure correctly?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault protects seeds by being cold, dryness and its remote location."
+    },
+    {
+     "id": "b",
+     "text": "The vault protects seeds by staying cold, dry, and it is remote."
+    },
+    {
+     "id": "c",
+     "text": "The vault protects seeds through cold, staying dry, and it is remote."
+    },
+    {
+     "id": "d",
+     "text": "The vault protects seeds by staying cold, staying dry and staying remote."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-1-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A writer is unsure whether to use \"data is\" or \"data are.\" What is the best way to resolve this?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Choose the one that sounds louder."
+    },
+    {
+     "id": "b",
+     "text": "Avoid using the word data in any paper."
+    },
+    {
+     "id": "c",
+     "text": "Consult a current usage guide and follow the convention expected for the audience."
+    },
+    {
+     "id": "d",
+     "text": "Use both in the same paper."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-1-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence correctly uses a semicolon?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault opened; in 2008 it now holds more than a million samples."
+    },
+    {
+     "id": "b",
+     "text": "The vault opened in 2008; and it holds many samples."
+    },
+    {
+     "id": "c",
+     "text": "The vault; opened in 2008, now holds more than a million samples."
+    },
+    {
+     "id": "d",
+     "text": "The vault opened in 2008; it now holds more than a million samples."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-2-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which phrase uses a hyphen correctly?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a highly-respected scientist"
+    },
+    {
+     "id": "b",
+     "text": "a very-well known scientist"
+    },
+    {
+     "id": "c",
+     "text": "a well-known scientist"
+    },
+    {
+     "id": "d",
+     "text": "a well known-scientist"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-2-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word is spelled correctly?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "acomodate"
+    },
+    {
+     "id": "b",
+     "text": "accomodate"
+    },
+    {
+     "id": "c",
+     "text": "acommodate"
+    },
+    {
+     "id": "d",
+     "text": "accommodate"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-2-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T9",
+   "standards": [
+    "L.11-12.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence is punctuated correctly?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The garden, grew three crops: beans, corn and squash."
+    },
+    {
+     "id": "b",
+     "text": "The garden grew: beans, corn and squash."
+    },
+    {
+     "id": "c",
+     "text": "The garden grew three crops: beans, corn and squash."
+    },
+    {
+     "id": "d",
+     "text": "The garden grew three crops; beans, corn and squash."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-l-11-12-3-a-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T8",
+   "standards": [
+    "L.11-12.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A writer wants to create a dramatic pause before revealing a fact. Which revision does that best?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault waited, which was its purpose."
+    },
+    {
+     "id": "b",
+     "text": "The vault had one purpose, and it was simple: to wait."
+    },
+    {
+     "id": "c",
+     "text": "The vault had one simple purpose which was to wait."
+    },
+    {
+     "id": "d",
+     "text": "The purpose of the vault was waiting."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-l-11-12-3-a-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T8",
+   "standards": [
+    "L.11-12.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which revision varies sentence structure most effectively? \"The tunnel is long. The tunnel is cold. The tunnel leads to the seeds.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Long. Cold. Seeds."
+    },
+    {
+     "id": "b",
+     "text": "The tunnel is long and cold, and the tunnel leads to the seeds."
+    },
+    {
+     "id": "c",
+     "text": "The tunnel is long, the tunnel is cold, the tunnel leads to the seeds."
+    },
+    {
+     "id": "d",
+     "text": "Long and cold, the tunnel leads to the seeds."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-l-11-12-3-a-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T8",
+   "standards": [
+    "L.11-12.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A student wants to emphasize contrast in a single sentence. Which sentence does this best?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault is where crop diversity waits and lives."
+    },
+    {
+     "id": "b",
+     "text": "Crop diversity waits and lives in the vault."
+    },
+    {
+     "id": "c",
+     "text": "The vault is not where crop diversity lives; it is where crop diversity waits."
+    },
+    {
+     "id": "d",
+     "text": "The vault holds seeds."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-w-11-12-3-b-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T1b",
+   "standards": [
+    "W.11-12.3.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing a narrative. Which revision best uses dialogue to reveal character?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There was counting to do."
+    },
+    {
+     "id": "b",
+     "text": "\"Count what is there,\" she said, \"not what should be there.\""
+    },
+    {
+     "id": "c",
+     "text": "She told me to count things."
+    },
+    {
+     "id": "d",
+     "text": "She said I should count."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-w-11-12-2-c-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T3b",
+   "standards": [
+    "W.11-12.2.c"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which transition best connects these sentences in an explanatory essay? \"Gene banks can be damaged by war or disaster. _____ the Seed Vault stores backup copies.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "For this reason,"
+    },
+    {
+     "id": "b",
+     "text": "Meanwhile,"
+    },
+    {
+     "id": "c",
+     "text": "For example,"
+    },
+    {
+     "id": "d",
+     "text": "However,"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-w-11-12-1-b-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T6b",
+   "standards": [
+    "W.11-12.1.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student argues that the school should open the library at lunch. Which sentence best addresses a counterclaim?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Some worry about food damaging books, but a rule against food past the front tables solves that concern."
+    },
+    {
+     "id": "b",
+     "text": "Everyone loves the library."
+    },
+    {
+     "id": "c",
+     "text": "The library has many books."
+    },
+    {
+     "id": "d",
+     "text": "Lunch is too short."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-w-11-12-3-a-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T1a",
+   "standards": [
+    "W.11-12.3.a",
+    "W.11-12.3.d"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write a paragraph continuing \"Inventory\" the next Saturday, from the narrator's point of view. Use precise details and at least one line of dialogue.",
+   "passage": "e11-lit1",
+   "answer": null,
+   "rubric": "2 points: Continues the narrative consistently with the characters and situation, uses precise sensory details and dialogue, and keeps the first-person point of view.\n1 point: Continues the story but with general details, no dialogue, or an inconsistent point of view.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e11-w-11-12-2-b-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T3a",
+   "standards": [
+    "W.11-12.2.b",
+    "W.11-12.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write a paragraph explaining why the location of the Seed Vault was chosen. Use at least two pieces of evidence from the text.",
+   "passage": "e11-inf1",
+   "answer": null,
+   "rubric": "2 points: Explains the reasons for the location (permafrost, temperature, rock, elevation) with two or more pieces of relevant evidence from the text, clearly organized.\n1 point: Gives one reason or evidence with little explanation.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e11-w-11-12-1-a-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T6a",
+   "standards": [
+    "W.11-12.1.a",
+    "W.11-12.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write a paragraph arguing whether \"doomsday vault\" is a fair name for the Seed Vault. Use evidence from the text.",
+   "passage": "e11-inf1",
+   "answer": null,
+   "rubric": "2 points: States a clear claim, supports it with relevant text evidence, and explains how the evidence supports the claim.\n1 point: States a claim with weak or general support.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e11-w-11-12-2-a-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T4",
+   "standards": [
+    "W.11-12.2.a",
+    "W.11-12.2.b",
+    "W.11-12.2.c",
+    "W.11-12.2.d",
+    "W.11-12.2.e",
+    "W.11-12.2.f",
+    "W.11-12.4"
+   ],
+   "dok": 4,
+   "type": "full-write",
+   "stem": "Your class is creating a guide to how communities protect things they cannot replace. Write an explanatory essay that explains how the Svalbard Global Seed Vault protects the world's crop diversity and what its limits are. Use evidence from \"The Vault at the Top of the World.\"\n\nIn your essay, be sure to:\n\n- introduce a clear controlling idea\n- organize your ideas logically\n- support your ideas with relevant evidence from the text\n- use precise language and a formal style\n- end with a conclusion that follows from your explanation",
+   "passage": "e11-inf1",
+   "answer": null,
+   "rubric": "4 points: Organization: a clear controlling idea, a logical progression, varied transitions, and a conclusion that follows from the explanation. Elaboration: thorough, relevant evidence from the sources, well integrated and cited; precise language and a formal style. Conventions: grammar, usage, punctuation and spelling are almost always correct. 3 points: Organization: clear controlling idea with a mostly logical order and an adequate conclusion. Elaboration: adequate evidence for most points. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: focus is unclear or some parts may be missing. Elaboration: evidence is general or uneven. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little evidence. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+  },
+  {
+   "id": "e11-w-11-12-1-a-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c2",
+   "target": "E.G11.C2.T7",
+   "standards": [
+    "W.11-12.1.a",
+    "W.11-12.1.b",
+    "W.11-12.1.c",
+    "W.11-12.1.d",
+    "W.11-12.1.e",
+    "W.11-12.4"
+   ],
+   "dok": 4,
+   "type": "full-write",
+   "stem": "Your state is deciding whether to pay for a seed bank of its own, to back up crops grown in the state. Some say it is a smart investment in the future. Others say the money is better spent on farmers today, because the Svalbard vault already exists. Write an argumentative essay for your state legislature taking a position. Use evidence from \"The Vault at the Top of the World.\"\n\nIn your essay, be sure to:\n\n- introduce a clear claim\n- acknowledge and respond to an opposing claim\n- support your claim with logical reasoning and relevant evidence\n- use words, phrases and clauses that show how your ideas connect\n- keep a formal style\n- end with a conclusion that follows from your argument",
+   "passage": "e11-inf1",
+   "answer": null,
+   "rubric": "4 points: Organization: a clear claim with an opposing claim acknowledged and answered, a logical progression, varied transitions, and a conclusion that follows from the argument. Elaboration: thorough, relevant evidence from the sources, well integrated and cited; precise language and a formal style. Conventions: grammar, usage, punctuation and spelling are almost always correct. 3 points: Organization: clear claim with a mostly logical order and an adequate conclusion. Elaboration: adequate evidence for most points. Conventions: a few errors that do not get in the way of meaning. 2 points: Organization: claim is unclear or some parts may be missing. Elaboration: evidence is general or uneven. Conventions: errors sometimes make it hard to follow. 1 point: Organization: little structure. Elaboration: very little evidence. Conventions: frequent errors make it hard to read. 0 points: Off topic, copied, or no response."
+  },
+  {
+   "id": "e11-sl-11-12-3-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is Jordan's main claim?",
+   "passage": "e11-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The school should hire a new librarian."
+    },
+    {
+     "id": "b",
+     "text": "Students should eat in the library."
+    },
+    {
+     "id": "c",
+     "text": "The library should stay open during lunch."
+    },
+    {
+     "id": "d",
+     "text": "The cafeteria should be quieter."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-sl-11-12-3-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.3"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which reasons does Jordan give? Select **all** that apply.",
+   "passage": "e11-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Lunch should be longer."
+    },
+    {
+     "id": "b",
+     "text": "The library has new books."
+    },
+    {
+     "id": "c",
+     "text": "Students need a place to work."
+    },
+    {
+     "id": "d",
+     "text": "The plan is affordable."
+    },
+    {
+     "id": "e",
+     "text": "Some students need a break from noise."
+    }
+   ],
+   "answer": [
+    "c",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "e11-sl-11-12-3-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How does Jordan respond to the concern about food damaging books?",
+   "passage": "e11-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "by proposing that food stay at the front tables"
+    },
+    {
+     "id": "b",
+     "text": "by ignoring it"
+    },
+    {
+     "id": "c",
+     "text": "by asking the council to buy new books"
+    },
+    {
+     "id": "d",
+     "text": "by saying the concern is wrong"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-sl-11-12-3-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.3"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Which piece of evidence is strongest support for the claim that students would use the library?",
+   "passage": "e11-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The library closes at 11:50."
+    },
+    {
+     "id": "b",
+     "text": "Some students are new."
+    },
+    {
+     "id": "c",
+     "text": "Twenty-six of forty students said they would use it at lunch."
+    },
+    {
+     "id": "d",
+     "text": "The parent group can help."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e11-sl-11-12-2-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "According to the teacher, why are primary sources compared to doors that someone else built?",
+   "passage": "e11-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They are only found in libraries."
+    },
+    {
+     "id": "b",
+     "text": "They show the past through the choices and purposes of the people who made them."
+    },
+    {
+     "id": "c",
+     "text": "They are always accurate."
+    },
+    {
+     "id": "d",
+     "text": "They are hard to find."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e11-sl-11-12-2-02",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.2"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the teacher's four questions in the order they were given.",
+   "passage": "e11-lis2",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "When was it made?"
+    },
+    {
+     "id": "t2",
+     "text": "Who was the audience?"
+    },
+    {
+     "id": "t3",
+     "text": "Who made this?"
+    },
+    {
+     "id": "t4",
+     "text": "Why was it made?"
+    }
+   ],
+   "answer": [
+    "t3",
+    "t1",
+    "t2",
+    "t4"
+   ]
+  },
+  {
+   "id": "e11-sl-11-12-2-03",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c3",
+   "target": "E.G11.C3.T4",
+   "standards": [
+    "SL.11-12.2"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "What does the teacher mean by \"Silence can be evidence too\"?",
+   "passage": "e11-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "What a source leaves out can reveal whose stories mattered to its maker."
+    },
+    {
+     "id": "b",
+     "text": "Silent films are good primary sources."
+    },
+    {
+     "id": "c",
+     "text": "A source with no words is useless."
+    },
+    {
+     "id": "d",
+     "text": "Students should work quietly."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-w-11-12-8-01",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c4",
+   "target": "E.G11.C4.T3",
+   "standards": [
+    "W.11-12.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is researching how gene banks protect crops. Which source is most credible?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a fictional movie about a seed vault"
+    },
+    {
+     "id": "b",
+     "text": "a blog post with no author or sources"
+    },
+    {
+     "id": "c",
+     "text": "an anonymous comment on a social media post"
+    },
+    {
+     "id": "d",
+     "text": "a report from an international agricultural research organization"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e11-ri-11-12-1-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c4",
+   "target": "E.G11.C4.T2",
+   "standards": [
+    "RI.11-12.1",
+    "RI.11-12.7",
+    "W.11-12.8",
+    "W.11-12.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student wants to support the claim that the vault is designed to work without power. Which evidence from the article is most relevant?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "If the cooling equipment ever failed, the permafrost and the thick rock would keep the samples frozen."
+    },
+    {
+     "id": "b",
+     "text": "The vault can hold 4.5 million samples."
+    },
+    {
+     "id": "c",
+     "text": "The vault opened in 2008."
+    },
+    {
+     "id": "d",
+     "text": "Norway owns the vault."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-ri-11-12-1-05",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c4",
+   "target": "E.G11.C4.T4",
+   "standards": [
+    "RI.11-12.1",
+    "RI.11-12.7",
+    "W.11-12.1.b",
+    "W.11-12.8",
+    "W.11-12.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student argues that the vault alone cannot protect crop diversity. Which evidence best supports this claim?",
+   "passage": "e11-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The vault works only because living collections keep growing and sharing seeds."
+    },
+    {
+     "id": "b",
+     "text": "The vault is on Spitsbergen."
+    },
+    {
+     "id": "c",
+     "text": "The vault is kept at minus 18 degrees Celsius."
+    },
+    {
+     "id": "d",
+     "text": "The vault is owned by Norway."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e11-ri-11-12-1-06",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T8",
+   "standards": [
+    "RI.11-12.1"
+   ],
+   "dok": 2,
+   "type": "hot-text",
+   "stem": "Select the sentence from the text that best supports the idea that the vault is a backup rather than a main collection.",
+   "passage": "e11-inf1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "Farmers and scientists have collected seeds for centuries."
+    },
+    {
+     "id": "s2",
+     "text": "Gene banks send copies of their seed samples to the vault for safekeeping."
+    },
+    {
+     "id": "s3",
+     "text": "The location was chosen with care."
+    },
+    {
+     "id": "s4",
+     "text": "The vault can hold 4.5 million seed samples."
+    }
+   ],
+   "answer": [
+    "s2"
+   ]
+  },
+  {
+   "id": "e11-ri-11-12-6-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T11",
+   "standards": [
+    "RI.11-12.6"
+   ],
+   "dok": 3,
+   "type": "hot-text",
+   "stem": "Select the sentence in which the author most directly states a point of view.",
+   "passage": "e11-inf1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "The vault can hold 4.5 million seed samples."
+    },
+    {
+     "id": "s2",
+     "text": "In October 2016, after unusually warm weather, meltwater ran about 15 meters into the entrance tunnel before it froze."
+    },
+    {
+     "id": "s3",
+     "text": "The vault is sometimes called a \"doomsday vault,\" but the name is misleading."
+    },
+    {
+     "id": "s4",
+     "text": "It is owned by Norway and operated by the Nordic Genetic Resources Center, with support from the Global Crop Diversity Trust."
+    }
+   ],
+   "answer": [
+    "s3"
+   ]
+  },
+  {
+   "id": "e11-rl-11-12-3-04",
+   "subject": "ela",
+   "grade": 11,
+   "claim": "e-c1",
+   "target": "E.G11.C1.T4",
+   "standards": [
+    "RL.11-12.3"
+   ],
+   "dok": 3,
+   "type": "hot-text",
+   "stem": "Select the sentence that best shows the narrator beginning to understand Mr. Okafor.",
+   "passage": "e11-lit1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "\"I need a hinge,\" he said. \"Brass. Two and a half inch. For the cabinet.\""
+    },
+    {
+     "id": "s2",
+     "text": "Now I wrote it down in my head like a number."
+    },
+    {
+     "id": "s3",
+     "text": "We had two left."
+    },
+    {
+     "id": "s4",
+     "text": "He paid in exact change, the way he always did, and then he did not leave."
+    }
+   ],
+   "answer": [
+    "s2"
+   ]
+  }
+ ]
+}

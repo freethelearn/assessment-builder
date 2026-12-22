@@ -1,0 +1,3480 @@
+{
+ "subject": "ela",
+ "grade": 2,
+ "items": [
+  {
+   "id": "e2-rl-2-1-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T1",
+   "standards": [
+    "RL.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does the hen find at the beginning of the story?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a loaf of bread"
+    },
+    {
+     "id": "b",
+     "text": "grains of wheat"
+    },
+    {
+     "id": "c",
+     "text": "a bag of flour"
+    },
+    {
+     "id": "d",
+     "text": "an egg"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-1-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T1",
+   "standards": [
+    "RL.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why does the cat say it will not help plant the wheat?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is taking a nap."
+    },
+    {
+     "id": "b",
+     "text": "It is at the mill."
+    },
+    {
+     "id": "c",
+     "text": "It thinks planting is boring."
+    },
+    {
+     "id": "d",
+     "text": "It is chasing its tail."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-1-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.1",
+    "RL.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What makes the cat, the dog and the duck come to the door?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the warm, sweet smell of bread"
+    },
+    {
+     "id": "b",
+     "text": "the chicks"
+    },
+    {
+     "id": "c",
+     "text": "the hen calling them"
+    },
+    {
+     "id": "d",
+     "text": "a loud noise"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-2-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T2",
+   "standards": [
+    "RL.2.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the lesson of the story?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Wheat grows fast."
+    },
+    {
+     "id": "b",
+     "text": "Cats like to nap."
+    },
+    {
+     "id": "c",
+     "text": "If you want to share the reward, you should help with the work."
+    },
+    {
+     "id": "d",
+     "text": "Ducks are noisy."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-rl-2-2-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T2",
+   "standards": [
+    "RL.2.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which sentence best retells the middle of the story?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Three friends wait at the hen's door."
+    },
+    {
+     "id": "b",
+     "text": "The hen finds some wheat."
+    },
+    {
+     "id": "c",
+     "text": "The hen plants, cuts and bakes the wheat by herself."
+    },
+    {
+     "id": "d",
+     "text": "Everyone shares the bread."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-rl-2-2-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T2",
+   "standards": [
+    "RL.2.2"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the events in order.",
+   "passage": "e2-lit1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "The animals want to eat the bread."
+    },
+    {
+     "id": "t2",
+     "text": "The hen cuts the wheat."
+    },
+    {
+     "id": "t3",
+     "text": "The hen plants the wheat."
+    },
+    {
+     "id": "t4",
+     "text": "The hen bakes the bread."
+    }
+   ],
+   "answer": [
+    "t3",
+    "t2",
+    "t4",
+    "t1"
+   ]
+  },
+  {
+   "id": "e2-rl-2-3-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How do the cat, the dog and the duck respond each time the hen asks for help?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They each say, \"Not I.\""
+    },
+    {
+     "id": "b",
+     "text": "They say they will help later."
+    },
+    {
+     "id": "c",
+     "text": "They run away."
+    },
+    {
+     "id": "d",
+     "text": "They ask the chicks to help."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-3-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.3"
+   ],
+   "dok": 2,
+   "type": "ebsr",
+   "stem": "Answer both parts.",
+   "passage": "e2-lit1",
+   "parts": [
+    {
+     "stem": "How do the animals change by the end of the story?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "They move to a new farm."
+      },
+      {
+       "id": "b",
+       "text": "They are ready to help the next spring."
+      },
+      {
+       "id": "c",
+       "text": "They stop being friends with the hen."
+      },
+      {
+       "id": "d",
+       "text": "They learn to bake bread alone."
+      }
+     ],
+     "answer": "b"
+    },
+    {
+     "stem": "Which sentence from the story supports your answer in Part A?",
+     "choices": [
+      {
+       "id": "a",
+       "text": "\"The next spring, when the hen found more wheat, three friends were waiting at her door.\""
+      },
+      {
+       "id": "b",
+       "text": "\"Not I,\" quacked the duck."
+      },
+      {
+       "id": "c",
+       "text": "\"The cat opened one eye.\""
+      },
+      {
+       "id": "d",
+       "text": "\"All summer, the wheat grew tall and golden.\""
+      }
+     ],
+     "answer": "a"
+    }
+   ]
+  },
+  {
+   "id": "e2-rl-2-3-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How does the hen feel when the animals say \"I will!\" about eating the bread?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She is happy to share right away."
+    },
+    {
+     "id": "b",
+     "text": "She is not willing to share, because they did not help."
+    },
+    {
+     "id": "c",
+     "text": "She is scared of them."
+    },
+    {
+     "id": "d",
+     "text": "She is too tired to care."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-5-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the beginning of the story do?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It tells how the problem is solved."
+    },
+    {
+     "id": "b",
+     "text": "It tells what happens the next spring."
+    },
+    {
+     "id": "c",
+     "text": "It gives the lesson."
+    },
+    {
+     "id": "d",
+     "text": "It tells who the characters are and where they live."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-rl-2-5-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How does the ending finish the story?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows the wheat growing."
+    },
+    {
+     "id": "b",
+     "text": "It shows the hen finding wheat for the first time."
+    },
+    {
+     "id": "c",
+     "text": "It shows the cat taking a nap."
+    },
+    {
+     "id": "d",
+     "text": "It shows the animals help the next year and everyone shares."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-rl-2-5-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which words tell you that the story is just beginning?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "\"And that year\""
+    },
+    {
+     "id": "b",
+     "text": "\"Soon a warm, sweet smell\""
+    },
+    {
+     "id": "c",
+     "text": "\"The next spring\""
+    },
+    {
+     "id": "d",
+     "text": "\"Once upon a time\""
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-rl-2-6-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How is the hen's point of view about work different from the duck's?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The hen thinks the work must be done; the duck thinks planting is boring."
+    },
+    {
+     "id": "b",
+     "text": "They both think planting is boring."
+    },
+    {
+     "id": "c",
+     "text": "The duck wants to do all the work."
+    },
+    {
+     "id": "d",
+     "text": "They both want to nap."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-6-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "If you read the cat's line \"Not I,\" which voice fits best?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a slow, sleepy voice"
+    },
+    {
+     "id": "b",
+     "text": "a fast, excited voice"
+    },
+    {
+     "id": "c",
+     "text": "a loud, angry voice"
+    },
+    {
+     "id": "d",
+     "text": "a scared, shaky voice"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-6-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "If you read the animals' line \"I will!\" about eating the bread, which voice fits best?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "an eager, excited voice"
+    },
+    {
+     "id": "b",
+     "text": "a sleepy voice"
+    },
+    {
+     "id": "c",
+     "text": "a quiet, bored voice"
+    },
+    {
+     "id": "d",
+     "text": "a sad voice"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-7-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A picture shows the hen pulling a cart of wheat up a road to a building with a big wheel. What part of the story does it show?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the animals eating bread"
+    },
+    {
+     "id": "b",
+     "text": "the hen taking the wheat to the mill"
+    },
+    {
+     "id": "c",
+     "text": "the hen planting the wheat"
+    },
+    {
+     "id": "d",
+     "text": "the cat taking a nap"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-7-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What could a picture of the cat, the dog and the duck at the door help you understand?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "how the wheat is ground into flour"
+    },
+    {
+     "id": "b",
+     "text": "how eager they are to eat the bread"
+    },
+    {
+     "id": "c",
+     "text": "what month it is"
+    },
+    {
+     "id": "d",
+     "text": "how the hen plants the wheat"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-7-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "An illustrator wants to show that the wheat has grown. What should the picture show?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "tall, golden wheat in a field"
+    },
+    {
+     "id": "b",
+     "text": "a snowy farm"
+    },
+    {
+     "id": "c",
+     "text": "a little seed in the dirt"
+    },
+    {
+     "id": "d",
+     "text": "bread on a table"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-9-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "In another version of this story, a little red hen makes corn cakes, and she shares with the animals at the end. How is that version different?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There is no hen."
+    },
+    {
+     "id": "b",
+     "text": "The animals help in both versions."
+    },
+    {
+     "id": "c",
+     "text": "The hen does not ask for help."
+    },
+    {
+     "id": "d",
+     "text": "The hen shares at the end, but in this version she does not share the first bread."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-rl-2-9-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "In another version, a little red hen makes corn cakes. How are both versions alike?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "In both, the hen makes bread."
+    },
+    {
+     "id": "b",
+     "text": "In both, the hen asks for help and the others say no."
+    },
+    {
+     "id": "c",
+     "text": "In both, the story happens in a city."
+    },
+    {
+     "id": "d",
+     "text": "In both, the animals do all the work."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-9-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T4",
+   "standards": [
+    "RL.2.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Version 1 is \"The Little Red Hen Bakes Bread.\" In Version 2, the hen makes corn cakes and shares them with everyone right away. Which version has it?",
+   "passage": "e2-lit1",
+   "columns": [
+    "Version 1",
+    "Version 2",
+    "Both"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "The hen bakes bread from wheat."
+    },
+    {
+     "id": "r2",
+     "text": "The hen shares right away."
+    },
+    {
+     "id": "r3",
+     "text": "The other animals will not help."
+    }
+   ],
+   "answer": {
+    "r1": "Version 1",
+    "r2": "Version 2",
+    "r3": "Both"
+   }
+  },
+  {
+   "id": "e2-l-2-5-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The duck **waddled** to the door. Which word means almost the same but faster?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "strolled"
+    },
+    {
+     "id": "b",
+     "text": "tiptoed"
+    },
+    {
+     "id": "c",
+     "text": "crept"
+    },
+    {
+     "id": "d",
+     "text": "hurried"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-4-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"Soon a warm, sweet smell **drifted** across the farm.\" What does drifted mean?",
+   "passage": "e2-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "stopped"
+    },
+    {
+     "id": "b",
+     "text": "moved slowly through the air"
+    },
+    {
+     "id": "c",
+     "text": "shouted"
+    },
+    {
+     "id": "d",
+     "text": "fell to the ground"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-4-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "RL.2.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which line is repeated in the first part of the poem?",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Hurry past the windmill."
+    },
+    {
+     "id": "b",
+     "text": "Pick up some peaches, one, two, four."
+    },
+    {
+     "id": "c",
+     "text": "Oops! I dropped one on the floor."
+    },
+    {
+     "id": "d",
+     "text": "Skip, skip, skip to the store,"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-rl-2-4-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "RL.2.4"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which pairs of words rhyme in the poem? Choose **all** that are correct.",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "home and gnome"
+    },
+    {
+     "id": "b",
+     "text": "hill and Bill"
+    },
+    {
+     "id": "c",
+     "text": "store and floor"
+    },
+    {
+     "id": "d",
+     "text": "skip and peach"
+    },
+    {
+     "id": "e",
+     "text": "hop and run"
+    }
+   ],
+   "answer": [
+    "a",
+    "b",
+    "c"
+   ]
+  },
+  {
+   "id": "e2-rl-2-4-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "RL.2.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The line \"Pick up some peaches\" begins three words with the same sound. Why might the poet do this?",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to make the line fun to say and give it a beat"
+    },
+    {
+     "id": "b",
+     "text": "to make the poem longer"
+    },
+    {
+     "id": "c",
+     "text": "to tell a fact about peaches"
+    },
+    {
+     "id": "d",
+     "text": "to show the speaker is sad"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-rl-2-4-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "RL.2.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How does the beat of the poem change in each part?",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The beat never changes."
+    },
+    {
+     "id": "b",
+     "text": "The speaker skips, then hops, then runs, so the poem feels faster and faster."
+    },
+    {
+     "id": "c",
+     "text": "The poem gets slower and slower."
+    },
+    {
+     "id": "d",
+     "text": "The poem has no beat."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-5-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T6",
+   "standards": [
+    "RL.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How is the poem put together?",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is written as a list of steps."
+    },
+    {
+     "id": "b",
+     "text": "It has three parts, and each one starts with a repeated line."
+    },
+    {
+     "id": "c",
+     "text": "It has one long paragraph."
+    },
+    {
+     "id": "d",
+     "text": "It has headings and a glossary."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-rl-2-1-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T1",
+   "standards": [
+    "RL.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does the speaker get at the store?",
+   "passage": "e2-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "peaches"
+    },
+    {
+     "id": "b",
+     "text": "bread"
+    },
+    {
+     "id": "c",
+     "text": "a gnome"
+    },
+    {
+     "id": "d",
+     "text": "pie"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-1-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where do eastern monarchs go for the winter?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the beaches of Florida"
+    },
+    {
+     "id": "b",
+     "text": "the top of Canada"
+    },
+    {
+     "id": "c",
+     "text": "forests high in the mountains of Mexico"
+    },
+    {
+     "id": "d",
+     "text": "deserts in the west"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-ri-2-1-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "When do the monarchs start flying north again?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "in December"
+    },
+    {
+     "id": "b",
+     "text": "in October"
+    },
+    {
+     "id": "c",
+     "text": "in September"
+    },
+    {
+     "id": "d",
+     "text": "in March"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-1-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What do monarch caterpillars eat?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "milkweed leaves"
+    },
+    {
+     "id": "b",
+     "text": "wheat"
+    },
+    {
+     "id": "c",
+     "text": "peaches"
+    },
+    {
+     "id": "d",
+     "text": "fir needles"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-2-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T9",
+   "standards": [
+    "RI.2.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the main topic of the text?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "why trees turn orange"
+    },
+    {
+     "id": "b",
+     "text": "the long migration of monarch butterflies"
+    },
+    {
+     "id": "c",
+     "text": "the forests of Mexico"
+    },
+    {
+     "id": "d",
+     "text": "how to plant milkweed"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-2-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T9",
+   "standards": [
+    "RI.2.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the main idea of the part called \"Flying North\"?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs fly 3,000 miles."
+    },
+    {
+     "id": "b",
+     "text": "Most monarchs live a few weeks."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs rest in fir trees."
+    },
+    {
+     "id": "d",
+     "text": "It takes two or three generations of monarchs to finish the trip north."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-2-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T9",
+   "standards": [
+    "RI.2.2"
+   ],
+   "dok": 2,
+   "type": "hot-text",
+   "stem": "Which sentence from \"Why Milkweed Matters\" best states the main idea of that part?",
+   "passage": "e2-inf1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "A mother monarch lays her eggs only on milkweed plants."
+    },
+    {
+     "id": "s2",
+     "text": "When a caterpillar hatches, it eats milkweed leaves."
+    },
+    {
+     "id": "s3",
+     "text": "Without milkweed, there would be no new monarchs."
+    }
+   ],
+   "answer": [
+    "s3"
+   ]
+  },
+  {
+   "id": "e2-ri-2-3-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.3"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the steps of the trip north in order.",
+   "passage": "e2-inf1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "The eggs hatch into caterpillars."
+    },
+    {
+     "id": "t2",
+     "text": "New butterflies keep flying north."
+    },
+    {
+     "id": "t3",
+     "text": "The monarchs leave Mexico in March."
+    },
+    {
+     "id": "t4",
+     "text": "The butterflies lay eggs along the way."
+    }
+   ],
+   "answer": [
+    "t3",
+    "t4",
+    "t1",
+    "t2"
+   ]
+  },
+  {
+   "id": "e2-ri-2-3-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why are there no new monarchs without milkweed?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Milkweed is orange like the butterflies."
+    },
+    {
+     "id": "b",
+     "text": "Milkweed keeps the butterflies warm."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs sleep on milkweed in Mexico."
+    },
+    {
+     "id": "d",
+     "text": "Mothers lay eggs only on milkweed, and caterpillars eat its leaves."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-3-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How is the fall generation different from other monarchs?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It never flies."
+    },
+    {
+     "id": "b",
+     "text": "It lives eight or nine months instead of a few weeks."
+    },
+    {
+     "id": "c",
+     "text": "It is blue."
+    },
+    {
+     "id": "d",
+     "text": "It does not eat milkweed."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-4-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T10",
+   "standards": [
+    "RI.2.4",
+    "L.2.4",
+    "L.2.4.e"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Use the glossary. What is a **generation**?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a caterpillar's food"
+    },
+    {
+     "id": "b",
+     "text": "a kind of fir tree"
+    },
+    {
+     "id": "c",
+     "text": "a long trip animals take each year"
+    },
+    {
+     "id": "d",
+     "text": "all the animals born at about the same time"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-4-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T10",
+   "standards": [
+    "RI.2.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text says monarchs **rest** in fir trees for the winter. What does rest mean here?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "stay still and stop flying"
+    },
+    {
+     "id": "b",
+     "text": "eat lunch"
+    },
+    {
+     "id": "c",
+     "text": "fly fast"
+    },
+    {
+     "id": "d",
+     "text": "lay eggs"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-4-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T10",
+   "standards": [
+    "RI.2.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does the word **migration** mean in this text?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a long trip animals take at the same time each year"
+    },
+    {
+     "id": "b",
+     "text": "a group of butterflies"
+    },
+    {
+     "id": "c",
+     "text": "a mountain in Mexico"
+    },
+    {
+     "id": "d",
+     "text": "a kind of milkweed"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-5-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T13",
+   "standards": [
+    "RI.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "You want to learn what monarchs do in Mexico in the winter. Which subheading should you read?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Flying North"
+    },
+    {
+     "id": "b",
+     "text": "Why Milkweed Matters"
+    },
+    {
+     "id": "c",
+     "text": "A Winter Rest"
+    },
+    {
+     "id": "d",
+     "text": "Glossary"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-ri-2-5-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T13",
+   "standards": [
+    "RI.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why is **migration** in bold print in the first paragraph?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is an important word that is explained in the glossary."
+    },
+    {
+     "id": "b",
+     "text": "It is the title of the text."
+    },
+    {
+     "id": "c",
+     "text": "It is the name of a butterfly."
+    },
+    {
+     "id": "d",
+     "text": "It is a word the reader should skip."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-5-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T13",
+   "standards": [
+    "RI.2.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the caption in \"A Winter Rest\" tell you?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "what milkweed looks like"
+    },
+    {
+     "id": "b",
+     "text": "how far monarchs fly"
+    },
+    {
+     "id": "c",
+     "text": "when monarchs fly north"
+    },
+    {
+     "id": "d",
+     "text": "what a photo of monarchs on a fir tree branch shows"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-6-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the author's main purpose for writing this text?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to explain how and why monarchs make their long trip"
+    },
+    {
+     "id": "b",
+     "text": "to tell a funny story about a butterfly"
+    },
+    {
+     "id": "c",
+     "text": "to get readers to buy butterflies"
+    },
+    {
+     "id": "d",
+     "text": "to teach how to bake a pie"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-6-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the author most want to explain in \"Why Milkweed Matters\"?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "how to grow a garden"
+    },
+    {
+     "id": "b",
+     "text": "why milkweed is needed for new monarchs"
+    },
+    {
+     "id": "c",
+     "text": "where Mexico is"
+    },
+    {
+     "id": "d",
+     "text": "how tall fir trees grow"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-6-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which question does the author answer in \"A Special Generation\"?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Where is Mexico?"
+    },
+    {
+     "id": "b",
+     "text": "How can some monarchs live long enough to make the trip?"
+    },
+    {
+     "id": "c",
+     "text": "What color are monarchs?"
+    },
+    {
+     "id": "d",
+     "text": "What do caterpillars eat?"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-7-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A map shows arrows from the eastern United States down to the middle of Mexico. How does the map help the text?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It shows what milkweed looks like."
+    },
+    {
+     "id": "b",
+     "text": "It shows the path of the monarchs' trip south."
+    },
+    {
+     "id": "c",
+     "text": "It shows how long monarchs live."
+    },
+    {
+     "id": "d",
+     "text": "It shows how eggs hatch."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-7-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A diagram shows an egg, a caterpillar, a chrysalis and a butterfly with arrows between them. Which part of the text does it help explain?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "why the trees look orange"
+    },
+    {
+     "id": "b",
+     "text": "when the monarchs fly south"
+    },
+    {
+     "id": "c",
+     "text": "where the monarchs rest in Mexico"
+    },
+    {
+     "id": "d",
+     "text": "how new butterflies are made along the trip north"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-7-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T8",
+   "standards": [
+    "RI.2.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which picture would best help a reader understand \"the trees can look orange\"?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a map of North America"
+    },
+    {
+     "id": "b",
+     "text": "a photo of a milkweed plant"
+    },
+    {
+     "id": "c",
+     "text": "a photo of one caterpillar"
+    },
+    {
+     "id": "d",
+     "text": "a photo of a fir tree covered with monarchs"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-8-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says no single butterfly makes the whole trip north. Which reason supports this?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs rest in fir trees."
+    },
+    {
+     "id": "b",
+     "text": "It takes two or three generations to finish the trip."
+    },
+    {
+     "id": "c",
+     "text": "Caterpillars eat milkweed."
+    },
+    {
+     "id": "d",
+     "text": "Some fly 3,000 miles."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-8-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says the fall generation is special. What reason does the author give?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It never lays eggs."
+    },
+    {
+     "id": "b",
+     "text": "It is the most colorful."
+    },
+    {
+     "id": "c",
+     "text": "It can live for eight or nine months."
+    },
+    {
+     "id": "d",
+     "text": "It eats only fir needles."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-ri-2-8-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says milkweed matters. Which detail supports this?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Fir trees grow in the mountains."
+    },
+    {
+     "id": "b",
+     "text": "Monarchs fly south in September."
+    },
+    {
+     "id": "c",
+     "text": "A mother monarch lays her eggs only on milkweed plants."
+    },
+    {
+     "id": "d",
+     "text": "Monarchs are orange and black."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-ri-2-9-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another article about monarchs says: \"Monarchs taste bad to birds because of the milkweed they eat.\" What important point do both texts share?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs live eight months."
+    },
+    {
+     "id": "b",
+     "text": "Birds eat monarchs."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs fly to Mexico."
+    },
+    {
+     "id": "d",
+     "text": "Monarch caterpillars eat milkweed."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-9-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another article says: \"Monarchs taste bad to birds because of the milkweed they eat.\" What does that article tell that \"The Long Trip of the Monarch\" does not?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs eat milkweed."
+    },
+    {
+     "id": "b",
+     "text": "Monarchs fly south."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs are butterflies."
+    },
+    {
+     "id": "d",
+     "text": "Milkweed makes monarchs taste bad to birds."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-ri-2-9-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T11",
+   "standards": [
+    "RI.2.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Text 1 is \"The Long Trip of the Monarch.\" Text 2 says, \"Monarch caterpillars eat milkweed, and that makes monarchs taste bad to birds.\" Which text gives the point?",
+   "passage": "e2-inf1",
+   "columns": [
+    "Text 1",
+    "Text 2",
+    "Both"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Monarchs fly to Mexico for the winter."
+    },
+    {
+     "id": "r2",
+     "text": "Monarchs taste bad to birds."
+    },
+    {
+     "id": "r3",
+     "text": "Monarch caterpillars eat milkweed."
+    }
+   ],
+   "answer": {
+    "r1": "Text 1",
+    "r2": "Text 2",
+    "r3": "Both"
+   }
+  },
+  {
+   "id": "e2-l-2-4-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"The trail was so **narrow** that we had to walk one at a time.\" What does narrow mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "muddy"
+    },
+    {
+     "id": "b",
+     "text": "not wide"
+    },
+    {
+     "id": "c",
+     "text": "crowded"
+    },
+    {
+     "id": "d",
+     "text": "very long"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-4-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"Kai was **exhausted** after the long hike, so he went straight to bed.\" What does exhausted mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "excited"
+    },
+    {
+     "id": "b",
+     "text": "very hungry"
+    },
+    {
+     "id": "c",
+     "text": "very tired"
+    },
+    {
+     "id": "d",
+     "text": "lost"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-l-2-4-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **un**happy mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "happy before"
+    },
+    {
+     "id": "b",
+     "text": "very happy"
+    },
+    {
+     "id": "c",
+     "text": "not happy"
+    },
+    {
+     "id": "d",
+     "text": "happy again"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-l-2-4-05",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **re**tell mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "tell before"
+    },
+    {
+     "id": "b",
+     "text": "a person who tells"
+    },
+    {
+     "id": "c",
+     "text": "not tell"
+    },
+    {
+     "id": "d",
+     "text": "tell again"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-4-06",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **dis**agree mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "agree again"
+    },
+    {
+     "id": "b",
+     "text": "agree before"
+    },
+    {
+     "id": "c",
+     "text": "agree a lot"
+    },
+    {
+     "id": "d",
+     "text": "not agree"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-4-07",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The root word of **addition** is add. What does **additional** most likely mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a math book"
+    },
+    {
+     "id": "b",
+     "text": "added, or extra"
+    },
+    {
+     "id": "c",
+     "text": "taken away"
+    },
+    {
+     "id": "d",
+     "text": "not added"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-4-08",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word has the same root as **helpful**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "helper"
+    },
+    {
+     "id": "b",
+     "text": "hello"
+    },
+    {
+     "id": "c",
+     "text": "yelp"
+    },
+    {
+     "id": "d",
+     "text": "held"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-4-09",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The root word of **teacher** is teach. What is a teacher?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a person who teaches"
+    },
+    {
+     "id": "b",
+     "text": "a thing that is taught"
+    },
+    {
+     "id": "c",
+     "text": "a school"
+    },
+    {
+     "id": "d",
+     "text": "a lesson"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-4-10",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.d"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is a **birdhouse**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a house for a bird"
+    },
+    {
+     "id": "b",
+     "text": "a bird that lives in a house"
+    },
+    {
+     "id": "c",
+     "text": "a house shaped like a bird"
+    },
+    {
+     "id": "d",
+     "text": "a bird that flies over a house"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-4-11",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.d"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **bookshelf** mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a book about shelves"
+    },
+    {
+     "id": "b",
+     "text": "a shelf for books"
+    },
+    {
+     "id": "c",
+     "text": "a store for books"
+    },
+    {
+     "id": "d",
+     "text": "a book that is a shelf"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-4-12",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.d"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Match each pair of words to the compound word they make.",
+   "columns": [
+    "raincoat",
+    "sunflower",
+    "footprint"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "rain + coat"
+    },
+    {
+     "id": "r2",
+     "text": "sun + flower"
+    },
+    {
+     "id": "r3",
+     "text": "foot + print"
+    }
+   ],
+   "answer": {
+    "r1": "raincoat",
+    "r2": "sunflower",
+    "r3": "footprint"
+   }
+  },
+  {
+   "id": "e2-l-2-4-13",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.e"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word would come **first** in a dictionary?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "cherry"
+    },
+    {
+     "id": "b",
+     "text": "banana"
+    },
+    {
+     "id": "c",
+     "text": "grape"
+    },
+    {
+     "id": "d",
+     "text": "apple"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-4-14",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T3",
+   "standards": [
+    "L.2.4",
+    "L.2.4.e"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A dictionary says: **bark** (1) the sound a dog makes (2) the outside of a tree. Which meaning is used in \"The bark on the old oak was rough\"?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "both meanings"
+    },
+    {
+     "id": "b",
+     "text": "the sound a dog makes"
+    },
+    {
+     "id": "c",
+     "text": "the outside of a tree"
+    },
+    {
+     "id": "d",
+     "text": "neither meaning"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-l-2-5-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which food is **juicy**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[bread]]"
+    },
+    {
+     "id": "b",
+     "text": "[[strawberry]]"
+    },
+    {
+     "id": "c",
+     "text": "[[cookie]]"
+    },
+    {
+     "id": "d",
+     "text": "[[cup]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-5-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which is most likely to be **noisy**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a book"
+    },
+    {
+     "id": "b",
+     "text": "a pillow"
+    },
+    {
+     "id": "c",
+     "text": "a sock"
+    },
+    {
+     "id": "d",
+     "text": "a drum"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-5-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which place is most likely to be **crowded**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "an empty field"
+    },
+    {
+     "id": "b",
+     "text": "a stadium during a big game"
+    },
+    {
+     "id": "c",
+     "text": "a closet"
+    },
+    {
+     "id": "d",
+     "text": "a quiet library at night"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-5-05",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.b"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the words in order from the gentlest way to throw to the hardest.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "hurl"
+    },
+    {
+     "id": "t2",
+     "text": "toss"
+    },
+    {
+     "id": "t3",
+     "text": "throw"
+    }
+   ],
+   "answer": [
+    "t2",
+    "t3",
+    "t1"
+   ]
+  },
+  {
+   "id": "e2-l-2-5-06",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which word means **very** thin?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "scrawny"
+    },
+    {
+     "id": "b",
+     "text": "wide"
+    },
+    {
+     "id": "c",
+     "text": "slim"
+    },
+    {
+     "id": "d",
+     "text": "round"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-5-07",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T7",
+   "standards": [
+    "L.2.5",
+    "L.2.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which word shows the most excitement? \"Sam _____ when he saw the puppy.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "said"
+    },
+    {
+     "id": "b",
+     "text": "mumbled"
+    },
+    {
+     "id": "c",
+     "text": "spoke"
+    },
+    {
+     "id": "d",
+     "text": "shrieked"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-1-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word correctly finishes the sentence? \"Two _____ swam in the pond.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "geese"
+    },
+    {
+     "id": "b",
+     "text": "gooses"
+    },
+    {
+     "id": "c",
+     "text": "geeses"
+    },
+    {
+     "id": "d",
+     "text": "goose"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-1-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word correctly finishes the sentence? \"Yesterday, I _____ a letter to my aunt.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "write"
+    },
+    {
+     "id": "b",
+     "text": "wrote"
+    },
+    {
+     "id": "c",
+     "text": "writed"
+    },
+    {
+     "id": "d",
+     "text": "writes"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-l-2-1-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence is a complete sentence?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The monarchs in the fall."
+    },
+    {
+     "id": "b",
+     "text": "Flying south in the fall."
+    },
+    {
+     "id": "c",
+     "text": "The monarchs fly south in the fall."
+    },
+    {
+     "id": "d",
+     "text": "In the mountains of Mexico."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-l-2-2-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word shows that something belongs to the hen?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "hen"
+    },
+    {
+     "id": "b",
+     "text": "hens's"
+    },
+    {
+     "id": "c",
+     "text": "hen's"
+    },
+    {
+     "id": "d",
+     "text": "hens"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-l-2-2-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word in this sentence needs a capital letter? \"We visited mexico in March.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "mexico"
+    },
+    {
+     "id": "b",
+     "text": "visited"
+    },
+    {
+     "id": "c",
+     "text": "in"
+    },
+    {
+     "id": "d",
+     "text": "We"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-2-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T9",
+   "standards": [
+    "L.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shows the short way to write **do not**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "don't"
+    },
+    {
+     "id": "b",
+     "text": "dont"
+    },
+    {
+     "id": "c",
+     "text": "do'nt"
+    },
+    {
+     "id": "d",
+     "text": "don,t"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-3-a-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Riley is writing a thank-you letter to the school principal. Which sentence is best for this letter?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Thank you for visiting our class."
+    },
+    {
+     "id": "b",
+     "text": "Thx for the visit."
+    },
+    {
+     "id": "c",
+     "text": "Hey, thanks a bunch for coming!"
+    },
+    {
+     "id": "d",
+     "text": "Yo, that was cool."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-3-a-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence would you most likely say to a friend at recess, not in a class report?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Wanna play tag?"
+    },
+    {
+     "id": "b",
+     "text": "Thank you for listening."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs migrate every fall."
+    },
+    {
+     "id": "d",
+     "text": "The report is about penguins."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-3-a-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.3.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence sounds best for a class report about monarchs?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarch butterflies fly south in the fall."
+    },
+    {
+     "id": "b",
+     "text": "Butterflies go zoom."
+    },
+    {
+     "id": "c",
+     "text": "Monarchs are, like, super awesome."
+    },
+    {
+     "id": "d",
+     "text": "Guess what? Butterflies, yay!"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-l-2-6-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"The monarchs' long trip each year is called a _____.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "machine"
+    },
+    {
+     "id": "b",
+     "text": "milkweed"
+    },
+    {
+     "id": "c",
+     "text": "mountain"
+    },
+    {
+     "id": "d",
+     "text": "migration"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-6-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"The hen took the wheat to the _____ to grind it into flour.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "mall"
+    },
+    {
+     "id": "b",
+     "text": "mile"
+    },
+    {
+     "id": "c",
+     "text": "mail"
+    },
+    {
+     "id": "d",
+     "text": "mill"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-l-2-6-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T8",
+   "standards": [
+    "L.2.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"When the string is pulled _____, the cup phone works best.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "loose"
+    },
+    {
+     "id": "b",
+     "text": "wet"
+    },
+    {
+     "id": "c",
+     "text": "tight"
+    },
+    {
+     "id": "d",
+     "text": "short"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-w-2-3-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T1b",
+   "standards": [
+    "W.2.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing a story. Which sentence would be the best ending?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Jada put on her running shoes."
+    },
+    {
+     "id": "b",
+     "text": "Once there was a girl named Jada."
+    },
+    {
+     "id": "c",
+     "text": "At last, Jada crossed the finish line, smiling from ear to ear."
+    },
+    {
+     "id": "d",
+     "text": "The race was about to begin."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-w-2-2-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T3b",
+   "standards": [
+    "W.2.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing about frogs: \"Frogs begin life in the water. _____ Later, they grow legs and hop onto land.\" Which sentence fits best in the middle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "My cousin has a dog."
+    },
+    {
+     "id": "b",
+     "text": "Frogs are my favorite."
+    },
+    {
+     "id": "c",
+     "text": "When they hatch, they are tadpoles that swim with their tails."
+    },
+    {
+     "id": "d",
+     "text": "The end."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-w-2-1-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T6b",
+   "standards": [
+    "W.2.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student wrote: \"Our school should have a garden. Students could learn how plants grow. _____ For these reasons, we need a garden.\" Which sentence gives another reason?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "I like the color green."
+    },
+    {
+     "id": "b",
+     "text": "Some gardens are big."
+    },
+    {
+     "id": "c",
+     "text": "Gardens need dirt."
+    },
+    {
+     "id": "d",
+     "text": "We could also eat the vegetables we grow."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-w-2-3-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T1a",
+   "standards": [
+    "W.2.3"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write a new ending for \"The Little Red Hen Bakes Bread\" in which the hen chooses to share the first loaf. Write three or four sentences and use dialogue.",
+   "passage": "e2-lit1",
+   "answer": null,
+   "rubric": "2 points: Writes an ending that follows from the events, shows the hen choosing to share, includes at least one line of dialogue, and wraps up the story.\n1 point: Writes an ending that is partly connected to the story, or leaves out the choice or the dialogue.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e2-w-2-2-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T3a",
+   "standards": [
+    "W.2.2",
+    "W.2.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Explain why milkweed is important for monarchs. Use two facts from the text.",
+   "passage": "e2-inf1",
+   "answer": null,
+   "rubric": "2 points: Explains that mothers lay eggs only on milkweed and caterpillars eat its leaves, using two facts from the text.\n1 point: Gives one fact, or two facts without explaining why milkweed matters.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e2-w-2-1-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c2",
+   "target": "E.G2.C2.T6a",
+   "standards": [
+    "W.2.1",
+    "W.2.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Should people plant milkweed in their gardens? Write your opinion and give two reasons. Use facts from \"The Long Trip of the Monarch.\"",
+   "passage": "e2-inf1",
+   "answer": null,
+   "rubric": "2 points: States an opinion and gives two reasons, at least one using a fact from the text.\n1 point: States an opinion with one reason, or reasons that do not use the text.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e2-sl-2-2-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What do you need to make the cup phone?",
+   "passage": "e2-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a cup, tape and a ruler"
+    },
+    {
+     "id": "b",
+     "text": "two paper cups, a string and a pencil"
+    },
+    {
+     "id": "c",
+     "text": "a box and a string"
+    },
+    {
+     "id": "d",
+     "text": "two phones and a wire"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-sl-2-2-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.2"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the steps in order.",
+   "passage": "e2-lis1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "Talk into one cup."
+    },
+    {
+     "id": "t2",
+     "text": "Walk apart until the string is tight."
+    },
+    {
+     "id": "t3",
+     "text": "Push the string through and tie a knot."
+    },
+    {
+     "id": "t4",
+     "text": "Poke a hole in each cup."
+    }
+   ],
+   "answer": [
+    "t4",
+    "t3",
+    "t2",
+    "t1"
+   ]
+  },
+  {
+   "id": "e2-sl-2-3-01",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why does the teacher say the string must be tight?",
+   "passage": "e2-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "So the knot does not show."
+    },
+    {
+     "id": "b",
+     "text": "So the cups do not fall."
+    },
+    {
+     "id": "c",
+     "text": "So the pencil does not break."
+    },
+    {
+     "id": "d",
+     "text": "If it is loose, the phone will not work well."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-sl-2-2-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "According to the teacher, how does the sound get to the other cup?",
+   "passage": "e2-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The pencil carries it."
+    },
+    {
+     "id": "b",
+     "text": "Your voice makes the string shake, and the shaking travels down the string."
+    },
+    {
+     "id": "c",
+     "text": "The knot makes the sound louder."
+    },
+    {
+     "id": "d",
+     "text": "The sound goes through the air only."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-sl-2-2-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What prize did Room 12 win?",
+   "passage": "e2-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a pizza"
+    },
+    {
+     "id": "b",
+     "text": "a field trip"
+    },
+    {
+     "id": "c",
+     "text": "a new game"
+    },
+    {
+     "id": "d",
+     "text": "a party"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-sl-2-3-02",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why did Ms. Oak have the class vote?",
+   "passage": "e2-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She wanted pizza."
+    },
+    {
+     "id": "b",
+     "text": "Marco asked her to."
+    },
+    {
+     "id": "c",
+     "text": "The room was too quiet."
+    },
+    {
+     "id": "d",
+     "text": "The class could not agree, and voting is a fair way to choose."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e2-sl-2-2-05",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which choice won the vote?",
+   "passage": "e2-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "games, with thirteen votes"
+    },
+    {
+     "id": "b",
+     "text": "It was a tie."
+    },
+    {
+     "id": "c",
+     "text": "games, with eleven votes"
+    },
+    {
+     "id": "d",
+     "text": "pizza, with thirteen votes"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-sl-2-3-03",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c3",
+   "target": "E.G2.C3.T4",
+   "standards": [
+    "SL.2.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How did Priya help Marco feel better?",
+   "passage": "e2-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She asked for a new vote."
+    },
+    {
+     "id": "b",
+     "text": "She changed her vote."
+    },
+    {
+     "id": "c",
+     "text": "She let him choose the snack for the game party."
+    },
+    {
+     "id": "d",
+     "text": "She gave him a prize."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-ri-2-7-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c4",
+   "target": "E.G2.C4.T3",
+   "standards": [
+    "RI.2.7",
+    "W.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student wants to find out how far monarchs fly. Which source would help most?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a science website about monarch migration"
+    },
+    {
+     "id": "b",
+     "text": "a story about a red hen"
+    },
+    {
+     "id": "c",
+     "text": "a cookbook"
+    },
+    {
+     "id": "d",
+     "text": "a map of the school"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e2-ri-2-1-04",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c4",
+   "target": "E.G2.C4.T2",
+   "standards": [
+    "RI.2.1",
+    "RI.2.7",
+    "W.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing a report about monarchs in winter. Which fact from \"The Long Trip of the Monarch\" belongs in the report?",
+   "passage": "e2-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs fly north in March."
+    },
+    {
+     "id": "b",
+     "text": "Monarchs rest in tall fir trees in Mexico for the winter."
+    },
+    {
+     "id": "c",
+     "text": "Most monarchs live only a few weeks."
+    },
+    {
+     "id": "d",
+     "text": "Monarch caterpillars eat milkweed leaves."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e2-ri-2-1-05",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c4",
+   "target": "E.G2.C4.T4",
+   "standards": [
+    "RI.2.1",
+    "RI.2.9",
+    "W.2.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student read two sources. Source 1 says monarchs fly up to 3,000 miles. Source 2 says some monarchs fly from Canada to Mexico. What can the student write using both sources?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Monarchs never leave Canada."
+    },
+    {
+     "id": "b",
+     "text": "Monarchs fly about 3 miles."
+    },
+    {
+     "id": "c",
+     "text": "Some monarchs fly very long distances, all the way to Mexico."
+    },
+    {
+     "id": "d",
+     "text": "The two sources disagree."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e2-rl-2-1-05",
+   "subject": "ela",
+   "grade": 2,
+   "claim": "e-c1",
+   "target": "E.G2.C1.T1",
+   "standards": [
+    "RL.2.1"
+   ],
+   "dok": 1,
+   "type": "hot-text",
+   "stem": "Select the sentence that shows the hen will do the work alone.",
+   "passage": "e2-lit1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "\"Who will help me plant this wheat?\" she asked."
+    },
+    {
+     "id": "s2",
+     "text": "\"Then I will plant it myself,\" said the hen."
+    },
+    {
+     "id": "s3",
+     "text": "\"Not I,\" yawned the cat. \"I am taking a nap.\""
+    }
+   ],
+   "answer": [
+    "s2"
+   ]
+  }
+ ]
+}

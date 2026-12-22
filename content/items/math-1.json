@@ -1,0 +1,2293 @@
+{
+ "subject": "math",
+ "grade": 1,
+ "items": [
+  {
+   "id": "m1-1-oa-a-1-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Jada has 8 shells. She finds 5 more shells. How many shells does Jada have now?",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m1-1-oa-a-1-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "There are 15 birds on a fence. Some birds fly away. Now there are 9 birds on the fence. How many birds flew away?",
+   "answer": [
+    "6"
+   ]
+  },
+  {
+   "id": "m1-1-oa-a-1-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Omar has 12 crayons. Lily has 7 crayons. How many more crayons does Omar have than Lily?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "5"
+    },
+    {
+     "id": "b",
+     "text": "7"
+    },
+    {
+     "id": "c",
+     "text": "12"
+    },
+    {
+     "id": "d",
+     "text": "19"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-oa-a-1-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Tom had some marbles. He got 6 more. Now he has 14 marbles. Build an equation for the story. Use ? for the number of marbles Tom had at first.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "+"
+    },
+    {
+     "id": "t2",
+     "text": "14"
+    },
+    {
+     "id": "t3",
+     "text": "="
+    },
+    {
+     "id": "t4",
+     "text": "6"
+    },
+    {
+     "id": "t5",
+     "text": "?"
+    }
+   ],
+   "answer": [
+    "t5",
+    "t1",
+    "t4",
+    "t3",
+    "t2"
+   ],
+   "layout": "row",
+   "alsoAccept": [
+    [
+     "t4",
+     "t1",
+     "t5",
+     "t3",
+     "t2"
+    ]
+   ]
+  },
+  {
+   "id": "m1-1-oa-a-2-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Ella picks 4 red flowers, 6 yellow flowers and 5 white flowers. How many flowers does she pick in all?",
+   "answer": [
+    "15"
+   ]
+  },
+  {
+   "id": "m1-1-oa-a-2-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is $7 + 3 + 6$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "10"
+    },
+    {
+     "id": "b",
+     "text": "13"
+    },
+    {
+     "id": "c",
+     "text": "16"
+    },
+    {
+     "id": "d",
+     "text": "17"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-oa-a-2-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TA",
+   "standards": [
+    "1.OA.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A pet shop has 2 cats, 8 dogs and 2 rabbits. How many animals is that in all?",
+   "answer": [
+    "12"
+   ]
+  },
+  {
+   "id": "m1-1-oa-b-3-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which has the same sum as $8 + 3$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$8 + 8$"
+    },
+    {
+     "id": "b",
+     "text": "$3 + 8$"
+    },
+    {
+     "id": "c",
+     "text": "$3 + 3$"
+    },
+    {
+     "id": "d",
+     "text": "$8 + 4$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-oa-b-3-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Does it have the same sum as $2 + 6 + 4$?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$6 + 4 + 2$"
+    },
+    {
+     "id": "r2",
+     "text": "$10 + 2$"
+    },
+    {
+     "id": "r3",
+     "text": "$2 + 6 + 5$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "No"
+   }
+  },
+  {
+   "id": "m1-1-oa-b-3-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.3"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which have the same sum as $9 + 5$? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$10 + 4$"
+    },
+    {
+     "id": "b",
+     "text": "$9 + 6$"
+    },
+    {
+     "id": "c",
+     "text": "$7 + 7$"
+    },
+    {
+     "id": "d",
+     "text": "$4 + 4$"
+    },
+    {
+     "id": "e",
+     "text": "$5 + 9$"
+    }
+   ],
+   "answer": [
+    "a",
+    "c",
+    "e"
+   ]
+  },
+  {
+   "id": "m1-1-oa-b-4-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which addition fact helps you find $10 - 8$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$2 + 2 = 4$"
+    },
+    {
+     "id": "b",
+     "text": "$10 + 8 = 18$"
+    },
+    {
+     "id": "c",
+     "text": "$8 + 2 = 10$"
+    },
+    {
+     "id": "d",
+     "text": "$8 + 8 = 16$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-oa-b-4-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Find $13 - 9$. Think: $9 + ? = 13$",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "m1-1-oa-b-4-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TB",
+   "standards": [
+    "1.OA.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "To find $12 - 5$, Rami thinks $5 + ? = 12$. What is the missing number?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "5"
+    },
+    {
+     "id": "b",
+     "text": "7"
+    },
+    {
+     "id": "c",
+     "text": "12"
+    },
+    {
+     "id": "d",
+     "text": "17"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-oa-c-5-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Ben starts at 9 and counts on: 10, 11, 12. Which problem did Ben solve?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$12 + 3$"
+    },
+    {
+     "id": "b",
+     "text": "$3 + 3$"
+    },
+    {
+     "id": "c",
+     "text": "$9 + 3$"
+    },
+    {
+     "id": "d",
+     "text": "$9 - 3$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-oa-c-5-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Start at 15. Count back 2. What number do you land on?",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m1-1-oa-c-5-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Kim counts back from 11: 10, 9, 8, 7. Which problem did Kim solve?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$11 - 4$"
+    },
+    {
+     "id": "b",
+     "text": "$11 + 4$"
+    },
+    {
+     "id": "c",
+     "text": "$7 - 4$"
+    },
+    {
+     "id": "d",
+     "text": "$11 - 3$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-oa-c-6-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $6 + 7$?",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m1-1-oa-c-6-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $14 - 6$?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m1-1-oa-c-6-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TC",
+   "standards": [
+    "1.OA.C.6"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the answer 10?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$4 + 6$"
+    },
+    {
+     "id": "r2",
+     "text": "$17 - 7$"
+    },
+    {
+     "id": "r3",
+     "text": "$5 + 4$"
+    },
+    {
+     "id": "r4",
+     "text": "$12 - 3$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "No",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "m1-1-oa-d-7-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.7"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the equation true or false?",
+   "columns": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$6 = 6$"
+    },
+    {
+     "id": "r2",
+     "text": "$7 = 8 - 1$"
+    },
+    {
+     "id": "r3",
+     "text": "$5 + 2 = 2 + 5$"
+    },
+    {
+     "id": "r4",
+     "text": "$4 + 1 = 5 + 2$"
+    }
+   ],
+   "answer": {
+    "r1": "True",
+    "r2": "True",
+    "r3": "True",
+    "r4": "False"
+   }
+  },
+  {
+   "id": "m1-1-oa-d-7-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which equation is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$9 = 4 + 4$"
+    },
+    {
+     "id": "b",
+     "text": "$10 - 2 = 9$"
+    },
+    {
+     "id": "c",
+     "text": "$9 = 4 + 5$"
+    },
+    {
+     "id": "d",
+     "text": "$3 + 3 = 7$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-oa-d-7-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.7"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the equations into true and false.",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "$8 = 3 + 5$"
+    },
+    {
+     "id": "t2",
+     "text": "$10 = 5 + 4$"
+    },
+    {
+     "id": "t3",
+     "text": "$6 + 1 = 8$"
+    },
+    {
+     "id": "t4",
+     "text": "$2 + 9 = 9 + 2$"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "True"
+    },
+    {
+     "id": "b2",
+     "label": "False"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b2",
+    "t3": "b2",
+    "t4": "b1"
+   }
+  },
+  {
+   "id": "m1-1-oa-d-8-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number makes the equation true?\n\n$8 + ? = 11$",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "m1-1-oa-d-8-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number makes the equation true?\n\n$5 = ? - 3$",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m1-1-oa-d-8-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TD",
+   "standards": [
+    "1.OA.D.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number makes the equation true?\n\n$? - 4 = 9$",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-a-1-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TE",
+   "standards": [
+    "1.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Count on.\n\n108, 109, 110, ___\n\nWhat number comes next?",
+   "answer": [
+    "111"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-a-1-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TE",
+   "standards": [
+    "1.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number comes right after 119?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "110"
+    },
+    {
+     "id": "b",
+     "text": "118"
+    },
+    {
+     "id": "c",
+     "text": "120"
+    },
+    {
+     "id": "d",
+     "text": "129"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-nbt-a-1-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TE",
+   "standards": [
+    "1.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Write the number *one hundred four* with digits.",
+   "answer": [
+    "104"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-a-1-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TE",
+   "standards": [
+    "1.NBT.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the numbers in counting order.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "101"
+    },
+    {
+     "id": "t2",
+     "text": "99"
+    },
+    {
+     "id": "t3",
+     "text": "100"
+    },
+    {
+     "id": "t4",
+     "text": "98"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t2",
+    "t3",
+    "t1"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "m1-1-nbt-b-2-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How many ones make 1 ten?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "1"
+    },
+    {
+     "id": "b",
+     "text": "10"
+    },
+    {
+     "id": "c",
+     "text": "11"
+    },
+    {
+     "id": "d",
+     "text": "100"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-nbt-b-2-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2a"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Ten cubes are snapped together in a stick.\n\n[[cubes:10]]\n\nHow many tens is the stick?",
+   "answer": [
+    "1"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Gus puts 10 pencils in a bundle. Which tells how many pencils are in the bundle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "1 one"
+    },
+    {
+     "id": "b",
+     "text": "0 tens"
+    },
+    {
+     "id": "c",
+     "text": "1 ten"
+    },
+    {
+     "id": "d",
+     "text": "10 tens"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-nbt-b-2-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How many tens and ones do the blocks show?\n\n[[blocks:1,6]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "6 tens and 1 one"
+    },
+    {
+     "id": "b",
+     "text": "16 tens"
+    },
+    {
+     "id": "c",
+     "text": "1 ten and 6 ones"
+    },
+    {
+     "id": "d",
+     "text": "1 ten and 5 ones"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-nbt-b-2-05",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2b"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "1 ten and 9 ones make what number?",
+   "answer": [
+    "19"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-06",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2b"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the number 1 ten and some ones?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "14"
+    },
+    {
+     "id": "r2",
+     "text": "19"
+    },
+    {
+     "id": "r3",
+     "text": "21"
+    },
+    {
+     "id": "r4",
+     "text": "11"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "No",
+    "r4": "Yes"
+   }
+  },
+  {
+   "id": "m1-1-nbt-b-2-07",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2c"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number do the blocks show?\n\n[[blocks:7,0]]",
+   "answer": [
+    "70"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-08",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which number is 4 tens and 0 ones?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "4"
+    },
+    {
+     "id": "b",
+     "text": "14"
+    },
+    {
+     "id": "c",
+     "text": "40"
+    },
+    {
+     "id": "d",
+     "text": "44"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-nbt-b-2-09",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2",
+    "1.NBT.B.2c"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "9 tens and 0 ones make what number?",
+   "answer": [
+    "90"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-10",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number do the blocks show?\n\n[[blocks:3,5]]",
+   "answer": [
+    "35"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-3-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which symbol makes this true?\n\n46 ___ 64",
+   "choices": [
+    {
+     "id": "a",
+     "text": "<"
+    },
+    {
+     "id": "b",
+     "text": ">"
+    },
+    {
+     "id": "c",
+     "text": "="
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-nbt-b-3-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the comparison true or false?",
+   "columns": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$52 > 25$"
+    },
+    {
+     "id": "r2",
+     "text": "$38 < 31$"
+    },
+    {
+     "id": "r3",
+     "text": "$70 = 70$"
+    },
+    {
+     "id": "r4",
+     "text": "$19 > 91$"
+    }
+   ],
+   "answer": {
+    "r1": "True",
+    "r2": "False",
+    "r3": "True",
+    "r4": "False"
+   }
+  },
+  {
+   "id": "m1-1-nbt-b-3-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TF",
+   "standards": [
+    "1.NBT.B.3"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the numbers in order from least to greatest.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "17"
+    },
+    {
+     "id": "t2",
+     "text": "93"
+    },
+    {
+     "id": "t3",
+     "text": "39"
+    },
+    {
+     "id": "t4",
+     "text": "71"
+    }
+   ],
+   "answer": [
+    "t1",
+    "t3",
+    "t4",
+    "t2"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "m1-1-nbt-c-4-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $34 + 5$?",
+   "answer": [
+    "39"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-4-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $47 + 20$?",
+   "answer": [
+    "67"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-4-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is $28 + 6$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "24"
+    },
+    {
+     "id": "b",
+     "text": "32"
+    },
+    {
+     "id": "c",
+     "text": "34"
+    },
+    {
+     "id": "d",
+     "text": "88"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-nbt-c-4-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $56 + 8$?",
+   "answer": [
+    "64"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-5-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number is 10 more than 42?",
+   "answer": [
+    "52"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-5-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.5"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What number is 10 less than 87?",
+   "answer": [
+    "77"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-5-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.5"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is it 10 more than 35?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "45"
+    },
+    {
+     "id": "r2",
+     "text": "36"
+    },
+    {
+     "id": "r3",
+     "text": "25"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "No"
+   }
+  },
+  {
+   "id": "m1-1-nbt-c-6-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $70 - 30$?",
+   "answer": [
+    "40"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-6-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is $80 - 50$?",
+   "answer": [
+    "30"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-c-6-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TG",
+   "standards": [
+    "1.NBT.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is $60 - 20$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "4"
+    },
+    {
+     "id": "b",
+     "text": "20"
+    },
+    {
+     "id": "c",
+     "text": "40"
+    },
+    {
+     "id": "d",
+     "text": "80"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-md-a-1-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the bars in order from shortest to longest.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[bar:9:C]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[bar:6:B]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[bar:3:A]]"
+    }
+   ],
+   "answer": [
+    "t3",
+    "t2",
+    "t1"
+   ]
+  },
+  {
+   "id": "m1-1-md-a-1-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A ribbon is longer than a pencil. The pencil is longer than a crayon. Which is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The ribbon is longer than the crayon."
+    },
+    {
+     "id": "b",
+     "text": "The crayon is longer than the ribbon."
+    },
+    {
+     "id": "c",
+     "text": "The crayon and the ribbon are the same length."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-md-a-1-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which bar is the longest?\n\n[[bar:5:A]]\n\n[[bar:8:B]]\n\n[[bar:6:C]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Bar A"
+    },
+    {
+     "id": "b",
+     "text": "Bar B"
+    },
+    {
+     "id": "c",
+     "text": "Bar C"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-md-a-2-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "The bar is measured with cubes. How many cubes long is the bar?\n\n[[bar:6]]\n\n[[cubes:6]]",
+   "answer": [
+    "6"
+   ]
+  },
+  {
+   "id": "m1-1-md-a-2-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Dev lines up cubes under a book, end to end with no gaps.\n\n[[bar:11]]\n\n[[cubes:11]]\n\nHow many cubes long is the book?",
+   "answer": [
+    "11"
+   ]
+  },
+  {
+   "id": "m1-1-md-a-2-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TH",
+   "standards": [
+    "1.MD.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which is the right way to measure a pencil with cubes?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Stack the cubes on top of each other."
+    },
+    {
+     "id": "b",
+     "text": "Line up the cubes end to end with no gaps."
+    },
+    {
+     "id": "c",
+     "text": "Use cubes of different sizes."
+    },
+    {
+     "id": "d",
+     "text": "Leave spaces between the cubes."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-md-b-3-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TI",
+   "standards": [
+    "1.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What time does the clock show?\n\n[[clock:3:00]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "3:00"
+    },
+    {
+     "id": "b",
+     "text": "3:30"
+    },
+    {
+     "id": "c",
+     "text": "12:03"
+    },
+    {
+     "id": "d",
+     "text": "4:00"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-md-b-3-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TI",
+   "standards": [
+    "1.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What time does the clock show?\n\n[[clock:7:30]]",
+   "choices": [
+    {
+     "id": "a",
+     "text": "7:00"
+    },
+    {
+     "id": "b",
+     "text": "7:30"
+    },
+    {
+     "id": "c",
+     "text": "8:30"
+    },
+    {
+     "id": "d",
+     "text": "6:30"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-md-b-3-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TI",
+   "standards": [
+    "1.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which clock shows 9:30?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[clock:9:30]]"
+    },
+    {
+     "id": "b",
+     "text": "[[clock:10:30]]"
+    },
+    {
+     "id": "c",
+     "text": "[[clock:9:00]]"
+    },
+    {
+     "id": "d",
+     "text": "[[clock:6:00]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-md-b-3-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TI",
+   "standards": [
+    "1.MD.B.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Look at the clock. What hour is it?\n\n[[clock:5:00]]",
+   "answer": [
+    "5",
+    "5:00"
+   ]
+  },
+  {
+   "id": "m1-1-md-c-4-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TJ",
+   "standards": [
+    "1.MD.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Children voted for a fruit.\n\n| Fruit | Votes |\n|---|---|\n| Apple | 6 |\n| Banana | 4 |\n| Pear | 9 |\n\nHow many more children voted for pear than for apple?",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "m1-1-md-c-4-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TJ",
+   "standards": [
+    "1.MD.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Children chose a pet.\n\n| Pet | Tally |\n|---|---|\n| Dog | [[tally:7]] |\n| Cat | [[tally:5]] |\n| Fish | [[tally:3]] |\n\nHow many children chose a cat or a fish?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m1-1-md-c-4-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TJ",
+   "standards": [
+    "1.MD.C.4"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Make a bar graph. 4 children like red, 7 children like blue and 2 children like green.",
+   "graph": {
+    "kind": "bars",
+    "categories": [
+     "Red",
+     "Blue",
+     "Green"
+    ],
+    "y": {
+     "min": 0,
+     "max": 8,
+     "step": 1,
+     "label": "Children"
+    }
+   },
+   "answer": [
+    4,
+    7,
+    2
+   ]
+  },
+  {
+   "id": "m1-1-md-c-4-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TJ",
+   "standards": [
+    "1.MD.C.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "The class kept track of the weather.\n\n| Weather | Days |\n|---|---|\n| Sunny | 8 |\n| Rainy | 3 |\n| Cloudy | 5 |\n\nHow many days did the class keep track of in all?",
+   "answer": [
+    "16"
+   ]
+  },
+  {
+   "id": "m1-1-g-a-1-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which is always true about a triangle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is big."
+    },
+    {
+     "id": "b",
+     "text": "It has 3 sides."
+    },
+    {
+     "id": "c",
+     "text": "It is blue."
+    },
+    {
+     "id": "d",
+     "text": "It points up."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-g-a-1-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.1"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which shapes are closed and have 4 sides? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:pentagon]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:rectangle]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "e",
+     "text": "[[shape:trapezoid]]"
+    }
+   ],
+   "answer": [
+    "b",
+    "c",
+    "e"
+   ]
+  },
+  {
+   "id": "m1-1-g-a-1-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.1"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Does the change make it a different shape?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Making it bigger"
+    },
+    {
+     "id": "r2",
+     "text": "Coloring it red"
+    },
+    {
+     "id": "r3",
+     "text": "Turning it"
+    },
+    {
+     "id": "r4",
+     "text": "Adding a side"
+    }
+   ],
+   "answer": {
+    "r1": "No",
+    "r2": "No",
+    "r3": "No",
+    "r4": "Yes"
+   }
+  },
+  {
+   "id": "m1-1-g-a-2-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Ji puts two shapes that are the same together to make this hexagon.\n\n[[shape:hexagon]]\n\nWhich shape did she use two of?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[shape:circle]]"
+    },
+    {
+     "id": "b",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shape:trapezoid]]"
+    },
+    {
+     "id": "d",
+     "text": "[[shape:rectangle]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-g-a-2-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Two cubes are stacked, one on top of the other. What solid shape do they make together?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a rectangular prism, like a box"
+    },
+    {
+     "id": "b",
+     "text": "a sphere"
+    },
+    {
+     "id": "c",
+     "text": "a cylinder"
+    },
+    {
+     "id": "d",
+     "text": "a cone"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-g-a-2-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "How many squares like this one [[shape:square]] make this rectangle?\n\n[[grid:1:3]]",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "m1-1-g-a-3-01",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which shape is cut into halves?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[parts:circle-unequal:2:1]]"
+    },
+    {
+     "id": "b",
+     "text": "[[parts:circle:2:1]]"
+    },
+    {
+     "id": "c",
+     "text": "[[parts:rect:3:1]]"
+    },
+    {
+     "id": "d",
+     "text": "[[parts:circle:4:1]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-g-a-3-02",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The rectangle is cut into 4 equal parts.\n\n[[parts:rect:4:1]]\n\nWhat is the shaded part called?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "one third"
+    },
+    {
+     "id": "b",
+     "text": "one half"
+    },
+    {
+     "id": "c",
+     "text": "one fourth, or a quarter"
+    },
+    {
+     "id": "d",
+     "text": "four wholes"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-g-a-3-03",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the shape cut into equal shares?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "[[parts:rect:2:0]]"
+    },
+    {
+     "id": "r2",
+     "text": "[[parts:rect-unequal:2:0]]"
+    },
+    {
+     "id": "r3",
+     "text": "[[parts:circle:4:0]]"
+    },
+    {
+     "id": "r4",
+     "text": "[[parts:circle-unequal:4:0]]"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "m1-1-g-a-3-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A pancake is cut into 2 equal parts. Then each part is cut in half. How do the new pieces compare to the halves?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They are smaller."
+    },
+    {
+     "id": "b",
+     "text": "They are bigger."
+    },
+    {
+     "id": "c",
+     "text": "They are the same size."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-oa-a-2-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c2",
+   "target": "M.GK-2.C2.TA",
+   "standards": [
+    "1.OA.A.2"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "Ty has 6 red cars and 5 blue cars. He gives 3 cars to his sister. How many cars does Ty have now?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-11",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c2",
+   "target": "M.GK-2.C2.TA",
+   "standards": [
+    "1.NBT.B.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A box holds 10 crayons. Mia has 1 full box and 7 more crayons. How many crayons does Mia have?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "8"
+    },
+    {
+     "id": "b",
+     "text": "10"
+    },
+    {
+     "id": "c",
+     "text": "17"
+    },
+    {
+     "id": "d",
+     "text": "71"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m1-1-oa-c-5-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c3",
+   "target": "M.GK-2.C3.TE",
+   "standards": [
+    "1.OA.C.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Ava says $8 + 5 = 12$. She counted, \"8, 9, 10, 11, 12.\" What mistake did she make?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She said 8 as she counted, so she only counted on 4."
+    },
+    {
+     "id": "b",
+     "text": "She should have started at 5."
+    },
+    {
+     "id": "c",
+     "text": "She should have taken 5 away from 8."
+    },
+    {
+     "id": "d",
+     "text": "She made no mistake."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m1-1-oa-b-3-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c3",
+   "target": "M.GK-2.C3.TA",
+   "standards": [
+    "1.OA.B.3"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Kai says, \"When you add 0 to a number, you get the same number.\" Test his idea. Is each equation true or false?",
+   "columns": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$7 + 0 = 7$"
+    },
+    {
+     "id": "r2",
+     "text": "$0 + 12 = 12$"
+    },
+    {
+     "id": "r3",
+     "text": "$9 + 0 = 10$"
+    }
+   ],
+   "answer": {
+    "r1": "True",
+    "r2": "True",
+    "r3": "False"
+   }
+  },
+  {
+   "id": "m1-1-oa-a-1-05",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c4",
+   "target": "M.GK-2.C4.TA",
+   "standards": [
+    "1.OA.A.1"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "There are 18 children in a class. 10 children are at the art table. The rest are reading. How many children are reading?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m1-1-nbt-b-2-12",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c4",
+   "target": "M.GK-2.C4.TD",
+   "standards": [
+    "1.NBT.B.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Liv needs 20 cups for a party. Cups come in packs of 10. How many packs should she buy?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "1"
+    },
+    {
+     "id": "b",
+     "text": "2"
+    },
+    {
+     "id": "c",
+     "text": "10"
+    },
+    {
+     "id": "d",
+     "text": "20"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m1-1-md-c-4-05",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TJ",
+   "standards": [
+    "1.MD.C.4"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Children chose a pet. 4 chose a dog, 6 chose a cat and 2 chose a fish. Make each bar show how many.",
+   "graph": {
+    "kind": "bars",
+    "y": {
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    "categories": [
+     "Dog",
+     "Cat",
+     "Fish"
+    ]
+   },
+   "answer": [
+    4,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "m1-1-g-a-1-04",
+   "subject": "math",
+   "grade": 1,
+   "claim": "m-c1",
+   "target": "M.G1.C1.TK",
+   "standards": [
+    "1.G.A.1"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the shapes. Does the shape have 3 sides or 4 sides?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[shape:rhombus]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[shape:square]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[shape:triangle]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[shape:trapezoid]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "3 sides"
+    },
+    {
+     "id": "b2",
+     "label": "4 sides"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b2"
+   }
+  }
+ ]
+}

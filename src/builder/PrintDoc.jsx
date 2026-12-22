@@ -2,18 +2,19 @@ import Question, { Passage } from '../components/Question.jsx';
 import { ListenPaper } from '../components/Listen.jsx';
 import { SUBJECT_NAME } from '../lib/content.js';
 import { TYPES } from '../lib/types.js';
+import { gradeLabel, isYoung, YOUNG_DIRECTIONS, YOUNG_PAPER_DIRECTIONS } from '../lib/grades.js';
 
 export default function PrintDoc({ assessment, mode }) {
   const seen = new Set();
   return (
-    <div className="print-doc">
+    <div className={`print-doc${isYoung(assessment.grade) ? ' print-young' : ''}`}>
       <div className="mb-6 border-b-2 border-ink pb-3">
-        <div className="text-xs uppercase tracking-wider">Grade {assessment.grade} · {SUBJECT_NAME[assessment.subject]}{mode === 'key' ? ' · Answer key' : ''}</div>
+        <div className="text-xs uppercase tracking-wider">{gradeLabel(assessment.grade)} · {SUBJECT_NAME[assessment.subject]}{mode === 'key' ? ' · Answer key' : ''}</div>
         <h1 className="font-display text-2xl font-bold">{assessment.title}</h1>
         {mode === 'paper' ? (
           <div className="mt-4 flex gap-8 text-sm"><span>Name ______________________________</span><span>Date ______________</span></div>
         ) : null}
-        {assessment.instructions && mode === 'paper' && <p className="mt-3 text-sm">{assessment.instructions}</p>}
+        {assessment.instructions && mode === 'paper' && <p className="mt-3 text-sm">{assessment.instructions === YOUNG_DIRECTIONS ? YOUNG_PAPER_DIRECTIONS : assessment.instructions}</p>}
       </div>
       {assessment.items.map((it, i) => {
         const p = it.passage && !seen.has(it.passage) ? assessment.passages.find((x) => x.id === it.passage) : null;

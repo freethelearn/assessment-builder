@@ -1771,11 +1771,11 @@
       "stem": "Put these events from \"The Cardboard Regatta\" in the order they happen.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Lucía tells Mateo she does not need his help."},
-        {"id": "t2", "text": "The Swift tips over in Mrs. Abbott's pool."},
-        {"id": "t3", "text": "Mateo explains why the boat rolled over."},
+        {"id": "t5", "text": "Lucía paddles all the way across the pool on race day."},
         {"id": "t4", "text": "Lucía and Mateo rebuild the boat to be wider."},
-        {"id": "t5", "text": "Lucía paddles all the way across the pool on race day."}
+        {"id": "t3", "text": "Mateo explains why the boat rolled over."},
+        {"id": "t2", "text": "The Swift tips over in Mrs. Abbott's pool."},
+        {"id": "t1", "text": "Lucía tells Mateo she does not need his help."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "Lucía works alone, the test fails, Mateo spots the problems, they rebuild together, and the new boat finishes the race."
@@ -1818,12 +1818,12 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "She wore"},
-        {"id": "t2", "text": "a"},
-        {"id": "t3", "text": "small"},
-        {"id": "t4", "text": "red"},
+        {"id": "t6", "text": "hat."},
         {"id": "t5", "text": "wool"},
-        {"id": "t6", "text": "hat."}
+        {"id": "t4", "text": "red"},
+        {"id": "t3", "text": "small"},
+        {"id": "t2", "text": "a"},
+        {"id": "t1", "text": "She wore"}
       ],
       "answer": ["t1","t2","t3","t4","t5","t6"],
       "explanation": "Size comes before color, and color comes before material: a small red wool hat."

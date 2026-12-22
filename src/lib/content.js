@@ -2,6 +2,8 @@
 // question bank. All of it is plain JSON next to the site, so a district can
 // change it on its own server.
 
+import { ALL_GRADES, normGrades } from './grades.js';
+
 const root = (window.FTL_ROOT || './').replace(/\/?$/, '/');
 const cache = new Map();
 
@@ -20,7 +22,7 @@ export const DEFAULT_CONFIG = {
   logo: '',
   brandColor: '#FFD23F',
   subjects: ['math', 'ela'],
-  grades: [3, 4, 5, 6, 7, 8],
+  grades: ALL_GRADES,
   showOpenSourceBanner: true,
   repoUrl: '',
   supportEmail: '',
@@ -30,6 +32,10 @@ export const DEFAULT_CONFIG = {
 export async function loadConfig() {
   const c = await getJson('site.config.json', {});
   const config = { ...DEFAULT_CONFIG, ...c };
+  // "K" (or 0) is kindergarten; unknown grades are dropped. An empty or
+  // unreadable list falls back to every grade.
+  config.grades = normGrades(config.grades);
+  if (!config.grades.length) config.grades = ALL_GRADES;
   const hex = /^#?([0-9a-f]{6})$/i.exec(config.brandColor || '') ? config.brandColor.replace('#', '') : 'ffd23f';
   const rgb = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(' ');
   document.documentElement.style.setProperty('--brand', `#${hex}`);

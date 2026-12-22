@@ -1825,11 +1825,11 @@
       "stem": "Put these events from \"Things I Didn't Know Yet\" in the order they happen.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Naomi wins her first two games easily."},
-        {"id": "t2", "text": "Naomi sees that her round three opponent is a third grader."},
-        {"id": "t3", "text": "Benny forks Naomi's queen and rook."},
+        {"id": "t5", "text": "Benny shows Naomi his opening by the vending machines."},
         {"id": "t4", "text": "Mr. Halvorsen asks Naomi how Benny got his knight to that square."},
-        {"id": "t5", "text": "Benny shows Naomi his opening by the vending machines."}
+        {"id": "t3", "text": "Benny forks Naomi's queen and rook."},
+        {"id": "t2", "text": "Naomi sees that her round three opponent is a third grader."},
+        {"id": "t1", "text": "Naomi wins her first two games easily."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "Naomi wins early, meets Benny, loses to his fork, talks with her coach, and then asks Benny to teach her."
@@ -1874,11 +1874,11 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "When Maria"},
-        {"id": "t2", "text": "met Jordan at the library,"},
-        {"id": "t3", "text": "Maria"},
+        {"id": "t5", "text": "showed him her science project."},
         {"id": "t4", "text": "she"},
-        {"id": "t5", "text": "showed him her science project."}
+        {"id": "t3", "text": "Maria"},
+        {"id": "t2", "text": "met Jordan at the library,"},
+        {"id": "t1", "text": "When Maria"}
       ],
       "answer": ["t1","t2","t3","t5"],
       "explanation": "Using \"Maria\" instead of \"she\" makes it clear who showed the project. \"Him\" can only mean Jordan."
@@ -1916,10 +1916,10 @@
       "stem": "Put the events that move the rocks in the order the speaker describes them.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Rain forms a shallow pond on the playa."},
-        {"id": "t2", "text": "A thin layer of ice forms on a cold night."},
+        {"id": "t4", "text": "A light breeze pushes the ice sheets against the rocks."},
         {"id": "t3", "text": "The morning sun breaks the ice into large sheets."},
-        {"id": "t4", "text": "A light breeze pushes the ice sheets against the rocks."}
+        {"id": "t2", "text": "A thin layer of ice forms on a cold night."},
+        {"id": "t1", "text": "Rain forms a shallow pond on the playa."}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "Water, then ice, then broken sheets, then wind pushing the sheets and the rocks."

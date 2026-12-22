@@ -1496,10 +1496,10 @@
       "stem": "Put the steps for solving $3x + 7 = 22$ in order. One step is not used.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Subtract 7 from both sides: $3x = 15$"},
-        {"id": "t2", "text": "Divide both sides by 3: $x = 5$"},
+        {"id": "t4", "text": "Add 7 to both sides: $3x = 29$"},
         {"id": "t3", "text": "Check: $3(5) + 7 = 22$"},
-        {"id": "t4", "text": "Add 7 to both sides: $3x = 29$"}
+        {"id": "t2", "text": "Divide both sides by 3: $x = 5$"},
+        {"id": "t1", "text": "Subtract 7 from both sides: $3x = 15$"}
       ],
       "answer": ["t1","t2","t3"],
       "explanation": "Undo the adding first, then the multiplying, then check. Adding 7 to both sides moves away from the answer."
@@ -1517,14 +1517,14 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "$8c$"},
-        {"id": "t2", "text": "$+$"},
-        {"id": "t3", "text": "$15$"},
-        {"id": "t4", "text": "$=$"},
-        {"id": "t5", "text": "$63$"},
-        {"id": "t6", "text": "$15c$"},
+        {"id": "t8", "text": "$8$"},
         {"id": "t7", "text": "$-$"},
-        {"id": "t8", "text": "$8$"}
+        {"id": "t6", "text": "$15c$"},
+        {"id": "t5", "text": "$63$"},
+        {"id": "t4", "text": "$=$"},
+        {"id": "t3", "text": "$15$"},
+        {"id": "t2", "text": "$+$"},
+        {"id": "t1", "text": "$8c$"}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "alsoAccept": [["t3","t2","t1","t4","t5"]],

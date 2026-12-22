@@ -1,0 +1,102 @@
+{
+ "grade": 1,
+ "passages": [
+  {
+   "grade": 1,
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "e1-lit1",
+   "kind": "literary",
+   "title": "The Big Box",
+   "paragraphs": [
+    "My name is Lu. One day, a big box came to our house. A new fridge was inside. Dad took the fridge out of the box.",
+    "\"Can I have the box?\" I asked.",
+    "\"Yes, you can,\" said Dad.",
+    "First, I made the box into a rocket. I drew a moon and stars on it. I sat inside and counted, \"Five, four, three, two, one. Blast off!\"",
+    "Next, the box was a boat. I used a broom for an oar. I rowed and rowed across the green rug sea.",
+    "Then my little brother Toby came in. \"I want a turn!\" he yelled. He grabbed the side of the box. Rrrrip! The box tore.",
+    "I felt hot and mad. I wanted to stomp my feet. But Toby looked so sad. His lip shook.",
+    "I looked at the box. The rip was like a door. \"Toby,\" I said, \"now it can be a house. Do you want to live in it with me?\"",
+    "Toby smiled a big smile. We made windows and a sign that said HOME. That night, we ate our snack inside our box house."
+   ]
+  },
+  {
+   "grade": 1,
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "e1-lit2",
+   "kind": "literary",
+   "title": "Hen and the Seed",
+   "paragraphs": [
+    "Hen found a little seed on the farm. \"I will plant it,\" she said.",
+    "Hen dug a hole. She put the seed in. She gave it water every day.",
+    "Goat came by. \"That seed is too small,\" said Goat. \"It will never grow.\"",
+    "Hen did not stop. She gave the seed water. She pulled the weeds.",
+    "One day, a green sprout came up. Then it grew and grew. It grew taller than Hen. It grew taller than Goat! At the top was a big yellow sunflower.",
+    "Goat looked up. \"I was wrong,\" he said. \"Small things can grow big.\"",
+    "In the fall, the sunflower was full of seeds. Hen gave some to Goat. \"Here,\" she said. \"Now you can plant one too.\""
+   ]
+  },
+  {
+   "grade": 1,
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "e1-inf1",
+   "kind": "informational",
+   "title": "Emperor Penguins",
+   "paragraphs": [
+    "**Where They Live**",
+    "Emperor penguins live in Antarctica. It is very cold and icy there.",
+    "**Big Birds**",
+    "Emperor penguins are birds, but they cannot fly. They are the biggest of all penguins. They are very good swimmers. They dive deep under the sea to catch fish, **krill** and squid.",
+    "**A Dad Keeps the Egg Warm**",
+    "A mother emperor penguin lays one egg. Then she goes back to the sea to eat. The dad holds the egg on top of his feet. Soft skin and feathers cover the egg to keep it warm. He keeps the egg warm for about two months. He does not eat at all in that time!",
+    "**Staying Warm**",
+    "Winter in Antarctica is cold and windy. The dads stand close together in a big group called a **huddle**. They take turns. Birds on the cold outside move to the warm middle.",
+    "**Words to Know**",
+    "**huddle**: a group that stands close together to stay warm. **krill**: tiny sea animals that look like shrimp."
+   ],
+   "sources": [
+    "Australian Antarctic Division, Emperor penguin: the largest penguin; flightless; breed around the Antarctic continent; only males incubate; huddles where birds rotate between the warm centre and the cold edge; eat fish, krill and some squid; dives to 565 metres. https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/",
+    "Emperor penguin, Wikipedia: one egg; the male balances it on his feet under a patch of skin and feathers for about 65 to 75 days; the female returns to the sea to feed; the male does not eat during incubation. https://en.wikipedia.org/wiki/Emperor_penguin",
+    "British Antarctic Survey, Emperor penguin: a single egg; the male incubates it for 9 weeks without eating. https://www.bas.ac.uk/about/antarctica/wildlife/penguins/emperor-penguin/"
+   ]
+  },
+  {
+   "grade": 1,
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "e1-lis1",
+   "kind": "listening",
+   "title": "Taking Care of Bubbles",
+   "intro": "Listen to a teacher tell the class how to take care of the class fish.",
+   "paragraphs": [
+    "Good morning, class. This week, our class has a new pet. Say hello to Bubbles! Bubbles is a goldfish. Each week, two helpers will take care of Bubbles. Here is what the helpers will do.",
+    "First, wash your hands before you touch anything in the fish tank area. Next, look at Bubbles. Is Bubbles swimming? Good. Then it is time to eat.",
+    "Bubbles only needs a tiny bit of food. Use the little blue spoon. Give Bubbles one small pinch of food in the morning. That is all! Too much food makes the water dirty, and dirty water is not good for a fish.",
+    "After that, check the sticker chart by the tank. Put a star on the chart to show that Bubbles ate today. That way, no one feeds Bubbles twice.",
+    "Last, do not tap on the glass. Tapping is loud for a fish. If you want to say hi, just wave. Bubbles can see you.",
+    "On Fridays, I will clean the tank. Helpers may watch. If you are a helper, you are doing an important job. Bubbles needs you!"
+   ]
+  },
+  {
+   "grade": 1,
+   "author": "Free the Learn",
+   "license": "CC BY 4.0",
+   "id": "e1-lis2",
+   "kind": "listening",
+   "title": "The Library Book",
+   "intro": "Listen to a story about a girl named Abby.",
+   "paragraphs": [
+    "Abby loved her library book. It was about a dragon who was afraid of the dark. She read it in bed. She read it at lunch. She read it to her dog, Pepper.",
+    "On Monday, it was time to take the book back to the library. Abby looked in her backpack. No book. She looked under her bed. No book. She looked on the kitchen table. Still no book.",
+    "\"Mom,\" said Abby, \"I can not find my library book. Will I be in trouble?\"",
+    "\"Let's think,\" said Mom. \"Where did you read it last?\"",
+    "Abby closed her eyes. \"I read it to Pepper,\" she said. \"On the porch.\"",
+    "Abby and Mom went out to the porch. There was Pepper, asleep in his dog bed. And there, under Pepper's paw, was the dragon book!",
+    "Abby laughed. \"Pepper liked the story too,\" she said. She brushed off the book and put it in her backpack.",
+    "At the library, Abby told the librarian what happened. The librarian smiled. \"Next time,\" she said, \"maybe Pepper can get his own library card.\""
+   ]
+  }
+ ]
+}

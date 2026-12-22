@@ -1722,12 +1722,12 @@
       "stem": "Put these events from \"Understudy\" in the order they happen. One event does not happen in the story.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Lena texts Priya that her voice is gone."},
-        {"id": "t2", "text": "Ms. Whitfield asks Priya if she is ready to play Maren."},
-        {"id": "t3", "text": "Lena fastens the clasp on Priya's costume backstage."},
-        {"id": "t4", "text": "Priya holds out her hand toward the wings at curtain call."},
+        {"id": "t6", "text": "Priya forgets the storm speech and stops the play."},
         {"id": "t5", "text": "Lena hands Priya the notebook in the parking lot."},
-        {"id": "t6", "text": "Priya forgets the storm speech and stops the play."}
+        {"id": "t4", "text": "Priya holds out her hand toward the wings at curtain call."},
+        {"id": "t3", "text": "Lena fastens the clasp on Priya's costume backstage."},
+        {"id": "t2", "text": "Ms. Whitfield asks Priya if she is ready to play Maren."},
+        {"id": "t1", "text": "Lena texts Priya that her voice is gone."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "Priya forgets one line but covers it smoothly; she never stops the play."
@@ -1771,12 +1771,12 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "Ana"},
-        {"id": "t2", "text": "scored"},
-        {"id": "t3", "text": "the winning goal"},
-        {"id": "t4", "text": "in the last minute."},
+        {"id": "t6", "text": "by Ana"},
         {"id": "t5", "text": "was scored"},
-        {"id": "t6", "text": "by Ana"}
+        {"id": "t4", "text": "in the last minute."},
+        {"id": "t3", "text": "the winning goal"},
+        {"id": "t2", "text": "scored"},
+        {"id": "t1", "text": "Ana"}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "In the active voice the person doing the action comes first: Ana scored the winning goal in the last minute."

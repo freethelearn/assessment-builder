@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { loadConfig, loadBlueprint, loadItems, loadPassages, DEFAULT_CONFIG, SUBJECT_SHORT } from '../lib/content.js';
 import { buildAssessment, typeShares } from '../lib/plan.js';
+import { gradeLabel, isYoung, normGrade, YOUNG_DIRECTIONS } from '../lib/grades.js';
 import { OpenSourceBanner, Logo, Footer } from '../components/Chrome.jsx';
 import Setup from './Setup.jsx';
 import Review from './Review.jsx';
@@ -9,6 +10,7 @@ import Editor from './Editor.jsx';
 import PrintDoc from './PrintDoc.jsx';
 
 const STEPS = ['Choose', 'Review', 'Finish'];
+const DIRECTIONS = 'Read each question carefully. Show your thinking when the question asks you to explain.';
 
 function inScope(state, bank) {
   if (state.subject === 'math') {
@@ -41,7 +43,7 @@ export default function Builder() {
     elaScope: { parts: [], fullWrite: false },
     items: [],
     title: '',
-    instructions: 'Read each question carefully. Show your thinking when the question asks you to explain.',
+    instructions: DIRECTIONS,
     showScore: true,
   });
   const set = (patch) => setState((s) => ({ ...s, ...patch }));
@@ -97,14 +99,22 @@ export default function Builder() {
   const build = () => {
     const n = Math.min(state.n, pool.length);
     const { items } = buildAssessment({ pool, n, shares, subject: state.subject, passageOrder, fullWrite: state.subject === 'ela' && state.elaScope.fullWrite });
-    set({ items, step: 1, title: state.title || `Grade ${state.grade} ${SUBJECT_SHORT[state.subject]} Common Assessment` });
+    const young = isYoung(state.grade);
+    const oldTitle = /^(Grade \d+|Kindergarten) (Math|ELA) Common Assessment$/.test(state.title);
+    set({
+      items,
+      step: 1,
+      title: state.title && !oldTitle ? state.title : `${gradeLabel(state.grade)} ${SUBJECT_SHORT[state.subject]} Common Assessment`,
+      instructions: state.instructions === YOUNG_DIRECTIONS || state.instructions === DIRECTIONS ? (young ? YOUNG_DIRECTIONS : DIRECTIONS) : state.instructions,
+    });
     window.scrollTo(0, 0);
   };
 
   const openFile = async (file) => {
     try {
       const a = JSON.parse(await file.text());
-      if (!a.items || !a.subject || !a.grade) throw new Error('not an assessment');
+      if (!a.items || !a.subject || normGrade(a.grade) == null) throw new Error('not an assessment');
+      a.grade = normGrade(a.grade);
       if (a.passages?.length) setPassages((ps) => [...ps.filter((p) => !a.passages.some((x) => x.id === p.id)), ...a.passages]);
       setState((s) => ({ ...s, subject: a.subject, grade: a.grade, items: a.items, title: a.title || '', instructions: a.instructions || '', showScore: a.showScore !== false, step: 1 }));
       // The subject and grade effects reset scope; items are kept.

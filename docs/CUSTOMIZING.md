@@ -9,7 +9,7 @@
 | `logo` | Path or URL of a logo image for the header. Put the file next to `site.config.json`. | `"valley-logo.png"` |
 | `brandColor` | Accent color, six-digit hex | `"#2E7D32"` |
 | `subjects` | Which subjects appear | `["math"]` |
-| `grades` | Which grades appear | `[6, 7, 8]` |
+| `grades` | Which grades appear. Kindergarten is `"K"`; the others are numbers. | `["K", 1, 2]` or `[6, 7, 8, 11]` |
 | `showOpenSourceBanner` | The dark banner at the top. We ask that you keep a link to the project somewhere, but the license does not require it. | `true` |
 | `repoUrl` | Where "Get the code" links | your fork's address |
 | `supportEmail` | Shown in the footer | `"assessment-help@valleyusd.org"` |

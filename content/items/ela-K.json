@@ -1,0 +1,3187 @@
+{
+ "subject": "ela",
+ "grade": "K",
+ "items": [
+  {
+   "id": "ek-rl-k-1-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T1",
+   "standards": [
+    "RL.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Who is the story about?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[frog]]"
+    },
+    {
+     "id": "b",
+     "text": "[[pig]]"
+    },
+    {
+     "id": "c",
+     "text": "[[cow]]"
+    },
+    {
+     "id": "d",
+     "text": "[[cat]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-rl-k-1-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T1",
+   "standards": [
+    "RL.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What color is Pip's hat?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "green"
+    },
+    {
+     "id": "b",
+     "text": "blue"
+    },
+    {
+     "id": "c",
+     "text": "red"
+    },
+    {
+     "id": "d",
+     "text": "yellow"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-1-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.1",
+    "RL.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Where does the hat land first?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "on a bus"
+    },
+    {
+     "id": "b",
+     "text": "on a bed"
+    },
+    {
+     "id": "c",
+     "text": "on a log"
+    },
+    {
+     "id": "d",
+     "text": "in a tree"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-2-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T2",
+   "standards": [
+    "RL.K.2"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put what happens in the story in order.",
+   "passage": "ek-lit1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "The hat falls in the pond."
+    },
+    {
+     "id": "t2",
+     "text": "The wind takes Pip's hat."
+    },
+    {
+     "id": "t3",
+     "text": "Duck gets the hat."
+    },
+    {
+     "id": "t4",
+     "text": "Pip puts his hat on."
+    }
+   ],
+   "answer": [
+    "t2",
+    "t1",
+    "t3",
+    "t4"
+   ]
+  },
+  {
+   "id": "ek-rl-k-2-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T2",
+   "standards": [
+    "RL.K.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the story mostly about?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Duck loses her hat."
+    },
+    {
+     "id": "b",
+     "text": "Pip learns to swim."
+    },
+    {
+     "id": "c",
+     "text": "Pip and Duck plant a garden."
+    },
+    {
+     "id": "d",
+     "text": "Duck helps Pip get his hat back."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-rl-k-2-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T2",
+   "standards": [
+    "RL.K.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What happens at the end of the story?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Pip jumps in the pond."
+    },
+    {
+     "id": "b",
+     "text": "Pip and Duck sit in the sun."
+    },
+    {
+     "id": "c",
+     "text": "Duck goes to sleep."
+    },
+    {
+     "id": "d",
+     "text": "The wind takes the hat again."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-rl-k-3-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How does Pip feel when the hat goes in the pond?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "sad"
+    },
+    {
+     "id": "b",
+     "text": "happy"
+    },
+    {
+     "id": "c",
+     "text": "silly"
+    },
+    {
+     "id": "d",
+     "text": "sleepy"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-3-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.3"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Who does it in the story? Sort each tile.",
+   "passage": "ek-lit1",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "says \"Thank you\""
+    },
+    {
+     "id": "t2",
+     "text": "says \"Here is your hat\""
+    },
+    {
+     "id": "t3",
+     "text": "runs after the hat"
+    },
+    {
+     "id": "t4",
+     "text": "swims to get the hat"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Pip"
+    },
+    {
+     "id": "b2",
+     "label": "Duck"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b2"
+   }
+  },
+  {
+   "id": "ek-rl-k-3-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why can Pip not get his hat?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The hat is too big."
+    },
+    {
+     "id": "b",
+     "text": "Pip can not swim."
+    },
+    {
+     "id": "c",
+     "text": "Duck has the hat."
+    },
+    {
+     "id": "d",
+     "text": "Pip is sleeping."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-rl-k-4-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "RL.K.4",
+    "L.K.4",
+    "L.K.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Duck gets the hat with her **bill**. What is a duck's bill?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the hard part of its mouth"
+    },
+    {
+     "id": "b",
+     "text": "a paper that says how much to pay"
+    },
+    {
+     "id": "c",
+     "text": "a kind of hat"
+    },
+    {
+     "id": "d",
+     "text": "its foot"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-4-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "RL.K.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The story says the hat goes \"up, up, up.\" What does that tell you?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The hat goes very high."
+    },
+    {
+     "id": "b",
+     "text": "The hat falls down."
+    },
+    {
+     "id": "c",
+     "text": "The hat is small."
+    },
+    {
+     "id": "d",
+     "text": "The hat is red."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-4-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "RL.K.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Pip holds his hat **tight**. What does tight mean here?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Pip lets it go."
+    },
+    {
+     "id": "b",
+     "text": "Pip puts it in the pond."
+    },
+    {
+     "id": "c",
+     "text": "Pip throws it."
+    },
+    {
+     "id": "d",
+     "text": "Pip holds it so it can not get away."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-rl-k-7-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which animal helps Pip?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[cow]]"
+    },
+    {
+     "id": "b",
+     "text": "[[owl]]"
+    },
+    {
+     "id": "c",
+     "text": "[[duck]]"
+    },
+    {
+     "id": "d",
+     "text": "[[cat]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-7-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "An artist will draw a picture for the end of the story. What should the picture show?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Pip asleep in bed"
+    },
+    {
+     "id": "b",
+     "text": "Pip running after his hat"
+    },
+    {
+     "id": "c",
+     "text": "Pip with his hat on, sitting in the sun with Duck"
+    },
+    {
+     "id": "d",
+     "text": "Duck swimming alone"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-9-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "In another story, Kit the cat loses her mitten in the snow, and Dog helps her find it. How are Pip's story and Kit's story alike?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both stories are about rain."
+    },
+    {
+     "id": "b",
+     "text": "Both stories happen at school."
+    },
+    {
+     "id": "c",
+     "text": "In both stories, a friend helps find something that was lost."
+    },
+    {
+     "id": "d",
+     "text": "In both stories, a pig swims."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-9-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Kit the cat loses her mitten in the snow. How is that different from Pip's story?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Pip loses a hat in a pond, and Kit loses a mitten in the snow."
+    },
+    {
+     "id": "b",
+     "text": "Pip is a cat, and Kit is a pig."
+    },
+    {
+     "id": "c",
+     "text": "No one helps Pip."
+    },
+    {
+     "id": "d",
+     "text": "Kit never finds her mitten."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-9-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Think about Pip's story and Kit's story. Kit loses a mitten in the snow, and Dog helps her. Is each part the same in both stories or different?",
+   "passage": "ek-lit1",
+   "columns": [
+    "Same",
+    "Different"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Something gets lost."
+    },
+    {
+     "id": "r2",
+     "text": "A friend helps."
+    },
+    {
+     "id": "r3",
+     "text": "Where the lost thing is"
+    }
+   ],
+   "answer": {
+    "r1": "Same",
+    "r2": "Same",
+    "r3": "Different"
+   }
+  },
+  {
+   "id": "ek-l-k-5-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Pip has a **big** hat. Which word means the opposite of big?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "tall"
+    },
+    {
+     "id": "b",
+     "text": "red"
+    },
+    {
+     "id": "c",
+     "text": "round"
+    },
+    {
+     "id": "d",
+     "text": "little"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-l-k-5-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Pip is **sad**. Which word means the opposite of sad?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "wet"
+    },
+    {
+     "id": "b",
+     "text": "happy"
+    },
+    {
+     "id": "c",
+     "text": "tired"
+    },
+    {
+     "id": "d",
+     "text": "mad"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-5-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.b"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Match each word to its opposite.",
+   "passage": "ek-lit1",
+   "columns": [
+    "down",
+    "cold",
+    "dry"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "up"
+    },
+    {
+     "id": "r2",
+     "text": "hot"
+    },
+    {
+     "id": "r3",
+     "text": "wet"
+    }
+   ],
+   "answer": {
+    "r1": "down",
+    "r2": "cold",
+    "r3": "dry"
+   }
+  },
+  {
+   "id": "ek-l-k-5-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.d"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Pip **runs** after his hat. Which word tells about the fastest way to move?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "tiptoe"
+    },
+    {
+     "id": "b",
+     "text": "crawl"
+    },
+    {
+     "id": "c",
+     "text": "walk"
+    },
+    {
+     "id": "d",
+     "text": "dash"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-l-k-5-05",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.d"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the words in order from the slowest way to move to the fastest.",
+   "passage": "ek-lit1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "crawl"
+    },
+    {
+     "id": "t2",
+     "text": "run"
+    },
+    {
+     "id": "t3",
+     "text": "walk"
+    }
+   ],
+   "answer": [
+    "t1",
+    "t3",
+    "t2"
+   ]
+  },
+  {
+   "id": "ek-l-k-5-06",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.d"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which word is the quietest way to talk?",
+   "passage": "ek-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "whisper"
+    },
+    {
+     "id": "b",
+     "text": "shout"
+    },
+    {
+     "id": "c",
+     "text": "yell"
+    },
+    {
+     "id": "d",
+     "text": "call"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-5-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What kind of text is \"Rain\"?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a poem"
+    },
+    {
+     "id": "b",
+     "text": "a list"
+    },
+    {
+     "id": "c",
+     "text": "a storybook"
+    },
+    {
+     "id": "d",
+     "text": "a sign"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-5-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How can you tell \"Rain\" is a poem?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It tells facts about clouds."
+    },
+    {
+     "id": "b",
+     "text": "It is a very long story about a pig."
+    },
+    {
+     "id": "c",
+     "text": "It has short lines and words that rhyme, like cap and lap."
+    },
+    {
+     "id": "d",
+     "text": "It has a list of things to buy."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-7-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which picture goes best with the first part of the poem?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[rain]]"
+    },
+    {
+     "id": "b",
+     "text": "[[sun]]"
+    },
+    {
+     "id": "c",
+     "text": "[[snowflake]]"
+    },
+    {
+     "id": "d",
+     "text": "[[moon]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-7-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which picture goes best with the last part of the poem?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[snowflake]]"
+    },
+    {
+     "id": "b",
+     "text": "[[sun]]"
+    },
+    {
+     "id": "c",
+     "text": "[[moon]]"
+    },
+    {
+     "id": "d",
+     "text": "[[rain]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-rl-k-1-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T1",
+   "standards": [
+    "RL.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "In the poem, where does the child jump?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "in the mud"
+    },
+    {
+     "id": "b",
+     "text": "in a pool"
+    },
+    {
+     "id": "c",
+     "text": "on a log"
+    },
+    {
+     "id": "d",
+     "text": "on a bed"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-4-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "RL.K.4",
+    "L.K.4",
+    "L.K.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The poem says \"I **jump** in the mud.\" Yesterday the child did it too. Which word tells about yesterday?",
+   "passage": "ek-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "jumps"
+    },
+    {
+     "id": "b",
+     "text": "jumped"
+    },
+    {
+     "id": "c",
+     "text": "jump"
+    },
+    {
+     "id": "d",
+     "text": "jumping"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-rl-k-5-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T6",
+   "standards": [
+    "RL.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which one is most likely a storybook?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a list of things to buy at the store"
+    },
+    {
+     "id": "b",
+     "text": "a sign that says STOP"
+    },
+    {
+     "id": "c",
+     "text": "a book about a bear who finds a lost kite"
+    },
+    {
+     "id": "d",
+     "text": "a calendar"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-6-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A book cover says: **Pip and the Big Hat**, written by Rosa Lin, pictures by Tom Day. What does Tom Day do?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "He reads the book to the class."
+    },
+    {
+     "id": "b",
+     "text": "He sells the book."
+    },
+    {
+     "id": "c",
+     "text": "He draws the pictures."
+    },
+    {
+     "id": "d",
+     "text": "He writes the words."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-rl-k-6-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A book cover says: **The Lost Mitten**, by Ana Ruiz, pictures by Ben Cho. Who is the author?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Ana Ruiz"
+    },
+    {
+     "id": "b",
+     "text": "Ben Cho"
+    },
+    {
+     "id": "c",
+     "text": "Kit"
+    },
+    {
+     "id": "d",
+     "text": "The Lost Mitten"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-rl-k-6-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T4",
+   "standards": [
+    "RL.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the author of a story do?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "reads it at bedtime"
+    },
+    {
+     "id": "b",
+     "text": "draws the pictures"
+    },
+    {
+     "id": "c",
+     "text": "prints the book"
+    },
+    {
+     "id": "d",
+     "text": "writes the words of the story"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-6-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What does the illustrator of a book do?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "puts the book on a shelf"
+    },
+    {
+     "id": "b",
+     "text": "makes the pictures"
+    },
+    {
+     "id": "c",
+     "text": "writes the words"
+    },
+    {
+     "id": "d",
+     "text": "buys the book"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-6-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A book about frogs says: written by Lee Park, photos by Max Gold. Who took the pictures?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a frog"
+    },
+    {
+     "id": "b",
+     "text": "Lee Park"
+    },
+    {
+     "id": "c",
+     "text": "the teacher"
+    },
+    {
+     "id": "d",
+     "text": "Max Gold"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-6-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Jen wrote the words of a book about bees. Sam made the pictures. Which is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Sam wrote the words."
+    },
+    {
+     "id": "b",
+     "text": "Jen and Sam are both bees."
+    },
+    {
+     "id": "c",
+     "text": "Sam is the author, and Jen is the illustrator."
+    },
+    {
+     "id": "d",
+     "text": "Jen is the author, and Sam is the illustrator."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-5-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T13",
+   "standards": [
+    "RI.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Where do you look to find the title of a book first?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the middle of the book"
+    },
+    {
+     "id": "b",
+     "text": "the back cover"
+    },
+    {
+     "id": "c",
+     "text": "the last page"
+    },
+    {
+     "id": "d",
+     "text": "the front cover"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-5-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T13",
+   "standards": [
+    "RI.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the title page of a book?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a page near the start that shows the title and who made the book"
+    },
+    {
+     "id": "b",
+     "text": "the last page of the book"
+    },
+    {
+     "id": "c",
+     "text": "a page with only pictures"
+    },
+    {
+     "id": "d",
+     "text": "the back of the book"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-ri-k-5-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T13",
+   "standards": [
+    "RI.K.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A book has a short note about the book on its **back cover**. Where is the back cover?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "on the outside of the book, at the end"
+    },
+    {
+     "id": "b",
+     "text": "on the title page"
+    },
+    {
+     "id": "c",
+     "text": "in the middle of the book"
+    },
+    {
+     "id": "d",
+     "text": "on the first page inside"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-ri-k-8-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Read: \"Rain is good for gardens. Rain gives plants water to drink.\" Which sentence gives a reason?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both sentences are about the sun."
+    },
+    {
+     "id": "b",
+     "text": "Rain gives plants water to drink."
+    },
+    {
+     "id": "c",
+     "text": "Rain is good for gardens."
+    },
+    {
+     "id": "d",
+     "text": "Neither sentence gives a reason."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-1-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.1",
+    "RI.K.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where do frogs lay their eggs?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "in a nest"
+    },
+    {
+     "id": "b",
+     "text": "in the sand"
+    },
+    {
+     "id": "c",
+     "text": "in water"
+    },
+    {
+     "id": "d",
+     "text": "in a tree"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-1-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What comes out of a frog egg?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a frog with legs"
+    },
+    {
+     "id": "b",
+     "text": "a tadpole"
+    },
+    {
+     "id": "c",
+     "text": "a bird"
+    },
+    {
+     "id": "d",
+     "text": "a fish"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-1-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does a frog eat?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "grass"
+    },
+    {
+     "id": "b",
+     "text": "apples"
+    },
+    {
+     "id": "c",
+     "text": "bugs"
+    },
+    {
+     "id": "d",
+     "text": "seeds"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-2-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T9",
+   "standards": [
+    "RI.K.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is this text mostly about?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "why it rains"
+    },
+    {
+     "id": "b",
+     "text": "how to plant a bean"
+    },
+    {
+     "id": "c",
+     "text": "how a frog grows"
+    },
+    {
+     "id": "d",
+     "text": "how to catch a fish"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-2-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T9",
+   "standards": [
+    "RI.K.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which detail tells how a tadpole swims?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It has a tail to swim."
+    },
+    {
+     "id": "b",
+     "text": "A frog can live on land."
+    },
+    {
+     "id": "c",
+     "text": "Frogs eat bugs."
+    },
+    {
+     "id": "d",
+     "text": "Frogs are good jumpers."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-ri-k-2-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T9",
+   "standards": [
+    "RI.K.2"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the ways a frog grows in order.",
+   "passage": "ek-inf1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "tadpole with legs"
+    },
+    {
+     "id": "t2",
+     "text": "tadpole"
+    },
+    {
+     "id": "t3",
+     "text": "frog"
+    },
+    {
+     "id": "t4",
+     "text": "egg"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t2",
+    "t1",
+    "t3"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "ek-ri-k-3-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What happens right after a tadpole gets back legs?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It gets front legs."
+    },
+    {
+     "id": "b",
+     "text": "It hatches."
+    },
+    {
+     "id": "c",
+     "text": "It gets a tail."
+    },
+    {
+     "id": "d",
+     "text": "It lays eggs."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-ri-k-3-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why does a tadpole have gills?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to see"
+    },
+    {
+     "id": "b",
+     "text": "to catch bugs"
+    },
+    {
+     "id": "c",
+     "text": "to jump"
+    },
+    {
+     "id": "d",
+     "text": "to breathe in the water"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-3-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How is a tadpole different from a frog?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "A tadpole has a tail and lives in the water."
+    },
+    {
+     "id": "b",
+     "text": "A tadpole eats bugs with its tongue."
+    },
+    {
+     "id": "c",
+     "text": "A tadpole lives on land."
+    },
+    {
+     "id": "d",
+     "text": "A tadpole has long back legs."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-ri-k-4-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T10",
+   "standards": [
+    "RI.K.4",
+    "L.K.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text says an egg **hatches**. What does hatches mean?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "goes to sleep"
+    },
+    {
+     "id": "b",
+     "text": "gets bigger"
+    },
+    {
+     "id": "c",
+     "text": "opens so a baby can come out"
+    },
+    {
+     "id": "d",
+     "text": "gets wet"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-4-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T10",
+   "standards": [
+    "RI.K.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text says a tadpole has **gills**. What do gills do?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "help it see"
+    },
+    {
+     "id": "b",
+     "text": "help it jump"
+    },
+    {
+     "id": "c",
+     "text": "help it breathe in the water"
+    },
+    {
+     "id": "d",
+     "text": "help it eat bugs"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-4-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T10",
+   "standards": [
+    "RI.K.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The tail gets **smaller and smaller**. What happens to the tail?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It gets long."
+    },
+    {
+     "id": "b",
+     "text": "It gets little until it is gone."
+    },
+    {
+     "id": "c",
+     "text": "It falls in the pond."
+    },
+    {
+     "id": "d",
+     "text": "It turns into a leg."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-7-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which animal is this text about?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[duck]]"
+    },
+    {
+     "id": "b",
+     "text": "[[frog]]"
+    },
+    {
+     "id": "c",
+     "text": "[[fish]]"
+    },
+    {
+     "id": "d",
+     "text": "[[turtle]]"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-7-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which picture could go with the part about what frogs eat?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[apple]]"
+    },
+    {
+     "id": "b",
+     "text": "[[bread]]"
+    },
+    {
+     "id": "c",
+     "text": "[[ant]]"
+    },
+    {
+     "id": "d",
+     "text": "[[carrot]]"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-7-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T8",
+   "standards": [
+    "RI.K.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A picture shows a tadpole with back legs and a tail. Which part of the text does it go with?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "\"A frog starts as an egg.\""
+    },
+    {
+     "id": "b",
+     "text": "\"Frogs are good jumpers.\""
+    },
+    {
+     "id": "c",
+     "text": "\"Frogs eat bugs.\""
+    },
+    {
+     "id": "d",
+     "text": "\"First it gets back legs.\""
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-8-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says frogs are good jumpers. What reason does the author give?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They eat bugs."
+    },
+    {
+     "id": "b",
+     "text": "They lay eggs."
+    },
+    {
+     "id": "c",
+     "text": "They have long back legs."
+    },
+    {
+     "id": "d",
+     "text": "They have gills."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-8-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says a tadpole is a lot like a fish. What reason does the author give?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It eats bugs."
+    },
+    {
+     "id": "b",
+     "text": "It has a tail to swim and gills to breathe in the water."
+    },
+    {
+     "id": "c",
+     "text": "It can live on land."
+    },
+    {
+     "id": "d",
+     "text": "It has long back legs."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-9-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another book about frogs says: \"Frogs come in many colors. Some frogs are green. Some are brown.\" How is that book different from \"From Egg to Frog\"?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is about ducks."
+    },
+    {
+     "id": "b",
+     "text": "It is a poem about rain."
+    },
+    {
+     "id": "c",
+     "text": "It tells about frog colors, not how a frog grows."
+    },
+    {
+     "id": "d",
+     "text": "It tells how a tadpole gets legs."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-9-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another book says: \"Frogs come in many colors.\" How is it the same as \"From Egg to Frog\"?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both are stories about a pig."
+    },
+    {
+     "id": "b",
+     "text": "Both are about frogs."
+    },
+    {
+     "id": "c",
+     "text": "Both tell how frogs grow legs."
+    },
+    {
+     "id": "d",
+     "text": "Both are about colors."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-9-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T11",
+   "standards": [
+    "RI.K.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Book 1 is \"From Egg to Frog.\" Book 2 says, \"Frogs come in many colors. Some frogs are green. Some are brown.\" Which book tells it?",
+   "passage": "ek-inf1",
+   "columns": [
+    "Book 1",
+    "Book 2",
+    "Both books"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "how a tadpole gets legs"
+    },
+    {
+     "id": "r2",
+     "text": "what colors frogs can be"
+    },
+    {
+     "id": "r3",
+     "text": "something about frogs"
+    }
+   ],
+   "answer": {
+    "r1": "Book 1",
+    "r2": "Book 2",
+    "r3": "Both books"
+   }
+  },
+  {
+   "id": "ek-l-k-4-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "L.K.4",
+    "L.K.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Frogs eat bugs, like a **fly**. What does fly mean here?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to move in the air"
+    },
+    {
+     "id": "b",
+     "text": "a small bug"
+    },
+    {
+     "id": "c",
+     "text": "a kind of frog"
+    },
+    {
+     "id": "d",
+     "text": "to go very fast"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-4-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "L.K.4",
+    "L.K.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text says frogs **lay** their eggs. Which word means more than one egg?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "egg"
+    },
+    {
+     "id": "b",
+     "text": "egging"
+    },
+    {
+     "id": "c",
+     "text": "eggs"
+    },
+    {
+     "id": "d",
+     "text": "egged"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-l-k-4-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "L.K.4",
+    "L.K.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"Pip had to **duck** under a branch.\" What does duck mean here?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "eat lunch"
+    },
+    {
+     "id": "b",
+     "text": "bend down low"
+    },
+    {
+     "id": "c",
+     "text": "a bird that swims"
+    },
+    {
+     "id": "d",
+     "text": "run very fast"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-4-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "L.K.4",
+    "L.K.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word means **not** happy?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "unhappy"
+    },
+    {
+     "id": "b",
+     "text": "happier"
+    },
+    {
+     "id": "c",
+     "text": "happily"
+    },
+    {
+     "id": "d",
+     "text": "happy"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-l-k-4-05",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T3",
+   "standards": [
+    "L.K.4",
+    "L.K.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Pip **jumped** in the mud. When did Pip jump?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "right now"
+    },
+    {
+     "id": "b",
+     "text": "before now"
+    },
+    {
+     "id": "c",
+     "text": "every day"
+    },
+    {
+     "id": "d",
+     "text": "tomorrow"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-5-07",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.a"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Sort the pictures. Is it an animal or a food?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[pig]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[apple]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[bread]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[duck]]"
+    },
+    {
+     "id": "t5",
+     "text": "[[frog]]"
+    },
+    {
+     "id": "t6",
+     "text": "[[carrot]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Animal"
+    },
+    {
+     "id": "b2",
+     "label": "Food"
+    }
+   ],
+   "answer": {
+    "t1": "b1",
+    "t2": "b2",
+    "t3": "b2",
+    "t4": "b1",
+    "t5": "b1",
+    "t6": "b2"
+   }
+  },
+  {
+   "id": "ek-l-k-5-08",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.a"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Sort the pictures. Is it something that goes, or something you wear?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "[[sock]]"
+    },
+    {
+     "id": "t2",
+     "text": "[[cap]]"
+    },
+    {
+     "id": "t3",
+     "text": "[[car]]"
+    },
+    {
+     "id": "t4",
+     "text": "[[bus]]"
+    },
+    {
+     "id": "t5",
+     "text": "[[train]]"
+    },
+    {
+     "id": "t6",
+     "text": "[[mitten]]"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Things that go"
+    },
+    {
+     "id": "b2",
+     "label": "Things to wear"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b1",
+    "t5": "b1",
+    "t6": "b2"
+   }
+  },
+  {
+   "id": "ek-l-k-5-09",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c1",
+   "target": "E.GK.C1.T7",
+   "standards": [
+    "L.K.5",
+    "L.K.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which one does **not** belong with the others?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "red"
+    },
+    {
+     "id": "b",
+     "text": "hat"
+    },
+    {
+     "id": "c",
+     "text": "green"
+    },
+    {
+     "id": "d",
+     "text": "blue"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-1-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word means more than one **dog**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "doggs"
+    },
+    {
+     "id": "b",
+     "text": "dogs"
+    },
+    {
+     "id": "c",
+     "text": "doges"
+    },
+    {
+     "id": "d",
+     "text": "dog"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-1-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word means more than one **box**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "boxs"
+    },
+    {
+     "id": "b",
+     "text": "box"
+    },
+    {
+     "id": "c",
+     "text": "boxes"
+    },
+    {
+     "id": "d",
+     "text": "boxies"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-l-k-1-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word finishes the question? \"_____ is my hat?\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "What"
+    },
+    {
+     "id": "b",
+     "text": "When"
+    },
+    {
+     "id": "c",
+     "text": "Who"
+    },
+    {
+     "id": "d",
+     "text": "Where"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-l-k-1-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word finishes the sentence? \"The frog is _____ the pond.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to"
+    },
+    {
+     "id": "b",
+     "text": "of"
+    },
+    {
+     "id": "c",
+     "text": "in"
+    },
+    {
+     "id": "d",
+     "text": "at"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-l-k-2-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word in this sentence needs a capital letter? \"Pip and i like to play.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "play"
+    },
+    {
+     "id": "b",
+     "text": "like"
+    },
+    {
+     "id": "c",
+     "text": "and"
+    },
+    {
+     "id": "d",
+     "text": "i"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-l-k-2-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which mark goes at the end of this asking sentence? \"Can you see the duck\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "."
+    },
+    {
+     "id": "b",
+     "text": "?"
+    },
+    {
+     "id": "c",
+     "text": "!"
+    },
+    {
+     "id": "d",
+     "text": ","
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-2-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T9",
+   "standards": [
+    "L.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Look at the picture: [[cat]] Which word names it?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "kat"
+    },
+    {
+     "id": "b",
+     "text": "cat"
+    },
+    {
+     "id": "c",
+     "text": "cta"
+    },
+    {
+     "id": "d",
+     "text": "ct"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-l-k-6-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T8",
+   "standards": [
+    "L.K.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"A tadpole uses its _____ to swim.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "nose"
+    },
+    {
+     "id": "b",
+     "text": "hat"
+    },
+    {
+     "id": "c",
+     "text": "tongue"
+    },
+    {
+     "id": "d",
+     "text": "tail"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-l-k-6-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T8",
+   "standards": [
+    "L.K.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"Kit wore red _____ on her paws.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "mittens"
+    },
+    {
+     "id": "b",
+     "text": "boots"
+    },
+    {
+     "id": "c",
+     "text": "socks"
+    },
+    {
+     "id": "d",
+     "text": "hats"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-l-k-6-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T8",
+   "standards": [
+    "L.K.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"We put the seed in the _____.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "cup of milk"
+    },
+    {
+     "id": "b",
+     "text": "bed"
+    },
+    {
+     "id": "c",
+     "text": "sky"
+    },
+    {
+     "id": "d",
+     "text": "soil"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-w-k-3-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T1b",
+   "standards": [
+    "W.K.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A child is telling a story: \"I lost my cap. I looked under my bed. _____\" Which sentence tells what happened next?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Cats are good pets."
+    },
+    {
+     "id": "b",
+     "text": "I like the color red."
+    },
+    {
+     "id": "c",
+     "text": "Then I found it in my bag!"
+    },
+    {
+     "id": "d",
+     "text": "The sun is hot."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-w-k-2-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T3b",
+   "standards": [
+    "W.K.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A child is telling about frogs: \"Frogs are animals. _____\" Which sentence tells a fact about frogs?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Let's go outside!"
+    },
+    {
+     "id": "b",
+     "text": "I want a cake."
+    },
+    {
+     "id": "c",
+     "text": "Frogs can jump far."
+    },
+    {
+     "id": "d",
+     "text": "My bike is blue."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-w-k-1-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T6b",
+   "standards": [
+    "W.K.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A child wrote: \"Dogs are the best pets. _____\" Which sentence gives a reason?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "I have a hat."
+    },
+    {
+     "id": "b",
+     "text": "Some cats are gray."
+    },
+    {
+     "id": "c",
+     "text": "Dogs love to play with you."
+    },
+    {
+     "id": "d",
+     "text": "It is Monday."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-w-k-3-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T1a",
+   "standards": [
+    "W.K.3"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Pip has his hat back. What could happen next in the story? Tell or write one or two sentences. Your teacher can write your words.",
+   "passage": "ek-lit1",
+   "answer": null,
+   "rubric": "2 points: Tells a next event that fits the story (for example, the wind comes again, or Pip and Duck play), in an order that makes sense.\n1 point: Tells something about Pip or Duck, but it does not follow from the end of the story.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "ek-w-k-2-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T3a",
+   "standards": [
+    "W.K.2",
+    "W.K.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Tell one thing you learned about frogs from \"From Egg to Frog.\" You can draw, tell or write. Your teacher can write your words.",
+   "passage": "ek-inf1",
+   "answer": null,
+   "rubric": "2 points: Tells a fact from the text (eggs in water, tadpoles have tails and gills, legs grow, frogs eat bugs, frogs jump) in a clear sentence.\n1 point: Tells about frogs, but the fact is not from the text or is not clear.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "ek-w-k-1-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c2",
+   "target": "E.GK.C2.T6a",
+   "standards": [
+    "W.K.1",
+    "W.K.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Do you like rainy days? Tell what you think and give one reason. You can tell or write. Your teacher can write your words.",
+   "answer": null,
+   "rubric": "2 points: Says what the child thinks and gives a reason that goes with it.\n1 point: Says what the child thinks but gives no reason, or the reason does not fit.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "ek-sl-k-2-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the steps for planting a bean in order.",
+   "passage": "ek-lis1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "Put the seed in a hole."
+    },
+    {
+     "id": "t2",
+     "text": "Fill the cup with soil."
+    },
+    {
+     "id": "t3",
+     "text": "Give the seed some water."
+    },
+    {
+     "id": "t4",
+     "text": "Put the cup by the window."
+    }
+   ],
+   "answer": [
+    "t2",
+    "t1",
+    "t3",
+    "t4"
+   ]
+  },
+  {
+   "id": "ek-sl-k-2-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does a seed need to grow?",
+   "passage": "ek-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "water and light"
+    },
+    {
+     "id": "b",
+     "text": "milk and bread"
+    },
+    {
+     "id": "c",
+     "text": "snow and ice"
+    },
+    {
+     "id": "d",
+     "text": "a hat and a coat"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-sl-k-2-03",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What might pop up out of the soil?",
+   "passage": "ek-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[sprout]]"
+    },
+    {
+     "id": "b",
+     "text": "[[flower]]"
+    },
+    {
+     "id": "c",
+     "text": "[[tree]]"
+    },
+    {
+     "id": "d",
+     "text": "[[apple]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-sl-k-3-01",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "When will the class draw a picture of the bean plant?",
+   "passage": "ek-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "never"
+    },
+    {
+     "id": "b",
+     "text": "only on the first day"
+    },
+    {
+     "id": "c",
+     "text": "every night"
+    },
+    {
+     "id": "d",
+     "text": "each Friday"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-sl-k-2-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What did Kit lose?",
+   "passage": "ek-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[mitten]]"
+    },
+    {
+     "id": "b",
+     "text": "[[cap]]"
+    },
+    {
+     "id": "c",
+     "text": "[[shoe]]"
+    },
+    {
+     "id": "d",
+     "text": "[[sock]]"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-sl-k-2-05",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How did Dog find the mitten?",
+   "passage": "ek-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "He sniffed with his nose."
+    },
+    {
+     "id": "b",
+     "text": "He saw it from a tree."
+    },
+    {
+     "id": "c",
+     "text": "He looked in a book."
+    },
+    {
+     "id": "d",
+     "text": "He asked Owl."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-sl-k-2-06",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where was the mitten?",
+   "passage": "ek-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "at the bottom of the hill"
+    },
+    {
+     "id": "b",
+     "text": "in Kit's house"
+    },
+    {
+     "id": "c",
+     "text": "by the snow cat"
+    },
+    {
+     "id": "d",
+     "text": "at the top of the hill"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "ek-sl-k-3-02",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c3",
+   "target": "E.GK.C3.T4",
+   "standards": [
+    "SL.K.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How did Kit feel at the end of the story?",
+   "passage": "ek-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "mad"
+    },
+    {
+     "id": "b",
+     "text": "cold"
+    },
+    {
+     "id": "c",
+     "text": "sad"
+    },
+    {
+     "id": "d",
+     "text": "happy"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "ek-ri-k-7-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c4",
+   "target": "E.GK.C4.T3",
+   "standards": [
+    "RI.K.7",
+    "W.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A class wants to learn what frogs eat. Which book should they use?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a book called \"Fun with Kites\""
+    },
+    {
+     "id": "b",
+     "text": "a book called \"Snow Day\""
+    },
+    {
+     "id": "c",
+     "text": "a book called \"What Frogs Eat\""
+    },
+    {
+     "id": "d",
+     "text": "a book called \"My Red Bike\""
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "ek-ri-k-1-04",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c4",
+   "target": "E.GK.C4.T2",
+   "standards": [
+    "RI.K.1",
+    "RI.K.7",
+    "W.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Mia wants to remember what she learned about tadpoles. What should she do?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "draw a kite"
+    },
+    {
+     "id": "b",
+     "text": "draw a tadpole and label its tail"
+    },
+    {
+     "id": "c",
+     "text": "sing a song about rain"
+    },
+    {
+     "id": "d",
+     "text": "read a book about trucks"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "ek-ri-k-1-05",
+   "subject": "ela",
+   "grade": "K",
+   "claim": "e-c4",
+   "target": "E.GK.C4.T4",
+   "standards": [
+    "RI.K.1",
+    "RI.K.9",
+    "W.K.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A class asks, \"How do frogs catch food?\" Which fact from \"From Egg to Frog\" answers the question?",
+   "passage": "ek-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "A tadpole has a tail to swim."
+    },
+    {
+     "id": "b",
+     "text": "Frogs lay their eggs in water."
+    },
+    {
+     "id": "c",
+     "text": "A frog catches a bug with its sticky tongue."
+    },
+    {
+     "id": "d",
+     "text": "A frog can live on land and in water."
+    }
+   ],
+   "answer": "c"
+  }
+ ]
+}

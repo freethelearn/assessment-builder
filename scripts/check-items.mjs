@@ -6,6 +6,8 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { onGrid, slotCount } from '../src/lib/graph.js';
+import { checkToken, tokensIn } from '../src/lib/pictures.js';
+import { ALL_GRADES, isYoung } from '../src/lib/grades.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const only = process.argv[2];
@@ -103,6 +105,7 @@ function checkDrag(w, it) {
     for (const x of a) if (!tids.includes(x)) bad(w, `answer ${x} is not a tile`);
     if (new Set(a).size !== a.length) bad(w, 'a tile is used twice in the answer');
     if (slotCount(it) !== a.length) bad(w, 'slots must equal the answer length');
+    if (tids.filter((x) => a.includes(x)).join() === a.join()) bad(w, 'the tiles start in the answer order; list them in a different order');
     for (const seq of it.alsoAccept || []) {
       if (!Array.isArray(seq) || seq.length !== a.length || seq.some((x) => !tids.includes(x)) || new Set(seq).size !== seq.length) bad(w, 'alsoAccept entries must be orders of the same length using each tile once');
     }
@@ -134,11 +137,24 @@ if (existsSync(pdir)) {
   }
 }
 
+// Every piece of text a student sees in a question, for the picture check.
+function textsOf(it) {
+  const out = [it.stem];
+  for (const c of it.choices || []) out.push(c.text);
+  for (const r of it.rows || []) out.push(r.text);
+  for (const t of it.tiles || []) out.push(t.text);
+  for (const b of it.bins || []) out.push(b.label);
+  for (const x of it.selectable || []) out.push(x.text);
+  for (const p of it.parts || []) { out.push(p.stem); for (const c of p.choices || []) out.push(c.text); }
+  return out;
+}
+
 const idir = join(root, 'content/items');
 for (const f of readdirSync(idir).filter((f) => f.endsWith('.json'))) {
   if (only && f !== `${only}.json`) continue;
   let data;
   try { data = JSON.parse(readFileSync(join(idir, f), 'utf8')); } catch (e) { bad(f, `not valid JSON: ${e.message}`); continue; }
+  if (!ALL_GRADES.includes(data.grade) || f !== `${data.subject}-${data.grade}.json`) { bad(f, `grade must be one of ${ALL_GRADES.join(', ')} ("K" for kindergarten) and match the file name`); continue; }
   const bp = JSON.parse(readFileSync(join(root, 'content/blueprints', `${data.subject}-${data.grade}.json`), 'utf8'));
   const targets = new Map();
   // A target's allowed depth-of-knowledge levels come from its "doks" text,
@@ -153,6 +169,11 @@ for (const f of readdirSync(idir).filter((f) => f.endsWith('.json'))) {
     if (ids.has(it.id)) bad(w, `duplicate id (also in ${ids.get(it.id)})`);
     ids.set(it.id, f);
     if (it.subject !== data.subject || it.grade !== data.grade) bad(w, 'subject or grade does not match the file');
+    if (it.type === 'full-write' && isYoung(it.grade)) bad(w, 'kindergarten to grade 2 use short answers, not full writes');
+    for (const text of textsOf(it)) for (const tok of tokensIn(text)) {
+      const msg = checkToken(tok.name, tok.arg);
+      if (msg) bad(w, msg);
+    }
     const t = targets.get(it.target);
     if (!t) bad(w, `unknown target ${it.target}`);
     else {

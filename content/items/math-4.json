@@ -1440,11 +1440,11 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "$\\frac{1}{8}$"},
-        {"id": "t2", "text": "$\\frac{2}{8}$"},
-        {"id": "t3", "text": "$\\frac{3}{8}$"},
+        {"id": "t5", "text": "$\\frac{6}{8}$"},
         {"id": "t4", "text": "$\\frac{4}{8}$"},
-        {"id": "t5", "text": "$\\frac{6}{8}$"}
+        {"id": "t3", "text": "$\\frac{3}{8}$"},
+        {"id": "t2", "text": "$\\frac{2}{8}$"},
+        {"id": "t1", "text": "$\\frac{1}{8}$"}
       ],
       "answer": ["t2","t3"],
       "alsoAccept": [["t3","t2"],["t1","t4"],["t4","t1"]],
@@ -1463,12 +1463,12 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "10"},
-        {"id": "t2", "text": "16"},
-        {"id": "t3", "text": "20"},
-        {"id": "t4", "text": "22"},
+        {"id": "t6", "text": "28"},
         {"id": "t5", "text": "24"},
-        {"id": "t6", "text": "28"}
+        {"id": "t4", "text": "22"},
+        {"id": "t3", "text": "20"},
+        {"id": "t2", "text": "16"},
+        {"id": "t1", "text": "10"}
       ],
       "answer": ["t1","t2","t4","t6"],
       "explanation": "4, 10, 16, 22, 28. Each number is 6 more than the one before."

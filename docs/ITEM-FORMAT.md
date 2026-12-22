@@ -18,7 +18,7 @@ Every question lives in a plain JSON file under `content/items/`, one file per s
 |---|---|---|
 | `id` | yes | Unique, lowercase, e.g. `m4-oa-a1-03` or `e6-lit1-05`. Never reuse an id. |
 | `subject` | yes | `math` or `ela` |
-| `grade` | yes | 3 to 8 |
+| `grade` | yes | `"K"` for kindergarten, or 1 to 8 or 11 as a number. It must match the file name (`math-K.json`, `ela-11.json`). |
 | `claim` | yes | CAASPP claim slug from `content/blueprints/<subject>-<grade>.json`, e.g. `m-c1` |
 | `target` | yes | Target code from the same file, e.g. `M.G4.C1.TA` |
 | `standards` | yes | One or more CCSS codes listed under that target, e.g. `["4.OA.A.1"]` |
@@ -40,7 +40,7 @@ Every question lives in a plain JSON file under `content/items/`, one file per s
 - `short-text`: a few sentences typed. `answer` is null; `rubric` is required (2 points, with what earns 2, 1, 0).
 - `ebsr` (evidence-based selected response, ELA): two parts. `parts: [{stem, choices, answer}, {stem, choices, answer}]`. Part B asks for the evidence that supports Part A. Each part's `answer` is a choice id or a list of ids.
 - `hot-text` (ELA): the student selects sentences from a short excerpt. `selectable` is a list of sentences `[{"id": "s1", "text": "..."}]`; `answer` is a list of the correct ids.
-- `full-write` (ELA): an essay or narrative prompt. `answer` is null; `rubric` is required.
+- `full-write` (ELA): an essay or narrative prompt. `answer` is null; `rubric` is required. A built assessment always puts the full write last; if it names a `passage`, students see that passage again beside the prompt. Kindergarten to grade 2 have no full writes; use `short-text` instead.
 - `drag-drop`: the student moves tiles. Two modes, below. Scored automatically, 1 point.
 - `graphing` (math): the student places points on a grid or number line, sets bar heights, or adds X marks to a line plot. Scored automatically, 1 point, below.
 
@@ -86,7 +86,37 @@ Every graph can also be answered with the keyboard: typed coordinates or numbers
 - Math between dollar signs, KaTeX syntax: `$\frac{3}{4}$`, `$4 \times 6$`, `$x^2$`. Keep it to what a grade-level student would see on paper.
 - A simple table: lines starting with `|`, as in Markdown.
 - A blank line starts a new paragraph.
-- No pictures. Write questions that work in words, numbers, tables and the graphs above.
+- Pictures come only from the built-in set below. There are no image files: every picture is drawn in the browser, so it prints and works offline.
+
+### Pictures (any grade, made for kindergarten to grade 2)
+
+Write a picture as `[[name]]` or `[[name:details]]` in a stem, a choice, a matching row or a drag and drop tile. A choice that is only one picture shows as a large picture card.
+
+| token | draws | example |
+|---|---|---|
+| `[[apple:7]]` | 1 to 20 objects in rows of five, so they can be counted. Objects: apple, banana, pear, strawberry, carrot, cookie, cupcake, egg, bread, pizza, milk, cup, star, ball, balloon, kite, drum, bell, book, pencil, crayon, scissors, bag, key, cap, sock, shoe, mitten, coat, umbrella, house, bed, chair, car, bus, truck, train, boat, bike, plane, rocket, cat, dog, pig, cow, hen, sheep, horse, rabbit, mouse, bear, frog, duck, bird, owl, penguin, fish, whale, crab, octopus, turtle, snail, ant, bee, ladybug, butterfly, caterpillar, spider, shell, flower, tree, leaf, sprout, cactus, sun, moon, cloud, rain, snowflake, rainbow, tent, gift, paint | `[[frog:3]]` |
+| `[[tenframe:n]]` | a ten frame (two frames past 10), n from 0 to 20 | `[[tenframe:13]]` |
+| `[[blocks:t,o]]`, `[[blocks:h,t,o]]` | base ten blocks, each 0 to 9 | `[[blocks:2,4]]` |
+| `[[clock:H:MM]]` | an analog clock, minutes in fives | `[[clock:3:30]]` |
+| `[[coins:q,d,n,p,b]]` | coins and a one dollar bill (`b`), listed in any order and repeated as needed | `[[coins:q,q,d,p]]` |
+| `[[shape:name]]` | circle, square, triangle, rectangle, hexagon, trapezoid, rhombus, pentagon, oval, halfcircle, cube, cone, cylinder, sphere; an optional turn in degrees | `[[shape:hexagon]]` |
+| `[[parts:shape:n:shaded]]` | a rect, circle or square cut into n parts (add `-unequal` for unequal parts), some shaded | `[[parts:circle:4:1]]` |
+| `[[grid:r:c]]` | a rectangle of rows and columns, 1 to 8 | `[[grid:3:4]]` |
+| `[[bar:len:label]]`, `[[cubes:n]]`, `[[ruler:len:in]]` | a bar, a train of cubes, or a ruler, for measuring | `[[ruler:6:in]]` |
+| `[[tally:n]]` | tally marks, 1 to 30 | `[[tally:7]]` |
+
+Screen readers and the "Read to me" voice say "picture of apples" or "picture of a clock", never the count, time or value, because that is often the answer. A teacher reading aloud should do the same. `npm run check` rejects an unknown picture or a count out of range.
+
+### Kindergarten to grade 2
+
+- No `full-write`; use `short-text` with a 2-point rubric, and say the teacher can write the student's words.
+- Keep stems to one or two short sentences. The student view reads each stem aloud on request, so write what a teacher would say.
+- Typed number answers get a number keypad on screen. Choices that are pictures show as large cards.
+- Passages are short and decodable-leaning. A poem is a literary passage with `"form": "poem"`.
+
+### Grade 11 codes
+
+High school math uses the official dotted codes with the conceptual category first: `HSA.SSE.A.1`, `HSF.IF.C.7a`, `HSG.SRT.C.8`, `HSS.ID.A.2`, `HSN.RN.A.1`. ELA uses the 11-12 band: `RL.11-12.2`, `L.11-12.4.a`.
 
 ## A passage
 
@@ -106,7 +136,7 @@ Passage files hold a list: `{"grade": 6, "passages": [ ... ]}`. One passage:
 
 `kind` is `literary`, `informational` or `listening`.
 
-Optional fields: `"form": "drama"` labels a literary passage as a play (students see "Read the play"); `"sources"` is a list of where the facts in an informational passage were checked. Paragraphs may use `**bold**` and `*italic*`, for example for speaker names and stage directions.
+Optional fields: `"form": "drama"` labels a literary passage as a play (students see "Read the play"), and `"form": "poem"` labels it a poem, with each paragraph a stanza whose line breaks (`\n`) are kept; `"sources"` is a list of where the facts in an informational passage were checked. Paragraphs may use `**bold**` and `*italic*`, for example for speaker names and stage directions.
 
 ### Listening passages (CAASPP Claim 3)
 

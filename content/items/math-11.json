@@ -1,0 +1,4850 @@
+{
+ "subject": "math",
+ "grade": 11,
+ "items": [
+  {
+   "id": "m11-hsn-rn-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression is equal to $8^{\\frac{1}{3}}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\frac{8}{3}$"
+    },
+    {
+     "id": "b",
+     "text": "$8^3$"
+    },
+    {
+     "id": "c",
+     "text": "$\\sqrt[3]{8}$"
+    },
+    {
+     "id": "d",
+     "text": "$\\sqrt{8}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsn-rn-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why does it make sense to define $5^{\\frac{1}{2}}$ as $\\sqrt{5}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Because $\\left(5^{\\frac{1}{2}}\\right)^2 = 5^{\\frac{1}{2} \\cdot 2} = 5$, so $5^{\\frac{1}{2}}$ is a number whose square is 5."
+    },
+    {
+     "id": "b",
+     "text": "Because $5^{\\frac{1}{2}} = 5 \\div 2$."
+    },
+    {
+     "id": "c",
+     "text": "Because a power of one half always halves a number."
+    },
+    {
+     "id": "d",
+     "text": "Because half of 5 is 2.5."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsn-rn-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is the value of $16^{\\frac{3}{4}}$?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m11-hsn-rn-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.1"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "For $x > 0$, is the expression equivalent to $x^{\\frac{2}{3}}$?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$\\sqrt[3]{x^2}$"
+    },
+    {
+     "id": "r2",
+     "text": "$\\left(\\sqrt[3]{x}\\right)^2$"
+    },
+    {
+     "id": "r3",
+     "text": "$\\sqrt{x^3}$"
+    },
+    {
+     "id": "r4",
+     "text": "$\\frac{x^2}{3}$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "No",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "m11-hsn-rn-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "For $x > 0$, which expression is equivalent to $\\sqrt{x^5}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$x^{10}$"
+    },
+    {
+     "id": "b",
+     "text": "$x^{\\frac{5}{2}}$"
+    },
+    {
+     "id": "c",
+     "text": "$x^{\\frac{2}{5}}$"
+    },
+    {
+     "id": "d",
+     "text": "$x^3$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsn-rn-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "For $x > 0$, which expression is equivalent to $\\left(27x^6\\right)^{\\frac{1}{3}}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$9x^{18}$"
+    },
+    {
+     "id": "b",
+     "text": "$3x^2$"
+    },
+    {
+     "id": "c",
+     "text": "$9x^2$"
+    },
+    {
+     "id": "d",
+     "text": "$3x^3$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsn-rn-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "For $x > 0$, $\\sqrt[4]{x^3} \\cdot x^{\\frac{1}{4}} = x^n$. What is the value of $n$?",
+   "answer": [
+    "1"
+   ]
+  },
+  {
+   "id": "m11-hsn-rn-a-2-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TA",
+   "standards": [
+    "HSN.RN.A.2"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Which expressions are equal to $2^{\\frac{3}{2}}$? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\sqrt{8}$"
+    },
+    {
+     "id": "b",
+     "text": "$\\sqrt[3]{4}$"
+    },
+    {
+     "id": "c",
+     "text": "$3$"
+    },
+    {
+     "id": "d",
+     "text": "$2\\sqrt{2}$"
+    },
+    {
+     "id": "e",
+     "text": "$\\left(\\sqrt{2}\\right)^3$"
+    }
+   ],
+   "answer": [
+    "a",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "m11-hsn-rn-b-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TB",
+   "standards": [
+    "HSN.RN.B.3"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the value rational or irrational?",
+   "columns": [
+    "Rational",
+    "Irrational"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$\\frac{1}{2} + \\frac{3}{4}$"
+    },
+    {
+     "id": "r2",
+     "text": "$3 + \\sqrt{2}$"
+    },
+    {
+     "id": "r3",
+     "text": "$\\sqrt{2} \\cdot \\sqrt{2}$"
+    },
+    {
+     "id": "r4",
+     "text": "$4\\pi$"
+    }
+   ],
+   "answer": {
+    "r1": "Rational",
+    "r2": "Irrational",
+    "r3": "Rational",
+    "r4": "Irrational"
+   }
+  },
+  {
+   "id": "m11-hsn-rn-b-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TB",
+   "standards": [
+    "HSN.RN.B.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Lena says the sum of a rational number and an irrational number is always irrational. Which argument shows why?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is not true; the sum is always rational."
+    },
+    {
+     "id": "b",
+     "text": "If $r + x = q$ with $r$ and $q$ rational, then $x = q - r$ would be rational, but $x$ is irrational."
+    },
+    {
+     "id": "c",
+     "text": "Irrational numbers are always larger than rational numbers."
+    },
+    {
+     "id": "d",
+     "text": "Rational numbers are whole numbers, so adding one changes nothing."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsn-rn-b-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TB",
+   "standards": [
+    "HSN.RN.B.3"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Let $a$ be a nonzero rational number. Which products are always irrational? Select all that apply.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$a\\pi$"
+    },
+    {
+     "id": "b",
+     "text": "$a \\cdot 0$"
+    },
+    {
+     "id": "c",
+     "text": "$a^2$"
+    },
+    {
+     "id": "d",
+     "text": "$a\\sqrt{3}$"
+    },
+    {
+     "id": "e",
+     "text": "$a \\cdot \\frac{2}{3}$"
+    }
+   ],
+   "answer": [
+    "a",
+    "d"
+   ]
+  },
+  {
+   "id": "m11-hsn-q-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A car travels 150 miles in 2.5 hours. Which gives its average speed with the correct units?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "60 miles per hour"
+    },
+    {
+     "id": "b",
+     "text": "375 miles per hour"
+    },
+    {
+     "id": "c",
+     "text": "0.0167 miles per hour"
+    },
+    {
+     "id": "d",
+     "text": "60 hours per mile"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsn-q-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A recipe uses 3 cups of flour per batch. Flour costs 40 cents per cup. How many dollars does the flour for 5 batches cost?",
+   "answer": [
+    "6",
+    "6.00"
+   ]
+  },
+  {
+   "id": "m11-hsn-q-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A graph shows distance in meters on the vertical axis and time in seconds on the horizontal axis. What are the units of the slope?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "meters times seconds"
+    },
+    {
+     "id": "b",
+     "text": "seconds per meter"
+    },
+    {
+     "id": "c",
+     "text": "meters per second"
+    },
+    {
+     "id": "d",
+     "text": "meters"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsn-q-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A city wants to compare how busy two roads are. Which quantity is most useful?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the length of each road in miles"
+    },
+    {
+     "id": "b",
+     "text": "the average number of cars per hour on each road"
+    },
+    {
+     "id": "c",
+     "text": "the number of signs on each road"
+    },
+    {
+     "id": "d",
+     "text": "the year each road was built"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsn-q-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which quantity best describes how crowded a park is?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "people per acre"
+    },
+    {
+     "id": "b",
+     "text": "total acres"
+    },
+    {
+     "id": "c",
+     "text": "trees per person"
+    },
+    {
+     "id": "d",
+     "text": "acres per tree"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsn-q-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A runner wants one number that tells how fast she ran a race. Which quantity is the best choice?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "miles run per week"
+    },
+    {
+     "id": "b",
+     "text": "total minutes run per week"
+    },
+    {
+     "id": "c",
+     "text": "minutes per mile for the race"
+    },
+    {
+     "id": "d",
+     "text": "number of races this year"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsn-q-a-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A tape measure is marked in sixteenths of an inch. Which length is reported with an appropriate level of accuracy?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$35\\frac{3}{16}$ inches"
+    },
+    {
+     "id": "b",
+     "text": "35 inches exactly"
+    },
+    {
+     "id": "c",
+     "text": "about 3 feet"
+    },
+    {
+     "id": "d",
+     "text": "35.18752 inches"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsn-q-a-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A store sells 3 pens for 2 dollars. Which price for one pen makes the most sense to report?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "66.6666667 cents"
+    },
+    {
+     "id": "b",
+     "text": "about 60 cents"
+    },
+    {
+     "id": "c",
+     "text": "about 67 cents"
+    },
+    {
+     "id": "d",
+     "text": "1 dollar"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsn-q-a-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TC",
+   "standards": [
+    "HSN.Q.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A scale reads mass to the nearest 0.1 gram. Which reported mass is appropriate?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "12.40000 g"
+    },
+    {
+     "id": "b",
+     "text": "12.4 g"
+    },
+    {
+     "id": "c",
+     "text": "12.4372 g"
+    },
+    {
+     "id": "d",
+     "text": "12 kg"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-sse-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The expression $500(1.03)^t$ gives a savings balance, in dollars, after $t$ years. What does 1.03 tell you?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The starting balance is 1.03 dollars."
+    },
+    {
+     "id": "b",
+     "text": "The balance grows by 1.03 dollars each year."
+    },
+    {
+     "id": "c",
+     "text": "The balance grows 103% each year."
+    },
+    {
+     "id": "d",
+     "text": "The balance grows 3% each year."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The cost in dollars to rent a van and drive it $m$ miles is $C = 25 + 0.15m$. What does 25 represent?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the total cost of the trip"
+    },
+    {
+     "id": "b",
+     "text": "the number of miles driven"
+    },
+    {
+     "id": "c",
+     "text": "the cost per mile"
+    },
+    {
+     "id": "d",
+     "text": "a fixed charge before any miles are driven"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1a"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "The height in feet of a ball $t$ seconds after it is thrown is $h = -16t^2 + 48t + 6$. Match each part of the expression to what it means.",
+   "columns": [
+    "starting height",
+    "starting upward speed",
+    "effect of gravity"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$6$"
+    },
+    {
+     "id": "r2",
+     "text": "$48$"
+    },
+    {
+     "id": "r3",
+     "text": "$-16$"
+    }
+   ],
+   "answer": {
+    "r1": "starting height",
+    "r2": "starting upward speed",
+    "r3": "effect of gravity"
+   }
+  },
+  {
+   "id": "m11-hsa-sse-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "In $P(1 + r)^n$, $P$ is positive and $r > 0$. As $n$ increases, what happens to the value of the expression?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It cannot be known without a value for $P$."
+    },
+    {
+     "id": "b",
+     "text": "It decreases, because $r$ is small."
+    },
+    {
+     "id": "c",
+     "text": "It increases, because $1 + r$ is greater than 1."
+    },
+    {
+     "id": "d",
+     "text": "It stays equal to $P$."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-sse-a-1-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is the greatest value of $\\frac{100}{1 + x^2}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "50, when $x = 1$"
+    },
+    {
+     "id": "b",
+     "text": "100, when $x = 0$"
+    },
+    {
+     "id": "c",
+     "text": "1, when $x = 99$"
+    },
+    {
+     "id": "d",
+     "text": "It has no greatest value."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-sse-a-1-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.1",
+    "HSA.SSE.A.1b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The expression $(x - 3)^2 + 5$ is always greater than or equal to what number?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "-3"
+    },
+    {
+     "id": "b",
+     "text": "0"
+    },
+    {
+     "id": "c",
+     "text": "3"
+    },
+    {
+     "id": "d",
+     "text": "5"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression is equivalent to $x^4 - 81$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(x - 3)^4$"
+    },
+    {
+     "id": "b",
+     "text": "$(x^2 - 9)^2$"
+    },
+    {
+     "id": "c",
+     "text": "$(x^2 + 9)^2$"
+    },
+    {
+     "id": "d",
+     "text": "$(x^2 + 9)(x + 3)(x - 3)$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression is equivalent to $49 - y^2$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(y - 7)(y + 7)$"
+    },
+    {
+     "id": "b",
+     "text": "$49(1 - y)$"
+    },
+    {
+     "id": "c",
+     "text": "$(7 - y)^2$"
+    },
+    {
+     "id": "d",
+     "text": "$(7 - y)(7 + y)$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TD",
+   "standards": [
+    "HSA.SSE.A.2"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the expression equivalent to $4x^2 - 9$?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$(2x - 3)(2x + 3)$"
+    },
+    {
+     "id": "r2",
+     "text": "$(2x)^2 - 3^2$"
+    },
+    {
+     "id": "r3",
+     "text": "$(4x - 9)(x + 1)$"
+    },
+    {
+     "id": "r4",
+     "text": "$(2x - 3)^2$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "No",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "m11-hsa-sse-b-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The height of a ball is $h(t) = -5t^2 + 20t$. Which form of $h(t)$ shows when the ball is at height 0?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$h(t) = -5t^2 + 20t + 0$"
+    },
+    {
+     "id": "b",
+     "text": "$h(t) = -5(t - 2)^2 + 20$"
+    },
+    {
+     "id": "c",
+     "text": "$h(t) = 5t(4 + t)$"
+    },
+    {
+     "id": "d",
+     "text": "$h(t) = -5t(t - 4)$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-sse-b-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3a"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Factor to find the zeros of $f(x) = x^2 - x - 12$. Select all the zeros.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "-4"
+    },
+    {
+     "id": "b",
+     "text": "-3"
+    },
+    {
+     "id": "c",
+     "text": "3"
+    },
+    {
+     "id": "d",
+     "text": "4"
+    },
+    {
+     "id": "e",
+     "text": "12"
+    }
+   ],
+   "answer": [
+    "b",
+    "d"
+   ]
+  },
+  {
+   "id": "m11-hsa-sse-b-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3a"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "$x^2 + 7x + 10 = (x + 2)(x + a)$. What is the value of $a$?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "m11-hsa-sse-b-3-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which form of $f(x) = x^2 - 6x + 11$ shows its minimum value?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$f(x) = x(x - 6) + 11$"
+    },
+    {
+     "id": "b",
+     "text": "$f(x) = (x + 3)^2 + 2$"
+    },
+    {
+     "id": "c",
+     "text": "$f(x) = (x - 3)^2 + 2$"
+    },
+    {
+     "id": "d",
+     "text": "$f(x) = (x - 6)^2 + 11$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-sse-b-3-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3b"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Complete the square. What is the minimum value of $g(x) = x^2 + 4x + 9$?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "m11-hsa-sse-b-3-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3b"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "$-x^2 + 8x - 10 = -(x - 4)^2 + k$. What is the value of $k$?",
+   "answer": [
+    "6"
+   ]
+  },
+  {
+   "id": "m11-hsa-sse-b-3-07",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3c"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "An amount grows by a factor of $1.2^t$, where $t$ is in years. Which expression shows the growth per month, and about what is the monthly rate?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\left(1.2^{\\frac{1}{12}}\\right)^{12t}$, about 1.5% per month"
+    },
+    {
+     "id": "b",
+     "text": "$1.2^{12t}$, 20% per month"
+    },
+    {
+     "id": "c",
+     "text": "$1.2^{\\frac{t}{12}}$, 20% per month"
+    },
+    {
+     "id": "d",
+     "text": "$\\left(\\frac{1.2}{12}\\right)^{12t}$, about 10% per month"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-sse-b-3-08",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression is equivalent to $9^x$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$27^{\\frac{x}{3}}$"
+    },
+    {
+     "id": "b",
+     "text": "$3^{\\frac{x}{2}}$"
+    },
+    {
+     "id": "c",
+     "text": "$3^{2x}$"
+    },
+    {
+     "id": "d",
+     "text": "$3^{x + 2}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-sse-b-3-09",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.3",
+    "HSA.SSE.B.3c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A population is modeled by $P = 800(0.5)^{\\frac{t}{6}}$, where $t$ is in years. What does the expression show?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The population falls 6% each year."
+    },
+    {
+     "id": "b",
+     "text": "The population halves every year."
+    },
+    {
+     "id": "c",
+     "text": "The population halves every 6 years."
+    },
+    {
+     "id": "d",
+     "text": "The population doubles every 6 years."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-sse-b-4-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression gives the sum of the 10 terms $3 + 6 + 12 + \\dots + 3 \\cdot 2^9$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$10 \\cdot 3$"
+    },
+    {
+     "id": "b",
+     "text": "$\\frac{3(1 - 2^{9})}{1 - 2}$"
+    },
+    {
+     "id": "c",
+     "text": "$\\frac{3(1 - 2^{10})}{1 - 2}$"
+    },
+    {
+     "id": "d",
+     "text": "$3 \\cdot 2^{10}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-sse-b-4-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is the sum $1 + 3 + 9 + 27 + 81$?",
+   "answer": [
+    "121"
+   ]
+  },
+  {
+   "id": "m11-hsa-sse-b-4-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TE",
+   "standards": [
+    "HSA.SSE.B.4"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A savings plan puts away 100 dollars the first month, and each month 10% more than the month before. Use $S_n = \\frac{a(1 - r^n)}{1 - r}$. How many dollars are saved in the first 3 months?",
+   "answer": [
+    "331"
+   ]
+  },
+  {
+   "id": "m11-hsa-apr-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TF",
+   "standards": [
+    "HSA.APR.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Add: $(3x^2 - 2x + 5) + (x^2 + 4x - 7)$",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$4x^2 + 2x + 12$"
+    },
+    {
+     "id": "b",
+     "text": "$4x^2 + 2x - 2$"
+    },
+    {
+     "id": "c",
+     "text": "$3x^4 + 2x - 2$"
+    },
+    {
+     "id": "d",
+     "text": "$4x^2 - 6x - 2$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-apr-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TF",
+   "standards": [
+    "HSA.APR.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Multiply: $(2x + 3)(x - 4)$",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$2x^2 + 11x - 12$"
+    },
+    {
+     "id": "b",
+     "text": "$2x^2 - 5x - 12$"
+    },
+    {
+     "id": "c",
+     "text": "$2x^2 - 5x + 12$"
+    },
+    {
+     "id": "d",
+     "text": "$2x^2 - 12$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-apr-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TF",
+   "standards": [
+    "HSA.APR.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Subtract: $(5x^2 - x + 1) - (2x^2 + 3x - 4)$",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$3x^2 - 4x - 3$"
+    },
+    {
+     "id": "b",
+     "text": "$3x^2 + 2x - 3$"
+    },
+    {
+     "id": "c",
+     "text": "$3x^2 - 4x + 5$"
+    },
+    {
+     "id": "d",
+     "text": "$7x^2 + 2x - 3$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-ced-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A gym charges 30 dollars to join and 15 dollars a month. Kai can spend at most 180 dollars. Which inequality gives the number of months, $m$, he can pay for?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$30 + 15m \\ge 180$"
+    },
+    {
+     "id": "b",
+     "text": "$30 + 15m \\le 180$"
+    },
+    {
+     "id": "c",
+     "text": "$15 + 30m < 180$"
+    },
+    {
+     "id": "d",
+     "text": "$30m + 15 \\le 180$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-ced-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.1"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A phone plan costs 20 dollars a month plus 5 cents per text. Last month the bill was 27.50 dollars. Write and solve an equation. How many texts were sent?",
+   "answer": [
+    "150"
+   ]
+  },
+  {
+   "id": "m11-hsa-ced-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A rectangle is 3 units longer than it is wide. Its area is 40 square units. Which equation can be used to find the width, $w$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$w(w + 3) = 40$"
+    },
+    {
+     "id": "b",
+     "text": "$3w = 40$"
+    },
+    {
+     "id": "c",
+     "text": "$2w + 2(w + 3) = 40$"
+    },
+    {
+     "id": "d",
+     "text": "$w + 3 = 40$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A plumber charges 60 dollars per visit plus 45 dollars per hour. Which equation gives the total cost $C$ for a visit of $h$ hours?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$C = 60 + 45h$"
+    },
+    {
+     "id": "b",
+     "text": "$C = 105h$"
+    },
+    {
+     "id": "c",
+     "text": "$C = 45 + 60h$"
+    },
+    {
+     "id": "d",
+     "text": "$h = 60 + 45C$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.2"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Graph the line $y = 2x - 1$.",
+   "graph": {
+    "kind": "line",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     0,
+     -1
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsa-ced-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A bacteria count starts at 200 and doubles every hour. Which equation gives the count $N$ after $t$ hours?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$N = 200 \\cdot 2^t$"
+    },
+    {
+     "id": "b",
+     "text": "$N = 200 + 2t$"
+    },
+    {
+     "id": "c",
+     "text": "$N = 200t^2$"
+    },
+    {
+     "id": "d",
+     "text": "$N = 2 \\cdot 200^t$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A baker has 24 cups of flour. Each loaf of bread uses 3 cups and each batch of muffins uses 2 cups. Let $b$ be loaves and $m$ be batches. Which inequality is the flour constraint?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$3b + 2m \\le 24$"
+    },
+    {
+     "id": "b",
+     "text": "$3b + 2m \\ge 24$"
+    },
+    {
+     "id": "c",
+     "text": "$2b + 3m \\le 24$"
+    },
+    {
+     "id": "d",
+     "text": "$b + m \\le 24$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.3"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "A club sells student tickets for 5 dollars and adult tickets for 8 dollars. It needs at least 400 dollars and can sell at most 70 tickets. Does the combination meet both constraints?",
+   "columns": [
+    "Meets both",
+    "Does not"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "40 student tickets and 25 adult tickets"
+    },
+    {
+     "id": "r2",
+     "text": "60 student tickets and 5 adult tickets"
+    },
+    {
+     "id": "r3",
+     "text": "20 student tickets and 40 adult tickets"
+    },
+    {
+     "id": "r4",
+     "text": "10 student tickets and 65 adult tickets"
+    }
+   ],
+   "answer": {
+    "r1": "Meets both",
+    "r2": "Does not",
+    "r3": "Meets both",
+    "r4": "Does not"
+   }
+  },
+  {
+   "id": "m11-hsa-ced-a-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A budget is modeled by $2x + y \\le 10$, with $x \\ge 0$ and $y \\ge 0$. Which point is **not** a possible solution?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(4, 3)$"
+    },
+    {
+     "id": "b",
+     "text": "$(0, 10)$"
+    },
+    {
+     "id": "c",
+     "text": "$(3, 4)$"
+    },
+    {
+     "id": "d",
+     "text": "$(2, 5)$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-4-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $A = \\frac{1}{2}bh$ for $h$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$h = \\frac{2A}{b}$"
+    },
+    {
+     "id": "b",
+     "text": "$h = \\frac{A}{2b}$"
+    },
+    {
+     "id": "c",
+     "text": "$h = 2Ab$"
+    },
+    {
+     "id": "d",
+     "text": "$h = \\frac{b}{2A}$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-ced-a-4-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $d = rt$ for $r$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$r = d - t$"
+    },
+    {
+     "id": "b",
+     "text": "$r = \\frac{d}{t}$"
+    },
+    {
+     "id": "c",
+     "text": "$r = dt$"
+    },
+    {
+     "id": "d",
+     "text": "$r = \\frac{t}{d}$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-ced-a-4-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TG",
+   "standards": [
+    "HSA.CED.A.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $P = 2l + 2w$ for $w$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$w = \\frac{P - 2l}{2}$"
+    },
+    {
+     "id": "b",
+     "text": "$w = P - 2l$"
+    },
+    {
+     "id": "c",
+     "text": "$w = 2P - l$"
+    },
+    {
+     "id": "d",
+     "text": "$w = \\frac{P}{2} - 2l$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.1"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the steps for solving $3(x - 2) = 12$ in order. One step is not used.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "Divide both sides by 3: $x = 6$"
+    },
+    {
+     "id": "t2",
+     "text": "Subtract 6 from both sides: $3x = 6$"
+    },
+    {
+     "id": "t3",
+     "text": "Add 6 to both sides: $3x = 18$"
+    },
+    {
+     "id": "t4",
+     "text": "Use the distributive property: $3x - 6 = 12$"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t3",
+    "t1"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Mia solves $5x + 4 = 2x + 19$. Her first step gives $3x + 4 = 19$. What justifies this step?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The distributive property."
+    },
+    {
+     "id": "b",
+     "text": "The commutative property of addition."
+    },
+    {
+     "id": "c",
+     "text": "Multiplying both sides by $2x$."
+    },
+    {
+     "id": "d",
+     "text": "Subtracting $2x$ from both sides keeps the two sides equal."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-rei-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.1"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the step justified by the reason given?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "From $2x = 10$ to $x = 5$, by dividing both sides by 2"
+    },
+    {
+     "id": "r2",
+     "text": "From $x + 7 = 12$ to $x = 19$, by adding 7 to both sides"
+    },
+    {
+     "id": "r3",
+     "text": "From $4(x + 1) = 20$ to $4x + 4 = 20$, by the distributive property"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes"
+   }
+  },
+  {
+   "id": "m11-hsa-rei-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Solve $\\sqrt{x + 3} = x - 3$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$x = 1$ only"
+    },
+    {
+     "id": "b",
+     "text": "$x = 6$ only"
+    },
+    {
+     "id": "c",
+     "text": "There is no solution."
+    },
+    {
+     "id": "d",
+     "text": "$x = 1$ and $x = 6$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-rei-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Solve $\\frac{x + 2}{x - 1} = 3$.",
+   "answer": [
+    "2.5",
+    "5/2"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TH",
+   "standards": [
+    "HSA.REI.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why does $\\sqrt{2x - 1} = -3$ have no solution?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "A principal square root is never negative, so the value from squaring both sides does not check."
+    },
+    {
+     "id": "b",
+     "text": "It does have a solution: $x = 5$."
+    },
+    {
+     "id": "c",
+     "text": "Because $2x - 1$ is always negative."
+    },
+    {
+     "id": "d",
+     "text": "Because $x$ would have to be 0."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-b-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Solve $4(x - 3) + 2 = 2x + 8$.",
+   "answer": [
+    "9"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-b-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $-3x + 7 > 22$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$x < 5$"
+    },
+    {
+     "id": "b",
+     "text": "$x > -5$"
+    },
+    {
+     "id": "c",
+     "text": "$x > 5$"
+    },
+    {
+     "id": "d",
+     "text": "$x < -5$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-rei-b-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "Solve $\\frac{2}{3}x - 5 = 7$.",
+   "answer": [
+    "18"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-b-3-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $5 - 2(a + 1) \\ge 9$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$a \\le -3$"
+    },
+    {
+     "id": "b",
+     "text": "$a \\ge -3$"
+    },
+    {
+     "id": "c",
+     "text": "$a \\le 3$"
+    },
+    {
+     "id": "d",
+     "text": "$a \\ge -6$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-b-4-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Completing the square turns $x^2 + 10x + 7 = 0$ into which equation?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(x + 10)^2 = 93$"
+    },
+    {
+     "id": "b",
+     "text": "$(x - 5)^2 = 18$"
+    },
+    {
+     "id": "c",
+     "text": "$(x + 5)^2 = 18$"
+    },
+    {
+     "id": "d",
+     "text": "$(x + 5)^2 = 32$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-rei-b-4-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The quadratic formula comes from which process?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "graphing a line"
+    },
+    {
+     "id": "b",
+     "text": "completing the square on $ax^2 + bx + c = 0$"
+    },
+    {
+     "id": "c",
+     "text": "factoring $x^2 - 1$"
+    },
+    {
+     "id": "d",
+     "text": "the Pythagorean theorem"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-rei-b-4-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4a"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "$x^2 - 8x + c$ is a perfect square trinomial. What is the value of $c$?",
+   "answer": [
+    "16"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-b-4-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4b"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Solve $x^2 = 49$. Select all solutions.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "-7"
+    },
+    {
+     "id": "b",
+     "text": "0"
+    },
+    {
+     "id": "c",
+     "text": "7"
+    },
+    {
+     "id": "d",
+     "text": "24.5"
+    },
+    {
+     "id": "e",
+     "text": "49"
+    }
+   ],
+   "answer": [
+    "a",
+    "c"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-b-4-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Solve $2x^2 - 3x - 2 = 0$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$x = 2$ or $x = -\\frac{1}{2}$"
+    },
+    {
+     "id": "b",
+     "text": "$x = -2$ or $x = \\frac{1}{2}$"
+    },
+    {
+     "id": "c",
+     "text": "$x = 2$ only"
+    },
+    {
+     "id": "d",
+     "text": "$x = 1$ or $x = -2$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-b-4-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The equation $x^2 + 2x + 5 = 0$ has a discriminant of $-16$. What does this tell you?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It has no real solutions; its solutions are $x = -1 \\pm 2i$."
+    },
+    {
+     "id": "b",
+     "text": "It has exactly one real solution."
+    },
+    {
+     "id": "c",
+     "text": "It has two real solutions."
+    },
+    {
+     "id": "d",
+     "text": "Its solution is $x = -16$."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-b-4-07",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4b"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is the positive solution of $x^2 - 2x - 15 = 0$?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-d-10-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.10"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which point is on the graph of $y = 3x - 2$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(0, 2)$"
+    },
+    {
+     "id": "b",
+     "text": "$(1, -1)$"
+    },
+    {
+     "id": "c",
+     "text": "$(2, 4)$"
+    },
+    {
+     "id": "d",
+     "text": "$(4, 2)$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-rei-d-10-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.10"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot the point on the graph of $y = x^2 - 1$ that has $x = 2$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-d-10-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.10"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does the graph of an equation in two variables show?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "all of the solutions of the equation, plotted as points"
+    },
+    {
+     "id": "b",
+     "text": "one solution of the equation"
+    },
+    {
+     "id": "c",
+     "text": "only the $y$-intercept"
+    },
+    {
+     "id": "d",
+     "text": "only the slope"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsa-rei-d-11-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.11"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The graphs of $y = 2x + 1$ and $y = -x + 7$ cross at $(2, 5)$. What does $x = 2$ tell you?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It means both lines have $y = 2$."
+    },
+    {
+     "id": "b",
+     "text": "It is the solution of $2x + 1 = -x + 7$."
+    },
+    {
+     "id": "c",
+     "text": "It is the slope of both lines."
+    },
+    {
+     "id": "d",
+     "text": "It is where both lines cross the $y$-axis."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-rei-d-11-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.11"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "The lines $y = x + 1$ and $y = -2x + 4$ cross at one point. Plot that point.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-d-11-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.11"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Use the table.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $f(x) = 2^x$ | 1 | 2 | 4 | 8 |\n| $g(x) = x + 2$ | 2 | 3 | 4 | 5 |\n\nWhich value of $x$ in the table is a solution of $2^x = x + 2$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "0"
+    },
+    {
+     "id": "b",
+     "text": "1"
+    },
+    {
+     "id": "c",
+     "text": "2"
+    },
+    {
+     "id": "d",
+     "text": "3"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-rei-d-12-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.12"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which point is in the solution region of $y > 2x - 3$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(3, 1)$"
+    },
+    {
+     "id": "b",
+     "text": "$(0, 0)$"
+    },
+    {
+     "id": "c",
+     "text": "$(4, 4)$"
+    },
+    {
+     "id": "d",
+     "text": "$(2, 1)$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-rei-d-12-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.12"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "How is the graph of $y \\le -x + 4$ drawn?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a dashed line, shaded above the line"
+    },
+    {
+     "id": "b",
+     "text": "a solid line, shaded below the line"
+    },
+    {
+     "id": "c",
+     "text": "a dashed line, shaded below the line"
+    },
+    {
+     "id": "d",
+     "text": "a solid line, shaded above the line"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsa-rei-d-12-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TJ",
+   "standards": [
+    "HSA.REI.D.12"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Is the point a solution of the system $y \\ge x$ and $y < 4$?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$(1, 2)$"
+    },
+    {
+     "id": "r2",
+     "text": "$(3, 1)$"
+    },
+    {
+     "id": "r3",
+     "text": "$(2, 4)$"
+    },
+    {
+     "id": "r4",
+     "text": "$(-1, 0)$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "No",
+    "r4": "Yes"
+   }
+  },
+  {
+   "id": "m11-hsf-if-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.1"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "Does the relation define $y$ as a function of $x$?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$\\{(1, 2), (2, 3), (3, 2)\\}$"
+    },
+    {
+     "id": "r2",
+     "text": "$\\{(1, 2), (1, 5), (2, 3)\\}$"
+    },
+    {
+     "id": "r3",
+     "text": "$y = x^2$"
+    },
+    {
+     "id": "r4",
+     "text": "$x = y^2$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "No",
+    "r3": "Yes",
+    "r4": "No"
+   }
+  },
+  {
+   "id": "m11-hsf-if-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which statement is true for every function?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Its domain is all real numbers."
+    },
+    {
+     "id": "b",
+     "text": "Each input has exactly one output."
+    },
+    {
+     "id": "c",
+     "text": "Its graph is a line."
+    },
+    {
+     "id": "d",
+     "text": "Each output has exactly one input."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-if-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Each button on a vending machine gives exactly one kind of snack. Two buttons give the same snack. Is the snack a function of the button?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Yes, because each button gives exactly one snack."
+    },
+    {
+     "id": "b",
+     "text": "No, because a snack is not a number."
+    },
+    {
+     "id": "c",
+     "text": "No, because two buttons give the same snack."
+    },
+    {
+     "id": "d",
+     "text": "Yes, because each snack has exactly one button."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "$f(x) = 3x^2 - 2x$. What is $f(-2)$?",
+   "answer": [
+    "16"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.2"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "$g(t) = 50 - 4.9t^2$. What is $g(2)$?",
+   "answer": [
+    "30.4"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "$h(x) = 2^x + 1$. What is $h(3) - h(1)$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "4"
+    },
+    {
+     "id": "c",
+     "text": "6"
+    },
+    {
+     "id": "d",
+     "text": "8"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-a-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A sequence begins 5, 9, 13, 17, ... Which function gives the $n$th term, starting with $n = 1$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$f(n) = n + 4$"
+    },
+    {
+     "id": "b",
+     "text": "$f(n) = 4n + 5$"
+    },
+    {
+     "id": "c",
+     "text": "$f(n) = 5n + 4$"
+    },
+    {
+     "id": "d",
+     "text": "$f(n) = 4n + 1$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-if-a-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A sequence is defined by $f(1) = 3$ and $f(n) = 2f(n - 1)$ for $n \\ge 2$. What is $f(4)$?",
+   "answer": [
+    "24"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-a-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TK",
+   "standards": [
+    "HSF.IF.A.3"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A sequence is defined by $f(0) = 1$, $f(1) = 1$ and $f(n + 1) = f(n) + f(n - 1)$ for $n \\ge 1$. What is $f(5)$?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-b-4-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A ball is thrown up. It reaches 20 meters at 2 seconds and lands at 4 seconds. Which describes its height between 2 and 4 seconds?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "decreasing"
+    },
+    {
+     "id": "b",
+     "text": "periodic"
+    },
+    {
+     "id": "c",
+     "text": "increasing"
+    },
+    {
+     "id": "d",
+     "text": "constant"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-b-4-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The height in feet of a ball is $h(t) = -16t^2 + 64t$, where $t$ is in seconds. What is its maximum height, in feet?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "2"
+    },
+    {
+     "id": "b",
+     "text": "32"
+    },
+    {
+     "id": "c",
+     "text": "64"
+    },
+    {
+     "id": "d",
+     "text": "128"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-b-4-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.4"
+   ],
+   "dok": 1,
+   "type": "matching-table",
+   "stem": "A store opens at 9 a.m. with no one in line. The line is longest at noon and is empty again at 5 p.m. Is the length of the line increasing or decreasing?",
+   "columns": [
+    "Increasing",
+    "Decreasing"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "from 9 a.m. to 11 a.m."
+    },
+    {
+     "id": "r2",
+     "text": "from 1 p.m. to 3 p.m."
+    },
+    {
+     "id": "r3",
+     "text": "from 10 a.m. to noon"
+    }
+   ],
+   "answer": {
+    "r1": "Increasing",
+    "r2": "Decreasing",
+    "r3": "Increasing"
+   }
+  },
+  {
+   "id": "m11-hsf-if-b-5-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "$C(n)$ is the cost of buying $n$ concert tickets. What is a reasonable domain?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the numbers between 0 and 1"
+    },
+    {
+     "id": "b",
+     "text": "all real numbers"
+    },
+    {
+     "id": "c",
+     "text": "all negative numbers"
+    },
+    {
+     "id": "d",
+     "text": "the whole numbers $0, 1, 2, \\dots$ up to the number of tickets for sale"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-if-b-5-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The height of a ball is $h(t) = -5t^2 + 20t$ meters, from the moment it is thrown until it lands. What is the domain?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$0 \\le t \\le 20$"
+    },
+    {
+     "id": "b",
+     "text": "all real numbers"
+    },
+    {
+     "id": "c",
+     "text": "$0 \\le t \\le 4$"
+    },
+    {
+     "id": "d",
+     "text": "$t \\ge 0$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-b-5-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.5"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A function gives the area of a square with side length $s$. Which domain makes sense?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$s$ is a whole number from 1 to 10"
+    },
+    {
+     "id": "b",
+     "text": "$s > 0$"
+    },
+    {
+     "id": "c",
+     "text": "all real numbers"
+    },
+    {
+     "id": "d",
+     "text": "$s < 0$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-if-b-6-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "What is the average rate of change of $f(x) = x^2$ from $x = 1$ to $x = 4$?",
+   "answer": [
+    "5"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-b-6-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.6"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A garden had 120 plants on day 0 and 165 plants on day 5. What was the average rate of change, in plants per day?",
+   "answer": [
+    "9"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-b-6-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TL",
+   "standards": [
+    "HSF.IF.B.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is the average rate of change of $g(x) = 2^x$ from $x = 0$ to $x = 3$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\frac{7}{3}$"
+    },
+    {
+     "id": "b",
+     "text": "3"
+    },
+    {
+     "id": "c",
+     "text": "7"
+    },
+    {
+     "id": "d",
+     "text": "$\\frac{8}{3}$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-c-7-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7a"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Graph $f(x) = -\\frac{1}{2}x + 3$.",
+   "graph": {
+    "kind": "line",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     0,
+     3
+    ],
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7a"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot the vertex of $f(x) = (x - 2)^2 - 3$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     2,
+     -3
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7a"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot both $x$-intercepts of $f(x) = x^2 - 4$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     -2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7b"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot the vertex of the graph of $f(x) = |x + 1| - 2$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     -1,
+     -2
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which describes the graph of $g(x) = \\sqrt{x - 3}$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It starts at $(0, 3)$ and increases."
+    },
+    {
+     "id": "b",
+     "text": "It starts at $(3, 0)$ and decreases."
+    },
+    {
+     "id": "c",
+     "text": "It is defined for every real number $x$."
+    },
+    {
+     "id": "d",
+     "text": "It starts at $(3, 0)$ and increases."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-if-c-7-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7b"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A piecewise function is $f(x) = 2x + 1$ for $x < 0$ and $f(x) = x^2$ for $x \\ge 0$. What is $f(-3) + f(3)$?",
+   "answer": [
+    "4"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-07",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7c"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "Select all the zeros of $p(x) = (x + 1)(x - 2)(x - 4)$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "-2"
+    },
+    {
+     "id": "b",
+     "text": "-1"
+    },
+    {
+     "id": "c",
+     "text": "1"
+    },
+    {
+     "id": "d",
+     "text": "2"
+    },
+    {
+     "id": "e",
+     "text": "4"
+    }
+   ],
+   "answer": [
+    "b",
+    "d",
+    "e"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-08",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which describes the end behavior of $f(x) = -2x^3 + x$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "As $x$ increases or decreases, $f(x)$ approaches 0."
+    },
+    {
+     "id": "b",
+     "text": "As $x$ increases, $f(x)$ increases without bound; as $x$ decreases, $f(x)$ decreases without bound."
+    },
+    {
+     "id": "c",
+     "text": "As $x$ increases, $f(x)$ increases without bound in both directions."
+    },
+    {
+     "id": "d",
+     "text": "As $x$ increases, $f(x)$ decreases without bound; as $x$ decreases, $f(x)$ increases without bound."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-if-c-7-09",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7c"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot all the $x$-intercepts of $f(x) = x(x - 3)(x + 2)$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-7-10",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7e"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is the $y$-intercept of $f(x) = 3(2)^x$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(0, 3)$"
+    },
+    {
+     "id": "b",
+     "text": "$(0, 2)$"
+    },
+    {
+     "id": "c",
+     "text": "$(0, 1)$"
+    },
+    {
+     "id": "d",
+     "text": "$(0, 6)$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-c-7-11",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7e"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "As $x$ gets very large, what happens to $g(x) = 5(0.5)^x$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It becomes negative."
+    },
+    {
+     "id": "b",
+     "text": "It grows without bound."
+    },
+    {
+     "id": "c",
+     "text": "It gets closer and closer to 0."
+    },
+    {
+     "id": "d",
+     "text": "It stays equal to 5."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-c-7-12",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.7",
+    "HSF.IF.C.7e"
+   ],
+   "dok": 1,
+   "type": "graphing",
+   "stem": "Plot the points on the graph of $f(x) = 2^x$ where $x = 0$, $x = 1$ and $x = 2$.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    },
+    "y": {
+     "min": -5,
+     "max": 5,
+     "step": 1
+    }
+   },
+   "answer": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     4
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-8-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which form of $f(x) = x^2 - 2x - 8$ shows its zeros?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$f(x) = x(x - 2) - 8$"
+    },
+    {
+     "id": "b",
+     "text": "$f(x) = (x + 4)(x - 2)$"
+    },
+    {
+     "id": "c",
+     "text": "$f(x) = (x - 4)(x + 2)$"
+    },
+    {
+     "id": "d",
+     "text": "$f(x) = (x - 1)^2 - 9$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-c-8-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "For $g(x) = -(x + 1)^2 + 9$, what are the axis of symmetry and the extreme value?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$x = 9$; a maximum of $-1$"
+    },
+    {
+     "id": "b",
+     "text": "$x = 1$; a maximum of 9"
+    },
+    {
+     "id": "c",
+     "text": "$x = -1$; a minimum of 9"
+    },
+    {
+     "id": "d",
+     "text": "$x = -1$; a maximum of 9"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-if-c-8-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8a"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "For what value of $x$ does $h(x) = 2x^2 - 12x + 5$ have its minimum?",
+   "answer": [
+    "3"
+   ]
+  },
+  {
+   "id": "m11-hsf-if-c-8-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Does $y = 1000(1.06)^t$ show growth or decay, and at what rate?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "decay of 6% per time period"
+    },
+    {
+     "id": "b",
+     "text": "growth of 6% per time period"
+    },
+    {
+     "id": "c",
+     "text": "decay of 94% per time period"
+    },
+    {
+     "id": "d",
+     "text": "growth of 106% per time period"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-if-c-8-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Does $y = 250(0.85)^t$ show growth or decay, and at what rate?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "decay of 15% per time period"
+    },
+    {
+     "id": "b",
+     "text": "decay of 85% per time period"
+    },
+    {
+     "id": "c",
+     "text": "growth of 15% per time period"
+    },
+    {
+     "id": "d",
+     "text": "growth of 85% per time period"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-c-8-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which expression is equivalent to $(1.21)^t$ and shows the growth rate for each half of a time period?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$(1.21)^{2t}$: 21% growth every half period"
+    },
+    {
+     "id": "b",
+     "text": "$(1.1)^{\\frac{t}{2}}$: 10% growth every half period"
+    },
+    {
+     "id": "c",
+     "text": "$(1.1)^{2t}$: 10% growth every half period"
+    },
+    {
+     "id": "d",
+     "text": "$(0.21)^t$: 21% growth every half period"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-if-c-9-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.9"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "$f(x) = 3x + 2$. A table for a linear function $g$ shows $g(0) = 1$, $g(1) = 5$ and $g(2) = 9$. Which function has the greater rate of change?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$g$, with a rate of 4"
+    },
+    {
+     "id": "b",
+     "text": "$f$, with a rate of 2"
+    },
+    {
+     "id": "c",
+     "text": "They have the same rate."
+    },
+    {
+     "id": "d",
+     "text": "$f$, with a rate of 3"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-if-c-9-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.9"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "$f(x) = -(x - 1)^2 + 6$. The graph of $g$ is a parabola that opens down with its vertex at $(2, 5)$. Which function has the greater maximum?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Their maximums are equal."
+    },
+    {
+     "id": "b",
+     "text": "$f$, with a maximum of 6"
+    },
+    {
+     "id": "c",
+     "text": "There is not enough information."
+    },
+    {
+     "id": "d",
+     "text": "$g$, with a maximum of 5"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-if-c-9-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.9"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Compare $f(x) = 2^x$ and $g(x) = 10x$ for large values of $x$.",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$f$ is always greater than $g$."
+    },
+    {
+     "id": "b",
+     "text": "$g$ is always greater than $f$."
+    },
+    {
+     "id": "c",
+     "text": "$f$ eventually becomes greater than $g$ and stays greater."
+    },
+    {
+     "id": "d",
+     "text": "They are equal for every $x$."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-bf-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A taxi charges 3 dollars plus 2 dollars per mile. Which function gives the cost for $m$ miles?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$C(m) = 5m$"
+    },
+    {
+     "id": "b",
+     "text": "$C(m) = 3 + 2m$"
+    },
+    {
+     "id": "c",
+     "text": "$C(m) = 2 + 3m$"
+    },
+    {
+     "id": "d",
+     "text": "$C(m) = 3m^2$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-bf-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A culture starts with 50 cells and triples every day. Which recursive rule gives the number of cells after $n$ days?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$a_0 = 50$, $a_n = a_{n - 1} + 3$"
+    },
+    {
+     "id": "b",
+     "text": "$a_0 = 50$, $a_n = 50 + 3n$"
+    },
+    {
+     "id": "c",
+     "text": "$a_0 = 50$, $a_n = 3a_{n - 1}$"
+    },
+    {
+     "id": "d",
+     "text": "$a_0 = 3$, $a_n = 50a_{n - 1}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-bf-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1a"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A linear function has $f(0) = 4$, $f(1) = 7$, $f(2) = 10$ and $f(3) = 13$. What is $f(10)$?",
+   "answer": [
+    "34"
+   ]
+  },
+  {
+   "id": "m11-hsf-bf-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Revenue is $R(x) = 12x$ and cost is $C(x) = 5x + 140$ for $x$ items. Which function gives the profit?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$P(x) = 17x + 140$"
+    },
+    {
+     "id": "b",
+     "text": "$P(x) = 7x - 140$"
+    },
+    {
+     "id": "c",
+     "text": "$P(x) = 7x + 140$"
+    },
+    {
+     "id": "d",
+     "text": "$P(x) = 17x - 140$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsf-bf-a-1-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A pool holds 2,000 liters. A drain removes 50 liters per minute while a hose adds 20 liters per minute. Which function gives the volume after $t$ minutes?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$V(t) = 2000 - 30t$"
+    },
+    {
+     "id": "b",
+     "text": "$V(t) = 2000 - 50t$"
+    },
+    {
+     "id": "c",
+     "text": "$V(t) = 2000 + 30t$"
+    },
+    {
+     "id": "d",
+     "text": "$V(t) = 2000 - 70t$"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hsf-bf-a-1-06",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.1",
+    "HSF.BF.A.1b"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "$f(x) = x^2$ and $g(x) = 3x - 1$. What is $(f + g)(2)$?",
+   "answer": [
+    "9"
+   ]
+  },
+  {
+   "id": "m11-hsf-bf-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which formula gives the $n$th term of the arithmetic sequence 7, 11, 15, ...?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$a_n = 4 + 7(n - 1)$"
+    },
+    {
+     "id": "b",
+     "text": "$a_n = 7 \\cdot 4^{n - 1}$"
+    },
+    {
+     "id": "c",
+     "text": "$a_n = 7n + 4$"
+    },
+    {
+     "id": "d",
+     "text": "$a_n = 7 + 4(n - 1)$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsf-bf-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which formula gives the $n$th term of the geometric sequence 2, 6, 18, 54, ...?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$a_n = 2 + 4(n - 1)$"
+    },
+    {
+     "id": "b",
+     "text": "$a_n = 6n - 4$"
+    },
+    {
+     "id": "c",
+     "text": "$a_n = 2 \\cdot 3^{n - 1}$"
+    },
+    {
+     "id": "d",
+     "text": "$a_n = 3 \\cdot 2^{n - 1}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsf-bf-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TN",
+   "standards": [
+    "HSF.BF.A.2"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A geometric sequence has $a_1 = 5$ and a common ratio of 2. What is $a_6$?",
+   "answer": [
+    "160"
+   ]
+  },
+  {
+   "id": "m11-hsg-srt-c-6-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A right triangle has legs 3 and 4 and hypotenuse 5. What is the sine of the angle opposite the side of length 3?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\frac{5}{3}$"
+    },
+    {
+     "id": "b",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "id": "c",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "id": "d",
+     "text": "$\\frac{3}{5}$"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsg-srt-c-6-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why is $\\sin 30^\\circ$ the same in every right triangle that has a $30^\\circ$ angle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Because the hypotenuse is always 1."
+    },
+    {
+     "id": "b",
+     "text": "All such right triangles are similar, so their side ratios are equal."
+    },
+    {
+     "id": "c",
+     "text": "All such triangles are the same size."
+    },
+    {
+     "id": "d",
+     "text": "Because 30 is less than 45."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsg-srt-c-6-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "In right triangle $ABC$ with the right angle at $C$, which ratio is $\\tan A$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\frac{\\text{hypotenuse}}{\\text{side opposite } A}$"
+    },
+    {
+     "id": "b",
+     "text": "$\\frac{\\text{side opposite } A}{\\text{hypotenuse}}$"
+    },
+    {
+     "id": "c",
+     "text": "$\\frac{\\text{side opposite } A}{\\text{side adjacent to } A}$"
+    },
+    {
+     "id": "d",
+     "text": "$\\frac{\\text{side adjacent to } A}{\\text{hypotenuse}}$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsg-srt-c-7-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "$\\sin 40^\\circ \\approx 0.643$. Which of these is also about 0.643?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\cos 40^\\circ$"
+    },
+    {
+     "id": "b",
+     "text": "$\\cos 50^\\circ$"
+    },
+    {
+     "id": "c",
+     "text": "$\\sin 50^\\circ$"
+    },
+    {
+     "id": "d",
+     "text": "$\\tan 40^\\circ$"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hsg-srt-c-7-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.7"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "In a right triangle, $\\cos A = 0.6$. Angle $B$ is the other acute angle. What is $\\sin B$?",
+   "answer": [
+    "0.6"
+   ]
+  },
+  {
+   "id": "m11-hsg-srt-c-7-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which is true for every acute angle $x$?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "$\\sin x = \\cos(180^\\circ - x)$"
+    },
+    {
+     "id": "b",
+     "text": "$\\sin x = \\cos x$"
+    },
+    {
+     "id": "c",
+     "text": "$\\sin x = \\cos(90^\\circ - x)$"
+    },
+    {
+     "id": "d",
+     "text": "$\\sin x + \\cos x = 90^\\circ$"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsg-srt-c-8-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A 10-meter ladder leans against a wall and makes a $60^\\circ$ angle with the ground. How high up the wall does it reach? Round to the nearest tenth of a meter.",
+   "answer": [
+    "8.7"
+   ]
+  },
+  {
+   "id": "m11-hsg-srt-c-8-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "A right triangle has legs of length 5 and 12. What is the length of the hypotenuse?",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m11-hsg-srt-c-8-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TO",
+   "standards": [
+    "HSG.SRT.C.8"
+   ],
+   "dok": 1,
+   "type": "numeric",
+   "stem": "From a point 50 meters from the base of a tower, the angle of elevation to the top is $35^\\circ$. How tall is the tower, to the nearest meter?",
+   "answer": [
+    "35"
+   ]
+  },
+  {
+   "id": "m11-hss-id-a-1-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.1"
+   ],
+   "dok": 2,
+   "type": "graphing",
+   "stem": "Make a dot plot of these data: 2, 3, 3, 4, 4, 4, 5, 7.",
+   "graph": {
+    "kind": "lineplot",
+    "ticks": [
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "answer": [
+    1,
+    2,
+    3,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "id": "m11-hss-id-a-1-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which display best shows the median and quartiles of 200 test scores?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a list of the scores in the order they were taken"
+    },
+    {
+     "id": "b",
+     "text": "a single bar"
+    },
+    {
+     "id": "c",
+     "text": "a pie chart"
+    },
+    {
+     "id": "d",
+     "text": "a box plot"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hss-id-a-1-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A histogram of 30 commute times uses the bins 0 to 9, 10 to 19, 20 to 29 and 30 to 39 minutes, with 4, 12, 9 and 5 values. Which bin contains the median?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "0 to 9 minutes"
+    },
+    {
+     "id": "b",
+     "text": "30 to 39 minutes"
+    },
+    {
+     "id": "c",
+     "text": "20 to 29 minutes"
+    },
+    {
+     "id": "d",
+     "text": "10 to 19 minutes"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hss-id-a-2-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Class A has a mean score of 78 with a standard deviation of 4. Class B has a mean of 78 with a standard deviation of 11. Which is true?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Class B scores are more spread out."
+    },
+    {
+     "id": "b",
+     "text": "The two classes have the same distribution."
+    },
+    {
+     "id": "c",
+     "text": "Class B scored higher on average."
+    },
+    {
+     "id": "d",
+     "text": "Class A scores are more spread out."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hss-id-a-2-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.2"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "What is the mean of 4, 8, 6, 10 and 12?",
+   "answer": [
+    "8"
+   ]
+  },
+  {
+   "id": "m11-hss-id-a-2-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.2"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "What is the interquartile range of 3, 7, 8, 12, 15, 20, 22?",
+   "answer": [
+    "13"
+   ]
+  },
+  {
+   "id": "m11-hss-id-a-3-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Data: 12, 14, 15, 15, 16, 18, 60. What happens to the mean and the median if 60 is removed?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The mean drops a lot; the median changes a little."
+    },
+    {
+     "id": "b",
+     "text": "The median drops a lot; the mean changes a little."
+    },
+    {
+     "id": "c",
+     "text": "Neither one changes."
+    },
+    {
+     "id": "d",
+     "text": "Both drop a lot."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "m11-hss-id-a-3-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Home prices in a town are skewed to the right. Which measure best describes a typical price?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the highest price"
+    },
+    {
+     "id": "b",
+     "text": "the range, because it shows the spread"
+    },
+    {
+     "id": "c",
+     "text": "the mean, because it uses every price"
+    },
+    {
+     "id": "d",
+     "text": "the median, because a few very high prices pull the mean up"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hss-id-a-3-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Box plots of points per game: Team A has a median of 20 and an interquartile range of 6. Team B has a median of 26 and an interquartile range of 6. Which statement is supported?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The teams score the same in a typical game."
+    },
+    {
+     "id": "b",
+     "text": "Team B is more spread out."
+    },
+    {
+     "id": "c",
+     "text": "Team A scores more in a typical game."
+    },
+    {
+     "id": "d",
+     "text": "Team B scores more in a typical game, and the spreads are about the same."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hss-id-a-4-01",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.4"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The heights of a plant species are about normally distributed with a mean of 50 cm and a standard deviation of 5 cm. About what percent of the plants are between 45 and 55 cm tall?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "about 95%"
+    },
+    {
+     "id": "b",
+     "text": "about 50%"
+    },
+    {
+     "id": "c",
+     "text": "about 68%"
+    },
+    {
+     "id": "d",
+     "text": "about 99.7%"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hss-id-a-4-02",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.4"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "For the same plants (mean 50 cm, standard deviation 5 cm), about what percent are taller than 60 cm?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "about 16%"
+    },
+    {
+     "id": "b",
+     "text": "about 5%"
+    },
+    {
+     "id": "c",
+     "text": "about 2.5%"
+    },
+    {
+     "id": "d",
+     "text": "about 34%"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hss-id-a-4-03",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TP",
+   "standards": [
+    "HSS.ID.A.4"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "When is a normal model a poor choice for a data set?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "when the mean is close to the median"
+    },
+    {
+     "id": "b",
+     "text": "when there are many data values"
+    },
+    {
+     "id": "c",
+     "text": "when the data are symmetric and mound-shaped"
+    },
+    {
+     "id": "d",
+     "text": "when the data are strongly skewed"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "m11-hsa-ced-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c2",
+   "target": "M.G11.C2.TA",
+   "standards": [
+    "HSA.CED.A.1"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A phone costs 600 dollars. Plan B is 60 dollars down plus 25 dollars a month for 24 months. How many more dollars does Plan B cost than paying 600 dollars at once?",
+   "answer": [
+    "60"
+   ]
+  },
+  {
+   "id": "m11-hsn-q-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c2",
+   "target": "M.G11.C2.TA",
+   "standards": [
+    "HSN.Q.A.1"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A ramp rises 1 foot for every 12 feet of horizontal run. It must rise 2.5 feet. How many feet of horizontal run does it need?",
+   "answer": [
+    "30"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-d-11-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c2",
+   "target": "M.G11.C2.TB",
+   "standards": [
+    "HSA.REI.D.11"
+   ],
+   "dok": 2,
+   "type": "graphing",
+   "stem": "Plan A costs 10 dollars plus 2 dollars per hour. Plan B costs 4 dollars per hour. Plot the point where the plans cost the same, with hours on the $x$-axis and cost in dollars on the $y$-axis.",
+   "graph": {
+    "kind": "points",
+    "x": {
+     "min": 0,
+     "max": 10,
+     "step": 1,
+     "label": "Hours"
+    },
+    "y": {
+     "min": 0,
+     "max": 40,
+     "step": 5,
+     "label": "Cost (dollars)"
+    },
+    "square": false
+   },
+   "answer": [
+    [
+     5,
+     20
+    ]
+   ]
+  },
+  {
+   "id": "m11-hsa-ced-a-1-05",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c2",
+   "target": "M.G11.C2.TD",
+   "standards": [
+    "HSA.CED.A.1"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A rectangular garden has a perimeter of 36 meters. Its length is twice its width. What is its area, in square meters?",
+   "answer": [
+    "72"
+   ]
+  },
+  {
+   "id": "m11-hsa-rei-b-4-08",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c3",
+   "target": "M.G11.C3.TE",
+   "standards": [
+    "HSA.REI.B.4"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "Jordan solves $x^2 = 5x$ by dividing both sides by $x$ and gets $x = 5$. What is wrong with this method?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Nothing; $x = 5$ is the only solution."
+    },
+    {
+     "id": "b",
+     "text": "He should have subtracted 5 from both sides."
+    },
+    {
+     "id": "c",
+     "text": "Dividing by $x$ loses the solution $x = 0$."
+    },
+    {
+     "id": "d",
+     "text": "The equation has no solution."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "m11-hsa-apr-a-1-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c3",
+   "target": "M.G11.C3.TB",
+   "standards": [
+    "HSA.APR.A.1"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Explain why $(x + 3)^2$ is not equal to $x^2 + 9$. Use an example and the meaning of squaring.",
+   "answer": null,
+   "rubric": "2 points: Shows that $(x + 3)^2 = x^2 + 6x + 9$ (for example by multiplying $(x + 3)(x + 3)$) and gives a value of $x$, such as $x = 1$, where the two expressions differ (16 and 10).\n1 point: Gives a correct counterexample or the correct expansion, but not both, or the explanation has a small error.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "m11-hsn-rn-b-3-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c3",
+   "target": "M.G11.C3.TA",
+   "standards": [
+    "HSN.RN.B.3"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Sam claims that $\\sqrt{a^2 + b^2} = a + b$ for all positive numbers $a$ and $b$. Does each example show that the claim is false?",
+   "columns": [
+    "Yes",
+    "No"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "$a = 3$, $b = 4$"
+    },
+    {
+     "id": "r2",
+     "text": "$a = 1$, $b = 1$"
+    },
+    {
+     "id": "r3",
+     "text": "$a = 6$, $b = 8$"
+    }
+   ],
+   "answer": {
+    "r1": "Yes",
+    "r2": "Yes",
+    "r3": "Yes"
+   }
+  },
+  {
+   "id": "m11-hsf-if-c-8-07",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c4",
+   "target": "M.G11.C4.TA",
+   "standards": [
+    "HSF.IF.C.8"
+   ],
+   "dok": 2,
+   "type": "numeric",
+   "stem": "A town of 12,000 people grows 2.5% per year. To the nearest hundred, what will the population be after 4 years?",
+   "answer": [
+    "13200",
+    "13,200"
+   ]
+  },
+  {
+   "id": "m11-hsf-bf-a-1-07",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c4",
+   "target": "M.G11.C4.TD",
+   "standards": [
+    "HSF.BF.A.1"
+   ],
+   "dok": 3,
+   "type": "multiple-choice",
+   "stem": "A model gives a young tree's height as $h = 1.2t + 3$ meters, where $t$ is its age in years. Which prediction from the model is least reasonable?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a height of 9 meters at age 5"
+    },
+    {
+     "id": "b",
+     "text": "a height of 123 meters at age 100"
+    },
+    {
+     "id": "c",
+     "text": "a height of 4.2 meters at age 1"
+    },
+    {
+     "id": "d",
+     "text": "a height of 15 meters at age 10"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "m11-hss-id-a-3-04",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c4",
+   "target": "M.G11.C4.TE",
+   "standards": [
+    "HSS.ID.A.3"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "A linear model fits a city's population well from 2000 to 2020. Explain one reason to be careful about using it to predict the population in 2080.",
+   "answer": null,
+   "rubric": "2 points: Explains that 2080 is far outside the data, so the trend may not continue (growth may slow, speed up or reverse for reasons the model does not include), with a specific example or reason.\n1 point: Says the prediction might be wrong but gives only a vague reason.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "m11-hsf-if-c-8-08",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TM",
+   "standards": [
+    "HSF.IF.C.8",
+    "HSF.IF.C.8b"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort each function. Does it show exponential growth or exponential decay?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "$y = 2(0.9)^t$"
+    },
+    {
+     "id": "t2",
+     "text": "$y = 3(1.05)^t$"
+    },
+    {
+     "id": "t3",
+     "text": "$y = 50(0.75)^t$"
+    },
+    {
+     "id": "t4",
+     "text": "$y = 100(1.5)^t$"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Growth"
+    },
+    {
+     "id": "b2",
+     "label": "Decay"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b1",
+    "t3": "b2",
+    "t4": "b1"
+   }
+  },
+  {
+   "id": "m11-hsa-rei-b-4-09",
+   "subject": "math",
+   "grade": 11,
+   "claim": "m-c1",
+   "target": "M.G11.C1.TI",
+   "standards": [
+    "HSA.REI.B.4",
+    "HSA.REI.B.4a"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the steps for solving $x^2 + 6x - 7 = 0$ by completing the square in order.",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "$x^2 + 6x + 9 = 16$"
+    },
+    {
+     "id": "t2",
+     "text": "$x = 1$ or $x = -7$"
+    },
+    {
+     "id": "t3",
+     "text": "$(x + 3)^2 = 16$"
+    },
+    {
+     "id": "t4",
+     "text": "$x^2 + 6x = 7$"
+    },
+    {
+     "id": "t5",
+     "text": "$x + 3 = \\pm 4$"
+    }
+   ],
+   "answer": [
+    "t4",
+    "t1",
+    "t3",
+    "t5",
+    "t2"
+   ]
+  }
+ ]
+}

@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { allocate, buildAssessment, typeShares, swapCandidates } from '../src/lib/plan.js';
 import { scoreItem, numericMatches, isAnswered } from '../src/lib/score.js';
 import { emptyGraph } from '../src/lib/graph.js';
+import { ALL_GRADES, isYoung } from '../src/lib/grades.js';
 
 const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
 
@@ -23,7 +24,7 @@ test('allocate stops at the bank size', () => {
   assert.equal(Object.values(c).reduce((a, b) => a + b, 0), 6);
 });
 
-for (const g of [3, 4, 5, 6, 7, 8]) {
+for (const g of ALL_GRADES) {
   test(`math grade ${g}: a 15-question build has 15 distinct questions`, () => {
     const items = load(`content/items/math-${g}.json`).items;
     const bp = load(`content/blueprints/math-${g}.json`);
@@ -33,13 +34,15 @@ for (const g of [3, 4, 5, 6, 7, 8]) {
     const s = swapCandidates(chosen[0], items, new Set(chosen.map((i) => i.id)));
     assert.ok(s.every((x) => x.type === chosen[0].type));
   });
-  test(`ela grade ${g}: full write comes last and passages stay grouped`, () => {
+  test(`ela grade ${g}: ${isYoung(g) ? 'no full write' : 'full write comes last'} and passages stay grouped`, () => {
     const items = load(`content/items/ela-${g}.json`).items;
     const ps = load(`content/passages/ela-${g}.json`).passages;
     const bp = load(`content/blueprints/ela-${g}.json`);
     const { items: chosen } = buildAssessment({ pool: items, n: 20, shares: typeShares(bp), seed: 3, subject: 'ela', passageOrder: ps.map((p) => p.id), fullWrite: true });
-    assert.equal(chosen.at(-1).type, 'full-write');
-    const seq = chosen.map((i) => i.passage || '-');
+    if (isYoung(g)) assert.ok(chosen.every((i) => i.type !== 'full-write'));
+    else assert.equal(chosen.at(-1).type, 'full-write');
+    // A full write always comes last; it may show an article again so students can reread it.
+    const seq = chosen.filter((i) => i.type !== 'full-write').map((i) => i.passage || '-');
     const seen = new Set();
     let prev = null;
     for (const p of seq) { if (p !== prev) { assert.ok(!seen.has(p), `passage ${p} split`); seen.add(p); prev = p; } }
@@ -48,7 +51,7 @@ for (const g of [3, 4, 5, 6, 7, 8]) {
 
 test('every auto-scored question scores full marks on its own key and zero on an empty answer', () => {
   let n = 0;
-  for (const subj of ['math', 'ela']) for (const g of [3, 4, 5, 6, 7, 8]) {
+  for (const subj of ['math', 'ela']) for (const g of ALL_GRADES) {
     for (const it of load(`content/items/${subj}-${g}.json`).items) {
       let r;
       if (it.type === 'numeric') r = it.answer[0];
@@ -64,7 +67,7 @@ test('every auto-scored question scores full marks on its own key and zero on an
       if (it.type === 'drag-drop') assert.equal(scoreItem(it, it.mode === 'sort' ? {} : it.answer.map(() => null)).points, 0, `${it.id} scores with no tiles placed`);
     }
   }
-  assert.ok(n > 1000);
+  assert.ok(n > 1700);
 });
 
 test('numeric answers accept equal values', () => {

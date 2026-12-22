@@ -29,7 +29,7 @@ const FAQ = [
   ['Do you store our assessments or student answers?', 'No. There are no accounts and no database. An assessment lives in the file you download and in the student link itself. Student answers stay in the student\'s browser tab and are gone when it closes.'],
   ['How do students take it?', 'On paper from the printed copy, or on screen from the student link. The on-screen view looks and works like the CAASPP test: one question at a time, passages beside their questions, flags for review, and a practice score at the end.'],
   ['Can our district run its own copy?', 'Yes, and that is the point. It is a plain website with no server or database, so any static host works, including free ones. Your district can add its logo and colors, choose grades, edit or add questions, and connect the student view to its own storage to collect answers.'],
-  ['Which grades?', 'Grades 3 to 8 in ELA and math first, the CAASPP tested grades. Kindergarten to grade 2, grade 11, listening, and graphing and drag-and-drop questions come next.'],
+  ['Which grades?', 'Kindergarten to grade 8 and grade 11, in ELA and math. Grades 3 to 8 and 11 follow the CAASPP blueprints. CAASPP does not test kindergarten to grade 2, so those grades follow the grade 3 structure moved down, with pictures, read-aloud and larger type for young children. They are not a state test.'],
 ];
 
 export default function Landing() {
@@ -56,7 +56,7 @@ export default function Landing() {
 
       <section className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-8 lg:grid-cols-[1.15fr_1fr]">
         <div>
-          <p className="chip bg-brand text-ink">Grades 3 to 8 · ELA and math · Free</p>
+          <p className="chip bg-brand text-ink">Grades K to 8 and 11 · ELA and math · Free</p>
           <h1 className="mt-4 font-display text-5xl font-extrabold leading-[1.02] tracking-tight sm:text-6xl">Common assessments that look like CAASPP.</h1>
           <p className="mt-5 max-w-xl text-lg text-ink/75">Build a unit assessment in a few minutes, with the question types, claims and depth students meet on the state test. Print it, or let students take it on screen. Free and open source, so your district can run its own copy.</p>
           <div className="mt-7 flex flex-wrap gap-3">

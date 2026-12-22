@@ -1,0 +1,631 @@
+{
+ "subject": "math",
+ "grade": "K",
+ "note": "CAASPP does not test kindergarten to grade 2. This blueprint follows the grade 3 CAASPP structure moved down: the same four claims, with Concepts and Procedures targets made from the grade K Common Core clusters. It is not a state test blueprint, and the question-type shares are Free the Learn's own, weighted to what young children can do on screen.",
+ "formats": {
+  "blueprintShare": {
+   "adjusted": {
+    "equation-numeric": 0.34,
+    "multiple-choice": 0.3,
+    "drag-drop": 0.12,
+    "matching-table": 0.1,
+    "graphing": 0.06,
+    "multi-select": 0.08
+   }
+  }
+ },
+ "claims": [
+  {
+   "claim": "m-c1",
+   "name": "Concepts and Procedures",
+   "description": "Students can explain and apply mathematical concepts and carry out mathematical procedures with precision and fluency.",
+   "targets": [
+    {
+     "slug": "m-gk-c1-ta",
+     "code": "M.GK.C1.TA",
+     "name": "Know number names and the count sequence.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.CC.A.1",
+       "text": "Count to 100 by ones and by tens.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.A.2",
+       "text": "Count forward beginning from a given number within the known sequence (instead of having to begin at 1).",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.A.3",
+       "text": "Write numbers from 0 to 20. Represent a number of objects with a written numeral 0-20 (with 0 representing a count of no objects).",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-tb",
+     "code": "M.GK.C1.TB",
+     "name": "Count to tell the number of objects.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.CC.B.4",
+       "text": "Understand the relationship between numbers and quantities; connect counting to cardinality.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.B.4a",
+       "text": "When counting objects, say the number names in the standard order, pairing each object with one and only one number name and each number name with one and only one object.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.B.4b",
+       "text": "Understand that the last number name said tells the number of objects counted. The number of objects is the same regardless of their arrangement or the order in which they were counted.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.B.4c",
+       "text": "Understand that each successive number name refers to a quantity that is one larger.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.B.5",
+       "text": "Count to answer \"how many?\" questions about as many as 20 things arranged in a line, a rectangular array, or a circle, or as many as 10 things in a scattered configuration; given a number from 1-20, count out that many objects.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-tc",
+     "code": "M.GK.C1.TC",
+     "name": "Compare numbers.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.CC.C.6",
+       "text": "Identify whether the number of objects in one group is greater than, less than, or equal to the number of objects in another group, e.g., by using matching and counting strategies.1",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.CC.C.7",
+       "text": "Compare two numbers between 1 and 10 presented as written numerals.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-td",
+     "code": "M.GK.C1.TD",
+     "name": "Understand addition as putting together and adding to, and understand subtraction as taking apart and taking from.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.OA.A.1",
+       "text": "Represent addition and subtraction with objects, fingers, mental images, drawings1, sounds (e.g., claps), acting out situations, verbal explanations, expressions, or equations.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.OA.A.2",
+       "text": "Solve addition and subtraction word problems, and add and subtract within 10, e.g., by using objects or drawings to represent the problem.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.OA.A.3",
+       "text": "Decompose numbers less than or equal to 10 into pairs in more than one way, e.g., by using objects or drawings, and record each decomposition by a drawing or equation (e.g., 5 = 2 + 3 and 5 = 4 + 1).",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.OA.A.4",
+       "text": "For any number from 1 to 9, find the number that makes 10 when added to the given number, e.g., by using objects or drawings, and record the answer with a drawing or equation.",
+       "emphasis": "major"
+      },
+      {
+       "code": "K.OA.A.5",
+       "text": "Fluently add and subtract within 5.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-te",
+     "code": "M.GK.C1.TE",
+     "name": "Work with numbers 11 to 19 to gain foundations for place value.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.NBT.A.1",
+       "text": "Compose and decompose numbers from 11 to 19 into ten ones and some further ones, e.g., by using objects or drawings, and record each composition or decomposition by a drawing or equation (such as 18 = 10 + 8); understand that these numbers are composed of ten ones and one, two, three, four, five, six, seven, eight, or nine ones.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-tf",
+     "code": "M.GK.C1.TF",
+     "name": "Describe and compare measurable attributes.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.MD.A.1",
+       "text": "Describe measurable attributes of objects, such as length or weight. Describe several measurable attributes of a single object.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "K.MD.A.2",
+       "text": "Directly compare two objects with a measurable attribute in common, to see which object has \"more of\"/\"less of\" the attribute, and describe the difference. For example, directly compare the heights of two children and describe one child as taller/shorter.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-tg",
+     "code": "M.GK.C1.TG",
+     "name": "Classify objects and count the number of objects in each category.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.MD.B.3",
+       "text": "Classify objects into given categories; count the numbers of objects in each category and sort the categories by count.1",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-th",
+     "code": "M.GK.C1.TH",
+     "name": "Identify and describe shapes.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.G.A.1",
+       "text": "Describe objects in the environment using names of shapes, and describe the relative positions of these objects using terms such as above, below, beside, in front of, behind, and next to.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "K.G.A.2",
+       "text": "Correctly name shapes regardless of their orientations or overall size.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "K.G.A.3",
+       "text": "Identify shapes as two-dimensional (lying in a plane, \"flat\") or three-dimensional (\"solid\").",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-gk-c1-ti",
+     "code": "M.GK.C1.TI",
+     "name": "Analyze, compare, create, and compose shapes.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "K.G.B.4",
+       "text": "Analyze and compare two- and three-dimensional shapes, in different sizes and orientations, using informal language to describe their similarities, differences, parts (e.g., number of sides and vertices/\"corners\") and other attributes (e.g., having sides of equal length).",
+       "emphasis": "additional"
+      },
+      {
+       "code": "K.G.B.5",
+       "text": "Model shapes in the world by building shapes from components (e.g., sticks and clay balls) and drawing shapes.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "K.G.B.6",
+       "text": "Compose simple shapes to form larger shapes. For example, \"Can you join these two triangles with full sides touching to make a rectangle?\"",
+       "emphasis": "additional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "m-c2",
+   "name": "Problem Solving",
+   "description": "Students can solve a range of complex well-posed problems in pure and applied mathematics, making productive use of knowledge and problem-solving strategies.",
+   "targets": [
+    {
+     "slug": "m-gk-2-c2-ta",
+     "code": "M.GK-2.C2.TA",
+     "name": "Apply mathematics to solve well-posed problems in pure mathematics and those arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c2-tb",
+     "code": "M.GK-2.C2.TB",
+     "name": "Select and use appropriate tools strategically.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c2-tc",
+     "code": "M.GK-2.C2.TC",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c2-td",
+     "code": "M.GK-2.C2.TD",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c3",
+   "name": "Communicating Reasoning",
+   "description": "Students can clearly and precisely construct viable arguments to support their own reasoning and to critique the reasoning of others.",
+   "targets": [
+    {
+     "slug": "m-gk-2-c3-ta",
+     "code": "M.GK-2.C3.TA",
+     "name": "Test propositions or conjectures with specific examples.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-tb",
+     "code": "M.GK-2.C3.TB",
+     "name": "Construct, autonomously, chains of reasoning that will justify or refute propositions or conjectures.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-tc",
+     "code": "M.GK-2.C3.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-td",
+     "code": "M.GK-2.C3.TD",
+     "name": "Use the technique of breaking an argument into cases.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-te",
+     "code": "M.GK-2.C3.TE",
+     "name": "Distinguish correct logic or reasoning from that which is flawed, and, if there is a flaw in the argument, explain what it is.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-tf",
+     "code": "M.GK-2.C3.TF",
+     "name": "Base arguments on concrete referents such as objects, drawings, diagrams, and actions.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c3-tg",
+     "code": "M.GK-2.C3.TG",
+     "name": "At later grades, determine conditions under which an argument does and does not apply.",
+     "emphasis": "",
+     "doks": "",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c4",
+   "name": "Modeling and Data Analysis",
+   "description": "Students can analyze complex, real-world scenarios and can construct and use mathematical models to interpret and solve problems.",
+   "targets": [
+    {
+     "slug": "m-gk-2-c4-ta",
+     "code": "M.GK-2.C4.TA",
+     "name": "Apply mathematics to solve problems arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-tb",
+     "code": "M.GK-2.C4.TB",
+     "name": "Construct, autonomously, chains of reasoning to justify mathematical models used, interpretations made, and solutions proposed for a complex problem.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-tc",
+     "code": "M.GK-2.C4.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-td",
+     "code": "M.GK-2.C4.TD",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-te",
+     "code": "M.GK-2.C4.TE",
+     "name": "Analyze the adequacy of and make improvements to an existing model or develop a mathematical model of a real phenomenon.",
+     "emphasis": "major",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-tf",
+     "code": "M.GK-2.C4.TF",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-gk-2-c4-tg",
+     "code": "M.GK-2.C4.TG",
+     "name": "Identify, analyze, and synthesize relevant external resources to pose or solve problems.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  }
+ ]
+}

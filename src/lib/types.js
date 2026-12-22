@@ -59,9 +59,21 @@ export const MATH_DOMAINS = {
   EE: 'Expressions and equations',
   SP: 'Statistics and probability',
   F: 'Functions',
+  CC: 'Counting and cardinality',
+  // High school standards are grouped by conceptual category.
+  HSN: 'Number and quantity',
+  HSA: 'Algebra',
+  HSF: 'Functions',
+  HSG: 'Geometry',
+  HSS: 'Statistics and probability',
 };
 
-export const domainOf = (code) => (String(code).split('.')[1] || '').replace(/[^A-Z]/g, '');
+// 4.NBT.A.1 -> NBT; HSA.SSE.A.1 -> HSA (the conceptual category).
+export const domainOf = (code) => {
+  const s = String(code);
+  if (/^HS[NAFGS]\./.test(s)) return s.slice(0, 3);
+  return (s.split('.')[1] || '').replace(/[^A-Z]/g, '');
+};
 
 // A blank question of each type, used by "Write your own".
 export function blankItem(type, base) {

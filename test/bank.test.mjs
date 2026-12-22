@@ -1,10 +1,11 @@
-// The question bank has the release 1.2 question types in every grade.
+// The question bank has the release 1.2 question types in every grade, kindergarten to grade 8 and grade 11.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { ALL_GRADES } from '../src/lib/grades.js';
 
 const load = (p) => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
-const grades = [3, 4, 5, 6, 7, 8];
+const grades = ALL_GRADES;
 
 test('every math grade has at least 8 drag and drop or graphing questions, with both types', () => {
   for (const g of grades) {

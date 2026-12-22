@@ -41,3 +41,28 @@ If you find a fact that is wrong, open an issue or fix the passage and add the s
 - P-waves about 3.7 miles per second and generally not strongly felt; S-waves and surface waves about 2.5 miles per second and more damaging; ShakeAlert in California, Oregon and Washington; alerts through Wireless Emergency Alerts, MyShake and Android; automatic actions such as slowing a train, closing valves and public announcements; Drop, Cover, and Hold On; nearly 1,700 sensors at build-out. U.S. Geological Survey, Earthquake Early Warning Overview: https://www.usgs.gov/programs/earthquake-hazards/science/earthquake-early-warning-overview
 - Sensors detect the P-wave and send data to an alert center; not prediction; an alert cannot come before the earthquake starts; alerts may arrive before, during or after shaking; rare alerts with no earthquake. California Governor's Office of Emergency Services, Earthquake Warning California: https://earthquake.ca.gov/how-it-works/
 - The 37-mile example is arithmetic from the USGS speeds (37 / 3.7 = 10 seconds; 37 / 2.5 = 14.8 seconds).
+
+## Checked 2026-12-22 (round 4)
+
+### Kindergarten: From Egg to Frog (`ek-inf1`)
+- Frogs typically lay their eggs in water; the eggs hatch into tadpoles with tails and gills; adults eat insects and catch them with a sticky tongue; most frogs have long hind legs and are good jumpers. Frog, Wikipedia: https://en.wikipedia.org/wiki/Frog
+- Back legs grow first and front legs second; the tail is absorbed into the body. Tadpole, Wikipedia: https://en.wikipedia.org/wiki/Tadpole
+
+### Grade 1: Emperor Penguins (`e1-inf1`)
+- The largest penguin; flightless; breeds around the Antarctic continent; only males incubate; huddles in which birds move between the warm centre and the cold edge; eats fish, krill and some squid; dives as deep as 565 metres. Australian Antarctic Division, Emperor penguin: https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/
+- One egg; the male balances it on his feet under a patch of skin and feathers for about 65 to 75 days; the female returns to the sea to feed; the male does not eat. Emperor penguin, Wikipedia: https://en.wikipedia.org/wiki/Emperor_penguin
+- A single egg, incubated by the male for 9 weeks without eating. British Antarctic Survey, Emperor penguin: https://www.bas.ac.uk/about/antarctica/wildlife/penguins/emperor-penguin/
+
+### Grade 2: The Long Trip of the Monarch (`e2-inf1`)
+- The eastern population migrates up to 3,000 miles to overwintering sites in Mexico, roosting on oyamel fir trees in the mountains; it flies south in September and October and starts north in March; two to three generations complete the trip north; females lay eggs only on milkweeds. Monarch butterfly migration, Wikipedia: https://en.wikipedia.org/wiki/Monarch_butterfly_migration
+- Most monarchs live only a few weeks; the generation that emerges in late summer and early fall may live eight or nine months; caterpillars eat milkweed leaves. National Park Service, Monarch Butterfly: https://www.nps.gov/articles/monarch-butterfly.htm
+- "The trees can look orange" describes the crowding on the fir branches and is the passage's own description, not a measured fact.
+
+### Grade 11: The Vault at the Top of the World (`e11-inf1`)
+- Opened 26 February 2008; the storage area is more than 100 meters inside the mountain. Svalbard Global Seed Vault, About: https://www.seedvault.no/about/
+- Halfway between mainland Norway and the North Pole; minus 18 degrees Celsius; capacity 4.5 million seed samples; more than 1.4 million samples from 134 institutions; permafrost and thick rock keep the samples frozen even without power; owned by Norway, operated by NordGen, supported by the Crop Trust; depositors keep ownership, like a safety deposit box; ICARDA withdrew samples between 2015 and 2019, the first withdrawal in 2015. Crop Trust, Svalbard Global Seed Vault: https://www.croptrust.org/work/svalbard-global-seed-vault/
+- On Spitsbergen; permafrost aids preservation; 130 meters above sea level keeps the site dry even if the ice caps melt; ICARDA withdrew backup samples to regenerate them; in October 2016 meltwater went about 15 meters into the entrance tunnel before freezing, the seeds were not at risk, and improvements were finished in 2019. Svalbard Global Seed Vault, Wikipedia: https://en.wikipedia.org/wiki/Svalbard_Global_Seed_Vault
+- ICARDA "later returned fresh seed to the vault": Crop Trust says that "once regenerated, new duplicates of the seeds were returned to the Seed Vault" (same page as above).
+
+### Seminal U.S. texts in grade 11 questions
+- The Preamble, the First and Tenth Amendments and the opening of the Gettysburg Address are quoted word for word from the public domain texts (National Archives, https://www.archives.gov/founding-docs/constitution-transcript and https://www.archives.gov/founding-docs/bill-of-rights-transcript; Abraham Lincoln Online, Gettysburg Address, Bliss copy: https://www.abrahamlincolnonline.org/lincoln/speeches/gettysburg.htm).

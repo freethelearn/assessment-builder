@@ -1429,13 +1429,13 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "4"},
-        {"id": "t2", "text": "$\\times$"},
-        {"id": "t3", "text": "6"},
-        {"id": "t4", "text": "="},
-        {"id": "t5", "text": "24"},
+        {"id": "t7", "text": "10"},
         {"id": "t6", "text": "+"},
-        {"id": "t7", "text": "10"}
+        {"id": "t5", "text": "24"},
+        {"id": "t4", "text": "="},
+        {"id": "t3", "text": "6"},
+        {"id": "t2", "text": "$\\times$"},
+        {"id": "t1", "text": "4"}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "alsoAccept": [["t3","t2","t1","t4","t5"]],
@@ -1453,10 +1453,10 @@
       "stem": "Maya has 3 packs of stickers. Each pack has 8 stickers. She gives 5 stickers to her brother. How many stickers does Maya have left?\n\nPut the steps for solving the problem in order. One step is not used.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Find how many stickers in all: $3 \\times 8 = 24$"},
-        {"id": "t2", "text": "Take away the stickers she gave: $24 - 5 = 19$"},
+        {"id": "t4", "text": "Add the packs and the stickers: $3 + 8 = 11$"},
         {"id": "t3", "text": "Maya has 19 stickers left."},
-        {"id": "t4", "text": "Add the packs and the stickers: $3 + 8 = 11$"}
+        {"id": "t2", "text": "Take away the stickers she gave: $24 - 5 = 19$"},
+        {"id": "t1", "text": "Find how many stickers in all: $3 \\times 8 = 24$"}
       ],
       "answer": ["t1","t2","t3"],
       "explanation": "First multiply to find the total, then subtract the 5 she gave away. Adding 3 and 8 does not fit the problem."

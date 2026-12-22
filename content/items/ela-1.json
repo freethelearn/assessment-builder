@@ -1,0 +1,3355 @@
+{
+ "subject": "ela",
+ "grade": 1,
+ "items": [
+  {
+   "id": "e1-rl-1-1-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T1",
+   "standards": [
+    "RL.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What came in the big box?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a new bike"
+    },
+    {
+     "id": "b",
+     "text": "a boat"
+    },
+    {
+     "id": "c",
+     "text": "a new fridge"
+    },
+    {
+     "id": "d",
+     "text": "a toy rocket"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-1-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T1",
+   "standards": [
+    "RL.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What did Lu use as an oar?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a broom"
+    },
+    {
+     "id": "b",
+     "text": "a stick"
+    },
+    {
+     "id": "c",
+     "text": "a spoon"
+    },
+    {
+     "id": "d",
+     "text": "a box"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-1-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.1",
+    "RL.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What happened when Toby grabbed the box?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The box tore."
+    },
+    {
+     "id": "b",
+     "text": "The box fell down the stairs."
+    },
+    {
+     "id": "c",
+     "text": "Dad took the box away."
+    },
+    {
+     "id": "d",
+     "text": "Toby fell into the box."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-2-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T2",
+   "standards": [
+    "RL.1.2"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Put the things Lu made in the order they happen in the story.",
+   "passage": "e1-lit1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "a boat"
+    },
+    {
+     "id": "t2",
+     "text": "a rocket"
+    },
+    {
+     "id": "t3",
+     "text": "a house"
+    }
+   ],
+   "answer": [
+    "t2",
+    "t1",
+    "t3"
+   ],
+   "layout": "row"
+  },
+  {
+   "id": "e1-rl-1-2-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T2",
+   "standards": [
+    "RL.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What lesson does Lu learn in the story?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "A problem can turn into something good when you share."
+    },
+    {
+     "id": "b",
+     "text": "It is fun to be mad."
+    },
+    {
+     "id": "c",
+     "text": "Boxes are only for fridges."
+    },
+    {
+     "id": "d",
+     "text": "Little brothers should not play."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-2-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T2",
+   "standards": [
+    "RL.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which sentence tells the end of the story?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Lu makes a rocket."
+    },
+    {
+     "id": "b",
+     "text": "Dad takes the fridge out of the box."
+    },
+    {
+     "id": "c",
+     "text": "Toby grabs the box."
+    },
+    {
+     "id": "d",
+     "text": "Lu and Toby eat a snack in their box house."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-rl-1-3-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How does Lu feel when the box tears?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "scared"
+    },
+    {
+     "id": "b",
+     "text": "mad"
+    },
+    {
+     "id": "c",
+     "text": "proud"
+    },
+    {
+     "id": "d",
+     "text": "sleepy"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-rl-1-3-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why does Lu decide to share the box with Toby?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Lu does not want the box anymore."
+    },
+    {
+     "id": "b",
+     "text": "Toby fixes the box."
+    },
+    {
+     "id": "c",
+     "text": "Dad tells Lu to share."
+    },
+    {
+     "id": "d",
+     "text": "Toby looks sad, and the rip looks like a door."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-rl-1-4-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "RL.1.4",
+    "RL.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which words help you feel how mad Lu is?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "\"Can I have the box?\""
+    },
+    {
+     "id": "b",
+     "text": "\"I felt hot and mad. I wanted to stomp my feet.\""
+    },
+    {
+     "id": "c",
+     "text": "\"We made windows and a sign.\""
+    },
+    {
+     "id": "d",
+     "text": "\"I drew a moon and stars on it.\""
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-rl-1-4-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "RL.1.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The story says \"Rrrrip!\" What does that word help you do?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "see the color of the box"
+    },
+    {
+     "id": "b",
+     "text": "feel how soft the rug is"
+    },
+    {
+     "id": "c",
+     "text": "hear the sound of the box tearing"
+    },
+    {
+     "id": "d",
+     "text": "smell the snack"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-4-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "RL.1.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Toby's \"lip shook.\" What feeling does this show?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Toby is cold."
+    },
+    {
+     "id": "b",
+     "text": "Toby is happy."
+    },
+    {
+     "id": "c",
+     "text": "Toby is sad and might cry."
+    },
+    {
+     "id": "d",
+     "text": "Toby is hungry."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-6-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Who is telling this story?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Lu"
+    },
+    {
+     "id": "b",
+     "text": "someone who is not in the story"
+    },
+    {
+     "id": "c",
+     "text": "Dad"
+    },
+    {
+     "id": "d",
+     "text": "Toby"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-6-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How can you tell who is telling the story?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The story has a title."
+    },
+    {
+     "id": "b",
+     "text": "The story uses words like \"I\" and \"my\" for Lu."
+    },
+    {
+     "id": "c",
+     "text": "The story has pictures."
+    },
+    {
+     "id": "d",
+     "text": "Toby yells."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-rl-1-6-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.6"
+   ],
+   "dok": 2,
+   "type": "hot-text",
+   "stem": "Who is speaking? Choose the sentence that **Dad** says.",
+   "passage": "e1-lit1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "\"Can I have the box?\""
+    },
+    {
+     "id": "s2",
+     "text": "\"Yes, you can.\""
+    },
+    {
+     "id": "s3",
+     "text": "\"I want a turn!\""
+    },
+    {
+     "id": "s4",
+     "text": "\"Now it can be a house.\""
+    }
+   ],
+   "answer": [
+    "s2"
+   ]
+  },
+  {
+   "id": "e1-rl-1-7-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A picture shows two children eating crackers inside a box with windows. Which part of the story does it show?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the beginning"
+    },
+    {
+     "id": "b",
+     "text": "when the box tears"
+    },
+    {
+     "id": "c",
+     "text": "the end"
+    },
+    {
+     "id": "d",
+     "text": "when Lu makes a rocket"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-7-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which picture would show where Lu rowed the boat?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a boat on a lake"
+    },
+    {
+     "id": "b",
+     "text": "a box on the moon"
+    },
+    {
+     "id": "c",
+     "text": "a box on a green rug"
+    },
+    {
+     "id": "d",
+     "text": "a box in the yard"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-7-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "An artist draws Lu's rocket. What should be on the rocket?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a sign that says HOME"
+    },
+    {
+     "id": "b",
+     "text": "a moon and stars"
+    },
+    {
+     "id": "c",
+     "text": "windows and a door"
+    },
+    {
+     "id": "d",
+     "text": "a fridge"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-4-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"I **rowed** and rowed across the green rug sea.\" What does rowed mean?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "moved a boat with an oar"
+    },
+    {
+     "id": "b",
+     "text": "jumped up and down"
+    },
+    {
+     "id": "c",
+     "text": "drew a picture"
+    },
+    {
+     "id": "d",
+     "text": "put things in a line"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-5-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.d"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Toby \"yelled.\" Which word means to talk in an even louder way?",
+   "passage": "e1-lit1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "shrieked"
+    },
+    {
+     "id": "b",
+     "text": "whispered"
+    },
+    {
+     "id": "c",
+     "text": "mumbled"
+    },
+    {
+     "id": "d",
+     "text": "said"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-1-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T1",
+   "standards": [
+    "RL.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What did Hen find?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a seed"
+    },
+    {
+     "id": "b",
+     "text": "a flower"
+    },
+    {
+     "id": "c",
+     "text": "a bug"
+    },
+    {
+     "id": "d",
+     "text": "an egg"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-2-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T2",
+   "standards": [
+    "RL.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What lesson does the story teach?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Goats know everything."
+    },
+    {
+     "id": "b",
+     "text": "Do not plant seeds."
+    },
+    {
+     "id": "c",
+     "text": "Small things can grow big if you take care of them."
+    },
+    {
+     "id": "d",
+     "text": "Sunflowers grow in one day."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-3-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How does Goat change in the story?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "At first he likes Hen, and at the end he does not."
+    },
+    {
+     "id": "b",
+     "text": "He does not change."
+    },
+    {
+     "id": "c",
+     "text": "He is sad the whole time."
+    },
+    {
+     "id": "d",
+     "text": "At first he thinks the seed will not grow, and at the end he says he was wrong."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-rl-1-6-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Who says, \"It will never grow\"?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Goat"
+    },
+    {
+     "id": "b",
+     "text": "Hen"
+    },
+    {
+     "id": "c",
+     "text": "the farmer"
+    },
+    {
+     "id": "d",
+     "text": "the sunflower"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-6-05",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Who says, \"Now you can plant one too\"?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Toby"
+    },
+    {
+     "id": "b",
+     "text": "Lu"
+    },
+    {
+     "id": "c",
+     "text": "Hen"
+    },
+    {
+     "id": "d",
+     "text": "Goat"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-rl-1-9-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How are Lu in \"The Big Box\" and Hen in \"Hen and the Seed\" alike?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Both share with someone at the end."
+    },
+    {
+     "id": "b",
+     "text": "Both make a rocket."
+    },
+    {
+     "id": "c",
+     "text": "Both plant a seed."
+    },
+    {
+     "id": "d",
+     "text": "Both are birds."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-9-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How are the problems in the two stories different?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There are no problems in either story."
+    },
+    {
+     "id": "b",
+     "text": "Both lose a book."
+    },
+    {
+     "id": "c",
+     "text": "Lu's seed does not grow, and Hen's box tears."
+    },
+    {
+     "id": "d",
+     "text": "Lu's box tears, and Hen is told her seed will not grow."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-rl-1-9-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T4",
+   "standards": [
+    "RL.1.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Which story does it happen in?",
+   "passage": "e1-lit2",
+   "columns": [
+    "The Big Box",
+    "Hen and the Seed",
+    "Both"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "Someone makes a house."
+    },
+    {
+     "id": "r2",
+     "text": "A sunflower grows."
+    },
+    {
+     "id": "r3",
+     "text": "A character shares at the end."
+    }
+   ],
+   "answer": {
+    "r1": "The Big Box",
+    "r2": "Hen and the Seed",
+    "r3": "Both"
+   }
+  },
+  {
+   "id": "e1-rl-1-7-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.7"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which picture would fit the part where the sunflower is taller than Goat?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Goat eating grass"
+    },
+    {
+     "id": "b",
+     "text": "Hen digging a hole"
+    },
+    {
+     "id": "c",
+     "text": "a small seed in the dirt"
+    },
+    {
+     "id": "d",
+     "text": "a tall sunflower with Goat looking up"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-l-1-5-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.d"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The sunflower was **big**. Which word means even bigger than big?",
+   "passage": "e1-lit2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "little"
+    },
+    {
+     "id": "b",
+     "text": "giant"
+    },
+    {
+     "id": "c",
+     "text": "tiny"
+    },
+    {
+     "id": "d",
+     "text": "small"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-rl-1-5-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which book most likely tells a story?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "\"The Day the Dog Wore a Hat\""
+    },
+    {
+     "id": "b",
+     "text": "\"Facts About the Moon\""
+    },
+    {
+     "id": "c",
+     "text": "\"How Trucks Work\""
+    },
+    {
+     "id": "d",
+     "text": "\"All About Sharks\""
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-5-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "How is a storybook different from a book that gives information?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "A storybook tells about made-up characters and events; an information book teaches facts."
+    },
+    {
+     "id": "b",
+     "text": "They are the same."
+    },
+    {
+     "id": "c",
+     "text": "An information book is always about animals."
+    },
+    {
+     "id": "d",
+     "text": "A storybook has no words."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-rl-1-5-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T6",
+   "standards": [
+    "RL.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which sentence most likely comes from a book that gives information?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Once upon a time, a penguin wanted a hat."
+    },
+    {
+     "id": "b",
+     "text": "The bear and the bee went to the fair."
+    },
+    {
+     "id": "c",
+     "text": "\"Help!\" cried the little fox."
+    },
+    {
+     "id": "d",
+     "text": "Penguins use their wings to swim."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-ri-1-1-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where do emperor penguins live?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Antarctica"
+    },
+    {
+     "id": "b",
+     "text": "a forest"
+    },
+    {
+     "id": "c",
+     "text": "a city"
+    },
+    {
+     "id": "d",
+     "text": "a hot desert"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-ri-1-1-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Who keeps the egg warm?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the egg keeps itself warm"
+    },
+    {
+     "id": "b",
+     "text": "a seal"
+    },
+    {
+     "id": "c",
+     "text": "the mom"
+    },
+    {
+     "id": "d",
+     "text": "the dad"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-ri-1-1-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.1"
+   ],
+   "dok": 1,
+   "type": "multi-select",
+   "stem": "What do emperor penguins eat? Choose **all** the right answers.",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "squid"
+    },
+    {
+     "id": "b",
+     "text": "grass"
+    },
+    {
+     "id": "c",
+     "text": "fish"
+    },
+    {
+     "id": "d",
+     "text": "krill"
+    },
+    {
+     "id": "e",
+     "text": "seeds"
+    }
+   ],
+   "answer": [
+    "a",
+    "c",
+    "d"
+   ]
+  },
+  {
+   "id": "e1-ri-1-2-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T9",
+   "standards": [
+    "RI.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is this text mostly about?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "how to feed a goldfish"
+    },
+    {
+     "id": "b",
+     "text": "how emperor penguins live and take care of their eggs"
+    },
+    {
+     "id": "c",
+     "text": "why it rains"
+    },
+    {
+     "id": "d",
+     "text": "how to make a box house"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-2-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T9",
+   "standards": [
+    "RI.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which detail tells how penguin dads stay warm?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They eat squid."
+    },
+    {
+     "id": "b",
+     "text": "They dive deep under the sea."
+    },
+    {
+     "id": "c",
+     "text": "They stand close together in a huddle."
+    },
+    {
+     "id": "d",
+     "text": "They cannot fly."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-2-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T9",
+   "standards": [
+    "RI.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is the main idea of the part called \"A Dad Keeps the Egg Warm\"?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Antarctica is icy."
+    },
+    {
+     "id": "b",
+     "text": "The dad keeps the egg warm on his feet for about two months."
+    },
+    {
+     "id": "c",
+     "text": "Krill look like shrimp."
+    },
+    {
+     "id": "d",
+     "text": "Penguins are good swimmers."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-3-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why does the mother penguin go back to the sea?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "to eat"
+    },
+    {
+     "id": "b",
+     "text": "to build a nest"
+    },
+    {
+     "id": "c",
+     "text": "to lay another egg"
+    },
+    {
+     "id": "d",
+     "text": "to find the dad"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-ri-1-3-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why do the penguins take turns in the huddle?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "so they can fly"
+    },
+    {
+     "id": "b",
+     "text": "so the birds on the cold outside get a turn in the warm middle"
+    },
+    {
+     "id": "c",
+     "text": "so the eggs can swim"
+    },
+    {
+     "id": "d",
+     "text": "so they can eat"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-3-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What happens right after the mother lays the egg?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The egg hatches."
+    },
+    {
+     "id": "b",
+     "text": "She goes back to the sea to eat."
+    },
+    {
+     "id": "c",
+     "text": "The dad goes to the sea."
+    },
+    {
+     "id": "d",
+     "text": "The penguins fly away."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-4-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T10",
+   "standards": [
+    "RI.1.4",
+    "L.1.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is **krill**? Use the text to help you.",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a kind of bird"
+    },
+    {
+     "id": "b",
+     "text": "tiny sea animals that look like shrimp"
+    },
+    {
+     "id": "c",
+     "text": "a big group of penguins"
+    },
+    {
+     "id": "d",
+     "text": "a cold wind"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-4-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T10",
+   "standards": [
+    "RI.1.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What is a **huddle**?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a kind of egg"
+    },
+    {
+     "id": "b",
+     "text": "a hole in the ice"
+    },
+    {
+     "id": "c",
+     "text": "a group that stands close together to stay warm"
+    },
+    {
+     "id": "d",
+     "text": "a deep dive"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-4-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T10",
+   "standards": [
+    "RI.1.4"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "The text says the penguins **dive** deep under the sea. What does dive mean?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "stand still"
+    },
+    {
+     "id": "b",
+     "text": "go down into the water"
+    },
+    {
+     "id": "c",
+     "text": "lay an egg"
+    },
+    {
+     "id": "d",
+     "text": "fly up high"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-5-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T13",
+   "standards": [
+    "RI.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "You want to find out what penguins do in the cold wind. Which heading should you look under?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Big Birds"
+    },
+    {
+     "id": "b",
+     "text": "Words to Know"
+    },
+    {
+     "id": "c",
+     "text": "Staying Warm"
+    },
+    {
+     "id": "d",
+     "text": "Where They Live"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-5-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T13",
+   "standards": [
+    "RI.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which part of the text tells what some words mean?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Words to Know"
+    },
+    {
+     "id": "b",
+     "text": "Where They Live"
+    },
+    {
+     "id": "c",
+     "text": "A Dad Keeps the Egg Warm"
+    },
+    {
+     "id": "d",
+     "text": "Big Birds"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-ri-1-5-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T13",
+   "standards": [
+    "RI.1.5"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Why are some words in the text, like **krill**, in dark print?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They are the names of people."
+    },
+    {
+     "id": "b",
+     "text": "They are the most fun words."
+    },
+    {
+     "id": "c",
+     "text": "They are words to know, and they are explained at the end."
+    },
+    {
+     "id": "d",
+     "text": "They are spelled wrong."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-6-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A photo shows a penguin dad with an egg on his feet. What can you learn from the **words**, and not from the photo?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The egg is on his feet."
+    },
+    {
+     "id": "b",
+     "text": "There is ice around him."
+    },
+    {
+     "id": "c",
+     "text": "The penguin is black and white."
+    },
+    {
+     "id": "d",
+     "text": "He does not eat for about two months."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-ri-1-6-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What could a photo of a huddle show you?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "what krill means"
+    },
+    {
+     "id": "b",
+     "text": "why the mother goes to sea"
+    },
+    {
+     "id": "c",
+     "text": "how long the dads wait"
+    },
+    {
+     "id": "d",
+     "text": "how close together the penguins stand"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-ri-1-6-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.6"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which fact would be easier to learn from a **picture** than from words?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "that the dad does not eat"
+    },
+    {
+     "id": "b",
+     "text": "how many months the dad waits"
+    },
+    {
+     "id": "c",
+     "text": "what an emperor penguin looks like"
+    },
+    {
+     "id": "d",
+     "text": "that penguins eat squid"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-7-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A picture shows many penguins packed close together in the snow. Which key idea does it help you understand?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Penguins eat fish."
+    },
+    {
+     "id": "b",
+     "text": "Penguins cannot fly."
+    },
+    {
+     "id": "c",
+     "text": "Penguins huddle to stay warm."
+    },
+    {
+     "id": "d",
+     "text": "The mother goes to the sea."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-7-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "A map shows the bottom of the Earth with a star on it. What is the star most likely showing?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "where the library is"
+    },
+    {
+     "id": "b",
+     "text": "where Lu lives"
+    },
+    {
+     "id": "c",
+     "text": "where emperor penguins live"
+    },
+    {
+     "id": "d",
+     "text": "where krill hide"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-7-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.7"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which picture would help most with the part called \"Big Birds\"?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a box house"
+    },
+    {
+     "id": "b",
+     "text": "a sunflower"
+    },
+    {
+     "id": "c",
+     "text": "a penguin swimming under the water"
+    },
+    {
+     "id": "d",
+     "text": "a fridge"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-8-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says emperor penguins are very good swimmers. Which detail supports this?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "The mother lays one egg."
+    },
+    {
+     "id": "b",
+     "text": "They live in Antarctica."
+    },
+    {
+     "id": "c",
+     "text": "They dive deep under the sea to catch food."
+    },
+    {
+     "id": "d",
+     "text": "They cannot fly."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-8-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "The author says the dad keeps the egg warm. Which detail tells how?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "He swims with it."
+    },
+    {
+     "id": "b",
+     "text": "He holds it on his feet under soft skin and feathers."
+    },
+    {
+     "id": "c",
+     "text": "He puts it in a nest of grass."
+    },
+    {
+     "id": "d",
+     "text": "He gives it to the mother."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-9-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another text says: \"Penguins live in many places. Some live where it is warm.\" How is it different from \"Emperor Penguins\"?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It says some penguins live where it is warm, but emperor penguins live where it is icy."
+    },
+    {
+     "id": "b",
+     "text": "It says penguins can fly."
+    },
+    {
+     "id": "c",
+     "text": "It is the same in every way."
+    },
+    {
+     "id": "d",
+     "text": "It is about goldfish."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-ri-1-9-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.9"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Another text says: \"Penguins are birds that swim.\" What do both texts say?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Penguins live where it is warm."
+    },
+    {
+     "id": "b",
+     "text": "Penguins eat grass."
+    },
+    {
+     "id": "c",
+     "text": "The dad keeps the egg warm."
+    },
+    {
+     "id": "d",
+     "text": "Penguins are birds that swim."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-ri-1-9-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.9"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Text 1 is \"Emperor Penguins.\" Text 2 says, \"Penguins are birds that swim. Some penguins live where it is warm.\" Which text tells it?",
+   "passage": "e1-inf1",
+   "columns": [
+    "Text 1",
+    "Text 2",
+    "Both"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "how the dad keeps the egg warm"
+    },
+    {
+     "id": "r2",
+     "text": "that some penguins live where it is warm"
+    },
+    {
+     "id": "r3",
+     "text": "that penguins are birds that swim"
+    }
+   ],
+   "answer": {
+    "r1": "Text 1",
+    "r2": "Text 2",
+    "r3": "Both"
+   }
+  },
+  {
+   "id": "e1-l-1-5-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which sentence tells what an emperor penguin is?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It is a fish that lives in ice."
+    },
+    {
+     "id": "b",
+     "text": "It is a bird that flies high."
+    },
+    {
+     "id": "c",
+     "text": "It is a bird that swims and cannot fly."
+    },
+    {
+     "id": "d",
+     "text": "It is a tiny animal that looks like a shrimp."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-8-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T11",
+   "standards": [
+    "RI.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Read: \"Recess is a good time to play. We can run on the grass. We can play tag with friends.\" What reasons does the writer give?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Recess is after lunch."
+    },
+    {
+     "id": "b",
+     "text": "We can run on the grass and play tag with friends."
+    },
+    {
+     "id": "c",
+     "text": "Recess is a good time to play."
+    },
+    {
+     "id": "d",
+     "text": "There are no reasons."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-4-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"The baby bird was too **weak** to fly, so it rested in the nest.\" What does weak mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "hungry"
+    },
+    {
+     "id": "b",
+     "text": "very fast"
+    },
+    {
+     "id": "c",
+     "text": "not strong"
+    },
+    {
+     "id": "d",
+     "text": "happy"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-4-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.a"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Read: \"The pond was so **shallow** that the water only came up to my ankles.\" What does shallow mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "dirty"
+    },
+    {
+     "id": "b",
+     "text": "very cold"
+    },
+    {
+     "id": "c",
+     "text": "not deep"
+    },
+    {
+     "id": "d",
+     "text": "very big"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-4-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **re**fill mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "fill again"
+    },
+    {
+     "id": "b",
+     "text": "fill before"
+    },
+    {
+     "id": "c",
+     "text": "not fill"
+    },
+    {
+     "id": "d",
+     "text": "full"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-4-05",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does **un**lock mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "the opposite of lock"
+    },
+    {
+     "id": "b",
+     "text": "a big lock"
+    },
+    {
+     "id": "c",
+     "text": "lock before"
+    },
+    {
+     "id": "d",
+     "text": "lock again"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-4-06",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.b"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What does help**ful** mean?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "not helping"
+    },
+    {
+     "id": "b",
+     "text": "help again"
+    },
+    {
+     "id": "c",
+     "text": "full of help, or giving help"
+    },
+    {
+     "id": "d",
+     "text": "without help"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-4-07",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word has the same root word as **looking**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "cooking"
+    },
+    {
+     "id": "b",
+     "text": "book"
+    },
+    {
+     "id": "c",
+     "text": "looked"
+    },
+    {
+     "id": "d",
+     "text": "lucky"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-4-08",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.c"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Sort the words by their root word.",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "playing"
+    },
+    {
+     "id": "t2",
+     "text": "jumping"
+    },
+    {
+     "id": "t3",
+     "text": "jumps"
+    },
+    {
+     "id": "t4",
+     "text": "played"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "jump"
+    },
+    {
+     "id": "b2",
+     "label": "play"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b1",
+    "t3": "b1",
+    "t4": "b2"
+   }
+  },
+  {
+   "id": "e1-l-1-4-09",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T3",
+   "standards": [
+    "L.1.4",
+    "L.1.4.c"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Toby **yelled**. What is the root word of yelled?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "led"
+    },
+    {
+     "id": "b",
+     "text": "ell"
+    },
+    {
+     "id": "c",
+     "text": "yell"
+    },
+    {
+     "id": "d",
+     "text": "yelled"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-5-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.a"
+   ],
+   "dok": 2,
+   "type": "drag-drop",
+   "stem": "Sort the words. Is it a color or a shape?",
+   "mode": "sort",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "circle"
+    },
+    {
+     "id": "t2",
+     "text": "triangle"
+    },
+    {
+     "id": "t3",
+     "text": "green"
+    },
+    {
+     "id": "t4",
+     "text": "square"
+    },
+    {
+     "id": "t5",
+     "text": "blue"
+    },
+    {
+     "id": "t6",
+     "text": "red"
+    }
+   ],
+   "bins": [
+    {
+     "id": "b1",
+     "label": "Color"
+    },
+    {
+     "id": "b2",
+     "label": "Shape"
+    }
+   ],
+   "answer": {
+    "t1": "b2",
+    "t2": "b2",
+    "t3": "b1",
+    "t4": "b2",
+    "t5": "b1",
+    "t6": "b1"
+   }
+  },
+  {
+   "id": "e1-l-1-5-05",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which word belongs with **apple, pear, banana**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "milk"
+    },
+    {
+     "id": "b",
+     "text": "plum"
+    },
+    {
+     "id": "c",
+     "text": "bread"
+    },
+    {
+     "id": "d",
+     "text": "carrot"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-5-06",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.a"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which group are all animals?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "broom, oar, boat"
+    },
+    {
+     "id": "b",
+     "text": "duck, goat, hen"
+    },
+    {
+     "id": "c",
+     "text": "duck, box, hen"
+    },
+    {
+     "id": "d",
+     "text": "fridge, goat, rug"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-5-07",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.b"
+   ],
+   "dok": 2,
+   "type": "matching-table",
+   "stem": "Match each animal to what makes it special.",
+   "columns": [
+    "a bird that swims",
+    "an animal with a shell",
+    "a bug with wings"
+   ],
+   "rows": [
+    {
+     "id": "r1",
+     "text": "[[duck]]"
+    },
+    {
+     "id": "r2",
+     "text": "[[turtle]]"
+    },
+    {
+     "id": "r3",
+     "text": "[[bee]]"
+    }
+   ],
+   "answer": {
+    "r1": "a bird that swims",
+    "r2": "an animal with a shell",
+    "r3": "a bug with wings"
+   }
+  },
+  {
+   "id": "e1-l-1-5-08",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.b"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "What is a **chair**?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a food you eat"
+    },
+    {
+     "id": "b",
+     "text": "a kind of weather"
+    },
+    {
+     "id": "c",
+     "text": "a seat with a back that one person sits on"
+    },
+    {
+     "id": "d",
+     "text": "an animal that barks"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-5-09",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T7",
+   "standards": [
+    "L.1.5",
+    "L.1.5.d"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "Which word means to look at something for a long time?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "stare"
+    },
+    {
+     "id": "b",
+     "text": "blink"
+    },
+    {
+     "id": "c",
+     "text": "peek"
+    },
+    {
+     "id": "d",
+     "text": "glance"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-1-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word should start with a capital letter? \"We went to the park with sam.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "sam"
+    },
+    {
+     "id": "b",
+     "text": "with"
+    },
+    {
+     "id": "c",
+     "text": "went"
+    },
+    {
+     "id": "d",
+     "text": "park"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-1-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word finishes the sentence? \"Hen _____ the seed every day.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "waterz"
+    },
+    {
+     "id": "b",
+     "text": "water"
+    },
+    {
+     "id": "c",
+     "text": "waters"
+    },
+    {
+     "id": "d",
+     "text": "watering"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-l-1-1-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word finishes the sentence? \"Lu and Toby made a house. _____ ate a snack inside.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "They"
+    },
+    {
+     "id": "b",
+     "text": "It"
+    },
+    {
+     "id": "c",
+     "text": "She"
+    },
+    {
+     "id": "d",
+     "text": "He"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-1-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.1"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best joins the ideas? \"I wanted to play outside, _____ it was raining.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "or"
+    },
+    {
+     "id": "b",
+     "text": "and"
+    },
+    {
+     "id": "c",
+     "text": "so"
+    },
+    {
+     "id": "d",
+     "text": "but"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-l-1-2-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where does the comma go in this date? \"May 4 2026\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "May 4, 2026"
+    },
+    {
+     "id": "b",
+     "text": "May 4 20,26"
+    },
+    {
+     "id": "c",
+     "text": "May, 4 2026"
+    },
+    {
+     "id": "d",
+     "text": "Ma,y 4 2026"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-2-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which sentence uses commas the right way?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "We need, a cup soil and a seed."
+    },
+    {
+     "id": "b",
+     "text": "We need a cup, soil, and a seed."
+    },
+    {
+     "id": "c",
+     "text": "We need a cup soil, and a seed."
+    },
+    {
+     "id": "d",
+     "text": "We need a cup soil and, a seed."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-2-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T9",
+   "standards": [
+    "L.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word is spelled the right way?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "fihs"
+    },
+    {
+     "id": "b",
+     "text": "fich"
+    },
+    {
+     "id": "c",
+     "text": "fesh"
+    },
+    {
+     "id": "d",
+     "text": "fish"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-l-1-6-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T8",
+   "standards": [
+    "L.1.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"The penguins stand close together in a _____.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "bubble"
+    },
+    {
+     "id": "b",
+     "text": "huddle"
+    },
+    {
+     "id": "c",
+     "text": "puddle"
+    },
+    {
+     "id": "d",
+     "text": "paddle"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-l-1-6-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T8",
+   "standards": [
+    "L.1.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"Lu used a broom for an _____.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "oar"
+    },
+    {
+     "id": "b",
+     "text": "ant"
+    },
+    {
+     "id": "c",
+     "text": "arm"
+    },
+    {
+     "id": "d",
+     "text": "egg"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-l-1-6-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T8",
+   "standards": [
+    "L.1.6"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Which word best finishes the sentence? \"Hen pulled the _____ so the seed could grow.\"",
+   "choices": [
+    {
+     "id": "a",
+     "text": "socks"
+    },
+    {
+     "id": "b",
+     "text": "weeds"
+    },
+    {
+     "id": "c",
+     "text": "wheels"
+    },
+    {
+     "id": "d",
+     "text": "stars"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-w-1-3-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T1b",
+   "standards": [
+    "W.1.3"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing a story. \"Max went to the beach. _____ Then he built a sandcastle.\" Which sentence fits best in the middle?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Bears sleep in the winter."
+    },
+    {
+     "id": "b",
+     "text": "The end."
+    },
+    {
+     "id": "c",
+     "text": "I like pizza."
+    },
+    {
+     "id": "d",
+     "text": "First, he put on his sun hat."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-w-1-2-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T3b",
+   "standards": [
+    "W.1.2"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is writing facts about penguins. Which sentence is the best closing?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Once upon a time there was a penguin."
+    },
+    {
+     "id": "b",
+     "text": "Emperor penguins are amazing birds that can live in the cold."
+    },
+    {
+     "id": "c",
+     "text": "What is your name?"
+    },
+    {
+     "id": "d",
+     "text": "I want a dog."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-w-1-1-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T6b",
+   "standards": [
+    "W.1.1"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student wrote: \"I think fall is the best season.\" Which sentence gives a reason?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "There are four seasons."
+    },
+    {
+     "id": "b",
+     "text": "My shoes are red."
+    },
+    {
+     "id": "c",
+     "text": "Summer is hot."
+    },
+    {
+     "id": "d",
+     "text": "I love to jump in piles of leaves."
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-w-1-3-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T1a",
+   "standards": [
+    "W.1.3"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write two or three sentences that tell what Lu and Toby could make with the box the next day. Use words like **first** and **then**.",
+   "passage": "e1-lit1",
+   "answer": null,
+   "rubric": "2 points: Tells two or more events about Lu and Toby in order, using a word that shows order, and the events fit the story.\n1 point: Tells one event, or events that are not in order.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e1-w-1-2-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T3a",
+   "standards": [
+    "W.1.2",
+    "W.1.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Write two sentences that tell how a penguin dad takes care of the egg. Use facts from \"Emperor Penguins.\"",
+   "passage": "e1-inf1",
+   "answer": null,
+   "rubric": "2 points: Gives two facts from the text (on his feet, covered by skin and feathers, about two months, does not eat, huddles) in clear sentences.\n1 point: Gives one fact from the text.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e1-w-1-1-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c2",
+   "target": "E.G1.C2.T6a",
+   "standards": [
+    "W.1.1",
+    "W.1.8"
+   ],
+   "dok": 3,
+   "type": "short-text",
+   "stem": "Should every class have a pet fish? Write what you think and give one reason.",
+   "answer": null,
+   "rubric": "2 points: States an opinion and gives a reason that supports it.\n1 point: States an opinion with no reason, or a reason that does not fit.\n0 points: No answer, or an answer that does not address the question."
+  },
+  {
+   "id": "e1-sl-1-2-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What kind of pet is Bubbles?",
+   "passage": "e1-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "[[dog]]"
+    },
+    {
+     "id": "b",
+     "text": "[[cat]]"
+    },
+    {
+     "id": "c",
+     "text": "[[bird]]"
+    },
+    {
+     "id": "d",
+     "text": "[[fish]]"
+    }
+   ],
+   "answer": "d"
+  },
+  {
+   "id": "e1-sl-1-2-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.2"
+   ],
+   "dok": 1,
+   "type": "drag-drop",
+   "stem": "Put the helper's jobs in order.",
+   "passage": "e1-lis1",
+   "mode": "order",
+   "tiles": [
+    {
+     "id": "t1",
+     "text": "Put a star on the chart."
+    },
+    {
+     "id": "t2",
+     "text": "Give one small pinch of food."
+    },
+    {
+     "id": "t3",
+     "text": "Look at Bubbles."
+    },
+    {
+     "id": "t4",
+     "text": "Wash your hands."
+    }
+   ],
+   "answer": [
+    "t4",
+    "t3",
+    "t2",
+    "t1"
+   ]
+  },
+  {
+   "id": "e1-sl-1-3-01",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why should helpers put a star on the chart?",
+   "passage": "e1-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "so the teacher can clean the tank"
+    },
+    {
+     "id": "b",
+     "text": "so no one feeds Bubbles twice"
+    },
+    {
+     "id": "c",
+     "text": "so Bubbles can see it"
+    },
+    {
+     "id": "d",
+     "text": "so the water gets clean"
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-sl-1-3-02",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Why should you not tap on the glass?",
+   "passage": "e1-lis1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "It makes the food fall."
+    },
+    {
+     "id": "b",
+     "text": "The glass is hot."
+    },
+    {
+     "id": "c",
+     "text": "Tapping is loud for a fish."
+    },
+    {
+     "id": "d",
+     "text": "Bubbles likes it too much."
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-sl-1-2-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What was Abby's library book about?",
+   "passage": "e1-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "a dragon who was afraid of the dark"
+    },
+    {
+     "id": "b",
+     "text": "a girl who lost her backpack"
+    },
+    {
+     "id": "c",
+     "text": "a fish named Bubbles"
+    },
+    {
+     "id": "d",
+     "text": "a dog who could read"
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-sl-1-2-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.2"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "Where did Abby find the book?",
+   "passage": "e1-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "under her bed"
+    },
+    {
+     "id": "b",
+     "text": "in her backpack"
+    },
+    {
+     "id": "c",
+     "text": "under Pepper's paw on the porch"
+    },
+    {
+     "id": "d",
+     "text": "on the kitchen table"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-sl-1-3-03",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c3",
+   "target": "E.G1.C3.T4",
+   "standards": [
+    "SL.1.3"
+   ],
+   "dok": 1,
+   "type": "multiple-choice",
+   "stem": "What helped Abby remember where the book was?",
+   "passage": "e1-lis2",
+   "choices": [
+    {
+     "id": "a",
+     "text": "She looked at a map."
+    },
+    {
+     "id": "b",
+     "text": "Mom asked where she read it last."
+    },
+    {
+     "id": "c",
+     "text": "Pepper barked."
+    },
+    {
+     "id": "d",
+     "text": "The librarian called."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-7-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c4",
+   "target": "E.G1.C4.T3",
+   "standards": [
+    "RI.1.7",
+    "W.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student wants to know what penguins eat. Which question should the student ask?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "What time is it?"
+    },
+    {
+     "id": "b",
+     "text": "What is your favorite color?"
+    },
+    {
+     "id": "c",
+     "text": "What food do penguins catch in the sea?"
+    },
+    {
+     "id": "d",
+     "text": "Do you like boxes?"
+    }
+   ],
+   "answer": "c"
+  },
+  {
+   "id": "e1-ri-1-1-04",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c4",
+   "target": "E.G1.C4.T2",
+   "standards": [
+    "RI.1.1",
+    "RI.1.7",
+    "W.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student is making a poster about how penguins stay warm. Which fact from \"Emperor Penguins\" should go on the poster?",
+   "passage": "e1-inf1",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Penguins eat squid."
+    },
+    {
+     "id": "b",
+     "text": "The dads stand close together in a huddle."
+    },
+    {
+     "id": "c",
+     "text": "Penguins are birds."
+    },
+    {
+     "id": "d",
+     "text": "The mother lays one egg."
+    }
+   ],
+   "answer": "b"
+  },
+  {
+   "id": "e1-ri-1-1-05",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c4",
+   "target": "E.G1.C4.T4",
+   "standards": [
+    "RI.1.1",
+    "RI.1.9",
+    "W.1.8"
+   ],
+   "dok": 2,
+   "type": "multiple-choice",
+   "stem": "A student read two books about penguins. Both books say penguins cannot fly. What should the student write in their notes?",
+   "choices": [
+    {
+     "id": "a",
+     "text": "Penguins cannot fly."
+    },
+    {
+     "id": "b",
+     "text": "Only one book is about penguins."
+    },
+    {
+     "id": "c",
+     "text": "Penguins live in the desert."
+    },
+    {
+     "id": "d",
+     "text": "Penguins can fly."
+    }
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "e1-ri-1-1-06",
+   "subject": "ela",
+   "grade": 1,
+   "claim": "e-c1",
+   "target": "E.G1.C1.T8",
+   "standards": [
+    "RI.1.1"
+   ],
+   "dok": 1,
+   "type": "hot-text",
+   "stem": "Select the sentence that tells why the mother penguin goes to the sea.",
+   "passage": "e1-inf1",
+   "selectable": [
+    {
+     "id": "s1",
+     "text": "A mother emperor penguin lays one egg."
+    },
+    {
+     "id": "s2",
+     "text": "Then she goes back to the sea to eat."
+    },
+    {
+     "id": "s3",
+     "text": "The dad holds the egg on top of his feet."
+    }
+   ],
+   "answer": [
+    "s2"
+   ]
+  }
+ ]
+}

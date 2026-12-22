@@ -1538,11 +1538,11 @@
       "stem": "Put the steps for solving $5(x - 2) = 3x + 4$ in order. One step is not used.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Use the distributive property: $5x - 10 = 3x + 4$"},
-        {"id": "t2", "text": "Subtract $3x$ from both sides: $2x - 10 = 4$"},
-        {"id": "t3", "text": "Add 10 to both sides: $2x = 14$"},
+        {"id": "t5", "text": "Subtract 2 from both sides: $5x = 3x + 2$"},
         {"id": "t4", "text": "Divide both sides by 2: $x = 7$"},
-        {"id": "t5", "text": "Subtract 2 from both sides: $5x = 3x + 2$"}
+        {"id": "t3", "text": "Add 10 to both sides: $2x = 14$"},
+        {"id": "t2", "text": "Subtract $3x$ from both sides: $2x - 10 = 4$"},
+        {"id": "t1", "text": "Use the distributive property: $5x - 10 = 3x + 4$"}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "Distribute, collect the $x$ terms, then undo the subtraction and the multiplication. The unused step does not distribute the 5."

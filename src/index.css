@@ -48,6 +48,22 @@ body {
 }
 }
 
+/* Kindergarten to grade 2 on screen: larger type and larger pictures. */
+.young-view .question {
+  font-size: 1.3rem;
+  line-height: 1.6;
+}
+.pic-objects {
+  font-size: min(1.6em, 7vw);
+  line-height: 1.25;
+}
+.young-view .pic-objects {
+  font-size: min(1.9em, 6.5vw);
+}
+.pic-svg text {
+  font-family: 'Inter Variable', system-ui, sans-serif;
+}
+
 /* Printing: only the print document shows. */
 .print-doc {
   display: none;
@@ -71,7 +87,41 @@ body {
     break-inside: avoid;
     margin-bottom: 1.4em;
   }
+  .print-doc.print-young {
+    font-size: 17pt;
+    line-height: 1.5;
+  }
+  .print-doc.print-young .text-sm,
+  .print-doc.print-young .text-xs {
+    font-size: 13pt;
+  }
   .print-doc .passage {
     break-after: page;
+  }
+}
+
+/* Graphs are drawn at a fixed size; for young students they scale up so the
+   numbers are big enough to read and the marks big enough to tap. */
+.young-view .graph-svg,
+.print-young .graph-svg {
+  width: 100%;
+  max-width: min(100%, 30rem) !important;
+}
+.young-view .graph-numberline,
+.print-young .graph-numberline {
+  max-width: min(100%, 44rem) !important;
+}
+/* Larger numbers on a young student's number line, so they stay readable
+   when the line shrinks to fit a phone. */
+.young-view .graph-numberline text,
+.print-young .graph-numberline text {
+  font-size: 20px;
+}
+
+/* On a phone, young students get the full width for the question; the
+   header above it already says which question it is. */
+@media (max-width: 640px) {
+  .young-view .qnum {
+    display: none;
   }
 }

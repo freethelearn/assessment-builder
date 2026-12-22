@@ -1,0 +1,932 @@
+{
+ "subject": "math",
+ "grade": 11,
+ "note": "Grade 11 follows the Smarter Balanced high school blueprint (adjusted form): Concepts and Procedures targets A to P with their DOK ranges and priority or supporting cluster, and the Claim 2 to 4 targets. Each target lists the standards of the high school Common Core cluster it names; (+) standards are left out. The question-type shares are carried up from grade 8.",
+ "formats": {
+  "blueprintShare": {
+   "adjusted": {
+    "equation-numeric": 0.285,
+    "fill-in-table": 0.0127,
+    "hot-spot": 0.0658,
+    "drag-drop": 0.0274,
+    "graphing": 0.0724,
+    "matching-table": 0.1111,
+    "multiple-choice": 0.2702,
+    "multi-select": 0.1221,
+    "drop-down": 0.025,
+    "short-text": 0.0082
+   }
+  }
+ },
+ "claims": [
+  {
+   "claim": "m-c1",
+   "name": "Concepts and Procedures",
+   "description": "Students can explain and apply mathematical concepts and carry out mathematical procedures with precision and fluency.",
+   "targets": [
+    {
+     "slug": "m-g11-c1-ta",
+     "code": "M.G11.C1.TA",
+     "name": "Extend the properties of exponents to rational exponents.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSN.RN.A.1",
+       "text": "Explain how the definition of the meaning of rational exponents follows from extending the properties of integer exponents to those values, allowing for a notation for radicals in terms of rational exponents. For example, we define 51/3 to be the cube root of 5 because we want (51/3)3 = 5(1/3)3 to hold, so (51/3)3 must equal 5.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSN.RN.A.2",
+       "text": "Rewrite expressions involving radicals and rational exponents using the properties of exponents.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tb",
+     "code": "M.G11.C1.TB",
+     "name": "Use properties of rational and irrational numbers.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSN.RN.B.3",
+       "text": "Explain why the sum or product of two rational numbers is rational; that the sum of a rational number and an irrational number is irrational; and that the product of a nonzero rational number and an irrational number is irrational.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tc",
+     "code": "M.G11.C1.TC",
+     "name": "Reason quantitatively and use units to solve problems.",
+     "emphasis": "additional",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSN.Q.A.1",
+       "text": "Use units as a way to understand problems and to guide the solution of multi-step problems; choose and interpret units consistently in formulas; choose and interpret the scale and the origin in graphs and data displays.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSN.Q.A.2",
+       "text": "Define appropriate quantities for the purpose of descriptive modeling.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSN.Q.A.3",
+       "text": "Choose a level of accuracy appropriate to limitations on measurement when reporting quantities.",
+       "emphasis": "additional"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-td",
+     "code": "M.G11.C1.TD",
+     "name": "Interpret the structure of expressions.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.SSE.A.1",
+       "text": "Interpret expressions that represent a quantity in terms of its context.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.A.1a",
+       "text": "Interpret parts of an expression, such as terms, factors, and coefficients.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.A.1b",
+       "text": "Interpret complicated expressions by viewing one or more of their parts as a single entity. For example, interpret P(1+r)n as the product of P and a factor not depending on P.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.A.2",
+       "text": "Use the structure of an expression to identify ways to rewrite it. For example, see x⁴ - y⁴ as (x²)² - (y²)², thus recognizing it as a difference of squares that can be factored as (x2 - y2)(x2 + y2).",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-te",
+     "code": "M.G11.C1.TE",
+     "name": "Write expressions in equivalent forms to solve problems.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.SSE.B.3",
+       "text": "Choose and produce an equivalent form of an expression to reveal and explain properties of the quantity represented by the expression.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.B.3a",
+       "text": "Factor a quadratic expression to reveal the zeros of the function it defines.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.B.3b",
+       "text": "Complete the square in a quadratic expression to reveal the maximum or minimum value of the function it defines.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.B.3c",
+       "text": "Use the properties of exponents to transform expressions for exponential functions. For example the expression 1.15t can be rewritten as (1.151/12)12t ≈ 1.01212t to reveal the approximate equivalent monthly interest rate if the annual rate is 15%.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.SSE.B.4",
+       "text": "Derive the formula for the sum of a finite geometric series (when the common ratio is not 1), and use the formula to solve problems. For example, calculate mortgage payments.*",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tf",
+     "code": "M.G11.C1.TF",
+     "name": "Perform arithmetic operations on polynomials.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-1",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.APR.A.1",
+       "text": "Understand that polynomials form a system analogous to the integers, namely, they are closed under the operations of addition, subtraction, and multiplication; add, subtract, and multiply polynomials.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tg",
+     "code": "M.G11.C1.TG",
+     "name": "Create equations that describe numbers or relationships.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.CED.A.1",
+       "text": "Create equations and inequalities in one variable and use them to solve problems. Include equations arising from linear and quadratic functions, and simple rational and exponential functions.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.CED.A.2",
+       "text": "Create equations in two or more variables to represent relationships between quantities; graph equations on coordinate axes with labels and scales.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.CED.A.3",
+       "text": "Represent constraints by equations or inequalities, and by systems of equations and/or inequalities, and interpret solutions as viable or nonviable options in a modeling context. For example, represent inequalities describing nutritional and cost constraints on combinations of different foods.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.CED.A.4",
+       "text": "Rearrange formulas to highlight a quantity of interest, using the same reasoning as in solving equations. For example, rearrange Ohm's law V = IR to highlight resistance R.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-th",
+     "code": "M.G11.C1.TH",
+     "name": "Understand solving equations as a process of reasoning and explain the reasoning.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.REI.A.1",
+       "text": "Explain each step in solving a simple equation as following from the equality of numbers asserted at the previous step, starting from the assumption that the original equation has a solution. Construct a viable argument to justify a solution method.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.A.2",
+       "text": "Solve simple rational and radical equations in one variable, and give examples showing how extraneous solutions may arise.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-ti",
+     "code": "M.G11.C1.TI",
+     "name": "Solve equations and inequalities in one variable.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.REI.B.3",
+       "text": "Solve linear equations and inequalities in one variable, including equations with coefficients represented by letters.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.B.4",
+       "text": "Solve quadratic equations in one variable.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.B.4a",
+       "text": "Use the method of completing the square to transform any quadratic equation in x into an equation of the form (x - p)² = q that has the same solutions. Derive the quadratic formula from this form.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.B.4b",
+       "text": "Solve quadratic equations by inspection (e.g., for x² = 49), taking square roots, completing the square, the quadratic formula and factoring, as appropriate to the initial form of the equation. Recognize when the quadratic formula gives complex solutions and write them as a ± bi for real numbers a and b.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tj",
+     "code": "M.G11.C1.TJ",
+     "name": "Represent and solve equations and inequalities graphically.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSA.REI.D.10",
+       "text": "Understand that the graph of an equation in two variables is the set of all its solutions plotted in the coordinate plane, often forming a curve (which could be a line).",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.D.11",
+       "text": "Explain why the x-coordinates of the points where the graphs of the equations y = f(x) and y = g(x) intersect are the solutions of the equation f(x) = g(x); find the solutions approximately, e.g., using technology to graph the functions, make tables of values, or find successive approximations. Include cases where f(x) and/or g(x) are linear, polynomial, rational, absolute value, exponential, and logarithmic functions.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSA.REI.D.12",
+       "text": "Graph the solutions to a linear inequality in two variables as a half-plane (excluding the boundary in the case of a strict inequality), and graph the solution set to a system of linear inequalities in two variables as the intersection of the corresponding half-planes.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tk",
+     "code": "M.G11.C1.TK",
+     "name": "Understand the concept of a function and use function notation.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSF.IF.A.1",
+       "text": "Understand that a function from one set (called the domain) to another set (called the range) assigns to each element of the domain exactly one element of the range. If f is a function and x is an element of its domain, then f(x) denotes the output of f corresponding to the input x. The graph of f is the graph of the equation y = f(x).",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.A.2",
+       "text": "Use function notation, evaluate functions for inputs in their domains, and interpret statements that use function notation in terms of a context.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.A.3",
+       "text": "Recognize that sequences are functions, sometimes defined recursively, whose domain is a subset of the integers. For example, the Fibonacci sequence is defined recursively by f(0) = f(1) = 1, f(n+1) = f(n) + f(n-1) for n ≥ 1.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tl",
+     "code": "M.G11.C1.TL",
+     "name": "Interpret functions that arise in applications in terms of a context.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSF.IF.B.4",
+       "text": "For a function that models a relationship between two quantities, interpret key features of graphs and tables in terms of the quantities, and sketch graphs showing key features given a verbal description of the relationship. Key features include: intercepts; intervals where the function is increasing, decreasing, positive, or negative; relative maximums and minimums; symmetries; end behavior; and periodicity.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.B.5",
+       "text": "Relate the domain of a function to its graph and, where applicable, to the quantitative relationship it describes. For example, if the function h(n) gives the number of person-hours it takes to assemble n engines in a factory, then the positive integers would be an appropriate domain for the function.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.B.6",
+       "text": "Calculate and interpret the average rate of change of a function (presented symbolically or as a table) over a specified interval. Estimate the rate of change from a graph.*",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tm",
+     "code": "M.G11.C1.TM",
+     "name": "Analyze functions using different representations.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSF.IF.C.7",
+       "text": "Graph functions expressed symbolically and show key features of the graph, by hand in simple cases and using technology for more complicated cases.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.7a",
+       "text": "Graph linear and quadratic functions and show intercepts, maxima, and minima.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.7b",
+       "text": "Graph square root, cube root, and piecewise-defined functions, including step functions and absolute value functions.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.7c",
+       "text": "Graph polynomial functions, identifying zeros when suitable factorizations are available, and showing end behavior.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.7e",
+       "text": "Graph exponential and logarithmic functions, showing intercepts and end behavior, and trigonometric functions, showing period, midline, and amplitude.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.8",
+       "text": "Write a function defined by an expression in different but equivalent forms to reveal and explain different properties of the function.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.8a",
+       "text": "Use the process of factoring and completing the square in a quadratic function to show zeros, extreme values, and symmetry of the graph, and interpret these in terms of a context.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.8b",
+       "text": "Use the properties of exponents to interpret expressions for exponential functions. For example, identify percent rate of change in functions such as y = (1.02)^t, y = (0.97)^t, y = (1.01)12^t, y = (1.2)^t/10, and classify them as representing exponential growth or decay.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.IF.C.9",
+       "text": "Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions). For example, given a graph of one quadratic function and an algebraic expression for another, say which has the larger maximum.",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tn",
+     "code": "M.G11.C1.TN",
+     "name": "Build a function that models a relationship between two quantities.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSF.BF.A.1",
+       "text": "Write a function that describes a relationship between two quantities.*",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.BF.A.1a",
+       "text": "Determine an explicit expression, a recursive process, or steps for calculation from a context.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.BF.A.1b",
+       "text": "Combine standard function types using arithmetic operations. For example, build a function that models the temperature of a cooling body by adding a constant function to a decaying exponential, and relate these functions to the model.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSF.BF.A.2",
+       "text": "Write arithmetic and geometric sequences both recursively and with an explicit formula, use them to model situations, and translate between the two forms.*",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-to",
+     "code": "M.G11.C1.TO",
+     "name": "Define trigonometric ratios and solve problems involving right triangles.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-2",
+       "pt": "",
+       "size": 1,
+       "category": "Priority Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSG.SRT.C.6",
+       "text": "Understand that by similarity, side ratios in right triangles are properties of the angles in the triangle, leading to definitions of trigonometric ratios for acute angles.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSG.SRT.C.7",
+       "text": "Explain and use the relationship between the sine and cosine of complementary angles.",
+       "emphasis": "major"
+      },
+      {
+       "code": "HSG.SRT.C.8",
+       "text": "Use trigonometric ratios and the Pythagorean Theorem to solve right triangles in applied problems.*",
+       "emphasis": "major"
+      }
+     ]
+    },
+    {
+     "slug": "m-g11-c1-tp",
+     "code": "M.G11.C1.TP",
+     "name": "Summarize, represent, and interpret data on a single count or measurement variable.",
+     "emphasis": "additional",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "0-2",
+       "pt": "",
+       "size": 1,
+       "category": "Supporting Cluster"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "HSS.ID.A.1",
+       "text": "Represent data with plots on the real number line (dot plots, histograms, and box plots).",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSS.ID.A.2",
+       "text": "Use statistics appropriate to the shape of the data distribution to compare center (median, mean) and spread (interquartile range, standard deviation) of two or more different data sets.",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSS.ID.A.3",
+       "text": "Interpret differences in shape, center, and spread in the context of the data sets, accounting for possible effects of extreme data points (outliers).",
+       "emphasis": "additional"
+      },
+      {
+       "code": "HSS.ID.A.4",
+       "text": "Use the mean and standard deviation of a data set to fit it to a normal distribution and to estimate population percentages. Recognize that there are data sets for which such a procedure is not appropriate. Use calculators, spreadsheets, and tables to estimate areas under the normal curve.",
+       "emphasis": "additional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "m-c2",
+   "name": "Problem Solving",
+   "description": "Students can solve a range of complex well-posed problems in pure and applied mathematics, making productive use of knowledge and problem-solving strategies.",
+   "targets": [
+    {
+     "slug": "m-g11-c2-ta",
+     "code": "M.G11.C2.TA",
+     "name": "Apply mathematics to solve well-posed problems in pure mathematics and those arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c2-tb",
+     "code": "M.G11.C2.TB",
+     "name": "Select and use appropriate tools strategically.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c2-tc",
+     "code": "M.G11.C2.TC",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c2-td",
+     "code": "M.G11.C2.TD",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c3",
+   "name": "Communicating Reasoning",
+   "description": "Students can clearly and precisely construct viable arguments to support their own reasoning and to critique the reasoning of others.",
+   "targets": [
+    {
+     "slug": "m-g11-c3-ta",
+     "code": "M.G11.C3.TA",
+     "name": "Test propositions or conjectures with specific examples.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-tb",
+     "code": "M.G11.C3.TB",
+     "name": "Construct, autonomously, chains of reasoning that will justify or refute propositions or conjectures.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-tc",
+     "code": "M.G11.C3.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-td",
+     "code": "M.G11.C3.TD",
+     "name": "Use the technique of breaking an argument into cases.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-te",
+     "code": "M.G11.C3.TE",
+     "name": "Distinguish correct logic or reasoning from that which is flawed, and, if there is a flaw in the argument, explain what it is.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-tf",
+     "code": "M.G11.C3.TF",
+     "name": "Base arguments on concrete referents such as objects, drawings, diagrams, and actions.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c3-tg",
+     "code": "M.G11.C3.TG",
+     "name": "At later grades, determine conditions under which an argument does and does not apply.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  },
+  {
+   "claim": "m-c4",
+   "name": "Modeling and Data Analysis",
+   "description": "Students can analyze complex, real-world scenarios and can construct and use mathematical models to interpret and solve problems.",
+   "targets": [
+    {
+     "slug": "m-g11-c4-ta",
+     "code": "M.G11.C4.TA",
+     "name": "Apply mathematics to solve problems arising in everyday life, society, and the workplace.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-tb",
+     "code": "M.G11.C4.TB",
+     "name": "Construct, autonomously, chains of reasoning to justify mathematical models used, interpretations made, and solutions proposed for a complex problem.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-tc",
+     "code": "M.G11.C4.TC",
+     "name": "State logical assumptions being used.",
+     "emphasis": "major",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-td",
+     "code": "M.G11.C4.TD",
+     "name": "Interpret results in the context of a situation.",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-te",
+     "code": "M.G11.C4.TE",
+     "name": "Analyze the adequacy of and make improvements to an existing model or develop a mathematical model of a real phenomenon.",
+     "emphasis": "major",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-tf",
+     "code": "M.G11.C4.TF",
+     "name": "Identify important quantities in a practical situation and map their relationships.",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    },
+    {
+     "slug": "m-g11-c4-tg",
+     "code": "M.G11.C4.TG",
+     "name": "Identify, analyze, and synthesize relevant external resources to pose or solve problems.",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking; Level 4: Extended Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": []
+    }
+   ]
+  }
+ ]
+}

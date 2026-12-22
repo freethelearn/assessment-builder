@@ -1,0 +1,939 @@
+{
+ "subject": "ela",
+ "grade": "K",
+ "note": "CAASPP does not test kindergarten to grade 2. This blueprint follows the grade 3 CAASPP structure moved down: the same claims and targets (reading, writing, listening, research), mapped to the grade K Common Core standards. Full writes become short responses, so the Compose Full Texts targets are left out. It is not a state test blueprint, and the question-type shares are Free the Learn's own.",
+ "formats": {
+  "blueprintShare": {
+   "adjusted": {
+    "multiple-choice": 0.46,
+    "multi-select": 0.1,
+    "hot-text": 0.1,
+    "drag-drop": 0.1,
+    "matching-table": 0.08,
+    "ebsr": 0.06,
+    "short-text": 0.1
+   }
+  }
+ },
+ "claims": [
+  {
+   "claim": "e-c1",
+   "name": "Reading",
+   "description": "Students can read closely and analytically to comprehend a range of increasingly complex literary and informational texts.",
+   "targets": [
+    {
+     "slug": "e-gk-c1-t1",
+     "code": "E.GK.C1.T1",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t2",
+     "code": "E.GK.C1.T2",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.2",
+       "text": "With prompting and support, retell familiar stories, including key details.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t3",
+     "code": "E.GK.C1.T3",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on kindergarten reading and content.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.4.a",
+       "text": "Identify new meanings for familiar words and apply them accurately (e.g., knowing duck is a bird and learning the verb to duck).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.4.b",
+       "text": "Use the most frequently occurring inflections and affixes (e.g., -ed, -s, re, un, pre, -ful, -less) as a clue to the meaning of an unknown word.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.4",
+       "text": "Ask and answer questions about unknown words in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t4",
+     "code": "E.GK.C1.T4",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.3",
+       "text": "With prompting and support, identify characters, settings, and major events in a story.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.6",
+       "text": "With prompting and support, name the author and illustrator of a story and define the role of each in telling the story.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.9",
+       "text": "With prompting and support, compare and contrast the adventures and experiences of characters in familiar stories.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t5",
+     "code": "E.GK.C1.T5",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.3",
+       "text": "With prompting and support, identify characters, settings, and major events in a story.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.6",
+       "text": "With prompting and support, name the author and illustrator of a story and define the role of each in telling the story.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t6",
+     "code": "E.GK.C1.T6",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.5",
+       "text": "Recognize common types of texts (e.g. ,storybooks, poems).",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the story in which they appear (e.g., what moment in a story an illustration depicts).",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t7",
+     "code": "E.GK.C1.T7",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Literary"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.5",
+       "text": "With guidance and support from adults, explore word relationships and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.a",
+       "text": "Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.b",
+       "text": "Demonstrate understanding of frequently occurring verbs and adjectives by relating them to their opposites (antonyms).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.d",
+       "text": "Distinguish shades of meaning among verbs describing the same general action (e.g., walk, march, strut, prance) by acting out the meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RL.K.4",
+       "text": "Ask and answer questions about unknown words in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t8",
+     "code": "E.GK.C1.T8",
+     "name": "Key Details",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t9",
+     "code": "E.GK.C1.T9",
+     "name": "Central Ideas",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.2",
+       "text": "With prompting and support, identify the main topic and retell key details of a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t10",
+     "code": "E.GK.C1.T10",
+     "name": "Word Meanings",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.4",
+       "text": "Determine or clarify the meaning of unknown and multiple-meaning words and phrases based on kindergarten reading and content.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.4.a",
+       "text": "Identify new meanings for familiar words and apply them accurately (e.g., knowing duck is a bird and learning the verb to duck).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.4.b",
+       "text": "Use the most frequently occurring inflections and affixes (e.g., -ed, -s, re, un, pre, -ful, -less) as a clue to the meaning of an unknown word.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.4",
+       "text": "With prompting and support, ask and answer questions about unknown words in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t11",
+     "code": "E.GK.C1.T11",
+     "name": "Reasoning & Evidence",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 2,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.3",
+       "text": "With prompting and support, describe the connection between two individuals, events, ideas, or pieces of information in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.6",
+       "text": "Name the author and illustrator of a text and define the role of each in presenting the ideas or information in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.8",
+       "text": "With prompting and support, identify the reasons an author gives to support points in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.9",
+       "text": "With prompting and support, identify basic similarities in and differences between two texts on the same topic (e.g., in illustrations, descriptions, or procedures).",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t12",
+     "code": "E.GK.C1.T12",
+     "name": "Analysis Within or Across Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.3",
+       "text": "With prompting and support, describe the connection between two individuals, events, ideas, or pieces of information in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.6",
+       "text": "Name the author and illustrator of a text and define the role of each in presenting the ideas or information in a text.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t13",
+     "code": "E.GK.C1.T13",
+     "name": "Text Structures & Features",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.5",
+       "text": "Identify the front cover, back cover, and title page of a book.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c1-t14",
+     "code": "E.GK.C1.T14",
+     "name": "Language Use",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-3",
+       "pt": "",
+       "size": 5,
+       "category": "Informational"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.5",
+       "text": "With guidance and support from adults, explore word relationships and nuances in word meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.a",
+       "text": "Sort common objects into categories (e.g., shapes, foods) to gain a sense of the concepts the categories represent.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.b",
+       "text": "Demonstrate understanding of frequently occurring verbs and adjectives by relating them to their opposites (antonyms).",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.5.d",
+       "text": "Distinguish shades of meaning among verbs describing the same general action (e.g., walk, march, strut, prance) by acting out the meanings.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c2",
+   "name": "Writing",
+   "description": "Students can produce effective writing for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-gk-c2-t1a",
+     "code": "E.GK.C2.T1a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.3",
+       "text": "Use a combination of drawing, dictating, and writing to narrate a single event or several loosely linked events, tell about the events in the order in which they occurred, and provide a reaction to what happened.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t1b",
+     "code": "E.GK.C2.T1b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.3",
+       "text": "Use a combination of drawing, dictating, and writing to narrate a single event or several loosely linked events, tell about the events in the order in which they occurred, and provide a reaction to what happened.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t3a",
+     "code": "E.GK.C2.T3a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.2",
+       "text": "Use a combination of drawing, dictating, and writing to compose informative/explanatory texts in which they name what they are writing about and supply some information about the topic.",
+       "emphasis": ""
+      },
+      {
+       "code": "W.K.8",
+       "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t3b",
+     "code": "E.GK.C2.T3b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.2",
+       "text": "Use a combination of drawing, dictating, and writing to compose informative/explanatory texts in which they name what they are writing about and supply some information about the topic.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t6a",
+     "code": "E.GK.C2.T6a",
+     "name": "Write Brief Texts",
+     "emphasis": "",
+     "doks": "Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": null,
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.1",
+       "text": "Use a combination of drawing, dictating, and writing to compose opinion pieces in which they tell a reader the topic or the name of the book they are writing about and state an opinion or preference about the topic or book (e.g., My favorite book is...).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.K.8",
+       "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t6b",
+     "code": "E.GK.C2.T6b",
+     "name": "Revise Brief Texts",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 6,
+       "category": "Organization/Purpose"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "W.K.1",
+       "text": "Use a combination of drawing, dictating, and writing to compose opinion pieces in which they tell a reader the topic or the name of the book they are writing about and state an opinion or preference about the topic or book (e.g., My favorite book is...).",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t8",
+     "code": "E.GK.C2.T8",
+     "name": "Language and Vocabulary Use",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Evidence/Elaboration"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.6",
+       "text": "Use words and phrases acquired through conversations, reading and being read to, and responding to texts.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c2-t9",
+     "code": "E.GK.C2.T9",
+     "name": "Edit",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1",
+       "pt": "",
+       "size": 1,
+       "category": "Conventions"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "L.K.1",
+       "text": "Demonstrate command of the conventions of standard English grammar and usage when writing or speaking.",
+       "emphasis": ""
+      },
+      {
+       "code": "L.K.2",
+       "text": "Demonstrate command of the conventions of standard English capitalization, punctuation, and spelling when writing.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c3",
+   "name": "Speaking & Listening",
+   "description": "Students can employ effective speaking and listening skills for a range of purposes and audiences.",
+   "targets": [
+    {
+     "slug": "e-gk-c3-t4",
+     "code": "E.GK.C3.T4",
+     "name": "Listen/Interpret",
+     "emphasis": "",
+     "doks": "Level 1: Recall and Reproduction; Level 2: Skills and Concepts; Level 3: Strategic Thinking",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "4",
+       "pt": "",
+       "size": 1,
+       "category": "Listening"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "SL.K.2",
+       "text": "Confirm understanding of a text read aloud or information presented orally or through other media by asking and answering questions about key details and requesting clarification if something is not understood.",
+       "emphasis": ""
+      },
+      {
+       "code": "SL.K.3",
+       "text": "Ask and answer questions in order to seek help, get information, or clarify something that is not understood.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "claim": "e-c4",
+   "name": "Research / Inquiry",
+   "description": "Students can engage in research/inquiry to investigate topics, and to analyze, integrate, and present information.",
+   "targets": [
+    {
+     "slug": "e-gk-c4-t2",
+     "code": "E.GK.C4.T2",
+     "name": "Interpret & Integrate Information",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.9",
+       "text": "With prompting and support, identify basic similarities in and differences between two texts on the same topic (e.g., in illustrations, descriptions, or procedures).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.K.8",
+       "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c4-t3",
+     "code": "E.GK.C4.T3",
+     "name": "Analyze Information / Sources",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.7",
+       "text": "With prompting and support, describe the relationship between illustrations and the text in which they appear (e.g., what person, place, thing, or idea in the text an illustration depicts).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.K.8",
+       "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+       "emphasis": ""
+      }
+     ]
+    },
+    {
+     "slug": "e-gk-c4-t4",
+     "code": "E.GK.C4.T4",
+     "name": "Use Evidence",
+     "emphasis": "",
+     "doks": "Level 2: Skills and Concepts",
+     "formats": {},
+     "blueprint": {
+      "adjusted": null,
+      "full": null,
+      "adjustedGroup": {
+       "items": "1-2",
+       "pt": "",
+       "size": 1,
+       "category": "Research"
+      },
+      "fullGroup": null
+     },
+     "standards": [
+      {
+       "code": "RI.K.1",
+       "text": "With prompting and support, ask and answer questions about key details in a text.",
+       "emphasis": ""
+      },
+      {
+       "code": "RI.K.9",
+       "text": "With prompting and support, identify basic similarities in and differences between two texts on the same topic (e.g., in illustrations, descriptions, or procedures).",
+       "emphasis": ""
+      },
+      {
+       "code": "W.K.8",
+       "text": "With guidance and support from adults, recall information from experiences or gather information from provided sources to answer a question.",
+       "emphasis": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

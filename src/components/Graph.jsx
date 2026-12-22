@@ -172,7 +172,7 @@ function Drawing({ item, value, hover, svgRef, onPointer, onLeave, label, intera
       viewBox={`0 0 ${W} ${H}`}
       width={W}
       style={{ maxWidth: '100%', height: 'auto', touchAction: interactive ? 'manipulation' : undefined }}
-      className={`block ${interactive ? 'cursor-crosshair' : ''}`}
+      className={`graph-svg graph-${g.kind} block ${interactive ? 'cursor-crosshair' : ''}`}
       role="img"
       aria-label={label}
       onClick={onPointer && ((e) => onPointer(e, 'click'))}

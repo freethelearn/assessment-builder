@@ -5,7 +5,7 @@
   "logo": "",
   "brandColor": "#FFD23F",
   "subjects": ["math", "ela"],
-  "grades": [3, 4, 5, 6, 7, 8],
+  "grades": ["K", 1, 2, 3, 4, 5, 6, 7, 8, 11],
   "showOpenSourceBanner": true,
   "repoUrl": "https://github.com/freethelearn/assessment-builder",
   "supportEmail": "",

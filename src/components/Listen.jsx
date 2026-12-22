@@ -2,6 +2,7 @@
 // (the Web Speech API). No audio files, no paid service, nothing sent
 // anywhere. Students hear the script; they do not see it.
 import { useEffect, useRef, useState } from 'react';
+import { spoken } from '../lib/speech.js';
 
 const SPEEDS = [
   { rate: 0.8, label: 'Slower' },
@@ -9,10 +10,10 @@ const SPEEDS = [
   { rate: 1.2, label: 'Faster' },
 ];
 
-const spoken = (s) => String(s || '').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\*([^*]+)\*/g, '$1').replace(/\$([^$]+)\$/g, '$1');
+export { spoken };
 
 // Some browsers list their voices a moment after the page loads.
-function useVoices() {
+export function useVoices() {
   const [state, setState] = useState('checking');
   useEffect(() => {
     const synth = typeof window !== 'undefined' ? window.speechSynthesis : null;
@@ -28,7 +29,7 @@ function useVoices() {
 
 // Prefer a voice that runs on the device: some browsers also offer online
 // voices, which send the text being read to the browser maker's service.
-function pickVoice(synth) {
+export function pickVoice(synth) {
   const en = synth.getVoices().filter((v) => v.lang.toLowerCase().startsWith('en'));
   const local = en.filter((v) => v.localService !== false);
   const pool = local.length ? local : en;
@@ -146,5 +147,47 @@ export function ListenPaper({ passage, mode }) {
       <p className="mt-1 text-sm">You may take notes here while you listen.</p>
       <div className="mt-3 space-y-6">{Array.from({ length: 5 }, (_, i) => <div key={i} className="border-b border-ink/40" />)}</div>
     </div>
+  );
+}
+
+// "Read to me" for kindergarten to grade 2: reads a question's text aloud
+// with the same on-device voice as the listening player. Pictures are read
+// as "picture of apples", never their count or value.
+export function ReadAloud({ parts, what = 'question' }) {
+  const voices = useVoices();
+  const [on, setOn] = useState(false);
+  const [broken, setBroken] = useState(false);
+  const run = useRef(0);
+  const text = (Array.isArray(parts) ? parts : [parts]).map(spoken).filter(Boolean);
+  const stop = () => {
+    run.current++;
+    try { window.speechSynthesis?.cancel(); } catch { /* nothing to stop */ }
+    setOn(false);
+  };
+  useEffect(() => () => { run.current++; try { window.speechSynthesis?.cancel(); } catch { /* nothing */ } }, []);
+  const start = () => {
+    const synth = window.speechSynthesis;
+    try {
+      synth.cancel();
+      const voice = pickVoice(synth);
+      const me = ++run.current;
+      setOn(true);
+      text.forEach((t, i) => {
+        const u = new window.SpeechSynthesisUtterance(t);
+        if (voice) u.voice = voice;
+        u.rate = 0.9;
+        if (i === text.length - 1) u.onend = () => { if (me === run.current) setOn(false); };
+        u.onerror = () => { if (me === run.current) setOn(false); };
+        synth.speak(u);
+      });
+    } catch { setBroken(true); setOn(false); }
+  };
+  if (voices === 'none' || broken) {
+    return <p className="read-aloud mb-2 rounded-lg bg-amber-50 px-3 py-2 text-sm">This browser cannot read aloud; ask your teacher to read the {what}.</p>;
+  }
+  return (
+    <button type="button" className="read-aloud btn-quiet btn-small mb-2 min-h-[2.75rem] text-base" disabled={voices !== 'ready'} onClick={on ? stop : start} aria-pressed={on}>
+      <span aria-hidden>{on ? '■' : '🔊'}</span> {on ? 'Stop' : 'Read to me'}
+    </button>
   );
 }

@@ -1397,14 +1397,14 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "2"},
-        {"id": "t2", "text": "$\\times$"},
-        {"id": "t3", "text": "("},
-        {"id": "t4", "text": "8"},
-        {"id": "t5", "text": "+"},
-        {"id": "t6", "text": "7"},
+        {"id": "t8", "text": "$-$"},
         {"id": "t7", "text": ")"},
-        {"id": "t8", "text": "$-$"}
+        {"id": "t6", "text": "7"},
+        {"id": "t5", "text": "+"},
+        {"id": "t4", "text": "8"},
+        {"id": "t3", "text": "("},
+        {"id": "t2", "text": "$\\times$"},
+        {"id": "t1", "text": "2"}
       ],
       "answer": ["t1","t2","t3","t4","t5","t6","t7"],
       "alsoAccept": [["t1","t2","t3","t6","t5","t4","t7"],["t3","t4","t5","t6","t7","t2","t1"],["t3","t6","t5","t4","t7","t2","t1"]],
@@ -1449,10 +1449,10 @@
       "stem": "A planter is made of two boxes. One box is 4 feet long, 3 feet wide and 2 feet tall. The other is 2 feet long, 2 feet wide and 2 feet tall. How much soil fills the whole planter?\n\nPut the steps in order. One step is not used.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Find the volume of the first box: $4 \\times 3 \\times 2 = 24$ cubic feet"},
-        {"id": "t2", "text": "Find the volume of the second box: $2 \\times 2 \\times 2 = 8$ cubic feet"},
+        {"id": "t4", "text": "Add all the lengths: $4 + 3 + 2 + 2 + 2 + 2 = 15$ feet"},
         {"id": "t3", "text": "Add the volumes: $24 + 8 = 32$ cubic feet"},
-        {"id": "t4", "text": "Add all the lengths: $4 + 3 + 2 + 2 + 2 + 2 = 15$ feet"}
+        {"id": "t2", "text": "Find the volume of the second box: $2 \\times 2 \\times 2 = 8$ cubic feet"},
+        {"id": "t1", "text": "Find the volume of the first box: $4 \\times 3 \\times 2 = 24$ cubic feet"}
       ],
       "answer": ["t1","t2","t3"],
       "alsoAccept": [["t2","t1","t3"]],

@@ -1634,11 +1634,11 @@
       "stem": "Put these events from \"Uncle Ernesto's Notebooks\" in the order they happen.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Ms. Patel announces the oral history project."},
-        {"id": "t2", "text": "The narrator knocks on Uncle Ernesto's door the Sunday before the report is due."},
-        {"id": "t3", "text": "Uncle Ernesto shows the narrator his box of notebooks."},
+        {"id": "t5", "text": "The narrator sits next to Uncle Ernesto at dinner and asks about tractors."},
         {"id": "t4", "text": "The narrator holds up a notebook during the class presentation."},
-        {"id": "t5", "text": "The narrator sits next to Uncle Ernesto at dinner and asks about tractors."}
+        {"id": "t3", "text": "Uncle Ernesto shows the narrator his box of notebooks."},
+        {"id": "t2", "text": "The narrator knocks on Uncle Ernesto's door the Sunday before the report is due."},
+        {"id": "t1", "text": "Ms. Patel announces the oral history project."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "The project is assigned, the interview happens, the notebooks come out, the report is presented, and the narrator keeps listening at dinner."
@@ -1682,11 +1682,11 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "We can"},
-        {"id": "t2", "text": "either"},
-        {"id": "t3", "text": "walk to the park"},
+        {"id": "t5", "text": "ride our bikes."},
         {"id": "t4", "text": "or"},
-        {"id": "t5", "text": "ride our bikes."}
+        {"id": "t3", "text": "walk to the park"},
+        {"id": "t2", "text": "either"},
+        {"id": "t1", "text": "We can"}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "We can either walk to the park or ride our bikes. \"Either\" comes before the first choice and \"or\" before the second."

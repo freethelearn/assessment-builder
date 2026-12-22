@@ -1720,11 +1720,11 @@
       "stem": "Put these events from \"The Wall by the Cafeteria\" in the order they happen.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Jaylen reads the student council's list of requests for the mural."},
-        {"id": "t2", "text": "Mr. Ferraro tells Amira about the apricot orchards."},
-        {"id": "t3", "text": "Amira brings a new sketch to the council meeting."},
+        {"id": "t5", "text": "Amira paints the word \"Ours\" among the roots of the first tree."},
         {"id": "t4", "text": "Volunteers paint the mural during May."},
-        {"id": "t5", "text": "Amira paints the word \"Ours\" among the roots of the first tree."}
+        {"id": "t3", "text": "Amira brings a new sketch to the council meeting."},
+        {"id": "t2", "text": "Mr. Ferraro tells Amira about the apricot orchards."},
+        {"id": "t1", "text": "Jaylen reads the student council's list of requests for the mural."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "The council asks for changes, Mr. Ferraro shares the history, Amira redesigns, the crew paints, and Amira signs it \"Ours.\""
@@ -1769,10 +1769,10 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "Covered in mud,"},
-        {"id": "t2", "text": "the dog"},
+        {"id": "t4", "text": "the kitchen."},
         {"id": "t3", "text": "ran through"},
-        {"id": "t4", "text": "the kitchen."}
+        {"id": "t2", "text": "the dog"},
+        {"id": "t1", "text": "Covered in mud,"}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "\"Covered in mud\" goes right next to \"the dog.\" Putting it next to \"the kitchen\" would say the kitchen was muddy."
@@ -1810,10 +1810,10 @@
       "stem": "Put the steps of how noise-canceling headphones work in the order the speaker describes.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Microphones on the ear cups pick up the noise around you."},
-        {"id": "t2", "text": "A chip makes a sound wave that is the opposite of the noise."},
+        {"id": "t4", "text": "Much less noise reaches your ear."},
         {"id": "t3", "text": "The two waves meet and cancel each other out."},
-        {"id": "t4", "text": "Much less noise reaches your ear."}
+        {"id": "t2", "text": "A chip makes a sound wave that is the opposite of the noise."},
+        {"id": "t1", "text": "Microphones on the ear cups pick up the noise around you."}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "The headphones listen, make an opposite wave, the waves cancel, and less noise is heard."

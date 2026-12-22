@@ -1790,11 +1790,11 @@
       "stem": "Put these events from \"Slow Eyes\" in the order they happen in the story.",
       "mode": "order",
       "tiles": [
-        {"id": "t1", "text": "Sofia hurries from pool to pool and says there is nothing there."},
-        {"id": "t2", "text": "Tomás calls Sofia to come look at a small pool."},
-        {"id": "t3", "text": "Sofia sees a hermit crab and an anemone in the pool."},
+        {"id": "t5", "text": "Sofia tells the class that the pools are not empty."},
         {"id": "t4", "text": "Sofia sits by each pool and counts to one hundred."},
-        {"id": "t5", "text": "Sofia tells the class that the pools are not empty."}
+        {"id": "t3", "text": "Sofia sees a hermit crab and an anemone in the pool."},
+        {"id": "t2", "text": "Tomás calls Sofia to come look at a small pool."},
+        {"id": "t1", "text": "Sofia hurries from pool to pool and says there is nothing there."}
       ],
       "answer": ["t1","t2","t3","t4","t5"],
       "explanation": "Sofia rushes, Tomás calls her back, she sees the animals, she changes how she looks, and she shares what she learned on the bus."
@@ -1837,10 +1837,10 @@
       "mode": "order",
       "layout": "row",
       "tiles": [
-        {"id": "t1", "text": "The tired puppy"},
-        {"id": "t2", "text": "curled up"},
+        {"id": "t4", "text": "and fell asleep."},
         {"id": "t3", "text": "on the rug"},
-        {"id": "t4", "text": "and fell asleep."}
+        {"id": "t2", "text": "curled up"},
+        {"id": "t1", "text": "The tired puppy"}
       ],
       "answer": ["t1","t2","t3","t4"],
       "explanation": "The tired puppy curled up on the rug and fell asleep."

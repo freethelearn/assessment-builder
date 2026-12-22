@@ -3,6 +3,21 @@ import { useMemo, useState } from 'react';
 import { SUBJECT_NAME } from '../lib/content.js';
 import { MATH_DOMAINS, domainOf } from '../lib/types.js';
 import { codeCompare } from '../lib/plan.js';
+import { gradeLabel, gradeShort, isYoung } from '../lib/grades.js';
+
+function GradeNote({ grade }) {
+  if (isYoung(grade)) {
+    return (
+      <p className="mt-3 rounded-xl bg-brand/25 px-4 py-3 text-sm">
+        <strong>CAASPP does not test {grade === 'K' ? 'kindergarten' : `grade ${grade}`}.</strong> These questions follow the CAASPP claims, targets and question types moved down to the {grade === 'K' ? 'kindergarten' : `grade ${grade}`} Common Core standards. They are practice for the same kinds of thinking, not a state test. For young students the student view reads questions aloud and has pictures, a number keypad and larger print.
+      </p>
+    );
+  }
+  if (grade === 11) {
+    return <p className="mt-3 rounded-xl bg-ink/5 px-4 py-3 text-sm">Grade 11 follows the Smarter Balanced high school blueprint. Math standards are grouped by high school conceptual category.</p>;
+  }
+  return null;
+}
 
 function Stepper({ value, min, max, onChange }) {
   return (
@@ -76,7 +91,7 @@ function MathScope({ blueprint, bank, scope, setScope }) {
                   <span className="font-semibold">{MATH_DOMAINS[d] || d}</span>
                   <span className="ml-2 text-sm text-ink/50">{d}</span>
                 </span>
-                <span className="text-sm text-ink/60">{nOn ? `${nOn} of ${codes.length} standards` : `${codes.length} standards`} <span aria-hidden>{open === d ? '▴' : '▾'}</span></span>
+                <span className="text-sm text-ink/60">{nOn ? `${nOn} of ${codes.length} ${codes.length === 1 ? "standard" : "standards"}` : `${codes.length} ${codes.length === 1 ? "standard" : "standards"}`} <span aria-hidden>{open === d ? '▴' : '▾'}</span></span>
               </button>
             </div>
             {open === d && (
@@ -121,7 +136,7 @@ function ElaScope({ passages, bank, scope, setScope }) {
       return {
         k: p.id,
         title: p.title,
-        kind: listening ? 'Listening' : p.form === 'drama' ? 'Play' : p.kind === 'literary' ? 'Story' : 'Article',
+        kind: listening ? 'Listening' : p.form === 'drama' ? 'Play' : p.form === 'poem' ? 'Poem' : p.kind === 'literary' ? 'Story' : 'Article',
         hint: listening ? `Students hear it read aloud, about ${Math.max(1, Math.round(words / 140))} minute${Math.round(words / 140) > 1 ? 's' : ''}` : `${p.kind === 'literary' ? 'Literary' : 'Informational'} passage, ${words} words`,
         n: count((it) => it.passage === p.id),
       };
@@ -182,9 +197,10 @@ export default function Setup({ config, state, set, blueprint, bank, passages, p
         </div>
         <div className="mt-3 flex flex-wrap gap-2">
           {config.grades.map((g) => (
-            <button key={g} type="button" onClick={() => set({ grade: g })} className={`h-12 w-14 rounded-xl font-display text-lg font-bold ${grade === g ? 'bg-brand ring-2 ring-ink' : 'border-2 border-ink/15 bg-white'}`} aria-pressed={grade === g} aria-label={`Grade ${g}`}>{g}</button>
+            <button key={g} type="button" onClick={() => set({ grade: g })} className={`h-12 w-14 rounded-xl font-display text-lg font-bold ${grade === g ? 'bg-brand ring-2 ring-ink' : 'border-2 border-ink/15 bg-white'}`} aria-pressed={grade === g} aria-label={gradeLabel(g)}>{gradeShort(g)}</button>
           ))}
         </div>
+        <GradeNote grade={grade} />
       </Section>
 
       <Section n={2} title="What it covers" hint={subject === 'math' ? 'Choose a whole domain, or open one to pick standards.' : 'Choose the passages and parts to include.'}>

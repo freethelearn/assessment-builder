@@ -12,6 +12,8 @@ Used under the Common Core State Standards public license (https://learning.ccss
 
 The claims, targets and question-type proportions in `content/blueprints/` describe the CAASPP Smarter Balanced summative assessments as published in their public blueprints and content specifications. Target names are short descriptions. This project is not affiliated with or endorsed by the California Department of Education or Smarter Balanced, and contains no test questions from either.
 
+CAASPP does not test kindergarten to grade 2. The K to 2 blueprints are Free the Learn's own mapping: the grade 3 claims and targets moved down to the K to 2 Common Core standards, with question-type shares chosen for young children. They are not Smarter Balanced or CDE blueprints. The grade 11 blueprints follow the Smarter Balanced high school blueprint, with mathematics standards grouped by Common Core conceptual category.
+
 ## Third-party code
 
 - React (MIT)
